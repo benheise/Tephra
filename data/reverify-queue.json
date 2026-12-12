@@ -122,11 +122,6 @@
    "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
   },
   {
-   "hinterland_rule": "v:fluxbb-footer",
-   "product": "FluxBB",
-   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
-  },
-  {
    "hinterland_rule": "v:statusnet-footer",
    "product": "status.net",
    "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
@@ -222,14 +217,23 @@
    "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
   },
   {
-   "hinterland_rule": "v:mailman-listinfo",
-   "product": "Mailman",
-   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
-  },
-  {
    "hinterland_rule": "v:sitecore-versionxml",
    "product": "Sitecore",
    "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  }
+ ],
+ "resolved": [
+  {
+   "hinterland_rule": "v:fluxbb-footer",
+   "product": "FluxBB",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule",
+   "resolved": "re-verified 2026-12-12 from fluxbb/fluxbb footer.php:119: fluxbb:1"
+  },
+  {
+   "hinterland_rule": "v:mailman-listinfo",
+   "product": "Mailman",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule",
+   "resolved": "re-verified 2026-12-12 from Mailman 2.1.39's own source: gnu-mailman:1 (footer 'Delivered by Mailman<br>version'), and Postorius 1.3.13 for Mailman 3 (postorius:1)"
   }
  ]
 }

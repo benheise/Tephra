@@ -1,0 +1,38 @@
+{
+ "id": "fluxbb",
+ "name": "FluxBB",
+ "vendor": "FluxBB",
+ "kind": "app",
+ "category": "Forum",
+ "cpe": [
+  "cpe:2.3:a:fluxbb:fluxbb"
+ ],
+ "website": "https://fluxbb.org/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "hinterland": [
+   "FluxBB"
+  ]
+ },
+ "rules": [
+  {
+   "id": "fluxbb:1",
+   "field": "body",
+   "match": "Powered by <a href=\\\"https?://fluxbb\\.org/\\\">FluxBB</a>(?: (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+))?",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "fluxbb/fluxbb footer.php:119 (commit 5a2f95a, 2021-05-12): <p id=\"poweredby\"> prints lang 'Powered by %s' (lang/English/common.php:134) with '<a href=\"https://fluxbb.org/\">FluxBB</a>' followed by ' ' and o_cur_version when the board shows its version (o_show_version)",
+   "examples": [
+    {
+     "value": "<p id=\"poweredby\">Powered by <a href=\"https://fluxbb.org/\">FluxBB</a> 1.5.11</p>",
+     "version": "1.5.11"
+    },
+    {
+     "value": "<p id=\"poweredby\">Powered by <a href=\"https://fluxbb.org/\">FluxBB</a></p>"
+    }
+   ]
+  }
+ ]
+}

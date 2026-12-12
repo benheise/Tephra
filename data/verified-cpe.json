@@ -752,6 +752,10 @@
    "checked": "2026-12-12",
    "names": 44
   },
+  "cpe:2.3:a:fluxbb:fluxbb": {
+   "checked": "2026-12-12",
+   "names": 39
+  },
   "cpe:2.3:a:forgejo:forgejo": {
    "checked": "2026-12-12",
    "names": 1

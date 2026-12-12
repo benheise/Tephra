@@ -11,7 +11,7 @@ the same layer at sites hundreds of kilometres apart.
 
 | | |
 |---|---|
-| `data/products/` | the library source: 860 products, 1,598 rules (1,711 in the build, with the generated CDN rules) |
+| `data/products/` | the library source: 978 products, 1,780 rules (1,910 in the build, with the generated CDN rules) |
 | `dist/tephra.json` | the built library consumers vendor (`tephra build`) |
 | `docs/SPEC.md` | the format, field vocabulary, regex dialect, matching and version rules: the contract |
 | `CLEAN-ROOM.md` | how rules are written and checked, and what may never be read |
@@ -23,7 +23,8 @@ the same layer at sites hundreds of kilometres apart.
 | `tools/vendor.sh`, `tools/check_vendored.py` | vendoring into a consumer, and the consumer's CI check (`docs/VENDORING.md`) |
 | `tools/overlap/` | the CI-only overlap check against upstream sets (`CLEAN-ROOM.md`, section 5) |
 | `tools/import/` | the one-time seed import and corpus import (kept as the record of how the seed was built) |
-| `tools/targets/`, `docs/reports/` | the P2 target list: KEV-exploited products by NVD CPE product, with Tephra's coverage |
+| `tools/targets/`, `docs/reports/` | the P2 target list: KEV-exploited products by NVD CPE product, with Tephra's coverage (in Xenolith threat-score order with `--xenolith`), and the review and inventory reports |
+| `tools/schema/` | writes and checks Tideline's `observation/1` schema from `spec/vocabulary.json` |
 
 ## Using it
 
@@ -57,9 +58,15 @@ P0 from the handoff brief: the spec, schema-by-lint, CPE verification, three eng
 and a vendoring path with a checksum check. What the seed is and is not:
 
 - **Seed:** Geophone's 656 technologies, Hinterland's built-in rules and its version rules (container, source,
-  WordPress-lab and CDN-path evidence), and the 27 identify-paths entries, merged by CPE and name. 473 CPEs, all found
+  WordPress-lab and CDN-path evidence), and the 27 identify-paths entries, merged by CPE and name (860 products). 473 CPEs then, all found
   in the NVD CPE dictionary (13 are deprecated there; their successors were added beside them).
-- **Basis:** 198 rules `lab`, 146 `source`, 127 `npm`, 706 `docs`, 40 `observed` (a production service the vendor
+- **Inventory pass** (`docs/reports/inventory-2026-12-12.md`): every detection and signature in Outcrop, Hinterland,
+  Craton, Geophone, Tideline and Xenolith was checked against Tephra, and the gaps were filled from primary evidence:
+  Outcrop's own signals (mail and FTP greetings from the lab, default certificates, edge headers, WAF block pages),
+  88 WordPress plugins and themes from the lab, 17 JavaScript libraries from npm, and GeoServer, LiteLLM, Apache Axis,
+  Samba and FluxBB from their sources. Hinterland's checklist went from 297 missing names to 191; the rest are listed
+  there with the reason. Library: 978 products, 1,780 rules (1,910 built), 593 CPEs, all in the NVD dictionary.
+- **Basis:** 287 rules `lab`, 203 `source`, 152 `npm`, 713 `docs`, 44 `observed` (a production service the vendor
   runs, fetched with a plain request), and 381 `unrecorded` (Hinterland's built-ins, whose kind of evidence the pack
   did not record). The overlap check is the control for those.
 - **Overlap check, first run** (`docs/reports/overlap-2026-12-12.md`): 227 rules were identical to an upstream
@@ -67,14 +74,19 @@ and a vendoring path with a checksum check. What the seed is and is not:
   seed's merges). **Review** (`docs/reports/overlap-review-2026-12-12.md`): each one was confirmed on its own from
   primary evidence: 280 confirmed, 49 rewritten, 87 retired (52 with no primary evidence, 18 duplicates, 17 replaced
   by the generated CDN rules). `tools/overlap/allow.json` ties each allowance to a hash of the reviewed pattern.
-- **Held back:** 46 Hinterland version rules (41 products) whose evidence came from published samples
-  (`data/reverify-queue.json`).
-- **P2 targets** (`docs/reports/p2-kev-targets.md`, KEV 2026.12.11): 1,689 network-reachable CPE products. Tephra
-  detects 18 of the top 25 and 29 of the top 50, but gives a version for only 7 and 11 of them. Many of the 1,548
-  uncovered entries are one firmware CPE per device model (Zyxel ATP, SonicWall SMA) that one rule family covers.
-- **Gaps:** 15 products have only version-only rules (`lint -v` lists them): most lost their detection with the
-  GPL/BSD packs, and Cisco IMC, Cisco ISE, Konica Minolta MFPs and Polycom phones lost theirs in the overlap review,
-  for want of primary evidence. 419 products have no vendor name yet.
+  **Second pass** (`docs/reports/overlap-review-2-2026-12-12.md`): the 110 findings on the inventory content (6
+  identical, 104 shared-literal) were each confirmed; 440 allowances.
+- **Held back:** 44 Hinterland version rules (39 products) whose evidence came from published samples
+  (`data/reverify-queue.json`); Mailman and FluxBB were re-verified from their own source.
+- **P2 targets** (`docs/reports/p2-kev-targets.md`, KEV 2026.12.11): 1,689 network-reachable CPE products, ordered
+  by Xenolith's threat score (method 1.3). In that order Tephra detects 10 of the top 25 and 14 of the top 50, with a
+  version for 4 and 6 of them; the top of the list is commercial appliances and suites whose evidence needs their own
+  images. Many of the 1,541 uncovered entries are one firmware CPE per device model (Zyxel ATP, SonicWall SMA) that
+  one rule family covers.
+- **Gaps:** 19 products have no detection rule of their own (`tephra stats` lists them): some are only ever implied
+  (Node.js, Erlang, Spring Framework), most lost their detection with the GPL/BSD packs, and Cisco IMC, Cisco ISE,
+  Konica Minolta MFPs and Polycom phones lost theirs in the overlap review, for want of primary evidence. 419 products
+  have no vendor name yet: the NVD dictionary names a vendor only for products with a CPE, and those have one.
 
 ## Decisions (Ben's)
 
@@ -92,7 +104,9 @@ and a vendoring path with a checksum check. What the seed is and is not:
 
 ## Next
 
-P1 (`observation/1` in tideline-schemas from `spec/vocabulary.json`; Tideline runs the Go engine), the first
-consumer switch-overs (Geophone's sidecar reading `tephra.json`, then Craton's identify stage), and P2 content:
-detection and version rules for the KEV-mapped products, starting with edge devices, remote access, file transfer
-and management consoles.
+- **P1:** `observation/1` is drafted in Tideline's schemas (benheise/Tideline PR #30, generated and checked by
+  `tools/schema/observation.py`); Tideline running the engine waits on decision 2.
+- **Consumers:** Craton's identify stage is the first switch-over (benheise/Craton PR #8, draft: re-vendor from the
+  first `tephra-v*` tag); Geophone's sidecar next.
+- **P2 content:** the Xenolith-ordered list, the 191 checklist names in the inventory report, the 44 queued version
+  rules, and edge version rules, which need the appliances' own images (published hash tables are third-party data).

@@ -1,0 +1,33 @@
+{
+ "id": "web2py",
+ "name": "web2py",
+ "vendor": "Web2py",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:web2py:web2py"
+ ],
+ "website": "https://web2py.com/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "web2py"
+ },
+ "rules": [
+  {
+   "id": "web2py:1",
+   "field": "header:x-powered-by",
+   "match": "^web2py",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "web2py:2",
+   "field": "cookie",
+   "match": "^session_id_[a-z0-9_]+$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "boa",
+ "name": "Boa",
+ "vendor": "Boa",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:boa:boa"
+ ],
+ "legacy": {
+  "geophone": "boa",
+  "hinterland": [
+   "Boa"
+  ]
+ },
+ "rules": [
+  {
+   "id": "boa:1",
+   "field": "header:server",
+   "match": "^Boa/(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?[0-9A-Za-z_]*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "boa:2",
+   "field": "header:server",
+   "match": "^Boa/(?P<v>[0-9.]+)",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:boa"
+   ]
+  }
+ ]
+}

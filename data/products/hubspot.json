@@ -1,0 +1,19 @@
+{
+ "id": "hubspot",
+ "name": "HubSpot",
+ "kind": "app",
+ "category": "Marketing",
+ "website": "https://www.hubspot.com/",
+ "legacy": {
+  "geophone": "hubspot"
+ },
+ "rules": [
+  {
+   "id": "hubspot:1",
+   "field": "script",
+   "match": "//js\\.hs-scripts\\.com/|//js\\.hsforms\\.net/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

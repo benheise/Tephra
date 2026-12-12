@@ -1,0 +1,33 @@
+{
+ "id": "wp-forminator",
+ "name": "Forminator",
+ "vendor": "Incsub",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:incsub:forminator"
+ ],
+ "website": "https://wordpress.org/plugins/forminator/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-forminator"
+ },
+ "rules": [
+  {
+   "id": "wp-forminator:1",
+   "field": "body",
+   "match": "/wp-content/plugins/forminator/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-forminator:2",
+   "field": "body",
+   "match": "/wp-content/plugins/forminator/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

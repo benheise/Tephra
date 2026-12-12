@@ -1,0 +1,60 @@
+{
+ "id": "plex",
+ "name": "Plex Media Server",
+ "vendor": "Plex",
+ "kind": "app",
+ "category": "Media server",
+ "cpe": [
+  "cpe:2.3:a:plex:media_server"
+ ],
+ "website": "https://www.plex.tv/",
+ "legacy": {
+  "geophone": "plex",
+  "hinterland": [
+   "Plex Media Server"
+  ]
+ },
+ "rules": [
+  {
+   "id": "plex:1",
+   "field": "header:x-plex-protocol",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:plex"
+   ],
+   "confidence": 95,
+   "roles": [
+    "shadow-it"
+   ]
+  },
+  {
+   "id": "plex:2",
+   "field": "title",
+   "match": "^Plex$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "plex:4",
+   "field": "path:/identity.body",
+   "match": "<MediaContainer\\b[^>]*[\\t\\n\\f\\r ]version=\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+\\.[0-9]+)-[0-9a-f]+\"",
+   "version_only": true,
+   "probe": {
+    "path": "/identity",
+    "when": "version"
+   },
+   "basis": "lab",
+   "evidence": "plexinc/pms-docker 1.40.0.7998, 1.43.5.11079: GET /identity (no login, also unclaimed) has version=\"<release>-<hash>\"; NVD numbers the four-part release (Hinterland v:plex-identity)",
+   "examples": [
+    {
+     "value": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<MediaContainer size=\"0\" apiVersion=\"1.2.3\" claimed=\"0\" machineIdentifier=\"6a4039d41ad18d7439e01744066a31f68c3259d4\" version=\"1.43.5.11079-b3b13e506\">\n</MediaContainer>\n",
+     "version": "1.43.5.11079"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:plex-identity"
+   ]
+  }
+ ]
+}

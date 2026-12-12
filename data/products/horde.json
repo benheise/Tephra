@@ -1,0 +1,36 @@
+{
+ "id": "horde",
+ "name": "Horde",
+ "vendor": "Horde",
+ "kind": "app",
+ "category": "Webmail",
+ "roles": [
+  "mail"
+ ],
+ "cpe": [
+  "cpe:2.3:a:horde:groupware"
+ ],
+ "website": "https://www.horde.org/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "horde"
+ },
+ "rules": [
+  {
+   "id": "horde:1",
+   "field": "cookie",
+   "match": "^Horde$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "horde:2",
+   "field": "body",
+   "match": "<title>Horde ::",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

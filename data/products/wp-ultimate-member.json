@@ -1,0 +1,33 @@
+{
+ "id": "wp-ultimate-member",
+ "name": "Ultimate Member",
+ "vendor": "Ultimatemember",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:ultimatemember:ultimate_member"
+ ],
+ "website": "https://wordpress.org/plugins/ultimate-member/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-ultimate-member"
+ },
+ "rules": [
+  {
+   "id": "wp-ultimate-member:1",
+   "field": "body",
+   "match": "/wp-content/plugins/ultimate\\-member/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-ultimate-member:2",
+   "field": "body",
+   "match": "/wp-content/plugins/ultimate\\-member/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

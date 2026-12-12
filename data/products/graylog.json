@@ -1,0 +1,50 @@
+{
+ "id": "graylog",
+ "name": "Graylog",
+ "vendor": "Graylog",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:graylog:graylog"
+ ],
+ "website": "https://graylog.org/",
+ "legacy": {
+  "geophone": "graylog",
+  "hinterland": [
+   "Graylog"
+  ]
+ },
+ "rules": [
+  {
+   "id": "graylog:1",
+   "field": "header:x-graylog-node-id",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:graylog-hdr"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "graylog:2",
+   "field": "title",
+   "match": "^Graylog Web Interface$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "graylog:4",
+   "field": "title",
+   "match": "^Graylog",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-graylog"
+   ]
+  }
+ ]
+}

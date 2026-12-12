@@ -1,0 +1,19 @@
+{
+ "id": "storyblok",
+ "name": "Storyblok",
+ "kind": "app",
+ "category": "CMS",
+ "website": "https://www.storyblok.com/",
+ "legacy": {
+  "geophone": "storyblok"
+ },
+ "rules": [
+  {
+   "id": "storyblok:1",
+   "field": "body",
+   "match": "//a\\.storyblok\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

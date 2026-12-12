@@ -1,0 +1,38 @@
+{
+ "id": "shopware",
+ "name": "Shopware",
+ "vendor": "Shopware",
+ "kind": "app",
+ "category": "E-commerce",
+ "cpe": [
+  "cpe:2.3:a:shopware:shopware"
+ ],
+ "website": "https://www.shopware.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "shopware"
+ },
+ "rules": [
+  {
+   "id": "shopware:1",
+   "field": "header:sw-version-id",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "shopware:2",
+   "field": "header:sw-context-token",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "shopware:3",
+   "field": "body",
+   "match": "window\\.shopware\\b|data-shopware-",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

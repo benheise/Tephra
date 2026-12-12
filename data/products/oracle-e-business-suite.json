@@ -1,0 +1,90 @@
+{
+ "id": "oracle-e-business-suite",
+ "name": "Oracle E-Business Suite",
+ "vendor": "Oracle",
+ "kind": "app",
+ "category": "ERP",
+ "cpe": [
+  "cpe:2.3:a:oracle:e-business_suite"
+ ],
+ "legacy": {
+  "identify_paths": [
+   "oracle-ebs-appslogin",
+   "oracle-ebs-icxindex"
+  ]
+ },
+ "rules": [
+  {
+   "id": "oracle-e-business-suite:1",
+   "field": "path:/OA_HTML/AppsLogin.location",
+   "match": "(?i)AppsLocalLogin\\.jsp|/sso/",
+   "and": [
+    {
+     "field": "path:/OA_HTML/AppsLogin.status",
+     "match": "^(?:302)$"
+    }
+   ],
+   "probe": {
+    "path": "/OA_HTML/AppsLogin",
+    "when": "identify",
+    "ports_hint": [
+     8000
+    ]
+   },
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://docs.oracle.com/cd/E18727_01/doc.121/e12843/T156458T465432.htm",
+   "legacy": [
+    "identify-paths:oracle-ebs-appslogin"
+   ]
+  },
+  {
+   "id": "oracle-e-business-suite:2",
+   "field": "path:/OA_HTML/US/ICXINDEX.htm.location",
+   "match": "(?i)AppsLocalLogin",
+   "and": [
+    {
+     "field": "path:/OA_HTML/US/ICXINDEX.htm.status",
+     "match": "^(?:302)$"
+    }
+   ],
+   "probe": {
+    "path": "/OA_HTML/US/ICXINDEX.htm",
+    "when": "identify",
+    "ports_hint": [
+     8000
+    ]
+   },
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://docs.oracle.com/cd/E18727_01/doc.121/e12893/T174296T174298.htm",
+   "legacy": [
+    "identify-paths:oracle-ebs-icxindex#1"
+   ]
+  },
+  {
+   "id": "oracle-e-business-suite:3",
+   "field": "path:/OA_HTML/US/ICXINDEX.htm.body",
+   "match": "(?i)AppsLocalLogin|E-Business",
+   "and": [
+    {
+     "field": "path:/OA_HTML/US/ICXINDEX.htm.status",
+     "match": "^(?:200)$"
+    }
+   ],
+   "probe": {
+    "path": "/OA_HTML/US/ICXINDEX.htm",
+    "when": "identify",
+    "ports_hint": [
+     8000
+    ]
+   },
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://docs.oracle.com/cd/E18727_01/doc.121/e12893/T174296T174298.htm",
+   "legacy": [
+    "identify-paths:oracle-ebs-icxindex#2"
+   ]
+  }
+ ]
+}

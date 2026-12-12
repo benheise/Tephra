@@ -1,0 +1,31 @@
+{
+ "id": "solarwinds-serv-u",
+ "name": "SolarWinds Serv-U",
+ "vendor": "Solarwinds",
+ "kind": "app",
+ "category": "Managed file transfer",
+ "roles": [
+  "mft"
+ ],
+ "cpe": [
+  "cpe:2.3:a:solarwinds:serv-u"
+ ],
+ "legacy": {
+  "hinterland": [
+   "SolarWinds Serv-U"
+  ]
+ },
+ "rules": [
+  {
+   "id": "solarwinds-serv-u:1",
+   "field": "header:server",
+   "match": "^Serv-U/(?P<v>[0-9.]+)",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:servu"
+   ]
+  }
+ ]
+}

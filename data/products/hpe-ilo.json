@@ -1,0 +1,46 @@
+{
+ "id": "hpe-ilo",
+ "name": "HPE iLO",
+ "kind": "app",
+ "category": "Out-of-band management",
+ "roles": [
+  "bmc",
+  "mgmt"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "HPE iLO"
+  ]
+ },
+ "rules": [
+  {
+   "id": "hpe-ilo:1",
+   "field": "title",
+   "match": "\\biLO ?(?P<v>[0-9])?\\b|Integrated Lights-Out",
+   "confidence": 90,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-ilo"
+   ]
+  },
+  {
+   "id": "hpe-ilo:2",
+   "field": "cert.subject",
+   "match": "(?i)CN=ILO",
+   "confidence": 80,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:x-ilo"
+   ]
+  }
+ ]
+}

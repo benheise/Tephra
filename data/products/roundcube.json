@@ -1,0 +1,76 @@
+{
+ "id": "roundcube",
+ "name": "Roundcube",
+ "vendor": "Roundcube",
+ "kind": "app",
+ "category": "Webmail",
+ "roles": [
+  "mail"
+ ],
+ "cpe": [
+  "cpe:2.3:a:roundcube:webmail"
+ ],
+ "website": "https://roundcube.net/",
+ "implies": [
+  "php"
+ ],
+ "aliases": [
+  "Roundcube Webmail"
+ ],
+ "legacy": {
+  "geophone": "roundcube",
+  "hinterland": [
+   "Roundcube Webmail",
+   "RoundCube"
+  ]
+ },
+ "rules": [
+  {
+   "id": "roundcube:1",
+   "field": "cookie",
+   "match": "^roundcube_sessid$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone",
+   "legacy": [
+    "hinterland:b:c-roundcube"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "roundcube:2",
+   "field": "body",
+   "match": "rcmail\\.set_env\\(",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "roundcube:3",
+   "field": "title",
+   "match": "Roundcube Webmail",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-roundcube"
+   ]
+  },
+  {
+   "id": "roundcube:5",
+   "field": "body",
+   "match": "\"rcversion\":(?P<a>[1-9][0-9]?)(?P<b>[0-9]{2})(?P<c>[0-9]{2})[,}]",
+   "version": "{a}.{b|int}.{c|int}",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "roundcube/roundcubemail 1.6.20-apache, 1.7.5-apache: login page rcmail.set_env({... \"rcversion\":10620 ...}); RCMAIL_VERSION_ID = major*10000 + minor*100 + patch (program/include/iniset.php) (Hinterland v:roundcube, lookahead rewritten for RE2)",
+   "examples": [
+    {
+     "value": "\"locale\":\"en_US\",\"devel_mode\":null,\"rcversion\":10620,\"cookie_domain\":\"\"",
+     "version": "1.6.20"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:roundcube"
+   ]
+  }
+ ]
+}

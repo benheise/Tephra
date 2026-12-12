@@ -1,0 +1,19 @@
+{
+ "id": "duda",
+ "name": "Duda",
+ "kind": "app",
+ "category": "Website builder",
+ "website": "https://www.duda.co/",
+ "legacy": {
+  "geophone": "duda"
+ },
+ "rules": [
+  {
+   "id": "duda:1",
+   "field": "body",
+   "match": "//(?:irp|lirp)\\.cdn-website\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

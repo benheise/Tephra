@@ -1,0 +1,20 @@
+{
+ "id": "lit",
+ "name": "Lit",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://lit.dev/",
+ "npm": "lit-html",
+ "legacy": {
+  "geophone": "lit"
+ },
+ "rules": [
+  {
+   "id": "lit:1",
+   "field": "js",
+   "match": "litHtmlVersions[^)]{0,48}\\)\\.push\\(\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\"\\)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

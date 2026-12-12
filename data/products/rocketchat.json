@@ -1,0 +1,40 @@
+{
+ "id": "rocketchat",
+ "name": "Rocket.Chat",
+ "vendor": "Rocket.chat",
+ "kind": "app",
+ "category": "Collaboration",
+ "cpe": [
+  "cpe:2.3:a:rocket.chat:rocket.chat"
+ ],
+ "website": "https://www.rocket.chat/",
+ "implies": [
+  "meteor"
+ ],
+ "legacy": {
+  "geophone": "rocketchat",
+  "hinterland": [
+   "Rocket.Chat"
+  ]
+ },
+ "rules": [
+  {
+   "id": "rocketchat:1",
+   "field": "title",
+   "match": "^Rocket\\.Chat$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "rocketchat:2",
+   "field": "title",
+   "match": "Rocket\\.Chat",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-rocketchat"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "lenovo-xclarity-controller",
+ "name": "Lenovo XClarity Controller",
+ "vendor": "Lenovo",
+ "kind": "app",
+ "category": "Out-of-band management",
+ "roles": [
+  "bmc",
+  "mgmt"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:lenovo:xclarity_controller"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Lenovo XClarity Controller"
+  ]
+ },
+ "rules": [
+  {
+   "id": "lenovo-xclarity-controller:1",
+   "field": "title",
+   "match": "XClarity Controller|Lenovo XClarity",
+   "confidence": 90,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-xcc"
+   ]
+  }
+ ]
+}

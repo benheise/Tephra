@@ -1,0 +1,51 @@
+{
+ "id": "aspnet-mvc",
+ "name": "ASP.NET MVC",
+ "vendor": "Microsoft",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:microsoft:asp.net_model_view_controller"
+ ],
+ "website": "https://dotnet.microsoft.com/apps/aspnet/mvc",
+ "implies": [
+  "aspnet"
+ ],
+ "legacy": {
+  "geophone": "aspnet-mvc",
+  "hinterland": [
+   "ASP.NET MVC"
+  ]
+ },
+ "rules": [
+  {
+   "id": "aspnet-mvc:1",
+   "field": "header:x-aspnetmvc-version",
+   "match": "(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "aspnet-mvc:2",
+   "field": "header:x-aspnetmvc-version",
+   "match": "(?P<v>[0-9.]+)",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:aspnetmvc"
+   ]
+  },
+  {
+   "id": "aspnet-mvc:3",
+   "field": "body",
+   "match": "name=\"__RequestVerificationToken\"",
+   "confidence": 70,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-reqtoken"
+   ]
+  }
+ ]
+}

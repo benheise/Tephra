@@ -1,0 +1,33 @@
+{
+ "id": "wp-smush",
+ "name": "Smush",
+ "vendor": "Wpmudev",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:wpmudev:smush_image_compression_and_optimization"
+ ],
+ "website": "https://wordpress.org/plugins/wp-smushit/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-smush"
+ },
+ "rules": [
+  {
+   "id": "wp-smush:1",
+   "field": "body",
+   "match": "/wp-content/plugins/wp\\-smushit/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-smush:2",
+   "field": "body",
+   "match": "/wp-content/plugins/wp\\-smushit/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "bigcommerce",
+ "name": "BigCommerce",
+ "kind": "app",
+ "category": "E-commerce",
+ "website": "https://www.bigcommerce.com/",
+ "legacy": {
+  "geophone": "bigcommerce"
+ },
+ "rules": [
+  {
+   "id": "bigcommerce:1",
+   "field": "body",
+   "match": "//cdn[0-9]+\\.bigcommerce\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "bigcommerce:2",
+   "field": "header:x-bc-storefront-request-id",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

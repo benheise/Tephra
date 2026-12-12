@@ -1,0 +1,19 @@
+{
+ "id": "github-pages",
+ "name": "GitHub Pages",
+ "kind": "app",
+ "category": "Hosting",
+ "website": "https://pages.github.com/",
+ "legacy": {
+  "geophone": "github-pages"
+ },
+ "rules": [
+  {
+   "id": "github-pages:1",
+   "field": "header:server",
+   "match": "^GitHub\\.com$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

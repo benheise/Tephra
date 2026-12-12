@@ -1,0 +1,12 @@
+{
+ "id": "ruby",
+ "name": "Ruby",
+ "kind": "app",
+ "category": "Programming language",
+ "website": "https://www.ruby-lang.org/",
+ "eol": "ruby",
+ "legacy": {
+  "geophone": "ruby"
+ },
+ "rules": []
+}

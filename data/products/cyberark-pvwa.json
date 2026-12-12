@@ -1,0 +1,38 @@
+{
+ "id": "cyberark-pvwa",
+ "name": "CyberArk PVWA",
+ "kind": "app",
+ "category": "Identity provider",
+ "roles": [
+  "idp"
+ ],
+ "legacy": {
+  "hinterland": [
+   "CyberArk PVWA"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cyberark-pvwa:1",
+   "field": "title",
+   "match": "Password Vault|PasswordVault",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-pvwa"
+   ]
+  },
+  {
+   "id": "cyberark-pvwa:2",
+   "field": "location",
+   "match": "(?i)/PasswordVault",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:l-pvwa"
+   ]
+  }
+ ]
+}

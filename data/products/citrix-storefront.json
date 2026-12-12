@@ -1,0 +1,42 @@
+{
+ "id": "citrix-storefront",
+ "name": "Citrix StoreFront",
+ "vendor": "Citrix",
+ "kind": "app",
+ "category": "Remote access",
+ "roles": [
+  "remote-access"
+ ],
+ "cpe": [
+  "cpe:2.3:a:citrix:storefront_server"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Citrix StoreFront"
+  ]
+ },
+ "rules": [
+  {
+   "id": "citrix-storefront:1",
+   "field": "title",
+   "match": "Citrix StoreFront|Citrix Receiver",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-storefront"
+   ]
+  },
+  {
+   "id": "citrix-storefront:2",
+   "field": "location",
+   "match": "(?i)/Citrix/[0-9A-Za-z_]+Web",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:l-storefront"
+   ]
+  }
+ ]
+}

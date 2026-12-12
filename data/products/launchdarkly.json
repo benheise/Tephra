@@ -1,0 +1,26 @@
+{
+ "id": "launchdarkly",
+ "name": "LaunchDarkly",
+ "kind": "app",
+ "category": "Feature flags",
+ "website": "https://launchdarkly.com/",
+ "legacy": {
+  "geophone": "launchdarkly"
+ },
+ "rules": [
+  {
+   "id": "launchdarkly:1",
+   "field": "script",
+   "match": "//unpkg\\.com/launchdarkly-js-client-sdk",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "launchdarkly:2",
+   "field": "body",
+   "match": "//(?:app|clientsdk|events)\\.launchdarkly\\.com",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

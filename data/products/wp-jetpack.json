@@ -1,0 +1,33 @@
+{
+ "id": "wp-jetpack",
+ "name": "Jetpack",
+ "vendor": "Automattic",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:automattic:jetpack"
+ ],
+ "website": "https://jetpack.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-jetpack"
+ },
+ "rules": [
+  {
+   "id": "wp-jetpack:1",
+   "field": "body",
+   "match": "/wp-content/plugins/jetpack/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-jetpack:2",
+   "field": "body",
+   "match": "/wp-content/plugins/jetpack/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

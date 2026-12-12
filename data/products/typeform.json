@@ -1,0 +1,19 @@
+{
+ "id": "typeform",
+ "name": "Typeform",
+ "kind": "app",
+ "category": "Marketing",
+ "website": "https://www.typeform.com/",
+ "legacy": {
+  "geophone": "typeform"
+ },
+ "rules": [
+  {
+   "id": "typeform:1",
+   "field": "script",
+   "match": "//embed\\.typeform\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

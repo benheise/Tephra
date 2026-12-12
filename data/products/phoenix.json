@@ -1,0 +1,29 @@
+{
+ "id": "phoenix",
+ "name": "Phoenix",
+ "kind": "app",
+ "category": "Web framework",
+ "website": "https://www.phoenixframework.org/",
+ "implies": [
+  "erlang"
+ ],
+ "legacy": {
+  "geophone": "phoenix"
+ },
+ "rules": [
+  {
+   "id": "phoenix:1",
+   "field": "header:set-cookie",
+   "match": "^_[a-z0-9_]+_key=SFMyNTY",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "phoenix:2",
+   "field": "body",
+   "match": "data-phx-main|phx-socket",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

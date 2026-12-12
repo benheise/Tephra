@@ -1,0 +1,31 @@
+{
+ "id": "postgresql",
+ "name": "PostgreSQL",
+ "vendor": "PostgreSQL",
+ "kind": "app",
+ "category": "Database",
+ "roles": [
+  "data-store"
+ ],
+ "cpe": [
+  "cpe:2.3:a:postgresql:postgresql"
+ ],
+ "legacy": {
+  "hinterland": [
+   "PostgreSQL"
+  ]
+ },
+ "rules": [
+  {
+   "id": "postgresql:1",
+   "field": "banner",
+   "match": "unsupported frontend protocol|SFATAL.{0,40}C0A000",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:bn-postgres"
+   ]
+  }
+ ]
+}

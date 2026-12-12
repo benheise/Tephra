@@ -1,0 +1,25 @@
+{
+ "id": "wsgiserver",
+ "name": "Python WSGIServer",
+ "kind": "app",
+ "category": "Development server",
+ "roles": [
+  "dev-server"
+ ],
+ "website": "https://docs.python.org/3/library/wsgiref.html",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "wsgiserver"
+ },
+ "rules": [
+  {
+   "id": "wsgiserver:1",
+   "field": "header:server",
+   "match": "^WSGIServer(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

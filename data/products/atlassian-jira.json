@@ -1,0 +1,83 @@
+{
+ "id": "atlassian-jira",
+ "name": "Atlassian Jira",
+ "vendor": "Atlassian",
+ "kind": "app",
+ "category": "Collaboration",
+ "cpe": [
+  "cpe:2.3:a:atlassian:jira",
+  "cpe:2.3:a:atlassian:jira_server"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Atlassian Jira"
+  ]
+ },
+ "rules": [
+  {
+   "id": "atlassian-jira:1",
+   "field": "title",
+   "match": "\\b(?:JIRA|Jira)\\b",
+   "confidence": 75,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-jira"
+   ]
+  },
+  {
+   "id": "atlassian-jira:2",
+   "field": "body",
+   "match": "data-name=\"jira\" data-version=\"(?P<v>[0-9.]+)\"",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-jira-ver"
+   ]
+  },
+  {
+   "id": "atlassian-jira:3",
+   "field": "meta:application-name",
+   "match": "^JIRA$",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:meta-appname-jira"
+   ]
+  },
+  {
+   "id": "atlassian-jira:4",
+   "field": "cookie",
+   "match": "^atlassian\\.xsrf\\.token$",
+   "confidence": 80,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-jira"
+   ]
+  },
+  {
+   "id": "atlassian-jira:5",
+   "field": "path:/rest/applinks/1.0/manifest.body",
+   "match": "<version>(?P<v>[0-9.]+)</version>",
+   "and": [
+    {
+     "field": "path:/rest/applinks/1.0/manifest.body",
+     "match": "<typeId>jira</typeId>"
+    }
+   ],
+   "confidence": 100,
+   "probe": {
+    "path": "/rest/applinks/1.0/manifest",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-atl-jira"
+   ]
+  }
+ ]
+}

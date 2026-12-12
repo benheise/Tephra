@@ -1,0 +1,15 @@
+{
+ "id": "erlang",
+ "name": "Erlang/OTP",
+ "vendor": "Erlang",
+ "kind": "app",
+ "category": "Programming language",
+ "cpe": [
+  "cpe:2.3:a:erlang:erlang\\/otp"
+ ],
+ "website": "https://www.erlang.org/",
+ "legacy": {
+  "geophone": "erlang"
+ },
+ "rules": []
+}

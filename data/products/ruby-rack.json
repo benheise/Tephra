@@ -1,0 +1,28 @@
+{
+ "id": "ruby-rack",
+ "name": "Ruby Rack",
+ "vendor": "Rack",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:rack:rack"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Ruby Rack"
+  ]
+ },
+ "rules": [
+  {
+   "id": "ruby-rack:1",
+   "field": "cookie",
+   "match": "^rack\\.session$",
+   "confidence": 70,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-rack"
+   ]
+  }
+ ]
+}

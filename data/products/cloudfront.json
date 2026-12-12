@@ -1,0 +1,46 @@
+{
+ "id": "cloudfront",
+ "name": "Amazon CloudFront",
+ "kind": "app",
+ "category": "CDN",
+ "roles": [
+  "cdn"
+ ],
+ "website": "https://aws.amazon.com/cloudfront/",
+ "legacy": {
+  "geophone": "cloudfront",
+  "hinterland": [
+   "Amazon CloudFront"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cloudfront:1",
+   "field": "header:x-amz-cf-id",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:cloudfront"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "cloudfront:2",
+   "field": "header:via",
+   "match": "(?i)\\bcloudfront\\b",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "cloudfront:4",
+   "field": "header:via",
+   "match": "(?i)CloudFront",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:cloudfront-via"
+   ]
+  }
+ ]
+}

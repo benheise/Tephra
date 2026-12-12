@@ -1,0 +1,19 @@
+{
+ "id": "hiawatha",
+ "name": "Hiawatha",
+ "kind": "app",
+ "category": "Web server",
+ "website": "https://hiawatha.leisink.net/",
+ "legacy": {
+  "geophone": "hiawatha"
+ },
+ "rules": [
+  {
+   "id": "hiawatha:1",
+   "field": "header:server",
+   "match": "^Hiawatha(?: v(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "angular",
+ "name": "Angular",
+ "vendor": "Angular",
+ "kind": "app",
+ "category": "JavaScript framework",
+ "cpe": [
+  "cpe:2.3:a:angular:angular",
+  "cpe:2.3:a:angularjs:angularjs"
+ ],
+ "website": "https://angular.dev/",
+ "npm": "@angular/core",
+ "eol": "angular",
+ "legacy": {
+  "geophone": "angular",
+  "hinterland": [
+   "Angular"
+  ]
+ },
+ "rules": [
+  {
+   "id": "angular:1",
+   "field": "body",
+   "match": " ng-version=\"(?P<v>[0-9]+(?:\\.[0-9]+)+)\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "angular:2",
+   "field": "body",
+   "match": "ng-version=\"(?P<v>[0-9.]+)\"",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-angular"
+   ]
+  }
+ ]
+}

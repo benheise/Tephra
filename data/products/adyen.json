@@ -1,0 +1,19 @@
+{
+ "id": "adyen",
+ "name": "Adyen",
+ "kind": "app",
+ "category": "Payments",
+ "website": "https://www.adyen.com/",
+ "legacy": {
+  "geophone": "adyen"
+ },
+ "rules": [
+  {
+   "id": "adyen:1",
+   "field": "script",
+   "match": "//checkoutshopper-(?:live|test)[0-9A-Za-z_-]*\\.adyen\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

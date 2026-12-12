@@ -1,0 +1,80 @@
+{
+ "id": "teamcity",
+ "name": "TeamCity",
+ "vendor": "Jetbrains",
+ "kind": "app",
+ "category": "CI/CD",
+ "roles": [
+  "devops"
+ ],
+ "cpe": [
+  "cpe:2.3:a:jetbrains:teamcity"
+ ],
+ "website": "https://www.jetbrains.com/teamcity/",
+ "implies": [
+  "java"
+ ],
+ "aliases": [
+  "JetBrains TeamCity"
+ ],
+ "legacy": {
+  "geophone": "teamcity",
+  "hinterland": [
+   "JetBrains TeamCity"
+  ]
+ },
+ "rules": [
+  {
+   "id": "teamcity:1",
+   "field": "header:teamcity-node-id",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:teamcity"
+   ],
+   "confidence": 85
+  },
+  {
+   "id": "teamcity:2",
+   "field": "cookie",
+   "match": "^TCSESSIONID$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "teamcity:3",
+   "field": "body",
+   "match": "<title>Log in to TeamCity",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "teamcity:5",
+   "field": "title",
+   "match": "\\bTeamCity\\b",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-teamcity"
+   ]
+  },
+  {
+   "id": "teamcity:6",
+   "field": "body",
+   "match": "<div id=\"footer2\">[\\t\\n\\f\\r ]*TeamCity (?P<v>[0-9]{4}\\.[0-9]{1,2}(?:\\.[0-9]+)?) \\(build [0-9]+\\)",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "jetbrains/teamcity-server 2025.11.8, 2026.2.2: the maintenance page (first start, upgrade; HTTP 503 at /) shows the running release in its footer (Hinterland v:teamcity-maintenance)",
+   "examples": [
+    {
+     "value": "      <div id=\"footer2\">\n        TeamCity 2025.11.8 (build 208382)\n      </div>",
+     "version": "2025.11.8"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:teamcity-maintenance"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "mixpanel",
+ "name": "Mixpanel",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://mixpanel.com/",
+ "legacy": {
+  "geophone": "mixpanel"
+ },
+ "rules": [
+  {
+   "id": "mixpanel:1",
+   "field": "script",
+   "match": "//cdn\\.mxpnl\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "mixpanel:2",
+   "field": "script",
+   "match": "//cdn4\\.mxpnl\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

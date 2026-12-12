@@ -1,0 +1,40 @@
+{
+ "id": "couchdb",
+ "name": "Apache CouchDB",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "Database",
+ "roles": [
+  "data-store"
+ ],
+ "cpe": [
+  "cpe:2.3:a:apache:couchdb"
+ ],
+ "website": "https://couchdb.apache.org/",
+ "legacy": {
+  "geophone": "couchdb",
+  "hinterland": [
+   "Apache CouchDB"
+  ]
+ },
+ "rules": [
+  {
+   "id": "couchdb:1",
+   "field": "header:server",
+   "match": "^CouchDB/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "couchdb:2",
+   "field": "header:server",
+   "match": "^CouchDB/(?P<v>[0-9.]+)",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:couchdb"
+   ]
+  }
+ ]
+}

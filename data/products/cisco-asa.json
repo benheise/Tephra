@@ -1,0 +1,43 @@
+{
+ "id": "cisco-asa",
+ "name": "Cisco ASA WebVPN",
+ "vendor": "Cisco",
+ "kind": "app",
+ "category": "VPN",
+ "roles": [
+  "edge-appliance",
+  "vpn-portal"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:cisco:adaptive_security_appliance_software",
+  "cpe:2.3:o:cisco:adaptive_security_appliance_software"
+ ],
+ "website": "https://www.cisco.com/c/en/us/products/security/adaptive-security-appliance-asa-software/index.html",
+ "legacy": {
+  "geophone": "cisco-asa"
+ },
+ "rules": [
+  {
+   "id": "cisco-asa:1",
+   "field": "url",
+   "match": "/\\+CSCOE\\+/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "cisco-asa:2",
+   "field": "body",
+   "match": "/\\+CSCOE\\+/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "cisco-asa:3",
+   "field": "cookie",
+   "match": "^webvpn(?:context|login)?$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

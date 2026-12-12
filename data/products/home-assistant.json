@@ -1,0 +1,26 @@
+{
+ "id": "home-assistant",
+ "name": "Home Assistant",
+ "vendor": "Home-assistant",
+ "kind": "app",
+ "category": "Home automation",
+ "cpe": [
+  "cpe:2.3:a:home-assistant:home-assistant"
+ ],
+ "website": "https://www.home-assistant.io/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "home-assistant"
+ },
+ "rules": [
+  {
+   "id": "home-assistant:1",
+   "field": "title",
+   "match": "^Home Assistant$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "reddit-pixel",
+ "name": "Reddit Pixel",
+ "kind": "app",
+ "category": "Advertising",
+ "website": "https://ads.reddit.com/",
+ "legacy": {
+  "geophone": "reddit-pixel"
+ },
+ "rules": [
+  {
+   "id": "reddit-pixel:1",
+   "field": "script",
+   "match": "//www\\.redditstatic\\.com/ads/pixel\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

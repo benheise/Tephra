@@ -1,0 +1,37 @@
+{
+ "id": "thttpd",
+ "name": "thttpd",
+ "vendor": "Acme",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:acme:thttpd"
+ ],
+ "website": "https://acme.com/software/thttpd/",
+ "legacy": {
+  "geophone": "thttpd",
+  "hinterland": [
+   "thttpd"
+  ]
+ },
+ "rules": [
+  {
+   "id": "thttpd:1",
+   "field": "header:server",
+   "match": "^thttpd(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "thttpd:2",
+   "field": "header:server",
+   "match": "^thttpd(?:/(?P<v>[0-9.]+[0-9A-Za-z_]*))?",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:thttpd"
+   ]
+  }
+ ]
+}

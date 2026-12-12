@@ -1,0 +1,40 @@
+{
+ "id": "wp-site-kit",
+ "name": "Site Kit by Google",
+ "vendor": "Google",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:google:site_kit"
+ ],
+ "website": "https://sitekit.withgoogle.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-site-kit"
+ },
+ "rules": [
+  {
+   "id": "wp-site-kit:1",
+   "field": "body",
+   "match": "/wp-content/plugins/google\\-site\\-kit/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-site-kit:2",
+   "field": "body",
+   "match": "/wp-content/plugins/google\\-site\\-kit/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-site-kit:3",
+   "field": "meta:generator",
+   "match": "^Site Kit by Google (?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

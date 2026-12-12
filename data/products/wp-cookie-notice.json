@@ -1,0 +1,33 @@
+{
+ "id": "wp-cookie-notice",
+ "name": "Cookie Notice & Compliance",
+ "vendor": "Hu-manity",
+ "kind": "app",
+ "category": "Cookie consent",
+ "cpe": [
+  "cpe:2.3:a:hu-manity:cookie_notice_\\&_compliance_for_gdpr_\\/_ccpa"
+ ],
+ "website": "https://wordpress.org/plugins/cookie-notice/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-cookie-notice"
+ },
+ "rules": [
+  {
+   "id": "wp-cookie-notice:1",
+   "field": "body",
+   "match": "/wp-content/plugins/cookie\\-notice/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-cookie-notice:2",
+   "field": "body",
+   "match": "/wp-content/plugins/cookie\\-notice/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

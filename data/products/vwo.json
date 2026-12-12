@@ -1,0 +1,26 @@
+{
+ "id": "vwo",
+ "name": "VWO",
+ "kind": "app",
+ "category": "A/B testing",
+ "website": "https://vwo.com/",
+ "legacy": {
+  "geophone": "vwo"
+ },
+ "rules": [
+  {
+   "id": "vwo:1",
+   "field": "script",
+   "match": "//dev\\.visualwebsiteoptimizer\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "vwo:2",
+   "field": "body",
+   "match": "_vwo_code[\\t\\n\\f\\r ]*=",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

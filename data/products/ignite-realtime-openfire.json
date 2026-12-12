@@ -1,0 +1,34 @@
+{
+ "id": "ignite-realtime-openfire",
+ "name": "Ignite Realtime OpenFire",
+ "vendor": "Igniterealtime",
+ "kind": "app",
+ "category": "Unclassified",
+ "cpe": [
+  "cpe:2.3:a:igniterealtime:openfire"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Ignite Realtime OpenFire"
+  ]
+ },
+ "rules": [
+  {
+   "id": "ignite-realtime-openfire:1",
+   "field": "body",
+   "match": "id=\"jive-loginVersion\">[\\t\\n\\f\\r ]*Openfire, [^:<]{1,30}: (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "version_only": true,
+   "basis": "source",
+   "evidence": "openfire xmppserver/src/main/webapp/login.jsp (the admin console redirects to it): <div id=\"jive-loginVersion\"> AppName, <fmt:message key=\"login.version\"/>: getVersionString() (Hinterland v:openfire)",
+   "examples": [
+    {
+     "value": "<div class=\"text\" id=\"jive-loginVersion\"> Openfire, Version: 4.7.5</div>",
+     "version": "4.7.5"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:openfire"
+   ]
+  }
+ ]
+}

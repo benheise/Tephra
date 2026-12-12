@@ -1,0 +1,20 @@
+{
+ "id": "bootstrap-datepicker",
+ "name": "bootstrap-datepicker",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://github.com/uxsolutions/bootstrap-datepicker",
+ "npm": "bootstrap-datepicker",
+ "legacy": {
+  "geophone": "bootstrap-datepicker"
+ },
+ "rules": [
+  {
+   "id": "bootstrap-datepicker:1",
+   "field": "js",
+   "match": "\\* Datepicker for Bootstrap v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

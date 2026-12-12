@@ -1,0 +1,54 @@
+{
+ "id": "rails",
+ "name": "Ruby on Rails",
+ "vendor": "Rubyonrails",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:rubyonrails:rails"
+ ],
+ "website": "https://rubyonrails.org/",
+ "eol": "rails",
+ "implies": [
+  "ruby"
+ ],
+ "legacy": {
+  "geophone": "rails",
+  "hinterland": [
+   "Ruby on Rails"
+  ]
+ },
+ "rules": [
+  {
+   "id": "rails:1",
+   "field": "meta:csrf-param",
+   "match": "^authenticity_token$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "rails:2",
+   "field": "body",
+   "match": "Action Controller: Exception caught",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "rails:3",
+   "field": "title",
+   "match": "^Ruby on Rails (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)$",
+   "version_only": true,
+   "basis": "source",
+   "evidence": "rails railties/lib/rails/templates/rails/welcome/index.html.erb (the default home page): <title>Ruby on Rails <%= Rails.version %></title> (Hinterland v:rails)",
+   "examples": [
+    {
+     "value": "Ruby on Rails 7.1.2",
+     "version": "7.1.2"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:rails"
+   ]
+  }
+ ]
+}

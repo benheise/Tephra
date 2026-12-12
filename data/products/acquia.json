@@ -1,0 +1,21 @@
+{
+ "id": "acquia",
+ "name": "Acquia Cloud",
+ "kind": "app",
+ "category": "Hosting",
+ "website": "https://www.acquia.com/",
+ "implies": [
+  "drupal"
+ ],
+ "legacy": {
+  "geophone": "acquia"
+ },
+ "rules": [
+  {
+   "id": "acquia:1",
+   "field": "header:x-ah-environment",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

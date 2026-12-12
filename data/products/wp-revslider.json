@@ -1,0 +1,40 @@
+{
+ "id": "wp-revslider",
+ "name": "Slider Revolution",
+ "vendor": "Themepunch",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:themepunch:slider_revolution"
+ ],
+ "website": "https://www.sliderrevolution.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-revslider"
+ },
+ "rules": [
+  {
+   "id": "wp-revslider:1",
+   "field": "body",
+   "match": "/wp-content/plugins/revslider/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-revslider:2",
+   "field": "body",
+   "match": "/wp-content/plugins/revslider/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-revslider:3",
+   "field": "meta:generator",
+   "match": "^Powered by Slider Revolution (?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

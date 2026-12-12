@@ -1,0 +1,64 @@
+{
+ "id": "microsoft-rd-web-access",
+ "name": "Microsoft RD Web Access",
+ "kind": "app",
+ "category": "Remote access",
+ "roles": [
+  "remote-access"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Microsoft RD Web Access"
+  ]
+ },
+ "rules": [
+  {
+   "id": "microsoft-rd-web-access:1",
+   "field": "title",
+   "match": "^(?:RD Web Access|RemoteApp and Desktop Connection|Work Resources)$",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-rdweb"
+   ]
+  },
+  {
+   "id": "microsoft-rd-web-access:2",
+   "field": "cookie",
+   "match": "^TSWA",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-rdweb"
+   ]
+  },
+  {
+   "id": "microsoft-rd-web-access:3",
+   "field": "location",
+   "match": "(?i)/RDWeb",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:l-rdweb"
+   ]
+  },
+  {
+   "id": "microsoft-rd-web-access:4",
+   "field": "path:/RDWeb/.body",
+   "match": "(?i)RD Web Access|TSWA|RDWeb",
+   "confidence": 90,
+   "probe": {
+    "path": "/RDWeb/",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-rdweb"
+   ]
+  }
+ ]
+}

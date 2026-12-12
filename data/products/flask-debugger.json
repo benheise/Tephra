@@ -1,0 +1,29 @@
+{
+ "id": "flask-debugger",
+ "name": "Werkzeug debugger",
+ "kind": "app",
+ "category": "Development tool",
+ "website": "https://werkzeug.palletsprojects.com/debug/",
+ "implies": [
+  "werkzeug"
+ ],
+ "legacy": {
+  "geophone": "flask-debugger"
+ },
+ "rules": [
+  {
+   "id": "flask-debugger:1",
+   "field": "title",
+   "match": "^.*// Werkzeug Debugger$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "flask-debugger:2",
+   "field": "body",
+   "match": "The debugger caught an exception in your WSGI application",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

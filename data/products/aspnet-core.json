@@ -1,0 +1,31 @@
+{
+ "id": "aspnet-core",
+ "name": "ASP.NET Core",
+ "vendor": "Microsoft",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:microsoft:asp.net_core"
+ ],
+ "website": "https://dotnet.microsoft.com/apps/aspnet",
+ "eol": "dotnet",
+ "legacy": {
+  "geophone": "aspnet-core",
+  "hinterland": [
+   "ASP.NET Core"
+  ]
+ },
+ "rules": [
+  {
+   "id": "aspnet-core:1",
+   "field": "cookie",
+   "match": "^\\.AspNetCore\\.",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:c-aspnetcore"
+   ],
+   "confidence": 90
+  }
+ ]
+}

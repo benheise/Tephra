@@ -1,0 +1,40 @@
+{
+ "id": "mlflow",
+ "name": "MLflow",
+ "vendor": "Lfprojects",
+ "kind": "app",
+ "category": "Data science",
+ "cpe": [
+  "cpe:2.3:a:lfprojects:mlflow"
+ ],
+ "website": "https://mlflow.org/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "mlflow",
+  "hinterland": [
+   "MLflow"
+  ]
+ },
+ "rules": [
+  {
+   "id": "mlflow:1",
+   "field": "title",
+   "match": "^MLflow$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "mlflow:2",
+   "field": "title",
+   "match": "^MLflow",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-mlflow"
+   ]
+  }
+ ]
+}

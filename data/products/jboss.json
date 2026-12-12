@@ -1,0 +1,26 @@
+{
+ "id": "jboss",
+ "name": "JBoss EAP",
+ "vendor": "Red Hat",
+ "kind": "app",
+ "category": "Application server",
+ "cpe": [
+  "cpe:2.3:a:redhat:jboss_enterprise_application_platform"
+ ],
+ "website": "https://www.redhat.com/en/technologies/jboss-middleware/application-platform",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "jboss"
+ },
+ "rules": [
+  {
+   "id": "jboss:1",
+   "field": "header:x-powered-by",
+   "match": "(?i)JBoss(?:-EAP)?(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

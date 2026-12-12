@@ -1,0 +1,40 @@
+{
+ "id": "wp-rank-math",
+ "name": "Rank Math SEO",
+ "vendor": "Rankmath",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:rankmath:seo"
+ ],
+ "website": "https://rankmath.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-rank-math"
+ },
+ "rules": [
+  {
+   "id": "wp-rank-math:1",
+   "field": "body",
+   "match": "/wp-content/plugins/seo\\-by\\-rank\\-math/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-rank-math:2",
+   "field": "body",
+   "match": "/wp-content/plugins/seo\\-by\\-rank\\-math/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-rank-math:3",
+   "field": "body",
+   "match": "<!-- Search Engine Optimization by Rank Math(?: PRO)? - https://rankmath\\.com/ -->",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

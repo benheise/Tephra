@@ -1,0 +1,29 @@
+{
+ "id": "microsoft-windows-8-server-2012",
+ "name": "Microsoft Windows 8 / Server 2012",
+ "kind": "os",
+ "category": "Operating system",
+ "legacy": {
+  "hinterland": [
+   "Microsoft Windows 8 / Server 2012"
+  ]
+ },
+ "rules": [
+  {
+   "id": "microsoft-windows-8-server-2012:1",
+   "field": "ntlm.version",
+   "match": "^6\\.2\\.9200$",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "6.2.9200"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:ntlm-6-2-9200"
+   ]
+  }
+ ]
+}

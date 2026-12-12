@@ -1,0 +1,27 @@
+{
+ "id": "sentry",
+ "name": "Sentry",
+ "kind": "app",
+ "category": "Error monitoring",
+ "website": "https://sentry.io/",
+ "npm": "@sentry/browser",
+ "legacy": {
+  "geophone": "sentry"
+ },
+ "rules": [
+  {
+   "id": "sentry:1",
+   "field": "script",
+   "match": "//browser\\.sentry-cdn\\.com/(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "sentry:2",
+   "field": "script",
+   "match": "//js\\.sentry-cdn\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

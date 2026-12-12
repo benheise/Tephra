@@ -1,0 +1,40 @@
+{
+ "id": "jekyll",
+ "name": "Jekyll",
+ "vendor": "Jekyllrb",
+ "kind": "app",
+ "category": "Static site generator",
+ "cpe": [
+  "cpe:2.3:a:jekyllrb:jekyll"
+ ],
+ "website": "https://jekyllrb.com/",
+ "implies": [
+  "ruby"
+ ],
+ "legacy": {
+  "geophone": "jekyll",
+  "hinterland": [
+   "Jekyll"
+  ]
+ },
+ "rules": [
+  {
+   "id": "jekyll:1",
+   "field": "meta:generator",
+   "match": "^Jekyll v(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "jekyll:2",
+   "field": "meta:generator",
+   "match": "^Jekyll v(?P<v>[0-9.]+)",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:meta-jekyll"
+   ]
+  }
+ ]
+}

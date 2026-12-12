@@ -1,0 +1,33 @@
+{
+ "id": "authelia",
+ "name": "Authelia",
+ "vendor": "Authelia",
+ "kind": "app",
+ "category": "Identity provider",
+ "roles": [
+  "idp"
+ ],
+ "cpe": [
+  "cpe:2.3:a:authelia:authelia"
+ ],
+ "website": "https://www.authelia.com/",
+ "legacy": {
+  "geophone": "authelia"
+ },
+ "rules": [
+  {
+   "id": "authelia:1",
+   "field": "title",
+   "match": "^Login - Authelia$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "authelia:2",
+   "field": "cookie",
+   "match": "^authelia_session$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

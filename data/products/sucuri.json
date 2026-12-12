@@ -1,0 +1,46 @@
+{
+ "id": "sucuri",
+ "name": "Sucuri",
+ "kind": "app",
+ "category": "WAF",
+ "roles": [
+  "waf"
+ ],
+ "website": "https://sucuri.net/",
+ "legacy": {
+  "geophone": "sucuri",
+  "hinterland": [
+   "Sucuri"
+  ]
+ },
+ "rules": [
+  {
+   "id": "sucuri:1",
+   "field": "header:x-sucuri-id",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:sucuri-hdr"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "sucuri:2",
+   "field": "header:server",
+   "match": "(?i)^sucuri",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "sucuri:3",
+   "field": "header:server",
+   "match": "^Sucuri/Cloudproxy",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:sucuri"
+   ]
+  }
+ ]
+}

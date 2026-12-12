@@ -1,0 +1,31 @@
+{
+ "id": "observium",
+ "name": "Observium",
+ "vendor": "Observium",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:observium:observium"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Observium"
+  ]
+ },
+ "rules": [
+  {
+   "id": "observium:1",
+   "field": "title",
+   "match": "\\bObservium\\b",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-observium"
+   ]
+  }
+ ]
+}

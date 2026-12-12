@@ -1,0 +1,47 @@
+{
+ "id": "glassfish",
+ "name": "Eclipse GlassFish",
+ "vendor": "Eclipse",
+ "kind": "app",
+ "category": "Application server",
+ "cpe": [
+  "cpe:2.3:a:eclipse:glassfish"
+ ],
+ "website": "https://glassfish.org/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "glassfish",
+  "hinterland": [
+   "Eclipse GlassFish"
+  ]
+ },
+ "rules": [
+  {
+   "id": "glassfish:1",
+   "field": "header:server",
+   "match": "(?i)GlassFish Server Open Source Edition[\\t\\n\\f\\r ]*(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "glassfish:2",
+   "field": "header:x-powered-by",
+   "match": "(?i)GlassFish Server Open Source Edition[\\t\\n\\f\\r ]*(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "glassfish:3",
+   "field": "header:server",
+   "match": "GlassFish Server[^/0-9]*(?P<v>[0-9.]+)?",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:glassfish"
+   ]
+  }
+ ]
+}

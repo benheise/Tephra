@@ -1,0 +1,101 @@
+{
+ "id": "drupal",
+ "name": "Drupal",
+ "vendor": "Drupal",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:drupal:drupal"
+ ],
+ "website": "https://www.drupal.org/",
+ "eol": "drupal",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "drupal",
+  "hinterland": [
+   "Drupal"
+  ]
+ },
+ "rules": [
+  {
+   "id": "drupal:1",
+   "field": "header:x-generator",
+   "match": "^Drupal (?P<v>[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "drupal:2",
+   "field": "header:x-drupal-cache",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone",
+   "legacy": [
+    "hinterland:b:drupal-cache"
+   ],
+   "confidence": 90
+  },
+  {
+   "id": "drupal:3",
+   "field": "header:x-drupal-dynamic-cache",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "drupal:4",
+   "field": "meta:generator",
+   "match": "^Drupal (?P<v>[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "drupal:5",
+   "field": "body",
+   "match": "/core/misc/drupal\\.js\\?v=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "drupal:6",
+   "field": "body",
+   "match": "data-drupal-selector=\"",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "drupal:7",
+   "field": "header:x-generator",
+   "match": "Drupal ?(?P<v>[0-9]+)?",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:drupal-gen"
+   ]
+  },
+  {
+   "id": "drupal:9",
+   "field": "meta:generator",
+   "match": "^Drupal ?(?P<v>[0-9]+)?",
+   "confidence": 100,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:meta-drupal"
+   ]
+  },
+  {
+   "id": "drupal:10",
+   "field": "cookie",
+   "match": "^S?SESS[0-9a-f]{32}$",
+   "confidence": 70,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-drupal"
+   ]
+  }
+ ]
+}

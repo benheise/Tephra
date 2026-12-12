@@ -1,0 +1,26 @@
+{
+ "id": "fancybox",
+ "name": "fancyBox",
+ "vendor": "Fancybox Project",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:colorlib:fancybox",
+  "cpe:2.3:a:fancybox_project:fancybox"
+ ],
+ "website": "https://fancyapps.com/",
+ "npm": "@fancyapps/fancybox",
+ "cdnjs": "fancybox",
+ "legacy": {
+  "geophone": "fancybox"
+ },
+ "rules": [
+  {
+   "id": "fancybox:1",
+   "field": "js",
+   "match": "// fancyBox v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

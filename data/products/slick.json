@@ -1,0 +1,27 @@
+{
+ "id": "slick",
+ "name": "slick",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://kenwheeler.github.io/slick/",
+ "npm": "slick-carousel",
+ "legacy": {
+  "geophone": "slick"
+ },
+ "rules": [
+  {
+   "id": "slick:1",
+   "field": "js",
+   "match": "Version: (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)[\\t\\n\\f\\r ]+Author: Ken Wheeler",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "slick:2",
+   "field": "script",
+   "match": "/slick(?:\\.min)?\\.js(?:\\?|$)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

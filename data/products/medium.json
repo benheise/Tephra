@@ -1,0 +1,19 @@
+{
+ "id": "medium",
+ "name": "Medium",
+ "kind": "app",
+ "category": "Blog",
+ "website": "https://medium.com/",
+ "legacy": {
+  "geophone": "medium"
+ },
+ "rules": [
+  {
+   "id": "medium:1",
+   "field": "body",
+   "match": "//cdn-static-1\\.medium\\.com/|//miro\\.medium\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

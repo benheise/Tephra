@@ -1,0 +1,26 @@
+{
+ "id": "fastapi",
+ "name": "FastAPI",
+ "vendor": "Tiangolo",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:tiangolo:fastapi"
+ ],
+ "website": "https://fastapi.tiangolo.com/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "fastapi"
+ },
+ "rules": [
+  {
+   "id": "fastapi:1",
+   "field": "title",
+   "match": "^FastAPI - (?:Swagger UI|ReDoc)$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

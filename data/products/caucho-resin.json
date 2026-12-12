@@ -1,0 +1,28 @@
+{
+ "id": "caucho-resin",
+ "name": "Caucho Resin",
+ "vendor": "Caucho",
+ "kind": "app",
+ "category": "Application server",
+ "cpe": [
+  "cpe:2.3:a:caucho:resin"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Caucho Resin"
+  ]
+ },
+ "rules": [
+  {
+   "id": "caucho-resin:1",
+   "field": "header:server",
+   "match": "^Resin/(?P<v>[0-9.]+)",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:resin"
+   ]
+  }
+ ]
+}

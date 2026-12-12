@@ -1,0 +1,120 @@
+{
+ "id": "kibana",
+ "name": "Kibana",
+ "vendor": "Elastic",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:elastic:kibana"
+ ],
+ "website": "https://www.elastic.co/kibana",
+ "eol": "kibana",
+ "aliases": [
+  "Elastic Kibana"
+ ],
+ "legacy": {
+  "geophone": "kibana",
+  "hinterland": [
+   "Kibana",
+   "Elastic Kibana"
+  ],
+  "identify_paths": [
+   "kibana-status"
+  ]
+ },
+ "rules": [
+  {
+   "id": "kibana:1",
+   "field": "header:kbn-name",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:kbn-name"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "kibana:2",
+   "field": "header:kbn-version",
+   "match": "(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "kibana:3",
+   "field": "header:kbn-license-sig",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "kibana:4",
+   "field": "header:kbn-version",
+   "match": "(?P<v>[0-9.]+)",
+   "confidence": 100,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:kbn-ver"
+   ]
+  },
+  {
+   "id": "kibana:6",
+   "field": "title",
+   "match": "^(?:Kibana|Elastic)$",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-kibana"
+   ]
+  },
+  {
+   "id": "kibana:7",
+   "field": "body",
+   "match": "<kbn-injected-metadata data=\"\\{&quot;version&quot;:&quot;(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)&quot;",
+   "version_only": true,
+   "basis": "source",
+   "evidence": "kibana src/core/packages/rendering/server-internal: rendering_service.tsx injectedMetadata = {version: env.packageInfo.version, ...}, views/template.tsx renders it as <kbn-injected-metadata data=\"JSON\"> on every page, the login page included (Hinterland v:kibana)",
+   "examples": [
+    {
+     "value": "<kbn-injected-metadata data=\"{&quot;version&quot;:&quot;8.19.6&quot;,&quot;buildNumber&quot;:86547,&quot;branch&quot;:&quot;8.19&quot;",
+     "version": "8.19.6"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:kibana"
+   ]
+  },
+  {
+   "id": "kibana:8",
+   "field": "path:/api/status.body",
+   "match": "\"overall\"",
+   "and": [
+    {
+     "field": "path:/api/status.body",
+     "match": "\"level\""
+    },
+    {
+     "field": "path:/api/status.status",
+     "match": "^(?:200)$"
+    }
+   ],
+   "probe": {
+    "path": "/api/status",
+    "when": "identify",
+    "ports_hint": [
+     5601
+    ]
+   },
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://www.elastic.co/docs/api/doc/kibana/v8/operation/operation-get-status",
+   "legacy": [
+    "identify-paths:kibana-status"
+   ]
+  }
+ ]
+}

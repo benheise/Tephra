@@ -1,0 +1,22 @@
+{
+ "id": "kafka-ui",
+ "name": "UI for Apache Kafka",
+ "kind": "app",
+ "category": "Message broker",
+ "roles": [
+  "data-store"
+ ],
+ "website": "https://github.com/provectus/kafka-ui",
+ "legacy": {
+  "geophone": "kafka-ui"
+ },
+ "rules": [
+  {
+   "id": "kafka-ui:1",
+   "field": "title",
+   "match": "^UI for Apache Kafka$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+{
+ "_note": "Product and rule IDs that were removed. They are never used again (docs/SPEC.md, section 1); tephra lint refuses them. Give the reason and the date.",
+ "products": {},
+ "rules": {}
+}

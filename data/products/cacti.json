@@ -1,0 +1,31 @@
+{
+ "id": "cacti",
+ "name": "Cacti",
+ "vendor": "Cacti",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:cacti:cacti"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Cacti"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cacti:1",
+   "field": "title",
+   "match": "^Login to Cacti",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-cacti"
+   ]
+  }
+ ]
+}

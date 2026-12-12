@@ -1,0 +1,59 @@
+{
+ "id": "redmine",
+ "name": "Redmine",
+ "vendor": "Redmine",
+ "kind": "app",
+ "category": "Issue tracker",
+ "cpe": [
+  "cpe:2.3:a:redmine:redmine"
+ ],
+ "website": "https://www.redmine.org/",
+ "eol": "redmine",
+ "implies": [
+  "rails"
+ ],
+ "legacy": {
+  "geophone": "redmine",
+  "hinterland": [
+   "Redmine"
+  ]
+ },
+ "rules": [
+  {
+   "id": "redmine:1",
+   "field": "cookie",
+   "match": "^_redmine_session$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone",
+   "legacy": [
+    "hinterland:b:c-redmine"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "redmine:2",
+   "field": "meta:description",
+   "match": "^Redmine$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "redmine:3",
+   "field": "body",
+   "match": "Powered by <a href=\"https://www\\.redmine\\.org/\">Redmine</a>",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "redmine:4",
+   "field": "title",
+   "match": "\\bRedmine\\b",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-redmine"
+   ]
+  }
+ ]
+}

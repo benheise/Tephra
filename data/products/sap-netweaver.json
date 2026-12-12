@@ -1,0 +1,111 @@
+{
+ "id": "sap-netweaver",
+ "name": "SAP NetWeaver Application Server",
+ "vendor": "SAP",
+ "kind": "app",
+ "category": "Application server",
+ "cpe": [
+  "cpe:2.3:a:sap:netweaver",
+  "cpe:2.3:a:sap:netweaver_application_server",
+  "cpe:2.3:a:sap:netweaver_application_server_java"
+ ],
+ "website": "https://www.sap.com/",
+ "legacy": {
+  "geophone": "sap-netweaver",
+  "hinterland": [
+   "SAP NetWeaver Application Server"
+  ],
+  "identify_paths": [
+   "sap-public-info",
+   "sap-server-header"
+  ]
+ },
+ "rules": [
+  {
+   "id": "sap-netweaver:1",
+   "field": "header:server",
+   "match": "^SAP NetWeaver Application Server",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "sap-netweaver:2",
+   "field": "header:sap-server",
+   "match": "^true$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "sap-netweaver:3",
+   "field": "header:server",
+   "match": "SAP NetWeaver Application Server|SAP J2EE Engine",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:sapnw"
+   ]
+  },
+  {
+   "id": "sap-netweaver:4",
+   "field": "cookie",
+   "match": "^(?:sap-usercontext|MYSAPSSO2|SAP_SESSIONID)",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-sap"
+   ]
+  },
+  {
+   "id": "sap-netweaver:5",
+   "field": "path:/sap/public/info.body",
+   "match": "(?i)RFC_SYSTEM_INFO|SAPRELEASE|RfcSIInfo",
+   "and": [
+    {
+     "field": "path:/sap/public/info.status",
+     "match": "^(?:200)$"
+    }
+   ],
+   "probe": {
+    "path": "/sap/public/info",
+    "when": "identify",
+    "ports_hint": [
+     80,
+     443,
+     8000,
+     44300,
+     50000
+    ]
+   },
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://help.sap.com/docs/SAP_NETWEAVER_750/bd78479f4da741a59f5e2a418bd37908/483e191a252f72d0e10000000a42189c.html",
+   "legacy": [
+    "identify-paths:sap-public-info"
+   ]
+  },
+  {
+   "id": "sap-netweaver:6",
+   "field": "path:/.header:server",
+   "match": "(?i)SAP NetWeaver Application Server",
+   "probe": {
+    "path": "/",
+    "when": "identify",
+    "ports_hint": [
+     80,
+     443,
+     8000,
+     44300,
+     50000
+    ]
+   },
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://help.sap.com/docs/SUPPORT_CONTENT/si/3362958904.html",
+   "legacy": [
+    "identify-paths:sap-server-header"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "statamic",
+ "name": "Statamic",
+ "vendor": "Statamic",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:statamic:statamic"
+ ],
+ "website": "https://statamic.com/",
+ "implies": [
+  "laravel"
+ ],
+ "legacy": {
+  "geophone": "statamic"
+ },
+ "rules": [
+  {
+   "id": "statamic:1",
+   "field": "header:x-powered-by",
+   "match": "^Statamic",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "statamic:2",
+   "field": "cookie",
+   "match": "^statamic_session$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

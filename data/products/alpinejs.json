@@ -1,0 +1,27 @@
+{
+ "id": "alpinejs",
+ "name": "Alpine.js",
+ "kind": "app",
+ "category": "JavaScript framework",
+ "website": "https://alpinejs.dev/",
+ "npm": "alpinejs",
+ "legacy": {
+  "geophone": "alpinejs"
+ },
+ "rules": [
+  {
+   "id": "alpinejs:1",
+   "field": "js",
+   "match": "version:[\\t\\n\\f\\r ]*\"(?P<v>3\\.[0-9]+\\.[0-9]+)\",[\\t\\n\\f\\r ]*flushAndStopDeferringMutations",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "alpinejs:2",
+   "field": "body",
+   "match": "<[a-z]+[^>]+[\\t\\n\\f\\r ]x-data=\"",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

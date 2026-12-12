@@ -1,0 +1,26 @@
+{
+ "id": "puma",
+ "name": "Puma",
+ "vendor": "Puma",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:puma:puma"
+ ],
+ "website": "https://puma.io/",
+ "implies": [
+  "ruby"
+ ],
+ "legacy": {
+  "geophone": "puma"
+ },
+ "rules": [
+  {
+   "id": "puma:1",
+   "field": "header:server",
+   "match": "^Puma(?:[\\t\\n\\f\\r ]|/|$)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

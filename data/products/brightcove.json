@@ -1,0 +1,19 @@
+{
+ "id": "brightcove",
+ "name": "Brightcove Player",
+ "kind": "app",
+ "category": "Video player",
+ "website": "https://www.brightcove.com/",
+ "legacy": {
+  "geophone": "brightcove"
+ },
+ "rules": [
+  {
+   "id": "brightcove:1",
+   "field": "script",
+   "match": "//players\\.brightcove\\.net/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

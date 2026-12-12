@@ -1,0 +1,39 @@
+{
+ "id": "microsoft-sql-server-reporting-services",
+ "name": "Microsoft SQL Server Reporting Services",
+ "vendor": "Microsoft",
+ "kind": "app",
+ "category": "Web application",
+ "cpe": [
+  "cpe:2.3:a:microsoft:sql_server_reporting_services"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Microsoft SQL Server Reporting Services"
+  ]
+ },
+ "rules": [
+  {
+   "id": "microsoft-sql-server-reporting-services:1",
+   "field": "title",
+   "match": "SQL Server Reporting Services|^Report Viewer$|^Reporting Services",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-ssrs"
+   ]
+  },
+  {
+   "id": "microsoft-sql-server-reporting-services:2",
+   "field": "location",
+   "match": "(?i)/Reports/|/ReportServer",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:l-ssrs"
+   ]
+  }
+ ]
+}

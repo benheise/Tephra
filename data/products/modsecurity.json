@@ -1,0 +1,27 @@
+{
+ "id": "modsecurity",
+ "name": "ModSecurity",
+ "vendor": "Trustwave",
+ "kind": "app",
+ "category": "WAF",
+ "roles": [
+  "waf"
+ ],
+ "cpe": [
+  "cpe:2.3:a:owasp:modsecurity",
+  "cpe:2.3:a:trustwave:modsecurity"
+ ],
+ "website": "https://modsecurity.org/",
+ "legacy": {
+  "geophone": "modsecurity"
+ },
+ "rules": [
+  {
+   "id": "modsecurity:1",
+   "field": "header:server",
+   "match": "(?i)\\bmod_security(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

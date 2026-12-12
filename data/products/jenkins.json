@@ -1,0 +1,97 @@
+{
+ "id": "jenkins",
+ "name": "Jenkins",
+ "vendor": "Jenkins",
+ "kind": "app",
+ "category": "CI/CD",
+ "roles": [
+  "devops"
+ ],
+ "cpe": [
+  "cpe:2.3:a:jenkins:jenkins"
+ ],
+ "website": "https://www.jenkins.io/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "jenkins",
+  "hinterland": [
+   "Jenkins"
+  ],
+  "identify_paths": [
+   "jenkins"
+  ]
+ },
+ "rules": [
+  {
+   "id": "jenkins:1",
+   "field": "header:x-jenkins",
+   "match": "(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "jenkins:2",
+   "field": "header:x-hudson",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone",
+   "legacy": [
+    "hinterland:b:hudson"
+   ],
+   "confidence": 90
+  },
+  {
+   "id": "jenkins:3",
+   "field": "title",
+   "match": "^Sign in \\[Jenkins\\]$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "jenkins:4",
+   "field": "header:x-jenkins",
+   "match": "(?P<v>[0-9.]+)",
+   "confidence": 100,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "2.401.3",
+     "version": "2.401.3"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:jenkins"
+   ]
+  },
+  {
+   "id": "jenkins:6",
+   "field": "title",
+   "match": "\\[Jenkins\\]$|^Jenkins$",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-jenkins"
+   ]
+  },
+  {
+   "id": "jenkins:7",
+   "field": "path:/login.header:x-jenkins",
+   "match": ".+",
+   "probe": {
+    "path": "/login",
+    "when": "identify",
+    "ports_hint": [
+     8080
+    ]
+   },
+   "basis": "lab",
+   "evidence": "docker jenkins/jenkins:lts -> /login header \"X-Jenkins: 2.580.2\" (version = header value) (2026-11-08); signal from https://www.jenkins.io/doc/book/using/remote-access-api/",
+   "legacy": [
+    "identify-paths:jenkins"
+   ]
+  }
+ ]
+}

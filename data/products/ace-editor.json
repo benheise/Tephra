@@ -1,0 +1,21 @@
+{
+ "id": "ace-editor",
+ "name": "Ace",
+ "kind": "app",
+ "category": "Rich text editor",
+ "website": "https://ace.c9.io/",
+ "npm": "ace-builds",
+ "cdnjs": "ace",
+ "legacy": {
+  "geophone": "ace-editor"
+ },
+ "rules": [
+  {
+   "id": "ace-editor:1",
+   "field": "js",
+   "match": "\\.version=\"(?P<v>1\\.[0-9]+\\.[0-9]+)\"\\}\\),(?:ace\\.)?define\\(",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

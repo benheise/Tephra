@@ -1,0 +1,27 @@
+{
+ "id": "modernizr",
+ "name": "Modernizr",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://modernizr.com/",
+ "npm": "modernizr",
+ "legacy": {
+  "geophone": "modernizr"
+ },
+ "rules": [
+  {
+   "id": "modernizr:1",
+   "field": "js",
+   "match": "/\\*! modernizr (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\(Custom Build\\)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "modernizr:2",
+   "field": "js",
+   "match": "\\* Modernizr v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "canon-printer",
+ "name": "Canon printer",
+ "kind": "hw",
+ "category": "Printing",
+ "roles": [
+  "embedded-device"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Canon printer"
+  ]
+ },
+ "rules": [
+  {
+   "id": "canon-printer:1",
+   "field": "header:server",
+   "match": "^CANON HTTP Server",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:canon-srv"
+   ]
+  },
+  {
+   "id": "canon-printer:2",
+   "field": "title",
+   "match": "Remote UI",
+   "confidence": 70,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-canon"
+   ]
+  }
+ ]
+}

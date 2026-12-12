@@ -1,0 +1,42 @@
+{
+ "id": "aws-s3",
+ "name": "Amazon S3",
+ "kind": "app",
+ "category": "Object storage",
+ "roles": [
+  "data-store"
+ ],
+ "website": "https://aws.amazon.com/s3/",
+ "legacy": {
+  "geophone": "aws-s3",
+  "hinterland": [
+   "Amazon S3"
+  ]
+ },
+ "rules": [
+  {
+   "id": "aws-s3:1",
+   "field": "header:server",
+   "match": "^AmazonS3$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "aws-s3:2",
+   "field": "header:x-amz-request-id",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "aws-s3:3",
+   "field": "header:server",
+   "match": "^AmazonS3",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:s3"
+   ]
+  }
+ ]
+}

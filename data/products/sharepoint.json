@@ -1,0 +1,71 @@
+{
+ "id": "sharepoint",
+ "name": "Microsoft SharePoint",
+ "vendor": "Microsoft",
+ "kind": "app",
+ "category": "Collaboration",
+ "cpe": [
+  "cpe:2.3:a:microsoft:sharepoint_server"
+ ],
+ "website": "https://www.microsoft.com/microsoft-365/sharepoint",
+ "implies": [
+  "aspnet"
+ ],
+ "legacy": {
+  "geophone": "sharepoint",
+  "hinterland": [
+   "Microsoft SharePoint"
+  ]
+ },
+ "rules": [
+  {
+   "id": "sharepoint:1",
+   "field": "header:microsoftsharepointteamservices",
+   "match": "(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "sharepoint:2",
+   "field": "header:sprequestguid",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:sp-guid"
+   ],
+   "confidence": 90
+  },
+  {
+   "id": "sharepoint:3",
+   "field": "header:microsoftsharepointteamservices",
+   "match": "(?P<v>[0-9.]+)",
+   "confidence": 100,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:sp-hdr"
+   ]
+  },
+  {
+   "id": "sharepoint:5",
+   "field": "header:x-sharepointhealthscore",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:sp-health"
+   ]
+  },
+  {
+   "id": "sharepoint:6",
+   "field": "meta:generator",
+   "match": "Microsoft SharePoint",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:meta-sharepoint"
+   ]
+  }
+ ]
+}

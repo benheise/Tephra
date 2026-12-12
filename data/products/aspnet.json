@@ -1,0 +1,79 @@
+{
+ "id": "aspnet",
+ "name": "ASP.NET",
+ "vendor": "Microsoft",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:microsoft:asp.net"
+ ],
+ "website": "https://dotnet.microsoft.com/apps/aspnet",
+ "legacy": {
+  "geophone": "aspnet",
+  "hinterland": [
+   "ASP.NET"
+  ]
+ },
+ "rules": [
+  {
+   "id": "aspnet:1",
+   "field": "header:x-aspnet-version",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "aspnet:2",
+   "field": "header:x-powered-by",
+   "match": "(?i)^ASP\\.NET$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "aspnet:3",
+   "field": "cookie",
+   "match": "(?i)^ASP\\.NET_SessionId$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "aspnet:4",
+   "field": "body",
+   "match": "<input[^>]+name=\"__VIEWSTATE\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "aspnet:5",
+   "field": "header:x-powered-by",
+   "match": "^ASP\\.NET",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:aspnet-xpb"
+   ]
+  },
+  {
+   "id": "aspnet:6",
+   "field": "header:x-aspnet-version",
+   "match": "(?P<v>[0-9.]+)",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:aspnet-ver"
+   ]
+  },
+  {
+   "id": "aspnet:7",
+   "field": "cookie",
+   "match": "^ASP\\.NET_SessionId$",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-aspnet"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "goatcounter",
+ "name": "GoatCounter",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://www.goatcounter.com/",
+ "legacy": {
+  "geophone": "goatcounter"
+ },
+ "rules": [
+  {
+   "id": "goatcounter:1",
+   "field": "script",
+   "match": "//gc\\.zgo\\.at/count\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

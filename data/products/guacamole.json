@@ -1,0 +1,43 @@
+{
+ "id": "guacamole",
+ "name": "Apache Guacamole",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "Remote access",
+ "roles": [
+  "remote-access"
+ ],
+ "cpe": [
+  "cpe:2.3:a:apache:guacamole"
+ ],
+ "website": "https://guacamole.apache.org/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "guacamole",
+  "hinterland": [
+   "Apache Guacamole"
+  ]
+ },
+ "rules": [
+  {
+   "id": "guacamole:1",
+   "field": "title",
+   "match": "^Guacamole$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "guacamole:2",
+   "field": "title",
+   "match": "Guacamole",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-guac"
+   ]
+  }
+ ]
+}

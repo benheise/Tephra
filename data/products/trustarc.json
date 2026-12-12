@@ -1,0 +1,19 @@
+{
+ "id": "trustarc",
+ "name": "TrustArc",
+ "kind": "app",
+ "category": "Cookie consent",
+ "website": "https://trustarc.com/",
+ "legacy": {
+  "geophone": "trustarc"
+ },
+ "rules": [
+  {
+   "id": "trustarc:1",
+   "field": "script",
+   "match": "//consent\\.trustarc\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

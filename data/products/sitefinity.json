@@ -1,0 +1,26 @@
+{
+ "id": "sitefinity",
+ "name": "Sitefinity",
+ "vendor": "Progress",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:progress:sitefinity"
+ ],
+ "website": "https://www.progress.com/sitefinity-cms",
+ "implies": [
+  "aspnet"
+ ],
+ "legacy": {
+  "geophone": "sitefinity"
+ },
+ "rules": [
+  {
+   "id": "sitefinity:1",
+   "field": "meta:generator",
+   "match": "^Sitefinity (?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

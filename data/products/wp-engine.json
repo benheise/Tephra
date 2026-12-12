@@ -1,0 +1,28 @@
+{
+ "id": "wp-engine",
+ "name": "WP Engine",
+ "kind": "app",
+ "category": "Hosting",
+ "website": "https://wpengine.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-engine"
+ },
+ "rules": [
+  {
+   "id": "wp-engine:1",
+   "field": "header:x-powered-by",
+   "match": "^WP Engine",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-engine:2",
+   "field": "header:wpe-backend",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

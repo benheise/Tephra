@@ -1,0 +1,27 @@
+{
+ "id": "oracle-fusion-middleware",
+ "name": "Oracle Fusion Middleware",
+ "vendor": "Oracle",
+ "kind": "app",
+ "category": "Application server",
+ "cpe": [
+  "cpe:2.3:a:oracle:fusion_middleware"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Oracle Fusion Middleware"
+  ]
+ },
+ "rules": [
+  {
+   "id": "oracle-fusion-middleware:1",
+   "field": "header:x-oracle-dms-ecid",
+   "confidence": 80,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:oracle-ecid"
+   ]
+  }
+ ]
+}

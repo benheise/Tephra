@@ -1,0 +1,33 @@
+{
+ "id": "wp-contact-form-7",
+ "name": "Contact Form 7",
+ "vendor": "Rocklobster",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:rocklobster:contact_form_7"
+ ],
+ "website": "https://contactform7.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-contact-form-7"
+ },
+ "rules": [
+  {
+   "id": "wp-contact-form-7:1",
+   "field": "body",
+   "match": "/wp-content/plugins/contact\\-form\\-7/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-contact-form-7:2",
+   "field": "body",
+   "match": "/wp-content/plugins/contact\\-form\\-7/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

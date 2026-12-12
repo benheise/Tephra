@@ -1,0 +1,38 @@
+{
+ "id": "axios",
+ "name": "Axios",
+ "vendor": "Axios",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:axios:axios"
+ ],
+ "website": "https://axios-http.com/",
+ "npm": "axios",
+ "legacy": {
+  "geophone": "axios"
+ },
+ "rules": [
+  {
+   "id": "axios:1",
+   "field": "js",
+   "match": "/\\*! Axios v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) Copyright",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "axios:2",
+   "field": "js",
+   "match": "\\[Axios v(?P<v>1\\.[0-9]+\\.[0-9]+)\\] Transitional option",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "axios:3",
+   "field": "js",
+   "match": "/\\* axios v(?P<v>0\\.[0-9]+\\.[0-9]+) \\| \\(c\\) [0-9]{4} by Matt Zabriskie \\*/",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

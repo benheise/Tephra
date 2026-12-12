@@ -1,0 +1,43 @@
+{
+ "id": "mongo-express",
+ "name": "mongo-express",
+ "vendor": "Mongo-express Project",
+ "kind": "app",
+ "category": "Database administration",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:mongo-express_project:mongo-express"
+ ],
+ "website": "https://github.com/mongo-express/mongo-express",
+ "legacy": {
+  "geophone": "mongo-express",
+  "hinterland": [
+   "mongo-express"
+  ]
+ },
+ "rules": [
+  {
+   "id": "mongo-express:1",
+   "field": "title",
+   "match": "^.*Mongo Express$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "mongo-express:2",
+   "field": "title",
+   "match": "Mongo Express",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-mongoexpress"
+   ]
+  }
+ ]
+}

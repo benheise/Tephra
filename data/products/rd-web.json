@@ -1,0 +1,29 @@
+{
+ "id": "rd-web",
+ "name": "Remote Desktop Web Access",
+ "kind": "app",
+ "category": "Remote access",
+ "roles": [
+  "remote-access"
+ ],
+ "website": "https://learn.microsoft.com/windows-server/remote/remote-desktop-services/",
+ "legacy": {
+  "geophone": "rd-web"
+ },
+ "rules": [
+  {
+   "id": "rd-web:1",
+   "field": "url",
+   "match": "(?i)/RDWeb/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "rd-web:2",
+   "field": "title",
+   "match": "^RD Web Access$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

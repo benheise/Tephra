@@ -1,0 +1,31 @@
+{
+ "id": "nuxt",
+ "name": "Nuxt",
+ "kind": "app",
+ "category": "JavaScript framework",
+ "website": "https://nuxt.com/",
+ "npm": "nuxt",
+ "eol": "nuxt",
+ "implies": [
+  "vue"
+ ],
+ "legacy": {
+  "geophone": "nuxt"
+ },
+ "rules": [
+  {
+   "id": "nuxt:1",
+   "field": "body",
+   "match": "window\\.__NUXT__|<div id=\"__nuxt\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "nuxt:2",
+   "field": "script",
+   "match": "/_nuxt/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "prototype",
+ "name": "Prototype",
+ "vendor": "Prototypejs",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:prototypejs:prototype"
+ ],
+ "website": "https://github.com/prototypejs/prototype",
+ "legacy": {
+  "geophone": "prototype"
+ },
+ "rules": [
+  {
+   "id": "prototype:1",
+   "field": "js",
+   "match": "Prototype JavaScript framework, version (?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

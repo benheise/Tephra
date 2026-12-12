@@ -1,0 +1,76 @@
+{
+ "id": "moment",
+ "name": "Moment.js",
+ "vendor": "Momentjs",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:momentjs:moment"
+ ],
+ "website": "https://momentjs.com/",
+ "npm": "moment",
+ "cdnjs": "moment.js",
+ "legacy": {
+  "geophone": "moment",
+  "hinterland": [
+   "Moment.js"
+  ]
+ },
+ "rules": [
+  {
+   "id": "moment:1",
+   "field": "js",
+   "match": "//! moment\\.js[\\t\\n\\f\\r ]+//! version : (?P<v>2\\.[0-9]+\\.[0-9]+)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "moment:2",
+   "field": "js",
+   "match": "\\.version=\"(?P<v>2\\.[0-9]+\\.[0-9]+)\",[0-9A-Za-z_$]+=[0-9A-Za-z_$]+,[0-9A-Za-z_$]+\\.fn=[0-9A-Za-z_$]+,[0-9A-Za-z_$]+\\.min=function\\(\\)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "moment:3",
+   "field": "js",
+   "match": "//! moment\\.js",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "moment:4",
+   "field": "script",
+   "match": "(?i)(?:^|//)(?:cdnjs\\.cloudflare\\.com/ajax/libs/moment\\.js/|cdn\\.jsdelivr\\.net/npm/moment@|unpkg\\.com/moment@)(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
+   "version_only": true,
+   "basis": "docs",
+   "evidence": "CDN path version (exact package release); the example version exists on that CDN (cdnjs: moment.js) (npm: moment) (Hinterland v:cdn-moment)",
+   "examples": [
+    {
+     "value": "https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.4/moment.min.js",
+     "version": "2.29.4"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:cdn-moment"
+   ]
+  },
+  {
+   "id": "moment:5",
+   "field": "script",
+   "match": "(?i)(?:^|/)(?:moment)[.-](?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:[.-]min)?\\.js(?:[?#]|$)",
+   "version_only": true,
+   "basis": "docs",
+   "evidence": "release in the library file name (moment-x.y.z[.min].js) (Hinterland v:file-moment)",
+   "examples": [
+    {
+     "value": "/assets/js/moment-2.29.4.min.js",
+     "version": "2.29.4"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:file-moment"
+   ]
+  }
+ ]
+}

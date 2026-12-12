@@ -1,0 +1,84 @@
+{
+ "id": "proxmox",
+ "name": "Proxmox VE",
+ "vendor": "Proxmox",
+ "kind": "app",
+ "category": "Virtualization",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:proxmox:virtual_environment"
+ ],
+ "website": "https://www.proxmox.com/",
+ "aliases": [
+  "Proxmox Virtual Environment"
+ ],
+ "legacy": {
+  "geophone": "proxmox",
+  "hinterland": [
+   "Proxmox Virtual Environment"
+  ],
+  "identify_paths": [
+   "proxmox-ve"
+  ]
+ },
+ "rules": [
+  {
+   "id": "proxmox:1",
+   "field": "title",
+   "match": "^.*Proxmox Virtual Environment$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "proxmox:2",
+   "field": "header:server",
+   "match": "^pve-api-daemon(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "proxmox:3",
+   "field": "body",
+   "match": "/pve2/css/ext6-pve\\.css\\?ver=(?P<g1>[0-9]+)\\.(?P<g2>[0-9]+)(?:[.-][0-9]+)*\"",
+   "version": "{g1}.{g2}",
+   "version_only": true,
+   "basis": "source",
+   "evidence": "pve-manager www/index.html.tpl (the page at /): ext6-pve.css?ver=[% version %] = PVE::pvecfg::version() (8.1.4 = PVE 8.1); NVD names Proxmox VE releases major.minor (7.4, 8.0); the ExtJS assets (?ver=7.0.0) are not matched (Hinterland v:proxmox-ve)",
+   "examples": [
+    {
+     "value": "<link rel=\"stylesheet\" type=\"text/css\" href=\"/pve2/css/ext6-pve.css?ver=8.1.4\" />",
+     "version": "8.1"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:proxmox-ve"
+   ]
+  },
+  {
+   "id": "proxmox:4",
+   "field": "path:/.title",
+   "match": "(?i)Proxmox Virtual Environment",
+   "and": [
+    {
+     "field": "path:/.status",
+     "match": "^(?:200)$"
+    }
+   ],
+   "probe": {
+    "path": "/",
+    "when": "identify",
+    "ports_hint": [
+     8006
+    ]
+   },
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://pve.proxmox.com/pve-docs/pve-admin-guide.html",
+   "legacy": [
+    "identify-paths:proxmox-ve"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "drone",
+ "name": "Drone",
+ "kind": "app",
+ "category": "CI/CD",
+ "roles": [
+  "devops"
+ ],
+ "website": "https://www.drone.io/",
+ "legacy": {
+  "geophone": "drone"
+ },
+ "rules": [
+  {
+   "id": "drone:1",
+   "field": "title",
+   "match": "^Drone \\| Continuous Integration$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

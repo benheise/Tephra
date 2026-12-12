@@ -1,0 +1,23 @@
+{
+ "id": "bitwarden",
+ "name": "Bitwarden",
+ "vendor": "Bitwarden",
+ "kind": "app",
+ "category": "Password manager",
+ "cpe": [
+  "cpe:2.3:a:bitwarden:bitwarden"
+ ],
+ "website": "https://bitwarden.com/",
+ "legacy": {
+  "geophone": "bitwarden"
+ },
+ "rules": [
+  {
+   "id": "bitwarden:1",
+   "field": "title",
+   "match": "^Bitwarden Web vault$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

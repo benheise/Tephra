@@ -1,0 +1,27 @@
+{
+ "id": "firebase",
+ "name": "Firebase",
+ "kind": "app",
+ "category": "PaaS",
+ "website": "https://firebase.google.com/",
+ "npm": "firebase",
+ "legacy": {
+  "geophone": "firebase"
+ },
+ "rules": [
+  {
+   "id": "firebase:1",
+   "field": "script",
+   "match": "//www\\.gstatic\\.com/firebasejs/(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "firebase:2",
+   "field": "body",
+   "match": "[0-9A-Za-z_-]+\\.firebaseapp\\.com",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

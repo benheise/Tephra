@@ -1,0 +1,34 @@
+{
+ "id": "craft-cms",
+ "name": "Craft CMS",
+ "vendor": "Craftcms",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:craftcms:craft_cms"
+ ],
+ "website": "https://craftcms.com/",
+ "eol": "craft-cms",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "craft-cms"
+ },
+ "rules": [
+  {
+   "id": "craft-cms:1",
+   "field": "header:x-powered-by",
+   "match": "^Craft CMS",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "craft-cms:2",
+   "field": "cookie",
+   "match": "^CraftSessionId$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

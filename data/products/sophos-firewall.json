@@ -1,0 +1,48 @@
+{
+ "id": "sophos-firewall",
+ "name": "Sophos Firewall",
+ "vendor": "Sophos",
+ "kind": "app",
+ "category": "Firewall",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:o:sophos:sfos"
+ ],
+ "website": "https://www.sophos.com/products/next-gen-firewall",
+ "legacy": {
+  "geophone": "sophos-firewall",
+  "hinterland": [
+   "Sophos Firewall"
+  ]
+ },
+ "rules": [
+  {
+   "id": "sophos-firewall:1",
+   "field": "body",
+   "match": "<title>Sophos</title>(?s:.){0,1000}webconsole",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "sophos-firewall:2",
+   "field": "url",
+   "match": "/webconsole/webpages/login\\.jsp",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "sophos-firewall:3",
+   "field": "title",
+   "match": "\\bSophos\\b",
+   "confidence": 80,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-sophos"
+   ]
+  }
+ ]
+}

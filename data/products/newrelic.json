@@ -1,0 +1,29 @@
+{
+ "id": "newrelic",
+ "name": "New Relic",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "website": "https://newrelic.com/",
+ "legacy": {
+  "geophone": "newrelic"
+ },
+ "rules": [
+  {
+   "id": "newrelic:1",
+   "field": "body",
+   "match": "\\bNREUM\\b",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "newrelic:2",
+   "field": "script",
+   "match": "//js-agent\\.newrelic\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

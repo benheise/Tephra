@@ -1,0 +1,29 @@
+{
+ "id": "microsoft-windows-10-20h2-server-20h2",
+ "name": "Microsoft Windows 10 20H2 / Server 20H2",
+ "kind": "os",
+ "category": "Operating system",
+ "legacy": {
+  "hinterland": [
+   "Microsoft Windows 10 20H2 / Server 20H2"
+  ]
+ },
+ "rules": [
+  {
+   "id": "microsoft-windows-10-20h2-server-20h2:1",
+   "field": "ntlm.version",
+   "match": "^10\\.0\\.19042$",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "10.0.19042"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:ntlm-10-0-19042"
+   ]
+  }
+ ]
+}

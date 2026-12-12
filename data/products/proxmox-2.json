@@ -1,0 +1,41 @@
+{
+ "id": "proxmox-2",
+ "name": "Proxmox",
+ "kind": "app",
+ "category": "Virtualization",
+ "roles": [
+  "mgmt"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Proxmox"
+  ]
+ },
+ "rules": [
+  {
+   "id": "proxmox-2:1",
+   "field": "title",
+   "match": "Proxmox Virtual Environment|Proxmox Backup Server",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-proxmox"
+   ]
+  },
+  {
+   "id": "proxmox-2:2",
+   "field": "cert.issuer",
+   "match": "CN=Proxmox Virtual Environment|O=PVE Cluster Manager CA",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:x-proxmox"
+   ]
+  }
+ ]
+}

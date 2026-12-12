@@ -1,0 +1,19 @@
+{
+ "id": "wistia",
+ "name": "Wistia",
+ "kind": "app",
+ "category": "Video player",
+ "website": "https://wistia.com/",
+ "legacy": {
+  "geophone": "wistia"
+ },
+ "rules": [
+  {
+   "id": "wistia:1",
+   "field": "script",
+   "match": "//fast\\.wistia\\.(?:com|net)/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

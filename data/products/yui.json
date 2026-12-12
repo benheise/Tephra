@@ -1,0 +1,34 @@
+{
+ "id": "yui",
+ "name": "YUI",
+ "vendor": "Yahoo",
+ "kind": "app",
+ "category": "Unclassified",
+ "cpe": [
+  "cpe:2.3:a:yahoo:yui"
+ ],
+ "legacy": {
+  "hinterland": [
+   "YUI"
+  ]
+ },
+ "rules": [
+  {
+   "id": "yui:1",
+   "field": "script",
+   "match": "(?i)(?:^|//)(?:cdnjs\\.cloudflare\\.com/ajax/libs/yui/|cdn\\.jsdelivr\\.net/npm/yui@|unpkg\\.com/yui@|yui\\.yahooapis\\.com/)(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
+   "version_only": true,
+   "basis": "docs",
+   "evidence": "CDN path version (exact package release); the example version exists on that CDN (cdnjs: yui) (npm: yui) (Hinterland v:cdn-yui)",
+   "examples": [
+    {
+     "value": "https://yui.yahooapis.com/3.18.1/build/yui/yui-min.js",
+     "version": "3.18.1"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:cdn-yui"
+   ]
+  }
+ ]
+}

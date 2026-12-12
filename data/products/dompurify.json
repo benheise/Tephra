@@ -1,0 +1,24 @@
+{
+ "id": "dompurify",
+ "name": "DOMPurify",
+ "vendor": "Cure53",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:cure53:dompurify"
+ ],
+ "website": "https://github.com/cure53/DOMPurify",
+ "npm": "dompurify",
+ "legacy": {
+  "geophone": "dompurify"
+ },
+ "rules": [
+  {
+   "id": "dompurify:1",
+   "field": "js",
+   "match": "@license DOMPurify (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

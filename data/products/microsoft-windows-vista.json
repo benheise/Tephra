@@ -1,0 +1,29 @@
+{
+ "id": "microsoft-windows-vista",
+ "name": "Microsoft Windows Vista",
+ "kind": "os",
+ "category": "Operating system",
+ "legacy": {
+  "hinterland": [
+   "Microsoft Windows Vista"
+  ]
+ },
+ "rules": [
+  {
+   "id": "microsoft-windows-vista:1",
+   "field": "ntlm.version",
+   "match": "^6\\.0\\.6000$",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "6.0.6000"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:ntlm-6-0-6000"
+   ]
+  }
+ ]
+}

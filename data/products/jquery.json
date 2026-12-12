@@ -1,0 +1,77 @@
+{
+ "id": "jquery",
+ "name": "jQuery",
+ "vendor": "jQuery",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:jquery:jquery"
+ ],
+ "website": "https://jquery.com/",
+ "npm": "jquery",
+ "eol": "jquery",
+ "legacy": {
+  "geophone": "jquery",
+  "hinterland": [
+   "jQuery"
+  ]
+ },
+ "rules": [
+  {
+   "id": "jquery:1",
+   "field": "js",
+   "match": "/\\*! jQuery v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.]+)?) (?:\\| \\(c\\) |jquery\\.com \\| )",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "jquery:2",
+   "field": "js",
+   "match": "jQuery JavaScript Library v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.]+)?)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "jquery:3",
+   "field": "script",
+   "match": "jquery[.-](?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:\\.slim)?(?:\\.min)?\\.js",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "jquery:4",
+   "field": "script",
+   "match": "//code\\.jquery\\.com/jquery-(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:\\.slim)?(?:\\.min)?\\.js",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "jquery:5",
+   "field": "script",
+   "match": "(?i)jquery[.-](?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:\\.slim)?(?:\\.min)?\\.js",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "/static/js/jquery-3.5.1.min.js",
+     "version": "3.5.1"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:js-jquery"
+   ]
+  },
+  {
+   "id": "jquery:6",
+   "field": "script",
+   "match": "(?i)jquery(?:\\.min)?\\.js\\?ver=(?P<v>[0-9.]+)",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:js-jquery-ver"
+   ]
+  }
+ ]
+}

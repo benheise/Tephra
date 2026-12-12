@@ -1,0 +1,33 @@
+{
+ "id": "wp-tablepress",
+ "name": "TablePress",
+ "vendor": "Tablepress",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:tablepress:tablepress"
+ ],
+ "website": "https://wordpress.org/plugins/tablepress/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-tablepress"
+ },
+ "rules": [
+  {
+   "id": "wp-tablepress:1",
+   "field": "body",
+   "match": "/wp-content/plugins/tablepress/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-tablepress:2",
+   "field": "body",
+   "match": "/wp-content/plugins/tablepress/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

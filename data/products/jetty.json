@@ -1,0 +1,46 @@
+{
+ "id": "jetty",
+ "name": "Eclipse Jetty",
+ "vendor": "Eclipse",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:eclipse:jetty"
+ ],
+ "website": "https://jetty.org/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "jetty",
+  "hinterland": [
+   "Eclipse Jetty"
+  ]
+ },
+ "rules": [
+  {
+   "id": "jetty:1",
+   "field": "header:server",
+   "match": "(?i)^jetty(?:\\((?P<v>[0-9]+(?:\\.[0-9]+)+)[^)]*\\))?",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "jetty:2",
+   "field": "header:server",
+   "match": "Jetty\\((?P<v>[^)]+)\\)",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "Jetty(9.4.43.v20210629)",
+     "version": "9.4.43.v20210629"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:jetty"
+   ]
+  }
+ ]
+}

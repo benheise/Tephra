@@ -1,0 +1,40 @@
+{
+ "id": "gunicorn",
+ "name": "Gunicorn",
+ "vendor": "Gunicorn",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:gunicorn:gunicorn"
+ ],
+ "website": "https://gunicorn.org/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "gunicorn",
+  "hinterland": [
+   "Gunicorn"
+  ]
+ },
+ "rules": [
+  {
+   "id": "gunicorn:1",
+   "field": "header:server",
+   "match": "(?i)^gunicorn(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "gunicorn:2",
+   "field": "header:server",
+   "match": "^gunicorn(?:/(?P<v>[0-9.]+))?",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:gunicorn"
+   ]
+  }
+ ]
+}

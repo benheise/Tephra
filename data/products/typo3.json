@@ -1,0 +1,48 @@
+{
+ "id": "typo3",
+ "name": "TYPO3",
+ "vendor": "Typo3",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:typo3:typo3"
+ ],
+ "website": "https://typo3.org/",
+ "eol": "typo3",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "typo3",
+  "hinterland": [
+   "TYPO3"
+  ]
+ },
+ "rules": [
+  {
+   "id": "typo3:1",
+   "field": "meta:generator",
+   "match": "^TYPO3 CMS",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "typo3:2",
+   "field": "body",
+   "match": "/typo3(?:conf|temp)/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "typo3:3",
+   "field": "meta:generator",
+   "match": "TYPO3 ?(?:CMS)? ?(?P<v>[0-9.]+)?",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:meta-typo3"
+   ]
+  }
+ ]
+}

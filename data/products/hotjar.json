@@ -1,0 +1,19 @@
+{
+ "id": "hotjar",
+ "name": "Hotjar",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://www.hotjar.com/",
+ "legacy": {
+  "geophone": "hotjar"
+ },
+ "rules": [
+  {
+   "id": "hotjar:1",
+   "field": "script",
+   "match": "//static\\.hotjar\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

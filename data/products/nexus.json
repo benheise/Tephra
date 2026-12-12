@@ -1,0 +1,61 @@
+{
+ "id": "nexus",
+ "name": "Sonatype Nexus Repository",
+ "vendor": "Sonatype",
+ "kind": "app",
+ "category": "Artifact repository",
+ "roles": [
+  "devops"
+ ],
+ "cpe": [
+  "cpe:2.3:a:sonatype:nexus_repository_manager"
+ ],
+ "website": "https://www.sonatype.com/products/sonatype-nexus-repository",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "nexus",
+  "hinterland": [
+   "Sonatype Nexus Repository"
+  ]
+ },
+ "rules": [
+  {
+   "id": "nexus:1",
+   "field": "header:server",
+   "match": "^Nexus/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "nexus:2",
+   "field": "body",
+   "match": "<title>Sonatype Nexus Repository",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "nexus:3",
+   "field": "header:server",
+   "match": "^Nexus/(?P<v>[0-9.\\-]+)",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:nexus"
+   ]
+  },
+  {
+   "id": "nexus:4",
+   "field": "title",
+   "match": "Nexus Repository",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-nexus"
+   ]
+  }
+ ]
+}

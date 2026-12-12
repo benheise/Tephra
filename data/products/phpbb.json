@@ -1,0 +1,33 @@
+{
+ "id": "phpbb",
+ "name": "phpBB",
+ "vendor": "Phpbb",
+ "kind": "app",
+ "category": "Forum",
+ "cpe": [
+  "cpe:2.3:a:phpbb:phpbb"
+ ],
+ "website": "https://www.phpbb.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "phpbb"
+ },
+ "rules": [
+  {
+   "id": "phpbb:1",
+   "field": "cookie",
+   "match": "^phpbb3?_[a-z0-9]+_(?:sid|u|k)$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "phpbb:2",
+   "field": "body",
+   "match": "Powered by <a href=\"https://www\\.phpbb\\.com/\">phpBB</a>",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

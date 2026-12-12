@@ -1,0 +1,46 @@
+{
+ "id": "supermicro-bmc",
+ "name": "Supermicro BMC",
+ "kind": "app",
+ "category": "Out-of-band management",
+ "roles": [
+  "bmc",
+  "mgmt"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Supermicro BMC"
+  ]
+ },
+ "rules": [
+  {
+   "id": "supermicro-bmc:1",
+   "field": "title",
+   "match": "Supermicro",
+   "confidence": 80,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-supermicro"
+   ]
+  },
+  {
+   "id": "supermicro-bmc:2",
+   "field": "cert.subject",
+   "match": "O=Super Micro Computer",
+   "confidence": 90,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:x-supermicro"
+   ]
+  }
+ ]
+}

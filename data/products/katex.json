@@ -1,0 +1,25 @@
+{
+ "id": "katex",
+ "name": "KaTeX",
+ "vendor": "Katex",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:katex:katex"
+ ],
+ "website": "https://katex.org/",
+ "npm": "katex",
+ "cdnjs": "KaTeX",
+ "legacy": {
+  "geophone": "katex"
+ },
+ "rules": [
+  {
+   "id": "katex:1",
+   "field": "js",
+   "match": "\\{version:\"(?P<v>0\\.[0-9]+\\.[0-9]+)\",render:",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

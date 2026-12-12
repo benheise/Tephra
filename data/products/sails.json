@@ -1,0 +1,35 @@
+{
+ "id": "sails",
+ "name": "Sails.js",
+ "vendor": "Sailsjs",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:sailsjs:sails"
+ ],
+ "website": "https://sailsjs.com/",
+ "npm": "sails",
+ "implies": [
+  "express",
+  "nodejs"
+ ],
+ "legacy": {
+  "geophone": "sails"
+ },
+ "rules": [
+  {
+   "id": "sails:1",
+   "field": "header:x-powered-by",
+   "match": "^Sails",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "sails:2",
+   "field": "cookie",
+   "match": "^sails\\.sid$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

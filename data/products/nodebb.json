@@ -1,0 +1,33 @@
+{
+ "id": "nodebb",
+ "name": "NodeBB",
+ "vendor": "Nodebb",
+ "kind": "app",
+ "category": "Forum",
+ "cpe": [
+  "cpe:2.3:a:nodebb:nodebb"
+ ],
+ "website": "https://nodebb.org/",
+ "implies": [
+  "nodejs"
+ ],
+ "legacy": {
+  "geophone": "nodebb"
+ },
+ "rules": [
+  {
+   "id": "nodebb:1",
+   "field": "header:x-powered-by",
+   "match": "^NodeBB",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "nodebb:2",
+   "field": "meta:generator",
+   "match": "^NodeBB",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

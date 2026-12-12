@@ -1,0 +1,33 @@
+{
+ "id": "wp-akismet",
+ "name": "Akismet",
+ "vendor": "Automattic",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:automattic:akismet"
+ ],
+ "website": "https://akismet.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-akismet"
+ },
+ "rules": [
+  {
+   "id": "wp-akismet:1",
+   "field": "body",
+   "match": "/wp-content/plugins/akismet/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-akismet:2",
+   "field": "body",
+   "match": "/wp-content/plugins/akismet/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

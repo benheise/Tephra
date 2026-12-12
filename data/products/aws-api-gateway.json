@@ -1,0 +1,18 @@
+{
+ "id": "aws-api-gateway",
+ "name": "Amazon API Gateway",
+ "kind": "app",
+ "category": "API gateway",
+ "website": "https://aws.amazon.com/api-gateway/",
+ "legacy": {
+  "geophone": "aws-api-gateway"
+ },
+ "rules": [
+  {
+   "id": "aws-api-gateway:1",
+   "field": "header:x-amz-apigw-id",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

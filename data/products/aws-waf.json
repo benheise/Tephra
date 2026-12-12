@@ -1,0 +1,22 @@
+{
+ "id": "aws-waf",
+ "name": "AWS WAF",
+ "kind": "app",
+ "category": "WAF",
+ "roles": [
+  "waf"
+ ],
+ "website": "https://aws.amazon.com/waf/",
+ "legacy": {
+  "geophone": "aws-waf"
+ },
+ "rules": [
+  {
+   "id": "aws-waf:1",
+   "field": "cookie",
+   "match": "^aws-waf-token$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

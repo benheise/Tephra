@@ -1,0 +1,19 @@
+{
+ "id": "amplitude",
+ "name": "Amplitude",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://amplitude.com/",
+ "legacy": {
+  "geophone": "amplitude"
+ },
+ "rules": [
+  {
+   "id": "amplitude:1",
+   "field": "script",
+   "match": "//cdn\\.amplitude\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

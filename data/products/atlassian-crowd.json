@@ -1,0 +1,41 @@
+{
+ "id": "atlassian-crowd",
+ "name": "Atlassian Crowd",
+ "vendor": "Atlassian",
+ "kind": "app",
+ "category": "Identity provider",
+ "roles": [
+  "idp"
+ ],
+ "cpe": [
+  "cpe:2.3:a:atlassian:crowd"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Atlassian Crowd"
+  ]
+ },
+ "rules": [
+  {
+   "id": "atlassian-crowd:1",
+   "field": "path:/rest/applinks/1.0/manifest.body",
+   "match": "<version>(?P<v>[0-9.]+)</version>",
+   "and": [
+    {
+     "field": "path:/rest/applinks/1.0/manifest.body",
+     "match": "<typeId>crowd</typeId>"
+    }
+   ],
+   "confidence": 100,
+   "probe": {
+    "path": "/rest/applinks/1.0/manifest",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-atl-crowd"
+   ]
+  }
+ ]
+}

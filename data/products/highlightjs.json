@@ -1,0 +1,25 @@
+{
+ "id": "highlightjs",
+ "name": "highlight.js",
+ "vendor": "Highlightjs",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:highlightjs:highlight.js"
+ ],
+ "website": "https://highlightjs.org/",
+ "npm": "@highlightjs/cdn-assets",
+ "cdnjs": "highlight.js",
+ "legacy": {
+  "geophone": "highlightjs"
+ },
+ "rules": [
+  {
+   "id": "highlightjs:1",
+   "field": "js",
+   "match": "Highlight\\.js v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\(git: [0-9a-f]+\\)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

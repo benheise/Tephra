@@ -1,0 +1,34 @@
+{
+ "id": "wp-file-manager",
+ "name": "WP File Manager",
+ "vendor": "Webdesi9",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:filemanagerpro:file_manager",
+  "cpe:2.3:a:webdesi9:file_manager"
+ ],
+ "website": "https://wordpress.org/plugins/wp-file-manager/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-file-manager"
+ },
+ "rules": [
+  {
+   "id": "wp-file-manager:1",
+   "field": "body",
+   "match": "/wp-content/plugins/wp\\-file\\-manager/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-file-manager:2",
+   "field": "body",
+   "match": "/wp-content/plugins/wp\\-file\\-manager/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

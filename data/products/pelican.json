@@ -1,0 +1,19 @@
+{
+ "id": "pelican",
+ "name": "Pelican",
+ "kind": "app",
+ "category": "Static site generator",
+ "website": "https://getpelican.com/",
+ "legacy": {
+  "geophone": "pelican"
+ },
+ "rules": [
+  {
+   "id": "pelican:1",
+   "field": "meta:generator",
+   "match": "^Pelican",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

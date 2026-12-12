@@ -1,0 +1,33 @@
+{
+ "id": "wp-wordfence",
+ "name": "Wordfence",
+ "vendor": "Wordfence",
+ "kind": "app",
+ "category": "Security",
+ "cpe": [
+  "cpe:2.3:a:wordfence:wordfence_security"
+ ],
+ "website": "https://www.wordfence.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-wordfence"
+ },
+ "rules": [
+  {
+   "id": "wp-wordfence:1",
+   "field": "body",
+   "match": "/wp-content/plugins/wordfence/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-wordfence:2",
+   "field": "body",
+   "match": "/wp-content/plugins/wordfence/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

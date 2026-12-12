@@ -1,0 +1,101 @@
+{
+ "id": "globalprotect",
+ "name": "Palo Alto GlobalProtect",
+ "vendor": "Palo Alto Networks",
+ "kind": "app",
+ "category": "VPN",
+ "roles": [
+  "edge-appliance",
+  "vpn-portal"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:o:paloaltonetworks:pan-os"
+ ],
+ "website": "https://www.paloaltonetworks.com/sase/globalprotect",
+ "aliases": [
+  "Palo Alto Networks PAN-OS"
+ ],
+ "legacy": {
+  "geophone": "globalprotect",
+  "hinterland": [
+   "Palo Alto GlobalProtect",
+   "Palo Alto Networks PAN-OS"
+  ]
+ },
+ "rules": [
+  {
+   "id": "globalprotect:1",
+   "field": "url",
+   "match": "/global-protect/(?:login|portal|getconfig)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "globalprotect:2",
+   "field": "body",
+   "match": "/global-protect/(?:login|portal)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "globalprotect:3",
+   "field": "title",
+   "match": "GlobalProtect",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-globalprotect"
+   ]
+  },
+  {
+   "id": "globalprotect:4",
+   "field": "body",
+   "match": "global-protect/login\\.esp|GlobalProtect Portal",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-gp"
+   ]
+  },
+  {
+   "id": "globalprotect:5",
+   "field": "location",
+   "match": "/global-protect/",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:l-gp"
+   ]
+  },
+  {
+   "id": "globalprotect:6",
+   "field": "cert.subject",
+   "match": "O=Palo Alto Networks",
+   "confidence": 80,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:x-paloalto"
+   ]
+  },
+  {
+   "id": "globalprotect:7",
+   "field": "path:/global-protect/login.esp.body",
+   "match": "GlobalProtect",
+   "confidence": 95,
+   "probe": {
+    "path": "/global-protect/login.esp",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-gp"
+   ]
+  }
+ ]
+}

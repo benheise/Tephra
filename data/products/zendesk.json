@@ -1,0 +1,19 @@
+{
+ "id": "zendesk",
+ "name": "Zendesk",
+ "kind": "app",
+ "category": "Customer support",
+ "website": "https://www.zendesk.com/",
+ "legacy": {
+  "geophone": "zendesk"
+ },
+ "rules": [
+  {
+   "id": "zendesk:1",
+   "field": "script",
+   "match": "//static\\.zdassets\\.com/ekr/snippet\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

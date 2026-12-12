@@ -1,0 +1,48 @@
+{
+ "id": "htmx",
+ "name": "htmx",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://htmx.org/",
+ "npm": "htmx.org",
+ "legacy": {
+  "geophone": "htmx"
+ },
+ "rules": [
+  {
+   "id": "htmx:1",
+   "field": "js",
+   "match": "_:null,version:\"(?P<v>[12]\\.[0-9]+\\.[0-9]+)\"\\}",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "htmx:2",
+   "field": "js",
+   "match": "version:\"(?P<v>1\\.[0-9]+\\.[0-9]+)\"\\};var [0-9A-Za-z_$]+=\\{addTriggerHandler",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "htmx:3",
+   "field": "js",
+   "match": "version: *[\\'\"](?P<v>[12]\\.[0-9]+\\.[0-9]+)[\\'\"][\\t\\n\\f\\r ]*\\};?[\\t\\n\\f\\r ]*/\\*\\* @type",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "htmx:4",
+   "field": "script",
+   "match": "/htmx(?:\\.min)?\\.js",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "htmx:5",
+   "field": "body",
+   "match": "<[a-z]+[^>]+[\\t\\n\\f\\r ]hx-(?:get|post|put|patch|delete)=\"",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

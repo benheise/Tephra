@@ -1,0 +1,33 @@
+{
+ "id": "wp-woo-payments",
+ "name": "WooPayments",
+ "vendor": "Automattic",
+ "kind": "app",
+ "category": "Payments",
+ "cpe": [
+  "cpe:2.3:a:automattic:woopayments"
+ ],
+ "website": "https://wordpress.org/plugins/woocommerce-payments/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-woo-payments"
+ },
+ "rules": [
+  {
+   "id": "wp-woo-payments:1",
+   "field": "body",
+   "match": "/wp-content/plugins/woocommerce\\-payments/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-woo-payments:2",
+   "field": "body",
+   "match": "/wp-content/plugins/woocommerce\\-payments/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

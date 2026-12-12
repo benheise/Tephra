@@ -1,0 +1,108 @@
+{
+ "id": "wildfly",
+ "name": "WildFly",
+ "vendor": "Red Hat",
+ "kind": "app",
+ "category": "Application server",
+ "cpe": [
+  "cpe:2.3:a:redhat:jboss_enterprise_application_platform",
+  "cpe:2.3:a:redhat:wildfly"
+ ],
+ "website": "https://www.wildfly.org/",
+ "implies": [
+  "java",
+  "undertow"
+ ],
+ "legacy": {
+  "geophone": "wildfly",
+  "hinterland": [
+   "WildFly"
+  ],
+  "identify_paths": [
+   "wildfly-welcome",
+   "wildfly-management-api"
+  ]
+ },
+ "rules": [
+  {
+   "id": "wildfly:1",
+   "field": "header:x-powered-by",
+   "match": "(?i)^WildFly(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "wildfly:2",
+   "field": "title",
+   "match": "^Welcome to WildFly$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "wildfly:3",
+   "field": "header:server",
+   "match": "^WildFly/(?P<v>[0-9]+)",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:wildfly-srv"
+   ]
+  },
+  {
+   "id": "wildfly:4",
+   "field": "path:/.body",
+   "match": "(?i)Welcome to WildFly",
+   "and": [
+    {
+     "field": "path:/.status",
+     "match": "^(?:200)$"
+    }
+   ],
+   "probe": {
+    "path": "/",
+    "when": "identify",
+    "ports_hint": [
+     8080
+    ]
+   },
+   "tags": [
+    "default-page"
+   ],
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://docs.wildfly.org/29/Getting_Started_Guide.html",
+   "legacy": [
+    "identify-paths:wildfly-welcome"
+   ]
+  },
+  {
+   "id": "wildfly:5",
+   "field": "path:/management.header:www-authenticate",
+   "match": "(?i)Digest",
+   "and": [
+    {
+     "field": "path:/management.status",
+     "match": "^(?:401)$"
+    }
+   ],
+   "probe": {
+    "path": "/management",
+    "when": "identify",
+    "ports_hint": [
+     9990,
+     9993
+    ]
+   },
+   "roles": [
+    "mgmt"
+   ],
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://docs.jboss.org/author/display/WFLY/Admin%20Guide.html",
+   "legacy": [
+    "identify-paths:wildfly-management-api"
+   ]
+  }
+ ]
+}

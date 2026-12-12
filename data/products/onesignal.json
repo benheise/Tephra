@@ -1,0 +1,19 @@
+{
+ "id": "onesignal",
+ "name": "OneSignal",
+ "kind": "app",
+ "category": "Marketing",
+ "website": "https://onesignal.com/",
+ "legacy": {
+  "geophone": "onesignal"
+ },
+ "rules": [
+  {
+   "id": "onesignal:1",
+   "field": "script",
+   "match": "//cdn\\.onesignal\\.com/sdks/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

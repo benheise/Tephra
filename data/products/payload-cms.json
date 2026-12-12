@@ -1,0 +1,23 @@
+{
+ "id": "payload-cms",
+ "name": "Payload",
+ "kind": "app",
+ "category": "CMS",
+ "website": "https://payloadcms.com/",
+ "npm": "payload",
+ "implies": [
+  "nodejs"
+ ],
+ "legacy": {
+  "geophone": "payload-cms"
+ },
+ "rules": [
+  {
+   "id": "payload-cms:1",
+   "field": "header:x-powered-by",
+   "match": "^Payload",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

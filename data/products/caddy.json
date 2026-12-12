@@ -1,0 +1,37 @@
+{
+ "id": "caddy",
+ "name": "Caddy",
+ "vendor": "Caddyserver",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:caddyserver:caddy"
+ ],
+ "website": "https://caddyserver.com/",
+ "legacy": {
+  "geophone": "caddy",
+  "hinterland": [
+   "Caddy"
+  ]
+ },
+ "rules": [
+  {
+   "id": "caddy:1",
+   "field": "header:server",
+   "match": "(?i)^caddy$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "caddy:2",
+   "field": "header:server",
+   "match": "^Caddy",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:caddy"
+   ]
+  }
+ ]
+}

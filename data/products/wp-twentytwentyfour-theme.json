@@ -1,0 +1,29 @@
+{
+ "id": "wp-twentytwentyfour-theme",
+ "name": "Twenty Twenty-Four",
+ "kind": "app",
+ "category": "CMS",
+ "website": "https://wordpress.org/themes/twentytwentyfour/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-twentytwentyfour-theme"
+ },
+ "rules": [
+  {
+   "id": "wp-twentytwentyfour-theme:1",
+   "field": "body",
+   "match": "/wp-content/themes/twentytwentyfour/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-twentytwentyfour-theme:2",
+   "field": "body",
+   "match": "/wp-content/themes/twentytwentyfour/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

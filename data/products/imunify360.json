@@ -1,0 +1,22 @@
+{
+ "id": "imunify360",
+ "name": "Imunify360",
+ "kind": "app",
+ "category": "WAF",
+ "roles": [
+  "waf"
+ ],
+ "website": "https://www.imunify360.com/",
+ "legacy": {
+  "geophone": "imunify360"
+ },
+ "rules": [
+  {
+   "id": "imunify360:1",
+   "field": "header:server",
+   "match": "^imunify360-webshield",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

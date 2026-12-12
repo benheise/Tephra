@@ -1,0 +1,27 @@
+{
+ "id": "akamai-bot-manager",
+ "name": "Akamai Bot Manager",
+ "kind": "app",
+ "category": "CDN",
+ "roles": [
+  "cdn"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Akamai Bot Manager"
+  ]
+ },
+ "rules": [
+  {
+   "id": "akamai-bot-manager:1",
+   "field": "cookie",
+   "match": "^(?:ak_bmsc|bm_sv|bm_sz)$",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-akamaibm"
+   ]
+  }
+ ]
+}

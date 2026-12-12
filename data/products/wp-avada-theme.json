@@ -1,0 +1,33 @@
+{
+ "id": "wp-avada-theme",
+ "name": "Avada",
+ "vendor": "Theme-fusion",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:theme-fusion:avada"
+ ],
+ "website": "https://avada.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-avada-theme"
+ },
+ "rules": [
+  {
+   "id": "wp-avada-theme:1",
+   "field": "body",
+   "match": "/wp-content/themes/Avada/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-avada-theme:2",
+   "field": "body",
+   "match": "/wp-content/themes/Avada/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

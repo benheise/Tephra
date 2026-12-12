@@ -1,0 +1,26 @@
+{
+ "id": "snowplow",
+ "name": "Snowplow",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://snowplow.io/",
+ "legacy": {
+  "geophone": "snowplow"
+ },
+ "rules": [
+  {
+   "id": "snowplow:1",
+   "field": "script",
+   "match": "//cdn\\.jsdelivr\\.net/npm/@snowplow/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "snowplow:2",
+   "field": "script",
+   "match": "//d1fc8wv8zag5ca\\.cloudfront\\.net/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

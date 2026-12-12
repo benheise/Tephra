@@ -1,0 +1,50 @@
+{
+ "id": "hikvision-camera-nvr",
+ "name": "Hikvision camera/NVR",
+ "kind": "hw",
+ "category": "IoT device",
+ "roles": [
+  "embedded-device"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Hikvision camera/NVR"
+  ]
+ },
+ "rules": [
+  {
+   "id": "hikvision-camera-nvr:1",
+   "field": "header:server",
+   "match": "^(?:App-webs/|DNVRS-Webs|Hikvision-Webs)",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:hikvision-srv"
+   ]
+  },
+  {
+   "id": "hikvision-camera-nvr:2",
+   "field": "title",
+   "match": "\\bHikvision\\b",
+   "confidence": 80,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-hikvision"
+   ]
+  },
+  {
+   "id": "hikvision-camera-nvr:3",
+   "field": "location",
+   "match": "/doc/page/login\\.asp",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:l-hik"
+   ]
+  }
+ ]
+}

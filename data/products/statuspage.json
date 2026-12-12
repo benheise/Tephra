@@ -1,0 +1,26 @@
+{
+ "id": "statuspage",
+ "name": "Atlassian Statuspage",
+ "kind": "app",
+ "category": "Status page",
+ "website": "https://www.atlassian.com/software/statuspage",
+ "legacy": {
+  "geophone": "statuspage"
+ },
+ "rules": [
+  {
+   "id": "statuspage:1",
+   "field": "script",
+   "match": "//[0-9A-Za-z_.-]+\\.statuspage\\.io/embed/script\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "statuspage:2",
+   "field": "body",
+   "match": "//dka575ofm4ao0\\.cloudfront\\.net/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

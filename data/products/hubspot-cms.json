@@ -1,0 +1,25 @@
+{
+ "id": "hubspot-cms",
+ "name": "HubSpot CMS",
+ "kind": "app",
+ "category": "CMS",
+ "website": "https://www.hubspot.com/products/cms",
+ "legacy": {
+  "geophone": "hubspot-cms"
+ },
+ "rules": [
+  {
+   "id": "hubspot-cms:1",
+   "field": "header:x-hs-hub-id",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "hubspot-cms:2",
+   "field": "meta:generator",
+   "match": "^HubSpot$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "oracle-iplanet",
+ "name": "Oracle iPlanet Web Server",
+ "vendor": "Oracle",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:oracle:iplanet_web_server"
+ ],
+ "website": "https://www.oracle.com/",
+ "legacy": {
+  "geophone": "oracle-iplanet"
+ },
+ "rules": [
+  {
+   "id": "oracle-iplanet:1",
+   "field": "header:server",
+   "match": "^Oracle-iPlanet-Web-Server(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

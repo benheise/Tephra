@@ -1,0 +1,36 @@
+{
+ "id": "rancher",
+ "name": "Rancher",
+ "vendor": "Suse",
+ "kind": "app",
+ "category": "Container management",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:suse:rancher"
+ ],
+ "website": "https://www.rancher.com/",
+ "legacy": {
+  "geophone": "rancher",
+  "hinterland": [
+   "Rancher"
+  ]
+ },
+ "rules": [
+  {
+   "id": "rancher:1",
+   "field": "title",
+   "match": "^Rancher$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:t-rancher"
+   ],
+   "confidence": 90,
+   "roles": [
+    "mgmt"
+   ]
+  }
+ ]
+}

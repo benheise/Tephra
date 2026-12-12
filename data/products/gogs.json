@@ -1,0 +1,58 @@
+{
+ "id": "gogs",
+ "name": "Gogs",
+ "vendor": "Gogs",
+ "kind": "app",
+ "category": "Source control",
+ "roles": [
+  "devops"
+ ],
+ "cpe": [
+  "cpe:2.3:a:gogs:gogs"
+ ],
+ "website": "https://gogs.io/",
+ "legacy": {
+  "geophone": "gogs",
+  "hinterland": [
+   "Gogs"
+  ]
+ },
+ "rules": [
+  {
+   "id": "gogs:1",
+   "field": "cookie",
+   "match": "^i_like_gogs$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone",
+   "legacy": [
+    "hinterland:b:c-gogs"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "gogs:2",
+   "field": "body",
+   "match": "Gogs Version:[\\t\\n\\f\\r ]*(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "gogs:3",
+   "field": "meta:author",
+   "match": "^Gogs$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "gogs:4",
+   "field": "title",
+   "match": "\\bGogs\\b",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-gogs"
+   ]
+  }
+ ]
+}

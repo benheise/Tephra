@@ -1,0 +1,27 @@
+{
+ "id": "uikit",
+ "name": "UIkit",
+ "kind": "app",
+ "category": "UI framework",
+ "website": "https://getuikit.com/",
+ "npm": "uikit",
+ "legacy": {
+  "geophone": "uikit"
+ },
+ "rules": [
+  {
+   "id": "uikit:1",
+   "field": "js",
+   "match": "/\\*! UIkit (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\| https://www\\.getuikit\\.com",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "uikit:2",
+   "field": "css",
+   "match": "/\\*! UIkit (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\| https://www\\.getuikit\\.com",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

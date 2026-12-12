@@ -1,0 +1,30 @@
+{
+ "id": "sphinx",
+ "name": "Sphinx",
+ "kind": "app",
+ "category": "Static site generator",
+ "website": "https://www.sphinx-doc.org/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "sphinx"
+ },
+ "rules": [
+  {
+   "id": "sphinx:1",
+   "field": "body",
+   "match": "Created using <a href=\"https?://(?:www\\.)?sphinx-doc\\.org/\">Sphinx</a> (?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "sphinx:2",
+   "field": "meta:generator",
+   "match": "^Docutils (?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "version_only": true,
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

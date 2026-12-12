@@ -1,0 +1,107 @@
+{
+ "id": "gitlab",
+ "name": "GitLab",
+ "vendor": "GitLab",
+ "kind": "app",
+ "category": "DevOps platform",
+ "roles": [
+  "devops"
+ ],
+ "cpe": [
+  "cpe:2.3:a:gitlab:gitlab"
+ ],
+ "website": "https://about.gitlab.com/",
+ "eol": "gitlab",
+ "legacy": {
+  "geophone": "gitlab",
+  "hinterland": [
+   "GitLab"
+  ],
+  "identify_paths": [
+   "gitlab-signin"
+  ]
+ },
+ "rules": [
+  {
+   "id": "gitlab:1",
+   "field": "cookie",
+   "match": "^_gitlab_session$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:c-gitlab"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "gitlab:2",
+   "field": "meta:og:site_name",
+   "match": "^GitLab$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "gitlab:3",
+   "field": "body",
+   "match": "gon\\.gitlab_url[\\t\\n\\f\\r ]*=[\\t\\n\\f\\r ]*\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "gitlab:4",
+   "field": "header:x-gitlab-meta",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:gitlab-meta"
+   ]
+  },
+  {
+   "id": "gitlab:5",
+   "field": "header:x-gitlab-feature-category",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:gitlab-fc"
+   ]
+  },
+  {
+   "id": "gitlab:6",
+   "field": "title",
+   "match": "(?:^|\\xB7 )GitLab$",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-gitlab"
+   ]
+  },
+  {
+   "id": "gitlab:8",
+   "field": "path:/users/sign_in.body",
+   "match": "(?i)gitlab",
+   "and": [
+    {
+     "field": "path:/users/sign_in.status",
+     "match": "^(?:200)$"
+    }
+   ],
+   "probe": {
+    "path": "/users/sign_in",
+    "when": "identify",
+    "ports_hint": [
+     80,
+     443
+    ]
+   },
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://docs.gitlab.com/administration/monitoring/health_check",
+   "legacy": [
+    "identify-paths:gitlab-signin"
+   ]
+  }
+ ]
+}

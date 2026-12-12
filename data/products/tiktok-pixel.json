@@ -1,0 +1,19 @@
+{
+ "id": "tiktok-pixel",
+ "name": "TikTok Pixel",
+ "kind": "app",
+ "category": "Advertising",
+ "website": "https://ads.tiktok.com/",
+ "legacy": {
+  "geophone": "tiktok-pixel"
+ },
+ "rules": [
+  {
+   "id": "tiktok-pixel:1",
+   "field": "script",
+   "match": "//analytics\\.tiktok\\.com/i18n/pixel/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

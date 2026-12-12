@@ -1,0 +1,55 @@
+{
+ "id": "consul",
+ "name": "HashiCorp Consul",
+ "vendor": "HashiCorp",
+ "kind": "app",
+ "category": "Service discovery",
+ "cpe": [
+  "cpe:2.3:a:hashicorp:consul"
+ ],
+ "website": "https://www.consul.io/",
+ "eol": "consul",
+ "legacy": {
+  "geophone": "consul",
+  "hinterland": [
+   "HashiCorp Consul"
+  ]
+ },
+ "rules": [
+  {
+   "id": "consul:1",
+   "field": "body",
+   "match": "<meta name=\"consul-ui/config/environment\"",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "consul:2",
+   "field": "title",
+   "match": "Consul by HashiCorp",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-consul"
+   ]
+  },
+  {
+   "id": "consul:3",
+   "field": "body",
+   "match": "<!-- CONSUL_VERSION: (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "hashicorp/consul 1.22.7, 2.1.0: / redirects to /ui/, whose HTML carries <!-- CONSUL_VERSION: x.y.z --> (Hinterland v:consul)",
+   "examples": [
+    {
+     "value": "<!-- CONSUL_VERSION: 1.22.7\n -->",
+     "version": "1.22.7"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:consul"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "docker-registry",
+ "name": "Docker Registry",
+ "vendor": "Docker",
+ "kind": "app",
+ "category": "Artifact repository",
+ "roles": [
+  "devops"
+ ],
+ "cpe": [
+  "cpe:2.3:a:docker:registry"
+ ],
+ "website": "https://distribution.github.io/distribution/",
+ "legacy": {
+  "geophone": "docker-registry",
+  "hinterland": [
+   "Docker Registry"
+  ]
+ },
+ "rules": [
+  {
+   "id": "docker-registry:1",
+   "field": "header:docker-distribution-api-version",
+   "match": "^registry/2\\.0$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "docker-registry:2",
+   "field": "header:docker-distribution-api-version",
+   "match": "registry/",
+   "confidence": 100,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:docker-reg"
+   ]
+  },
+  {
+   "id": "docker-registry:3",
+   "field": "path:/v2/.header:docker-distribution-api-version",
+   "match": "registry/",
+   "confidence": 100,
+   "probe": {
+    "path": "/v2/",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-registry"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "envoy",
+ "name": "Envoy",
+ "vendor": "Envoyproxy",
+ "kind": "app",
+ "category": "Reverse proxy",
+ "cpe": [
+  "cpe:2.3:a:envoyproxy:envoy"
+ ],
+ "website": "https://www.envoyproxy.io/",
+ "legacy": {
+  "geophone": "envoy",
+  "hinterland": [
+   "Envoy"
+  ]
+ },
+ "rules": [
+  {
+   "id": "envoy:1",
+   "field": "header:server",
+   "match": "(?i)^envoy$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "envoy:2",
+   "field": "header:x-envoy-upstream-service-time",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:envoy-hdr"
+   ],
+   "confidence": 90
+  },
+  {
+   "id": "envoy:3",
+   "field": "header:server",
+   "match": "^envoy$",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:envoy"
+   ]
+  }
+ ]
+}

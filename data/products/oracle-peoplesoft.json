@@ -1,0 +1,56 @@
+{
+ "id": "oracle-peoplesoft",
+ "name": "Oracle PeopleSoft",
+ "vendor": "Oracle",
+ "kind": "app",
+ "category": "Web application",
+ "cpe": [
+  "cpe:2.3:a:oracle:peoplesoft_enterprise_peopletools"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Oracle PeopleSoft"
+  ],
+  "identify_paths": [
+   "peoplesoft-signon"
+  ]
+ },
+ "rules": [
+  {
+   "id": "oracle-peoplesoft:1",
+   "field": "cookie",
+   "match": "^PS_(?:TOKEN|LOGINLIST|DEVICEFEATURES)$",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-peoplesoft"
+   ]
+  },
+  {
+   "id": "oracle-peoplesoft:2",
+   "field": "path:/psp/ps/?cmd=login.body",
+   "match": "(?i)PeopleSoft",
+   "and": [
+    {
+     "field": "path:/psp/ps/?cmd=login.status",
+     "match": "^(?:200)$"
+    }
+   ],
+   "probe": {
+    "path": "/psp/ps/?cmd=login",
+    "when": "identify",
+    "ports_hint": [
+     8000,
+     9080
+    ]
+   },
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://docs.oracle.com/en/cloud/paas/identity-cloud/idcsc/peoplesoft.html",
+   "legacy": [
+    "identify-paths:peoplesoft-signon"
+   ]
+  }
+ ]
+}

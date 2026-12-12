@@ -1,0 +1,59 @@
+{
+ "id": "varnish",
+ "name": "Varnish",
+ "vendor": "Varnish-software",
+ "kind": "app",
+ "category": "Cache",
+ "cpe": [
+  "cpe:2.3:a:varnish-software:varnish_cache"
+ ],
+ "website": "https://varnish-cache.org/",
+ "eol": "varnish",
+ "legacy": {
+  "geophone": "varnish",
+  "hinterland": [
+   "Varnish"
+  ]
+ },
+ "rules": [
+  {
+   "id": "varnish:1",
+   "field": "header:x-varnish",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone",
+   "legacy": [
+    "hinterland:b:varnish-hdr"
+   ],
+   "confidence": 90
+  },
+  {
+   "id": "varnish:2",
+   "field": "header:via",
+   "match": "(?i)\\bvarnish\\b",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "varnish:3",
+   "field": "header:server",
+   "match": "^Varnish",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:varnish-srv"
+   ]
+  },
+  {
+   "id": "varnish:5",
+   "field": "header:via",
+   "match": "(?i)varnish",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:varnish-via"
+   ]
+  }
+ ]
+}

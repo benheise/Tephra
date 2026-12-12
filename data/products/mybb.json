@@ -1,0 +1,33 @@
+{
+ "id": "mybb",
+ "name": "MyBB",
+ "vendor": "Mybb",
+ "kind": "app",
+ "category": "Forum",
+ "cpe": [
+  "cpe:2.3:a:mybb:mybb"
+ ],
+ "website": "https://mybb.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "mybb"
+ },
+ "rules": [
+  {
+   "id": "mybb:1",
+   "field": "cookie",
+   "match": "^mybb\\[lastvisit\\]$|^mybbuser$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "mybb:2",
+   "field": "body",
+   "match": "Powered By <a href=\"https?://www\\.mybb\\.com\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

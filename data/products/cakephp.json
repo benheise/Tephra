@@ -1,0 +1,46 @@
+{
+ "id": "cakephp",
+ "name": "CakePHP",
+ "vendor": "Cakephp",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:cakephp:cakephp"
+ ],
+ "website": "https://cakephp.org/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "cakephp",
+  "hinterland": [
+   "CakePHP"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cakephp:1",
+   "field": "cookie",
+   "match": "^CAKEPHP$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "cakephp:2",
+   "field": "body",
+   "match": "Welcome to CakePHP (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "version_only": true,
+   "basis": "source",
+   "evidence": "cakephp/app templates/Pages/home.php (the default home page): Welcome to CakePHP <?= Configure::version() ?> (Hinterland v:cakephp)",
+   "examples": [
+    {
+     "value": "<h1>\n                Welcome to CakePHP 5.0.1 Chiffon (🍰)\n",
+     "version": "5.0.1"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:cakephp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "t-pot",
+ "name": "T-Pot",
+ "kind": "app",
+ "category": "Honeypot",
+ "roles": [
+  "honeypot"
+ ],
+ "legacy": {
+  "hinterland": [
+   "T-Pot"
+  ]
+ },
+ "rules": [
+  {
+   "id": "t-pot:1",
+   "field": "header:www-authenticate",
+   "match": "^Basic realm=\"closed site\"$",
+   "ports": [
+    64297
+   ],
+   "confidence": 90,
+   "roles": [
+    "honeypot"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "Basic realm=\"closed site\""
+    }
+   ],
+   "legacy": [
+    "hinterland:b:hp-tpot"
+   ]
+  }
+ ]
+}

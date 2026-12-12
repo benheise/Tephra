@@ -1,0 +1,36 @@
+{
+ "id": "squirrelmail",
+ "name": "SquirrelMail",
+ "vendor": "Squirrelmail",
+ "kind": "app",
+ "category": "Webmail",
+ "roles": [
+  "mail"
+ ],
+ "cpe": [
+  "cpe:2.3:a:squirrelmail:squirrelmail"
+ ],
+ "website": "https://squirrelmail.org/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "squirrelmail"
+ },
+ "rules": [
+  {
+   "id": "squirrelmail:1",
+   "field": "cookie",
+   "match": "^SQMSESSID$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "squirrelmail:2",
+   "field": "body",
+   "match": "SquirrelMail version (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

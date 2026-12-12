@@ -1,0 +1,73 @@
+{
+ "id": "php",
+ "name": "PHP",
+ "vendor": "PHP",
+ "kind": "app",
+ "category": "Programming language",
+ "cpe": [
+  "cpe:2.3:a:php:php"
+ ],
+ "website": "https://www.php.net/",
+ "eol": "php",
+ "legacy": {
+  "geophone": "php",
+  "hinterland": [
+   "PHP"
+  ]
+ },
+ "rules": [
+  {
+   "id": "php:1",
+   "field": "header:x-powered-by",
+   "match": "(?i)\\bPHP/?(?P<v>[0-9]+(?:\\.[0-9]+)+)?",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "php:2",
+   "field": "header:server",
+   "match": "(?i)\\bPHP/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "php:3",
+   "field": "cookie",
+   "match": "^PHPSESSID$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone",
+   "legacy": [
+    "hinterland:b:c-php"
+   ],
+   "confidence": 85
+  },
+  {
+   "id": "php:4",
+   "field": "header:server",
+   "match": "PHP/(?P<v>[0-9.]+)",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:php-comp"
+   ]
+  },
+  {
+   "id": "php:5",
+   "field": "header:x-powered-by",
+   "match": "PHP/(?P<v>[0-9.]+)",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "PHP/7.4.3",
+     "version": "7.4.3"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:php-xpb"
+   ]
+  }
+ ]
+}

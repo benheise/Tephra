@@ -1,0 +1,29 @@
+{
+ "id": "microsoft-windows-10-1507",
+ "name": "Microsoft Windows 10 1507",
+ "kind": "os",
+ "category": "Operating system",
+ "legacy": {
+  "hinterland": [
+   "Microsoft Windows 10 1507"
+  ]
+ },
+ "rules": [
+  {
+   "id": "microsoft-windows-10-1507:1",
+   "field": "ntlm.version",
+   "match": "^10\\.0\\.10240$",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "10.0.10240"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:ntlm-10-0-10240"
+   ]
+  }
+ ]
+}

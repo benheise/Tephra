@@ -1,0 +1,27 @@
+{
+ "id": "strapi",
+ "name": "Strapi",
+ "vendor": "Strapi",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:strapi:strapi"
+ ],
+ "website": "https://strapi.io/",
+ "npm": "@strapi/strapi",
+ "implies": [
+  "nodejs"
+ ],
+ "legacy": {
+  "geophone": "strapi"
+ },
+ "rules": [
+  {
+   "id": "strapi:1",
+   "field": "header:x-powered-by",
+   "match": "^Strapi",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

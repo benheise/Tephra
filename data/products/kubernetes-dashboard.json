@@ -1,0 +1,39 @@
+{
+ "id": "kubernetes-dashboard",
+ "name": "Kubernetes Dashboard",
+ "kind": "app",
+ "category": "Container management",
+ "roles": [
+  "mgmt"
+ ],
+ "website": "https://github.com/kubernetes/dashboard",
+ "legacy": {
+  "geophone": "kubernetes-dashboard",
+  "hinterland": [
+   "Kubernetes Dashboard"
+  ]
+ },
+ "rules": [
+  {
+   "id": "kubernetes-dashboard:1",
+   "field": "title",
+   "match": "^Kubernetes Dashboard$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "kubernetes-dashboard:2",
+   "field": "title",
+   "match": "Kubernetes Dashboard",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-k8sdash"
+   ]
+  }
+ ]
+}

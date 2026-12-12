@@ -1,0 +1,19 @@
+{
+ "id": "audioeye",
+ "name": "AudioEye",
+ "kind": "app",
+ "category": "Accessibility",
+ "website": "https://www.audioeye.com/",
+ "legacy": {
+  "geophone": "audioeye"
+ },
+ "rules": [
+  {
+   "id": "audioeye:1",
+   "field": "script",
+   "match": "//wsmcdn\\.audioeye\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

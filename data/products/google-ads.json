@@ -1,0 +1,19 @@
+{
+ "id": "google-ads",
+ "name": "Google Ads conversion tracking",
+ "kind": "app",
+ "category": "Advertising",
+ "website": "https://ads.google.com/",
+ "legacy": {
+  "geophone": "google-ads"
+ },
+ "rules": [
+  {
+   "id": "google-ads:1",
+   "field": "script",
+   "match": "//www\\.googleadservices\\.com/pagead/conversion",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "storybook",
+ "name": "Storybook",
+ "kind": "app",
+ "category": "Development tool",
+ "website": "https://storybook.js.org/",
+ "npm": "storybook",
+ "legacy": {
+  "geophone": "storybook"
+ },
+ "rules": [
+  {
+   "id": "storybook:1",
+   "field": "title",
+   "match": "^Storybook$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "akamai",
+ "name": "Akamai",
+ "kind": "app",
+ "category": "CDN",
+ "roles": [
+  "cdn"
+ ],
+ "website": "https://www.akamai.com/",
+ "legacy": {
+  "geophone": "akamai",
+  "hinterland": [
+   "Akamai"
+  ]
+ },
+ "rules": [
+  {
+   "id": "akamai:1",
+   "field": "header:server",
+   "match": "(?i)^AkamaiGHost",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "akamai:2",
+   "field": "header:x-akamai-transformed",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:akamai-hdr"
+   ],
+   "confidence": 90
+  },
+  {
+   "id": "akamai:3",
+   "field": "cookie",
+   "match": "^ak_bmsc$|^bm_sv$|^_abck$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "akamai:4",
+   "field": "header:server",
+   "match": "^AkamaiGHost",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:akamai"
+   ]
+  }
+ ]
+}

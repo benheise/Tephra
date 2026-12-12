@@ -1,0 +1,25 @@
+{
+ "id": "handlebars",
+ "name": "Handlebars",
+ "vendor": "Handlebarsjs",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:handlebarsjs:handlebars"
+ ],
+ "website": "https://handlebarsjs.com/",
+ "npm": "handlebars",
+ "cdnjs": "handlebars.js",
+ "legacy": {
+  "geophone": "handlebars"
+ },
+ "rules": [
+  {
+   "id": "handlebars:1",
+   "field": "js",
+   "match": "@license[\\t\\n\\f\\r ]+handlebars v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

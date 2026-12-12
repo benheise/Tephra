@@ -1,0 +1,53 @@
+{
+ "id": "tenable-nessus",
+ "name": "Tenable Nessus",
+ "vendor": "Tenable",
+ "kind": "app",
+ "category": "Security",
+ "cpe": [
+  "cpe:2.3:a:tenable:nessus"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Tenable Nessus"
+  ]
+ },
+ "rules": [
+  {
+   "id": "tenable-nessus:1",
+   "field": "header:server",
+   "match": "^NessusWWW",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:nessus-srv"
+   ]
+  },
+  {
+   "id": "tenable-nessus:2",
+   "field": "title",
+   "match": "^Nessus",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-nessus"
+   ]
+  },
+  {
+   "id": "tenable-nessus:3",
+   "field": "cert.subject",
+   "match": "O=Nessus Users United",
+   "confidence": 95,
+   "tags": [
+    "default-cert"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:x-nessus"
+   ]
+  }
+ ]
+}

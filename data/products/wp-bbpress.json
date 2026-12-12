@@ -1,0 +1,33 @@
+{
+ "id": "wp-bbpress",
+ "name": "bbPress",
+ "vendor": "Bbpress",
+ "kind": "app",
+ "category": "Forum",
+ "cpe": [
+  "cpe:2.3:a:bbpress:bbpress"
+ ],
+ "website": "https://wordpress.org/plugins/bbpress/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-bbpress"
+ },
+ "rules": [
+  {
+   "id": "wp-bbpress:1",
+   "field": "body",
+   "match": "/wp-content/plugins/bbpress/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-bbpress:2",
+   "field": "body",
+   "match": "/wp-content/plugins/bbpress/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

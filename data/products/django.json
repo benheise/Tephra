@@ -1,0 +1,59 @@
+{
+ "id": "django",
+ "name": "Django",
+ "vendor": "Djangoproject",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:djangoproject:django"
+ ],
+ "website": "https://www.djangoproject.com/",
+ "eol": "django",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "django",
+  "hinterland": [
+   "Django"
+  ]
+ },
+ "rules": [
+  {
+   "id": "django:1",
+   "field": "body",
+   "match": "<input[^>]+name=\"csrfmiddlewaretoken\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "django:2",
+   "field": "cookie",
+   "match": "^csrftoken$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:c-django"
+   ],
+   "confidence": 60
+  },
+  {
+   "id": "django:3",
+   "field": "body",
+   "match": "You're seeing this error because you have <code>DEBUG = True</code>",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "django:4",
+   "field": "body",
+   "match": "csrfmiddlewaretoken",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-django"
+   ]
+  }
+ ]
+}

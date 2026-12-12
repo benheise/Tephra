@@ -1,0 +1,23 @@
+{
+ "id": "emby",
+ "name": "Emby",
+ "vendor": "Emby",
+ "kind": "app",
+ "category": "Media server",
+ "cpe": [
+  "cpe:2.3:a:emby:emby.releases"
+ ],
+ "website": "https://emby.media/",
+ "legacy": {
+  "geophone": "emby"
+ },
+ "rules": [
+  {
+   "id": "emby:1",
+   "field": "title",
+   "match": "^Emby$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

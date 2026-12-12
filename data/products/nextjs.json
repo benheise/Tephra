@@ -1,0 +1,68 @@
+{
+ "id": "nextjs",
+ "name": "Next.js",
+ "vendor": "Vercel",
+ "kind": "app",
+ "category": "JavaScript framework",
+ "cpe": [
+  "cpe:2.3:a:vercel:next.js"
+ ],
+ "website": "https://nextjs.org/",
+ "npm": "next",
+ "eol": "nextjs",
+ "implies": [
+  "nodejs",
+  "react"
+ ],
+ "legacy": {
+  "geophone": "nextjs",
+  "hinterland": [
+   "Next.js"
+  ]
+ },
+ "rules": [
+  {
+   "id": "nextjs:1",
+   "field": "header:x-powered-by",
+   "match": "^Next\\.js(?: (?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "nextjs:2",
+   "field": "body",
+   "match": "<script id=\"__NEXT_DATA__\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "nextjs:3",
+   "field": "script",
+   "match": "/_next/static/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "nextjs:4",
+   "field": "header:x-powered-by",
+   "match": "^Next\\.js ?(?P<v>[0-9.]+)?",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:nextjs-xpb"
+   ]
+  },
+  {
+   "id": "nextjs:5",
+   "field": "body",
+   "match": "__NEXT_DATA__",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-next"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "prestashop",
+ "name": "PrestaShop",
+ "vendor": "Prestashop",
+ "kind": "app",
+ "category": "E-commerce",
+ "cpe": [
+  "cpe:2.3:a:prestashop:prestashop"
+ ],
+ "website": "https://www.prestashop.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "prestashop"
+ },
+ "rules": [
+  {
+   "id": "prestashop:1",
+   "field": "cookie",
+   "match": "^PrestaShop-[0-9a-f]+$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "prestashop:2",
+   "field": "body",
+   "match": "var prestashop = \\{",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "prestashop:3",
+   "field": "meta:generator",
+   "match": "^PrestaShop",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

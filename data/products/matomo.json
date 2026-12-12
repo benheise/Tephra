@@ -1,0 +1,47 @@
+{
+ "id": "matomo",
+ "name": "Matomo",
+ "vendor": "Matomo",
+ "kind": "app",
+ "category": "Analytics",
+ "cpe": [
+  "cpe:2.3:a:matomo:matomo"
+ ],
+ "website": "https://matomo.org/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "matomo"
+ },
+ "rules": [
+  {
+   "id": "matomo:1",
+   "field": "script",
+   "match": "/(?:matomo|piwik)\\.js(?:\\?|$)",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "matomo:2",
+   "field": "body",
+   "match": "_paq\\.push\\(\\[[\\'\"]setTrackerUrl",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "matomo:3",
+   "field": "cookie",
+   "match": "^MATOMO_SESSID$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "matomo:4",
+   "field": "title",
+   "match": "^(?:Matomo|Piwik).*$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  }
+ ]
+}

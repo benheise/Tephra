@@ -1,0 +1,23 @@
+{
+ "id": "nginx-unit",
+ "name": "NGINX Unit",
+ "vendor": "F5",
+ "kind": "app",
+ "category": "Application server",
+ "cpe": [
+  "cpe:2.3:a:f5:nginx_unit"
+ ],
+ "website": "https://unit.nginx.org/",
+ "legacy": {
+  "geophone": "nginx-unit"
+ },
+ "rules": [
+  {
+   "id": "nginx-unit:1",
+   "field": "header:server",
+   "match": "^Unit(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

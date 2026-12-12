@@ -1,0 +1,23 @@
+{
+ "id": "apisix",
+ "name": "Apache APISIX",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "API gateway",
+ "cpe": [
+  "cpe:2.3:a:apache:apisix"
+ ],
+ "website": "https://apisix.apache.org/",
+ "legacy": {
+  "geophone": "apisix"
+ },
+ "rules": [
+  {
+   "id": "apisix:1",
+   "field": "header:server",
+   "match": "^APISIX(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

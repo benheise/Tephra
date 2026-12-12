@@ -1,0 +1,19 @@
+{
+ "id": "adobe-launch",
+ "name": "Adobe Experience Platform Tags",
+ "kind": "app",
+ "category": "Tag manager",
+ "website": "https://business.adobe.com/",
+ "legacy": {
+  "geophone": "adobe-launch"
+ },
+ "rules": [
+  {
+   "id": "adobe-launch:1",
+   "field": "script",
+   "match": "//assets\\.adobedtm\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

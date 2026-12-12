@@ -1,0 +1,174 @@
+{
+ "id": "exchange-server",
+ "name": "Microsoft Exchange Server",
+ "vendor": "Microsoft",
+ "kind": "app",
+ "category": "Mail server",
+ "roles": [
+  "mail"
+ ],
+ "cpe": [
+  "cpe:2.3:a:microsoft:exchange_server"
+ ],
+ "website": "https://learn.microsoft.com/exchange/",
+ "implies": [
+  "iis"
+ ],
+ "aliases": [
+  "Exchange Admin Center",
+  "Microsoft Exchange Server",
+  "Outlook Web App"
+ ],
+ "legacy": {
+  "geophone": [
+   "owa",
+   "exchange-ecp"
+  ],
+  "hinterland": [
+   "Microsoft Exchange Server"
+  ]
+ },
+ "rules": [
+  {
+   "id": "exchange-server:1",
+   "field": "header:x-owa-version",
+   "match": "(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "exchange-server:2",
+   "field": "url",
+   "match": "(?i)/owa/(?:auth/|$|\\?)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "exchange-server:3",
+   "field": "body",
+   "match": "/owa/auth/(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)/themes/",
+   "version_only": true,
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "exchange-server:4",
+   "field": "header:x-owa-version",
+   "match": "(?P<v>[0-9.]+)",
+   "confidence": 100,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:owa-ver"
+   ]
+  },
+  {
+   "id": "exchange-server:5",
+   "field": "header:x-feserver",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:exch-fe"
+   ]
+  },
+  {
+   "id": "exchange-server:6",
+   "field": "title",
+   "match": "^Outlook(?: Web App)?$",
+   "confidence": 80,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-owa"
+   ]
+  },
+  {
+   "id": "exchange-server:7",
+   "field": "body",
+   "match": "/owa/auth/",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-owa"
+   ]
+  },
+  {
+   "id": "exchange-server:8",
+   "field": "cookie",
+   "match": "^(?:X-OWA-CANARY|X-BackEndCookie)$",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-owa"
+   ]
+  },
+  {
+   "id": "exchange-server:9",
+   "field": "location",
+   "match": "(?i)/owa/?(?:$|[?#])|/owa/auth/",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:l-owa"
+   ]
+  },
+  {
+   "id": "exchange-server:10",
+   "field": "location",
+   "match": "(?i)/ecp/",
+   "confidence": 80,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:l-ecp"
+   ],
+   "roles": [
+    "mgmt"
+   ]
+  },
+  {
+   "id": "exchange-server:11",
+   "field": "path:/owa/auth/logon.aspx.header:x-owa-version",
+   "match": "(?P<v>[0-9.]+)",
+   "confidence": 100,
+   "probe": {
+    "path": "/owa/auth/logon.aspx",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-owa"
+   ]
+  },
+  {
+   "id": "exchange-server:12",
+   "field": "path:/owa/auth/logon.aspx.body",
+   "match": "/owa/auth/",
+   "confidence": 90,
+   "probe": {
+    "path": "/owa/auth/logon.aspx",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-owa2"
+   ]
+  },
+  {
+   "id": "exchange-server:13",
+   "field": "url",
+   "match": "(?i)/ecp/(?:default\\.aspx|\\?|$)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "roles": [
+    "mgmt"
+   ]
+  }
+ ]
+}

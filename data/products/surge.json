@@ -1,0 +1,19 @@
+{
+ "id": "surge",
+ "name": "Surge",
+ "kind": "app",
+ "category": "Hosting",
+ "website": "https://surge.sh/",
+ "legacy": {
+  "geophone": "surge"
+ },
+ "rules": [
+  {
+   "id": "surge:1",
+   "field": "header:server",
+   "match": "^SurgeCDN$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "sanity",
+ "name": "Sanity",
+ "kind": "app",
+ "category": "CMS",
+ "website": "https://www.sanity.io/",
+ "legacy": {
+  "geophone": "sanity"
+ },
+ "rules": [
+  {
+   "id": "sanity:1",
+   "field": "body",
+   "match": "//cdn\\.sanity\\.io/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

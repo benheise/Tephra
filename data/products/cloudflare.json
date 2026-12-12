@@ -1,0 +1,64 @@
+{
+ "id": "cloudflare",
+ "name": "Cloudflare",
+ "kind": "app",
+ "category": "CDN",
+ "roles": [
+  "cdn"
+ ],
+ "website": "https://www.cloudflare.com/",
+ "legacy": {
+  "geophone": "cloudflare",
+  "hinterland": [
+   "Cloudflare"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cloudflare:1",
+   "field": "header:cf-ray",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:cf-ray"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "cloudflare:2",
+   "field": "header:server",
+   "match": "(?i)^cloudflare$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "cloudflare:3",
+   "field": "cookie",
+   "match": "^__cf_bm$|^cf_clearance$|^__cfruid$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "cloudflare:4",
+   "field": "header:server",
+   "match": "^cloudflare",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:cloudflare"
+   ]
+  },
+  {
+   "id": "cloudflare:6",
+   "field": "cookie",
+   "match": "^(?:__cfduid|__cf_bm|cf_clearance)$",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-cloudflare"
+   ]
+  }
+ ]
+}

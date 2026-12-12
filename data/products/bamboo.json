@@ -1,0 +1,74 @@
+{
+ "id": "bamboo",
+ "name": "Bamboo",
+ "vendor": "Atlassian",
+ "kind": "app",
+ "category": "CI/CD",
+ "roles": [
+  "devops"
+ ],
+ "cpe": [
+  "cpe:2.3:a:atlassian:bamboo"
+ ],
+ "website": "https://www.atlassian.com/software/bamboo",
+ "implies": [
+  "java"
+ ],
+ "aliases": [
+  "Atlassian Bamboo"
+ ],
+ "legacy": {
+  "geophone": "bamboo",
+  "hinterland": [
+   "Atlassian Bamboo"
+  ]
+ },
+ "rules": [
+  {
+   "id": "bamboo:1",
+   "field": "meta:application-name",
+   "match": "^Bamboo$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "bamboo:2",
+   "field": "title",
+   "match": "^.*Atlassian Bamboo$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "bamboo:3",
+   "field": "title",
+   "match": "\\bBamboo\\b",
+   "confidence": 70,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-bamboo"
+   ]
+  },
+  {
+   "id": "bamboo:4",
+   "field": "path:/rest/applinks/1.0/manifest.body",
+   "match": "<version>(?P<v>[0-9.]+)</version>",
+   "and": [
+    {
+     "field": "path:/rest/applinks/1.0/manifest.body",
+     "match": "<typeId>bamboo</typeId>"
+    }
+   ],
+   "confidence": 100,
+   "probe": {
+    "path": "/rest/applinks/1.0/manifest",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-atl-bamboo"
+   ]
+  }
+ ]
+}

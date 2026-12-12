@@ -1,0 +1,31 @@
+{
+ "id": "broadcom-siteminder",
+ "name": "Broadcom SiteMinder",
+ "vendor": "Broadcom",
+ "kind": "app",
+ "category": "Identity provider",
+ "roles": [
+  "idp"
+ ],
+ "cpe": [
+  "cpe:2.3:a:broadcom:siteminder"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Broadcom SiteMinder"
+  ]
+ },
+ "rules": [
+  {
+   "id": "broadcom-siteminder:1",
+   "field": "cookie",
+   "match": "^SMSESSION$",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-siteminder"
+   ]
+  }
+ ]
+}

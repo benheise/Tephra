@@ -1,0 +1,33 @@
+{
+ "id": "flarum",
+ "name": "Flarum",
+ "vendor": "Flarum",
+ "kind": "app",
+ "category": "Forum",
+ "cpe": [
+  "cpe:2.3:a:flarum:flarum"
+ ],
+ "website": "https://flarum.org/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "flarum"
+ },
+ "rules": [
+  {
+   "id": "flarum:1",
+   "field": "cookie",
+   "match": "^flarum_session$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "flarum:2",
+   "field": "body",
+   "match": "flarum\\.core\\.app",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

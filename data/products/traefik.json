@@ -1,0 +1,39 @@
+{
+ "id": "traefik",
+ "name": "Traefik",
+ "vendor": "Traefik",
+ "kind": "app",
+ "category": "Reverse proxy",
+ "cpe": [
+  "cpe:2.3:a:traefik:traefik",
+  "cpe:2.3:a:traefik:traefik_enterprise"
+ ],
+ "website": "https://traefik.io/",
+ "eol": "traefik",
+ "legacy": {
+  "geophone": "traefik",
+  "hinterland": [
+   "Traefik"
+  ]
+ },
+ "rules": [
+  {
+   "id": "traefik:1",
+   "field": "title",
+   "match": "^Traefik(?: Proxy)?$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "traefik:2",
+   "field": "title",
+   "match": "^Traefik",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-traefik"
+   ]
+  }
+ ]
+}

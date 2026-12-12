@@ -1,0 +1,68 @@
+{
+ "id": "pfsense",
+ "name": "pfSense",
+ "vendor": "Netgate",
+ "kind": "app",
+ "category": "Firewall",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:netgate:pfsense"
+ ],
+ "website": "https://www.pfsense.org/",
+ "aliases": [
+  "Netgate pfSense"
+ ],
+ "legacy": {
+  "geophone": "pfsense",
+  "hinterland": [
+   "Netgate pfSense"
+  ]
+ },
+ "rules": [
+  {
+   "id": "pfsense:1",
+   "field": "title",
+   "match": "^pfSense - Login$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "pfsense:2",
+   "field": "body",
+   "match": "Login to pfSense",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "pfsense:3",
+   "field": "title",
+   "match": "\\bpfSense\\b",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-pfsense"
+   ]
+  },
+  {
+   "id": "pfsense:4",
+   "field": "cert.subject",
+   "match": "pfSense webConfigurator Self-Signed",
+   "confidence": 95,
+   "tags": [
+    "default-cert"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:x-pfsense"
+   ]
+  }
+ ]
+}

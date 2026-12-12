@@ -1,0 +1,59 @@
+{
+ "id": "moodle",
+ "name": "Moodle",
+ "vendor": "Moodle",
+ "kind": "app",
+ "category": "Learning management",
+ "cpe": [
+  "cpe:2.3:a:moodle:moodle"
+ ],
+ "website": "https://moodle.org/",
+ "eol": "moodle",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "moodle",
+  "hinterland": [
+   "Moodle"
+  ]
+ },
+ "rules": [
+  {
+   "id": "moodle:1",
+   "field": "cookie",
+   "match": "^MoodleSession",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:c-moodle"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "moodle:2",
+   "field": "body",
+   "match": "M\\.cfg = \\{\"wwwroot\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "moodle:3",
+   "field": "meta:keywords",
+   "match": "(?i)^moodle",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "moodle:4",
+   "field": "meta:generator",
+   "match": "Moodle",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:meta-moodle"
+   ]
+  }
+ ]
+}

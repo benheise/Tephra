@@ -1,0 +1,74 @@
+{
+ "id": "bitbucket-server",
+ "name": "Bitbucket Data Center",
+ "vendor": "Atlassian",
+ "kind": "app",
+ "category": "Source control",
+ "roles": [
+  "devops"
+ ],
+ "cpe": [
+  "cpe:2.3:a:atlassian:bitbucket"
+ ],
+ "website": "https://www.atlassian.com/software/bitbucket/enterprise",
+ "implies": [
+  "java"
+ ],
+ "aliases": [
+  "Atlassian Bitbucket"
+ ],
+ "legacy": {
+  "geophone": "bitbucket-server",
+  "hinterland": [
+   "Atlassian Bitbucket"
+  ]
+ },
+ "rules": [
+  {
+   "id": "bitbucket-server:1",
+   "field": "meta:application-name",
+   "match": "^Bitbucket$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "bitbucket-server:2",
+   "field": "body",
+   "match": "<body[^>]+class=\"[^\"]*bitbucket-theme",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "bitbucket-server:3",
+   "field": "title",
+   "match": "\\bBitbucket\\b",
+   "confidence": 75,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-bitbucket"
+   ]
+  },
+  {
+   "id": "bitbucket-server:4",
+   "field": "path:/rest/applinks/1.0/manifest.body",
+   "match": "<version>(?P<v>[0-9.]+)</version>",
+   "and": [
+    {
+     "field": "path:/rest/applinks/1.0/manifest.body",
+     "match": "<typeId>stash</typeId>"
+    }
+   ],
+   "confidence": 100,
+   "probe": {
+    "path": "/rest/applinks/1.0/manifest",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-atl-bb"
+   ]
+  }
+ ]
+}

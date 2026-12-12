@@ -1,0 +1,20 @@
+{
+ "id": "redoc",
+ "name": "Redoc",
+ "kind": "app",
+ "category": "API documentation",
+ "website": "https://redocly.com/redoc",
+ "npm": "redoc",
+ "legacy": {
+  "geophone": "redoc"
+ },
+ "rules": [
+  {
+   "id": "redoc:1",
+   "field": "body",
+   "match": "<redoc[\\t\\n\\f\\r ]",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

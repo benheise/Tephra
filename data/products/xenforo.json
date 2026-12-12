@@ -1,0 +1,33 @@
+{
+ "id": "xenforo",
+ "name": "XenForo",
+ "vendor": "Xenforo",
+ "kind": "app",
+ "category": "Forum",
+ "cpe": [
+  "cpe:2.3:a:xenforo:xenforo"
+ ],
+ "website": "https://xenforo.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "xenforo"
+ },
+ "rules": [
+  {
+   "id": "xenforo:1",
+   "field": "cookie",
+   "match": "^xf_(?:session|csrf)$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "xenforo:2",
+   "field": "body",
+   "match": "<html[^>]+id=\"XF\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

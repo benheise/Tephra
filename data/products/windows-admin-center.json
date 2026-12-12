@@ -1,0 +1,48 @@
+{
+ "id": "windows-admin-center",
+ "name": "Windows Admin Center",
+ "vendor": "Microsoft",
+ "kind": "app",
+ "category": "IT management",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:microsoft:windows_admin_center"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Windows Admin Center"
+  ]
+ },
+ "rules": [
+  {
+   "id": "windows-admin-center:1",
+   "field": "title",
+   "match": "^Windows Admin Center",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-wac"
+   ]
+  },
+  {
+   "id": "windows-admin-center:2",
+   "field": "cert.subject",
+   "match": "CN=Windows Admin Center",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:x-wac"
+   ]
+  }
+ ]
+}

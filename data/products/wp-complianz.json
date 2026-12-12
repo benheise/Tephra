@@ -1,0 +1,33 @@
+{
+ "id": "wp-complianz",
+ "name": "Complianz",
+ "vendor": "Really-simple-plugins",
+ "kind": "app",
+ "category": "Cookie consent",
+ "cpe": [
+  "cpe:2.3:a:really-simple-plugins:complianz"
+ ],
+ "website": "https://wordpress.org/plugins/complianz-gdpr/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-complianz"
+ },
+ "rules": [
+  {
+   "id": "wp-complianz:1",
+   "field": "body",
+   "match": "/wp-content/plugins/complianz\\-gdpr/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-complianz:2",
+   "field": "body",
+   "match": "/wp-content/plugins/complianz\\-gdpr/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

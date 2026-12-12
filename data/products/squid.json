@@ -1,0 +1,55 @@
+{
+ "id": "squid",
+ "name": "Squid",
+ "vendor": "Squid-cache",
+ "kind": "app",
+ "category": "Reverse proxy",
+ "cpe": [
+  "cpe:2.3:a:squid-cache:squid"
+ ],
+ "website": "https://www.squid-cache.org/",
+ "legacy": {
+  "geophone": "squid",
+  "hinterland": [
+   "Squid"
+  ]
+ },
+ "rules": [
+  {
+   "id": "squid:1",
+   "field": "header:server",
+   "match": "(?i)^squid(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "squid:2",
+   "field": "header:via",
+   "match": "(?i)\\(squid(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?\\)",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "squid:3",
+   "field": "header:server",
+   "match": "^squid(?:/(?P<v>[0-9.]+))?",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:squid-srv"
+   ]
+  },
+  {
+   "id": "squid:4",
+   "field": "header:via",
+   "match": "\\(squid/(?P<v>[0-9.]+)\\)",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:squid-via"
+   ]
+  }
+ ]
+}

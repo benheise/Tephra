@@ -1,0 +1,19 @@
+{
+ "id": "nginx-proxy-manager",
+ "name": "Nginx Proxy Manager",
+ "kind": "app",
+ "category": "Reverse proxy",
+ "website": "https://nginxproxymanager.com/",
+ "legacy": {
+  "geophone": "nginx-proxy-manager"
+ },
+ "rules": [
+  {
+   "id": "nginx-proxy-manager:1",
+   "field": "title",
+   "match": "^Nginx Proxy Manager$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

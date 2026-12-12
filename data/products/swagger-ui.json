@@ -1,0 +1,63 @@
+{
+ "id": "swagger-ui",
+ "name": "Swagger UI",
+ "vendor": "Smartbear",
+ "kind": "app",
+ "category": "API documentation",
+ "cpe": [
+  "cpe:2.3:a:smartbear:swagger-ui",
+  "cpe:2.3:a:smartbear:swagger_ui"
+ ],
+ "website": "https://swagger.io/tools/swagger-ui/",
+ "npm": "swagger-ui-dist",
+ "legacy": {
+  "geophone": "swagger-ui",
+  "hinterland": [
+   "Swagger UI"
+  ]
+ },
+ "rules": [
+  {
+   "id": "swagger-ui:1",
+   "field": "script",
+   "match": "swagger-ui(?:-bundle|-standalone-preset)?(?:\\.min)?\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "swagger-ui:2",
+   "field": "body",
+   "match": "<div id=\"swagger-ui\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "swagger-ui:3",
+   "field": "title",
+   "match": "^Swagger UI",
+   "confidence": 95,
+   "roles": [
+    "api-docs"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-swagger"
+   ]
+  },
+  {
+   "id": "swagger-ui:4",
+   "field": "body",
+   "match": "swagger-ui(?:-bundle)?\\.js|id=\"swagger-ui\"",
+   "confidence": 90,
+   "roles": [
+    "api-docs"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-swagger"
+   ]
+  }
+ ]
+}

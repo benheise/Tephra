@@ -1,0 +1,26 @@
+{
+ "id": "jwplayer",
+ "name": "JW Player",
+ "kind": "app",
+ "category": "Video player",
+ "website": "https://www.jwplayer.com/",
+ "legacy": {
+  "geophone": "jwplayer"
+ },
+ "rules": [
+  {
+   "id": "jwplayer:1",
+   "field": "script",
+   "match": "//cdn\\.jwplayer\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "jwplayer:2",
+   "field": "script",
+   "match": "//content\\.jwplatform\\.com/libraries/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

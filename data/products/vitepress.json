@@ -1,0 +1,23 @@
+{
+ "id": "vitepress",
+ "name": "VitePress",
+ "kind": "app",
+ "category": "Static site generator",
+ "website": "https://vitepress.dev/",
+ "npm": "vitepress",
+ "implies": [
+  "vue"
+ ],
+ "legacy": {
+  "geophone": "vitepress"
+ },
+ "rules": [
+  {
+   "id": "vitepress:1",
+   "field": "meta:generator",
+   "match": "^VitePress v?(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

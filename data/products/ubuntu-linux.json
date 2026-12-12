@@ -1,0 +1,39 @@
+{
+ "id": "ubuntu-linux",
+ "name": "Ubuntu Linux",
+ "vendor": "Canonical",
+ "kind": "os",
+ "category": "Operating system",
+ "cpe": [
+  "cpe:2.3:o:canonical:ubuntu_linux"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Ubuntu Linux"
+  ]
+ },
+ "rules": [
+  {
+   "id": "ubuntu-linux:1",
+   "field": "header:server",
+   "match": "\\(Ubuntu\\)",
+   "confidence": 70,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:os-ubuntu"
+   ]
+  },
+  {
+   "id": "ubuntu-linux:2",
+   "field": "title",
+   "match": "^Apache2 Ubuntu Default Page",
+   "confidence": 70,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-apache-default"
+   ]
+  }
+ ]
+}

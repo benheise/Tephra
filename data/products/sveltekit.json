@@ -1,0 +1,23 @@
+{
+ "id": "sveltekit",
+ "name": "SvelteKit",
+ "kind": "app",
+ "category": "JavaScript framework",
+ "website": "https://kit.svelte.dev/",
+ "npm": "@sveltejs/kit",
+ "implies": [
+  "svelte"
+ ],
+ "legacy": {
+  "geophone": "sveltekit"
+ },
+ "rules": [
+  {
+   "id": "sveltekit:1",
+   "field": "body",
+   "match": "data-sveltekit-[a-z-]+=",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

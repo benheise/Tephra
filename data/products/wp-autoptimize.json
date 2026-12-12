@@ -1,0 +1,33 @@
+{
+ "id": "wp-autoptimize",
+ "name": "Autoptimize",
+ "vendor": "Autoptimize",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:autoptimize:autoptimize"
+ ],
+ "website": "https://wordpress.org/plugins/autoptimize/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-autoptimize"
+ },
+ "rules": [
+  {
+   "id": "wp-autoptimize:1",
+   "field": "body",
+   "match": "/wp-content/plugins/autoptimize/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-autoptimize:2",
+   "field": "body",
+   "match": "/wp-content/plugins/autoptimize/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

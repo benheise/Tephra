@@ -1,0 +1,26 @@
+{
+ "id": "jaeger",
+ "name": "Jaeger",
+ "vendor": "Linuxfoundation",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:linuxfoundation:jaeger"
+ ],
+ "website": "https://www.jaegertracing.io/",
+ "legacy": {
+  "geophone": "jaeger"
+ },
+ "rules": [
+  {
+   "id": "jaeger:1",
+   "field": "title",
+   "match": "^Jaeger UI$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

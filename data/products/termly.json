@@ -1,0 +1,19 @@
+{
+ "id": "termly",
+ "name": "Termly",
+ "kind": "app",
+ "category": "Cookie consent",
+ "website": "https://termly.io/",
+ "legacy": {
+  "geophone": "termly"
+ },
+ "rules": [
+  {
+   "id": "termly:1",
+   "field": "script",
+   "match": "//app\\.termly\\.io/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

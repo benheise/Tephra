@@ -1,0 +1,25 @@
+{
+ "id": "kasada",
+ "name": "Kasada",
+ "kind": "app",
+ "category": "Security",
+ "website": "https://www.kasada.io/",
+ "legacy": {
+  "geophone": "kasada"
+ },
+ "rules": [
+  {
+   "id": "kasada:1",
+   "field": "header:x-kpsdk-ct",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "kasada:2",
+   "field": "cookie",
+   "match": "^KP_UIDz",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

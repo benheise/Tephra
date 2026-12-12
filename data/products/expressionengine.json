@@ -1,0 +1,26 @@
+{
+ "id": "expressionengine",
+ "name": "ExpressionEngine",
+ "vendor": "Expressionengine",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:expressionengine:expressionengine"
+ ],
+ "website": "https://expressionengine.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "expressionengine"
+ },
+ "rules": [
+  {
+   "id": "expressionengine:1",
+   "field": "cookie",
+   "match": "^exp_last_visit$|^exp_tracker$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

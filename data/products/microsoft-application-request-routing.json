@@ -1,0 +1,28 @@
+{
+ "id": "microsoft-application-request-routing",
+ "name": "Microsoft Application Request Routing",
+ "kind": "app",
+ "category": "Load balancer",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Microsoft Application Request Routing"
+  ]
+ },
+ "rules": [
+  {
+   "id": "microsoft-application-request-routing:1",
+   "field": "cookie",
+   "match": "^ARRAffinity",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-arr"
+   ]
+  }
+ ]
+}

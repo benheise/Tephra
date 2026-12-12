@@ -1,0 +1,36 @@
+{
+ "id": "jsf",
+ "name": "Jakarta Faces",
+ "kind": "app",
+ "category": "Web framework",
+ "website": "https://jakarta.ee/specifications/faces/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "jsf"
+ },
+ "rules": [
+  {
+   "id": "jsf:1",
+   "field": "header:x-powered-by",
+   "match": "\\bJSF/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "jsf:2",
+   "field": "body",
+   "match": "<input[^>]+name=\"javax\\.faces\\.ViewState\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "jsf:3",
+   "field": "body",
+   "match": "<input[^>]+name=\"jakarta\\.faces\\.ViewState\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

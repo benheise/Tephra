@@ -1,0 +1,40 @@
+{
+ "id": "wp-wpml",
+ "name": "WPML",
+ "vendor": "Wpml",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:wpml:wpml"
+ ],
+ "website": "https://wpml.org/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-wpml"
+ },
+ "rules": [
+  {
+   "id": "wp-wpml:1",
+   "field": "body",
+   "match": "/wp-content/plugins/sitepress\\-multilingual\\-cms/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-wpml:2",
+   "field": "body",
+   "match": "/wp-content/plugins/sitepress\\-multilingual\\-cms/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-wpml:3",
+   "field": "meta:generator",
+   "match": "^WPML ver:(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

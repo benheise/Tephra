@@ -1,0 +1,41 @@
+{
+ "id": "mikrotik-routeros",
+ "name": "MikroTik RouterOS",
+ "vendor": "Mikrotik",
+ "kind": "app",
+ "category": "Network appliance",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:o:mikrotik:routeros"
+ ],
+ "website": "https://mikrotik.com/",
+ "legacy": {
+  "geophone": "mikrotik-routeros",
+  "hinterland": [
+   "MikroTik RouterOS"
+  ]
+ },
+ "rules": [
+  {
+   "id": "mikrotik-routeros:1",
+   "field": "title",
+   "match": "^RouterOS router configuration page$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "mikrotik-routeros:2",
+   "field": "title",
+   "match": "RouterOS",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-routeros"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "solidstart",
+ "name": "SolidStart",
+ "kind": "app",
+ "category": "JavaScript framework",
+ "website": "https://start.solidjs.com/",
+ "implies": [
+  "solidjs"
+ ],
+ "legacy": {
+  "geophone": "solidstart"
+ },
+ "rules": [
+  {
+   "id": "solidstart:1",
+   "field": "body",
+   "match": "_\\$HY\\b|data-hk=\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

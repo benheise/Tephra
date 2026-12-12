@@ -1,0 +1,45 @@
+{
+ "id": "mikrotik-webfig",
+ "name": "MikroTik WebFig",
+ "kind": "app",
+ "category": "Network appliance",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "MikroTik WebFig"
+  ]
+ },
+ "rules": [
+  {
+   "id": "mikrotik-webfig:1",
+   "field": "title",
+   "match": "RouterOS",
+   "confidence": 85,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-routeros"
+   ]
+  },
+  {
+   "id": "mikrotik-webfig:2",
+   "field": "location",
+   "match": "/webfig/",
+   "confidence": 90,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:l-webfig"
+   ]
+  }
+ ]
+}

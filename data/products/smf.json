@@ -1,0 +1,33 @@
+{
+ "id": "smf",
+ "name": "Simple Machines Forum",
+ "vendor": "Simplemachines",
+ "kind": "app",
+ "category": "Forum",
+ "cpe": [
+  "cpe:2.3:a:simplemachines:simple_machines_forum"
+ ],
+ "website": "https://www.simplemachines.org/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "smf"
+ },
+ "rules": [
+  {
+   "id": "smf:1",
+   "field": "cookie",
+   "match": "^SMFCookie[0-9]+$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "smf:2",
+   "field": "body",
+   "match": "Powered by SMF",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

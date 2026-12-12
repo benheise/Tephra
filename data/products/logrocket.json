@@ -1,0 +1,19 @@
+{
+ "id": "logrocket",
+ "name": "LogRocket",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://logrocket.com/",
+ "legacy": {
+  "geophone": "logrocket"
+ },
+ "rules": [
+  {
+   "id": "logrocket:1",
+   "field": "script",
+   "match": "//cdn\\.(?:logrocket\\.io|lr-ingest\\.io|lr-in\\.com)/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "wp-elementor",
+ "name": "Elementor",
+ "vendor": "Elementor",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:elementor:website_builder"
+ ],
+ "website": "https://elementor.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-elementor"
+ },
+ "rules": [
+  {
+   "id": "wp-elementor:1",
+   "field": "body",
+   "match": "/wp-content/plugins/elementor/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-elementor:2",
+   "field": "body",
+   "match": "/wp-content/plugins/elementor/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-elementor:3",
+   "field": "meta:generator",
+   "match": "^Elementor (?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

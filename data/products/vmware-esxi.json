@@ -1,0 +1,64 @@
+{
+ "id": "vmware-esxi",
+ "name": "VMware ESXi",
+ "vendor": "VMware",
+ "kind": "app",
+ "category": "Virtualization",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:o:vmware:esxi"
+ ],
+ "website": "https://www.vmware.com/products/esxi-and-esx.html",
+ "legacy": {
+  "geophone": "vmware-esxi",
+  "hinterland": [
+   "VMware ESXi"
+  ]
+ },
+ "rules": [
+  {
+   "id": "vmware-esxi:1",
+   "field": "body",
+   "match": "ng-app=\"esxUiApp\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "vmware-esxi:2",
+   "field": "url",
+   "match": "/ui/#/login",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "vmware-esxi:3",
+   "field": "title",
+   "match": "VMware ESXi",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-esxi"
+   ]
+  },
+  {
+   "id": "vmware-esxi:4",
+   "field": "cert.issuer",
+   "match": "OU=VMware Engineering|O=VMware Installer",
+   "confidence": 80,
+   "tags": [
+    "default-cert"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:x-vmware"
+   ]
+  }
+ ]
+}

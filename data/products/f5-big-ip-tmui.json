@@ -1,0 +1,31 @@
+{
+ "id": "f5-big-ip-tmui",
+ "name": "F5 BIG-IP TMUI",
+ "kind": "app",
+ "category": "Load balancer",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "F5 BIG-IP TMUI"
+  ]
+ },
+ "rules": [
+  {
+   "id": "f5-big-ip-tmui:1",
+   "field": "location",
+   "match": "/tmui/",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:l-tmui"
+   ]
+  }
+ ]
+}

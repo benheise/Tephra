@@ -1,0 +1,26 @@
+{
+ "id": "mod-fcgid",
+ "name": "mod_fcgid",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "Library",
+ "cpe": [
+  "cpe:2.3:a:apache:mod_fcgid"
+ ],
+ "website": "https://httpd.apache.org/mod_fcgid/",
+ "implies": [
+  "apache-httpd"
+ ],
+ "legacy": {
+  "geophone": "mod-fcgid"
+ },
+ "rules": [
+  {
+   "id": "mod-fcgid:1",
+   "field": "header:server",
+   "match": "\\bmod_fcgid/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

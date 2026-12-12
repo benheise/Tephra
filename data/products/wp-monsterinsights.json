@@ -1,0 +1,40 @@
+{
+ "id": "wp-monsterinsights",
+ "name": "MonsterInsights",
+ "vendor": "Monsterinsights",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:monsterinsights:monsterinsights"
+ ],
+ "website": "https://www.monsterinsights.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-monsterinsights"
+ },
+ "rules": [
+  {
+   "id": "wp-monsterinsights:1",
+   "field": "body",
+   "match": "/wp-content/plugins/google\\-analytics\\-for\\-wordpress/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-monsterinsights:2",
+   "field": "body",
+   "match": "/wp-content/plugins/google\\-analytics\\-for\\-wordpress/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-monsterinsights:3",
+   "field": "body",
+   "match": "<!-- This site uses the Google Analytics by MonsterInsights plugin v(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

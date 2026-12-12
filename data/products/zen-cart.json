@@ -1,0 +1,33 @@
+{
+ "id": "zen-cart",
+ "name": "Zen Cart",
+ "vendor": "Zen-cart",
+ "kind": "app",
+ "category": "E-commerce",
+ "cpe": [
+  "cpe:2.3:a:zen-cart:zen_cart"
+ ],
+ "website": "https://www.zen-cart.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "zen-cart"
+ },
+ "rules": [
+  {
+   "id": "zen-cart:1",
+   "field": "cookie",
+   "match": "^zenid$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "zen-cart:2",
+   "field": "meta:generator",
+   "match": "^shopping cart program by Zen Cart",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

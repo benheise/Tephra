@@ -1,0 +1,24 @@
+{
+ "id": "chartjs",
+ "name": "Chart.js",
+ "vendor": "Chartjs",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:chartjs:chart.js"
+ ],
+ "website": "https://www.chartjs.org/",
+ "npm": "chart.js",
+ "legacy": {
+  "geophone": "chartjs"
+ },
+ "rules": [
+  {
+   "id": "chartjs:1",
+   "field": "js",
+   "match": "\\* Chart\\.js v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

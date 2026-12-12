@@ -1,0 +1,19 @@
+{
+ "id": "nikola",
+ "name": "Nikola",
+ "kind": "app",
+ "category": "Static site generator",
+ "website": "https://getnikola.com/",
+ "legacy": {
+  "geophone": "nikola"
+ },
+ "rules": [
+  {
+   "id": "nikola:1",
+   "field": "meta:generator",
+   "match": "^Nikola \\(getnikola\\.com\\)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

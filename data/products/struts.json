@@ -1,0 +1,33 @@
+{
+ "id": "struts",
+ "name": "Apache Struts",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:apache:struts"
+ ],
+ "website": "https://struts.apache.org/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "struts"
+ },
+ "rules": [
+  {
+   "id": "struts:1",
+   "field": "url",
+   "match": "\\.action(?:\\?|;|$)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "struts:2",
+   "field": "body",
+   "match": "<input[^>]+name=\"struts\\.token\\.name\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

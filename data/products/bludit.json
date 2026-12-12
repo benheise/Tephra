@@ -1,0 +1,46 @@
+{
+ "id": "bludit",
+ "name": "Bludit",
+ "vendor": "Bludit",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:bludit:bludit"
+ ],
+ "website": "https://www.bludit.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "bludit",
+  "hinterland": [
+   "Bludit"
+  ]
+ },
+ "rules": [
+  {
+   "id": "bludit:1",
+   "field": "meta:generator",
+   "match": "^Bludit",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "bludit:2",
+   "field": "body",
+   "match": "/bl-(?:kernel|themes)/[^\"\\'?]+\\.(?:css|js)\\?version=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)[\"\\']",
+   "version_only": true,
+   "basis": "source",
+   "evidence": "bludit bl-kernel/helpers/theme.class.php: every core and theme CSS/JS link gets ?version=BLUDIT_VERSION (Hinterland v:bludit)",
+   "examples": [
+    {
+     "value": "<link rel=\"stylesheet\" href=\"/bl-kernel/css/bootstrap.min.css?version=3.14.1\">",
+     "version": "3.14.1"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:bludit"
+   ]
+  }
+ ]
+}

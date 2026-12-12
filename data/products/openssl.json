@@ -1,0 +1,44 @@
+{
+ "id": "openssl",
+ "name": "OpenSSL",
+ "vendor": "OpenSSL",
+ "kind": "app",
+ "category": "Library",
+ "cpe": [
+  "cpe:2.3:a:openssl:openssl"
+ ],
+ "website": "https://www.openssl.org/",
+ "eol": "openssl",
+ "legacy": {
+  "geophone": "openssl",
+  "hinterland": [
+   "OpenSSL"
+  ]
+ },
+ "rules": [
+  {
+   "id": "openssl:1",
+   "field": "header:server",
+   "match": "(?i)\\bOpenSSL/(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+[a-z]?)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "openssl:2",
+   "field": "header:server",
+   "match": "OpenSSL/(?P<v>[0-9.]+[a-z]?)",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "Apache/2.4.6 (CentOS) OpenSSL/1.0.2k-fips",
+     "version": "1.0.2k"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:openssl-comp"
+   ]
+  }
+ ]
+}

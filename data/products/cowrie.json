@@ -1,0 +1,35 @@
+{
+ "id": "cowrie",
+ "name": "Cowrie",
+ "kind": "app",
+ "category": "Honeypot",
+ "roles": [
+  "honeypot"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Cowrie"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cowrie:1",
+   "field": "banner.ssh",
+   "match": "^OpenSSH_6\\.0p1 Debian-4\\+deb7u2$",
+   "confidence": 75,
+   "roles": [
+    "honeypot"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "OpenSSH_6.0p1 Debian-4+deb7u2"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:hp-cowrie-ssh"
+   ]
+  }
+ ]
+}

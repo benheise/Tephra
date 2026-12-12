@@ -1,0 +1,53 @@
+{
+ "id": "moveit-transfer",
+ "name": "MOVEit Transfer",
+ "vendor": "Progress",
+ "kind": "app",
+ "category": "Managed file transfer",
+ "roles": [
+  "mft"
+ ],
+ "cpe": [
+  "cpe:2.3:a:progress:moveit_transfer"
+ ],
+ "website": "https://www.progress.com/moveit",
+ "implies": [
+  "aspnet"
+ ],
+ "aliases": [
+  "Progress MOVEit Transfer"
+ ],
+ "legacy": {
+  "geophone": "moveit-transfer",
+  "hinterland": [
+   "Progress MOVEit Transfer"
+  ]
+ },
+ "rules": [
+  {
+   "id": "moveit-transfer:1",
+   "field": "cookie",
+   "match": "^siLockCSRFToken$|^siLockLongTermInstID$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "moveit-transfer:2",
+   "field": "body",
+   "match": "<title>[^<]*MOVEit Transfer",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "moveit-transfer:3",
+   "field": "title",
+   "match": "MOVEit Transfer",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-moveit"
+   ]
+  }
+ ]
+}

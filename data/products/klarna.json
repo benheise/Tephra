@@ -1,0 +1,26 @@
+{
+ "id": "klarna",
+ "name": "Klarna",
+ "kind": "app",
+ "category": "Payments",
+ "website": "https://www.klarna.com/",
+ "legacy": {
+  "geophone": "klarna"
+ },
+ "rules": [
+  {
+   "id": "klarna:1",
+   "field": "script",
+   "match": "//x\\.klarnacdn\\.net/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "klarna:2",
+   "field": "script",
+   "match": "//js\\.klarna\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

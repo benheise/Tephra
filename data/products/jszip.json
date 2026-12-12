@@ -1,0 +1,34 @@
+{
+ "id": "jszip",
+ "name": "JSZip",
+ "vendor": "Jszip Project",
+ "kind": "app",
+ "category": "Unclassified",
+ "cpe": [
+  "cpe:2.3:a:jszip_project:jszip"
+ ],
+ "legacy": {
+  "hinterland": [
+   "JSZip"
+  ]
+ },
+ "rules": [
+  {
+   "id": "jszip:1",
+   "field": "script",
+   "match": "(?i)(?:^|//)(?:cdnjs\\.cloudflare\\.com/ajax/libs/jszip/|cdn\\.jsdelivr\\.net/npm/jszip@|unpkg\\.com/jszip@)(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
+   "version_only": true,
+   "basis": "docs",
+   "evidence": "CDN path version (exact package release); the example version exists on that CDN (cdnjs: jszip) (npm: jszip) (Hinterland v:cdn-jszip)",
+   "examples": [
+    {
+     "value": "https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js",
+     "version": "3.10.1"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:cdn-jszip"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "jimdo",
+ "name": "Jimdo",
+ "kind": "app",
+ "category": "Website builder",
+ "website": "https://www.jimdo.com/",
+ "legacy": {
+  "geophone": "jimdo"
+ },
+ "rules": [
+  {
+   "id": "jimdo:1",
+   "field": "body",
+   "match": "//assets\\.jimstatic\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

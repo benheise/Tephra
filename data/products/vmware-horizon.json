@@ -1,0 +1,47 @@
+{
+ "id": "vmware-horizon",
+ "name": "VMware Horizon",
+ "vendor": "VMware",
+ "kind": "app",
+ "category": "Virtualization",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:vmware:horizon"
+ ],
+ "website": "https://www.omnissa.com/products/horizon-8/",
+ "legacy": {
+  "geophone": "vmware-horizon",
+  "hinterland": [
+   "VMware Horizon"
+  ]
+ },
+ "rules": [
+  {
+   "id": "vmware-horizon:1",
+   "field": "url",
+   "match": "/portal/webclient/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "vmware-horizon:2",
+   "field": "title",
+   "match": "^VMware Horizon$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "vmware-horizon:3",
+   "field": "title",
+   "match": "^VMware Horizon",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-horizon"
+   ]
+  }
+ ]
+}

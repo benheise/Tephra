@@ -1,0 +1,34 @@
+{
+ "id": "play-framework",
+ "name": "Play Framework",
+ "vendor": "Playframework",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:lightbend:play_framework",
+  "cpe:2.3:a:playframework:play_framework"
+ ],
+ "website": "https://www.playframework.com/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "play-framework"
+ },
+ "rules": [
+  {
+   "id": "play-framework:1",
+   "field": "cookie",
+   "match": "^PLAY_SESSION$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "play-framework:2",
+   "field": "cookie",
+   "match": "^PLAY_FLASH$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

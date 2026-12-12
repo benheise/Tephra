@@ -1,0 +1,19 @@
+{
+ "id": "prebid",
+ "name": "Prebid.js",
+ "kind": "app",
+ "category": "Advertising",
+ "website": "https://prebid.org/",
+ "legacy": {
+  "geophone": "prebid"
+ },
+ "rules": [
+  {
+   "id": "prebid:1",
+   "field": "js",
+   "match": "/\\* prebid\\.js v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

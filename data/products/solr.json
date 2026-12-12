@@ -1,0 +1,64 @@
+{
+ "id": "solr",
+ "name": "Apache Solr",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "Search engine",
+ "roles": [
+  "data-store"
+ ],
+ "cpe": [
+  "cpe:2.3:a:apache:solr"
+ ],
+ "website": "https://solr.apache.org/",
+ "eol": "solr",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "solr",
+  "hinterland": [
+   "Apache Solr"
+  ]
+ },
+ "rules": [
+  {
+   "id": "solr:1",
+   "field": "title",
+   "match": "^Solr Admin$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "solr:2",
+   "field": "title",
+   "match": "Solr Admin",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-solr"
+   ]
+  },
+  {
+   "id": "solr:3",
+   "field": "script",
+   "match": "^libs/angular\\.min\\.js\\?_=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)$",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "solr 9.4.1, 10.1.0: / redirects to /solr/ (Admin UI); every script carries ?_=<solr version> (Hinterland v:solr)",
+   "examples": [
+    {
+     "value": "libs/angular.min.js?_=9.4.1",
+     "version": "9.4.1"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:solr"
+   ]
+  }
+ ]
+}

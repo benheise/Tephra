@@ -1,0 +1,48 @@
+{
+ "id": "magento",
+ "name": "Magento / Adobe Commerce",
+ "vendor": "Magento",
+ "kind": "app",
+ "category": "E-commerce",
+ "cpe": [
+  "cpe:2.3:a:adobe:commerce",
+  "cpe:2.3:a:magento:magento"
+ ],
+ "website": "https://business.adobe.com/products/magento/magento-commerce.html",
+ "eol": "magento",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "magento"
+ },
+ "rules": [
+  {
+   "id": "magento:1",
+   "field": "body",
+   "match": "/static/version[0-9]+/frontend/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "magento:2",
+   "field": "body",
+   "match": "Mage\\.Cookies",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "magento:3",
+   "field": "header:x-magento-cache-debug",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "magento:4",
+   "field": "body",
+   "match": "data-mage-init=",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

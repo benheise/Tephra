@@ -1,0 +1,33 @@
+{
+ "id": "bitrix",
+ "name": "1C-Bitrix",
+ "vendor": "Bitrix24",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:bitrix24:bitrix_site_manager"
+ ],
+ "website": "https://www.1c-bitrix.ru/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "bitrix"
+ },
+ "rules": [
+  {
+   "id": "bitrix:1",
+   "field": "header:x-powered-cms",
+   "match": "^Bitrix Site Manager",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "bitrix:2",
+   "field": "cookie",
+   "match": "^BITRIX_SM_",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

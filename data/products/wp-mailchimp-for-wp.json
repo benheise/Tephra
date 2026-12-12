@@ -1,0 +1,29 @@
+{
+ "id": "wp-mailchimp-for-wp",
+ "name": "MC4WP",
+ "kind": "app",
+ "category": "Marketing",
+ "website": "https://wordpress.org/plugins/mailchimp-for-wp/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-mailchimp-for-wp"
+ },
+ "rules": [
+  {
+   "id": "wp-mailchimp-for-wp:1",
+   "field": "body",
+   "match": "/wp-content/plugins/mailchimp\\-for\\-wp/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-mailchimp-for-wp:2",
+   "field": "body",
+   "match": "/wp-content/plugins/mailchimp\\-for\\-wp/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

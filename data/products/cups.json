@@ -1,0 +1,48 @@
+{
+ "id": "cups",
+ "name": "CUPS",
+ "vendor": "Apple",
+ "kind": "app",
+ "category": "Printing",
+ "roles": [
+  "embedded-device"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:apple:cups"
+ ],
+ "website": "https://openprinting.github.io/cups/",
+ "legacy": {
+  "geophone": "cups",
+  "hinterland": [
+   "CUPS"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cups:1",
+   "field": "header:server",
+   "match": "^CUPS/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "cups:2",
+   "field": "body",
+   "match": "<title>Home - CUPS (?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "cups:3",
+   "field": "header:server",
+   "match": "^CUPS/(?P<v>[0-9.]+)",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:cups"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "id": "citrix-adc",
+ "name": "Citrix NetScaler ADC / Gateway",
+ "vendor": "Citrix",
+ "kind": "app",
+ "category": "Application delivery",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:citrix:netscaler_application_delivery_controller",
+  "cpe:2.3:a:citrix:netscaler_gateway"
+ ],
+ "website": "https://www.netscaler.com/",
+ "aliases": [
+  "Citrix Gateway",
+  "Citrix NetScaler ADC"
+ ],
+ "legacy": {
+  "geophone": "citrix-adc",
+  "hinterland": [
+   "Citrix NetScaler ADC",
+   "Citrix Gateway"
+  ]
+ },
+ "rules": [
+  {
+   "id": "citrix-adc:1",
+   "field": "cookie",
+   "match": "^NSC_",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "citrix-adc:2",
+   "field": "cookie",
+   "match": "^citrix_ns_id$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "citrix-adc:3",
+   "field": "header:via",
+   "match": "(?i)\\bNS-CACHE",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "citrix-adc:4",
+   "field": "url",
+   "match": "/vpn/index\\.html",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "citrix-adc:5",
+   "field": "url",
+   "match": "/logon/LogonPoint/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "citrix-adc:6",
+   "field": "body",
+   "match": "/vpn/js/gateway_login_view\\.js|/logon/LogonPoint/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "citrix-adc:7",
+   "field": "header:via",
+   "match": "NS-CACHE",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:netscaler-via"
+   ]
+  },
+  {
+   "id": "citrix-adc:8",
+   "field": "title",
+   "match": "Citrix Gateway|NetScaler Gateway|NetScaler AAA|Citrix ADC",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-citrixgw"
+   ]
+  },
+  {
+   "id": "citrix-adc:9",
+   "field": "body",
+   "match": "/vpn/index\\.html|/logon/LogonPoint/",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-citrixgw"
+   ]
+  },
+  {
+   "id": "citrix-adc:10",
+   "field": "cookie",
+   "match": "^NSC_|^citrix_ns_id",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-netscaler"
+   ]
+  },
+  {
+   "id": "citrix-adc:11",
+   "field": "location",
+   "match": "/vpn/index\\.html|/logon/LogonPoint",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:l-citrixgw"
+   ]
+  },
+  {
+   "id": "citrix-adc:12",
+   "field": "path:/vpn/index.html.body",
+   "match": "(?i)Citrix|NetScaler",
+   "confidence": 85,
+   "probe": {
+    "path": "/vpn/index.html",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-citrixgw"
+   ]
+  }
+ ]
+}

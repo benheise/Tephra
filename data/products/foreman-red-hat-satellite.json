@@ -1,0 +1,30 @@
+{
+ "id": "foreman-red-hat-satellite",
+ "name": "Foreman/Red Hat Satellite",
+ "kind": "app",
+ "category": "DevOps platform",
+ "roles": [
+  "devops"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Foreman/Red Hat Satellite"
+  ]
+ },
+ "rules": [
+  {
+   "id": "foreman-red-hat-satellite:1",
+   "field": "title",
+   "match": "^Foreman$|Red Hat Satellite",
+   "confidence": 85,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-foreman"
+   ]
+  }
+ ]
+}

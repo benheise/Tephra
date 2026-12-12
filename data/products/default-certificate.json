@@ -1,0 +1,30 @@
+{
+ "id": "default-certificate",
+ "name": "Vendor default certificate",
+ "kind": "condition",
+ "category": "Condition",
+ "rules": [
+  {
+   "id": "default-certificate:1",
+   "field": "cert.subject",
+   "match": "O=Internet Widgits Pty Ltd",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:x-opensslde"
+   ]
+  },
+  {
+   "id": "default-certificate:2",
+   "field": "cert.subject",
+   "match": "O=SomeOrganization|OU=SomeOrganizationalUnit",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:x-modssl"
+   ]
+  }
+ ]
+}

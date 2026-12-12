@@ -1,0 +1,26 @@
+{
+ "id": "mailchimp",
+ "name": "Mailchimp",
+ "kind": "app",
+ "category": "Marketing",
+ "website": "https://mailchimp.com/",
+ "legacy": {
+  "geophone": "mailchimp"
+ },
+ "rules": [
+  {
+   "id": "mailchimp:1",
+   "field": "script",
+   "match": "//chimpstatic\\.com/mcjs-connected/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "mailchimp:2",
+   "field": "script",
+   "match": "//downloads\\.mailchimp\\.com/js/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

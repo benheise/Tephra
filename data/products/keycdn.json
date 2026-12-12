@@ -1,0 +1,22 @@
+{
+ "id": "keycdn",
+ "name": "KeyCDN",
+ "kind": "app",
+ "category": "CDN",
+ "roles": [
+  "cdn"
+ ],
+ "website": "https://www.keycdn.com/",
+ "legacy": {
+  "geophone": "keycdn"
+ },
+ "rules": [
+  {
+   "id": "keycdn:1",
+   "field": "header:server",
+   "match": "(?i)^keycdn-engine$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

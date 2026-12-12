@@ -1,0 +1,34 @@
+{
+ "id": "cisco-ios-xe",
+ "name": "Cisco IOS XE",
+ "vendor": "Cisco",
+ "kind": "os",
+ "category": "Operating system",
+ "cpe": [
+  "cpe:2.3:o:cisco:ios_xe"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Cisco IOS XE"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cisco-ios-xe:1",
+   "field": "snmp.sysdescr",
+   "match": "Cisco IOS[ -]XE Software.*?Version (?P<v>[0-9A-Za-z_.()]+)",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "Cisco IOS Software [Cupertino], Catalyst L3 Switch Software (CAT9K_IOSXE), Version 17.9.4a, RELEASE SOFTWARE (fc5) Cisco IOS-XE Software, Version 17.09.04a",
+     "version": "17.09.04a"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:snmp-cisco-iosxe"
+   ]
+  }
+ ]
+}

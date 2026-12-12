@@ -1,0 +1,53 @@
+{
+ "id": "screenconnect",
+ "name": "ConnectWise ScreenConnect",
+ "vendor": "Connectwise",
+ "kind": "app",
+ "category": "Remote access",
+ "roles": [
+  "remote-access"
+ ],
+ "cpe": [
+  "cpe:2.3:a:connectwise:screenconnect"
+ ],
+ "website": "https://www.screenconnect.com/",
+ "implies": [
+  "aspnet"
+ ],
+ "legacy": {
+  "geophone": "screenconnect",
+  "hinterland": [
+   "ConnectWise ScreenConnect"
+  ]
+ },
+ "rules": [
+  {
+   "id": "screenconnect:1",
+   "field": "header:server",
+   "match": "^ScreenConnect/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "screenconnect:2",
+   "field": "body",
+   "match": "<title>[^<]*ScreenConnect",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "screenconnect:3",
+   "field": "header:server",
+   "match": "^ScreenConnect/(?P<v>[0-9.]+)",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:screenconnect"
+   ]
+  }
+ ]
+}

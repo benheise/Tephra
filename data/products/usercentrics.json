@@ -1,0 +1,26 @@
+{
+ "id": "usercentrics",
+ "name": "Usercentrics",
+ "kind": "app",
+ "category": "Cookie consent",
+ "website": "https://usercentrics.com/",
+ "legacy": {
+  "geophone": "usercentrics"
+ },
+ "rules": [
+  {
+   "id": "usercentrics:1",
+   "field": "script",
+   "match": "//app\\.usercentrics\\.eu/browser-ui/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "usercentrics:2",
+   "field": "script",
+   "match": "//web\\.cmp\\.usercentrics\\.eu/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

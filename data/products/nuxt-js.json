@@ -1,0 +1,31 @@
+{
+ "id": "nuxt-js",
+ "name": "Nuxt.js",
+ "vendor": "Nuxt",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:nuxt:nuxt"
+ ],
+ "implies": [
+  "vue"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Nuxt.js"
+  ]
+ },
+ "rules": [
+  {
+   "id": "nuxt-js:1",
+   "field": "body",
+   "match": "window\\.__NUXT__",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-nuxt"
+   ]
+  }
+ ]
+}

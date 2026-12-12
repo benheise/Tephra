@@ -1,0 +1,31 @@
+{
+ "id": "progress-whatsup-gold",
+ "name": "Progress WhatsUp Gold",
+ "vendor": "Progress",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:progress:whatsup_gold"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Progress WhatsUp Gold"
+  ]
+ },
+ "rules": [
+  {
+   "id": "progress-whatsup-gold:1",
+   "field": "title",
+   "match": "WhatsUp Gold",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-whatsup"
+   ]
+  }
+ ]
+}

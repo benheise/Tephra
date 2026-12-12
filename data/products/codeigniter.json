@@ -1,0 +1,33 @@
+{
+ "id": "codeigniter",
+ "name": "CodeIgniter",
+ "vendor": "Codeigniter",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:codeigniter:codeigniter"
+ ],
+ "website": "https://codeigniter.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "codeigniter",
+  "hinterland": [
+   "CodeIgniter"
+  ]
+ },
+ "rules": [
+  {
+   "id": "codeigniter:1",
+   "field": "cookie",
+   "match": "^ci_session$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:c-codeigniter"
+   ],
+   "confidence": 90
+  }
+ ]
+}

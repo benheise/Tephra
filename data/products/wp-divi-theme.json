@@ -1,0 +1,33 @@
+{
+ "id": "wp-divi-theme",
+ "name": "Divi",
+ "vendor": "Elegantthemes",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:elegantthemes:divi"
+ ],
+ "website": "https://www.elegantthemes.com/gallery/divi/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-divi-theme"
+ },
+ "rules": [
+  {
+   "id": "wp-divi-theme:1",
+   "field": "body",
+   "match": "/wp-content/themes/Divi/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-divi-theme:2",
+   "field": "body",
+   "match": "/wp-content/themes/Divi/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "nextcloud",
+ "name": "Nextcloud",
+ "vendor": "Nextcloud",
+ "kind": "app",
+ "category": "File sharing",
+ "roles": [
+  "file-sharing"
+ ],
+ "cpe": [
+  "cpe:2.3:a:nextcloud:nextcloud_server"
+ ],
+ "website": "https://nextcloud.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "nextcloud",
+  "hinterland": [
+   "Nextcloud"
+  ]
+ },
+ "rules": [
+  {
+   "id": "nextcloud:1",
+   "field": "body",
+   "match": "<meta name=\"apple-itunes-app\" content=\"app-id=1125420102",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "nextcloud:2",
+   "field": "cookie",
+   "match": "^nc_sameSiteCookie(?:lax|strict)$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "nextcloud:3",
+   "field": "title",
+   "match": "^.*Nextcloud$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "nextcloud:4",
+   "field": "title",
+   "match": "\\bNextcloud\\b",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-nextcloud"
+   ]
+  },
+  {
+   "id": "nextcloud:5",
+   "field": "body",
+   "match": "\"versionstring\":\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\"",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "nextcloud 32.0.15-apache, 35.0.2-apache: / redirects to /login, whose oc_config JSON carries \"versionstring\" (Hinterland v:nextcloud)",
+   "examples": [
+    {
+     "value": "\"sharing.minSearchStringLength\":0,\"version\":\"32.0.15.1\",\"versionstring\":\"32.0.15\",\"enable_non-accessible_features\"",
+     "version": "32.0.15"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:nextcloud"
+   ]
+  }
+ ]
+}

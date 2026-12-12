@@ -1,0 +1,88 @@
+{
+ "id": "kubernetes-api",
+ "name": "Kubernetes API",
+ "vendor": "Kubernetes",
+ "kind": "app",
+ "category": "Container management",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:kubernetes:kubernetes"
+ ],
+ "aliases": [
+  "Kubernetes"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Kubernetes API",
+   "Kubernetes"
+  ]
+ },
+ "rules": [
+  {
+   "id": "kubernetes-api:1",
+   "field": "body",
+   "match": "\"kind\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\"Status\"(?s:.){0,300}\"apiVersion\"|system:anonymous",
+   "confidence": 90,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-k8s"
+   ]
+  },
+  {
+   "id": "kubernetes-api:2",
+   "field": "cert.issuer",
+   "match": "CN=(?:kubernetes|kube-ca)(?:,|$)",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:x-k8s"
+   ]
+  },
+  {
+   "id": "kubernetes-api:3",
+   "field": "path:/version.body",
+   "match": "\"gitVersion\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\"v?(?P<v>[0-9A-Za-z_.+-]+)\"",
+   "confidence": 100,
+   "roles": [
+    "mgmt"
+   ],
+   "probe": {
+    "path": "/version",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-k8s"
+   ]
+  },
+  {
+   "id": "kubernetes-api:4",
+   "field": "path:/version.body",
+   "match": "\"gitVersion\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\"v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "version_only": true,
+   "probe": {
+    "path": "/version",
+    "when": "identify"
+   },
+   "basis": "source",
+   "evidence": "-IdentifyPaths only: GET /version on a Kubernetes API server returns version.Info JSON (k8s.io/apimachinery/pkg/version); gitVersion is the release (v1.28.3); vendor suffixes (+k3s1, -eks-...) follow the three numbers and are not captured (Hinterland v:k8s-version)",
+   "examples": [
+    {
+     "value": "{\n  \"major\": \"1\",\n  \"minor\": \"28\",\n  \"gitVersion\": \"v1.28.3\",\n  \"gitCommit\": \"a8a1abc25cad87333840cd7d54be2efaf31a3177\",",
+     "version": "1.28.3"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:k8s-version"
+   ]
+  }
+ ]
+}

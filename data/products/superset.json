@@ -1,0 +1,26 @@
+{
+ "id": "superset",
+ "name": "Apache Superset",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "Business intelligence",
+ "cpe": [
+  "cpe:2.3:a:apache:superset"
+ ],
+ "website": "https://superset.apache.org/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "superset"
+ },
+ "rules": [
+  {
+   "id": "superset:1",
+   "field": "title",
+   "match": "^Superset$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

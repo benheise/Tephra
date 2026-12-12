@@ -1,0 +1,19 @@
+{
+ "id": "cdnjs",
+ "name": "cdnjs",
+ "kind": "app",
+ "category": "Script CDN",
+ "website": "https://cdnjs.com/",
+ "legacy": {
+  "geophone": "cdnjs"
+ },
+ "rules": [
+  {
+   "id": "cdnjs:1",
+   "field": "script",
+   "match": "//cdnjs\\.cloudflare\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

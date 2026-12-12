@@ -1,0 +1,26 @@
+{
+ "id": "webrick",
+ "name": "WEBrick",
+ "vendor": "Ruby-lang",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:ruby-lang:webrick"
+ ],
+ "website": "https://github.com/ruby/webrick",
+ "implies": [
+  "ruby"
+ ],
+ "legacy": {
+  "geophone": "webrick"
+ },
+ "rules": [
+  {
+   "id": "webrick:1",
+   "field": "header:server",
+   "match": "^WEBrick(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

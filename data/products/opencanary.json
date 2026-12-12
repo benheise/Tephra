@@ -1,0 +1,60 @@
+{
+ "id": "opencanary",
+ "name": "OpenCanary",
+ "kind": "app",
+ "category": "Honeypot",
+ "roles": [
+  "honeypot"
+ ],
+ "legacy": {
+  "hinterland": [
+   "OpenCanary"
+  ]
+ },
+ "rules": [
+  {
+   "id": "opencanary:1",
+   "field": "title",
+   "match": "^Synology[\\t\\n\\f\\r ]RackStation$",
+   "and": [
+    {
+     "field": "header:server",
+     "match": "^Apache/2\\.2\\.22 \\(Ubuntu\\)$"
+    }
+   ],
+   "confidence": 95,
+   "roles": [
+    "honeypot"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "Synology RackStation"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:hp-opencanary-http"
+   ]
+  },
+  {
+   "id": "opencanary:2",
+   "field": "banner.ssh",
+   "match": "^OpenSSH_5\\.1p1 Debian-4$",
+   "confidence": 75,
+   "roles": [
+    "honeypot"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "OpenSSH_5.1p1 Debian-4"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:hp-opencanary-ssh"
+   ]
+  }
+ ]
+}

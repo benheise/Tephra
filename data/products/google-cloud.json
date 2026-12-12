@@ -1,0 +1,26 @@
+{
+ "id": "google-cloud",
+ "name": "Google Cloud",
+ "kind": "app",
+ "category": "Hosting",
+ "website": "https://cloud.google.com/",
+ "legacy": {
+  "geophone": "google-cloud"
+ },
+ "rules": [
+  {
+   "id": "google-cloud:1",
+   "field": "header:server",
+   "match": "^Google Frontend$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "google-cloud:2",
+   "field": "header:via",
+   "match": "^1\\.1 google$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

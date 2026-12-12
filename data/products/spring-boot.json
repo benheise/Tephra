@@ -1,0 +1,41 @@
+{
+ "id": "spring-boot",
+ "name": "Spring Boot",
+ "vendor": "VMware",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:vmware:spring_boot"
+ ],
+ "website": "https://spring.io/projects/spring-boot",
+ "eol": "spring-boot",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "spring-boot",
+  "hinterland": [
+   "Spring Boot"
+  ]
+ },
+ "rules": [
+  {
+   "id": "spring-boot:1",
+   "field": "body",
+   "match": "<h1>Whitelabel Error Page</h1>",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "spring-boot:2",
+   "field": "body",
+   "match": "Whitelabel Error Page",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-spring"
+   ]
+  }
+ ]
+}

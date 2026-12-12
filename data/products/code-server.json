@@ -1,0 +1,30 @@
+{
+ "id": "code-server",
+ "name": "code-server",
+ "vendor": "Coder",
+ "kind": "app",
+ "category": "Development tool",
+ "cpe": [
+  "cpe:2.3:a:coder:code-server"
+ ],
+ "website": "https://coder.com/",
+ "legacy": {
+  "geophone": "code-server"
+ },
+ "rules": [
+  {
+   "id": "code-server:1",
+   "field": "body",
+   "match": "<meta id=\"vscode-workbench-web-configuration\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "code-server:2",
+   "field": "title",
+   "match": "^code-server$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

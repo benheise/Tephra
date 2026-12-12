@@ -1,0 +1,38 @@
+{
+ "id": "shopify",
+ "name": "Shopify",
+ "kind": "app",
+ "category": "E-commerce",
+ "website": "https://www.shopify.com/",
+ "legacy": {
+  "geophone": "shopify"
+ },
+ "rules": [
+  {
+   "id": "shopify:1",
+   "field": "header:x-shopid",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "shopify:2",
+   "field": "header:x-shopify-stage",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "shopify:3",
+   "field": "header:powered-by",
+   "match": "^Shopify",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "shopify:4",
+   "field": "body",
+   "match": "cdn\\.shopify\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

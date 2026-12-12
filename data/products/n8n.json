@@ -1,0 +1,54 @@
+{
+ "id": "n8n",
+ "name": "n8n",
+ "vendor": "N8n",
+ "kind": "app",
+ "category": "Workflow automation",
+ "roles": [
+  "devops"
+ ],
+ "cpe": [
+  "cpe:2.3:a:n8n:n8n"
+ ],
+ "website": "https://n8n.io/",
+ "legacy": {
+  "geophone": "n8n",
+  "hinterland": [
+   "n8n"
+  ]
+ },
+ "rules": [
+  {
+   "id": "n8n:1",
+   "field": "title",
+   "match": "^n8n(?:\\.io)? - Workflow Automation$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "n8n:2",
+   "field": "meta:n8n:config:rest-endpoint",
+   "match": ".",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "n8n:3",
+   "field": "meta:n8n:config:sentry",
+   "match": "\"release\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\"n8n@(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\"",
+   "decode": "base64",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "docker.n8n.io/n8nio/n8n 2.47.2, 1.123.92: the editor page (/) carries <meta name=\"n8n:config:sentry\" content=\"<base64 JSON>\"> with \"release\":\"n8n@<version>\" (nuclei-templates n8n-panel decodes the same tag); o=b matches the decoded text (Hinterland v:n8n)",
+   "examples": [
+    {
+     "value": "eyJkc24iOiIiLCJlbnZpcm9ubWVudCI6ImRldmVsb3BtZW50IiwicmVsZWFzZSI6Im44bkAyLjQ3LjIifQ==",
+     "version": "2.47.2"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:n8n"
+   ]
+  }
+ ]
+}

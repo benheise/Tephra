@@ -1,0 +1,30 @@
+{
+ "id": "jboss-jmx-console",
+ "name": "JBoss JMX Console",
+ "kind": "app",
+ "category": "IT management",
+ "roles": [
+  "mgmt"
+ ],
+ "legacy": {
+  "hinterland": [
+   "JBoss JMX Console"
+  ]
+ },
+ "rules": [
+  {
+   "id": "jboss-jmx-console:1",
+   "field": "header:www-authenticate",
+   "match": "realm=\"JBoss JMX Console\"",
+   "confidence": 100,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:a-jmx"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "remix",
+ "name": "Remix",
+ "kind": "app",
+ "category": "JavaScript framework",
+ "website": "https://remix.run/",
+ "npm": "@remix-run/react",
+ "implies": [
+  "react"
+ ],
+ "legacy": {
+  "geophone": "remix"
+ },
+ "rules": [
+  {
+   "id": "remix:1",
+   "field": "body",
+   "match": "window\\.__remixContext",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

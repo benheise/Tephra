@@ -1,0 +1,34 @@
+{
+ "id": "apache-jspwiki",
+ "name": "Apache JSPWiki",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "Unclassified",
+ "cpe": [
+  "cpe:2.3:a:apache:jspwiki"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Apache JSPWiki"
+  ]
+ },
+ "rules": [
+  {
+   "id": "apache-jspwiki:1",
+   "field": "body",
+   "match": "(?m)<div class=\"wiki-version\">JSPWiki v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:[^0-9A-Za-z_.-]|$)",
+   "version_only": true,
+   "basis": "source",
+   "evidence": "jspwiki templates/default/Footer.jsp: <div class=\"wiki-version\"><%=Release.APPNAME%> v<%=Release.getVersionString()%>; milestone builds (-M7) are not matched (Hinterland v:jspwiki, lookahead rewritten for RE2)",
+   "examples": [
+    {
+     "value": "<div class=\"wiki-version\">JSPWiki v2.12.1\n",
+     "version": "2.12.1"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:jspwiki"
+   ]
+  }
+ ]
+}

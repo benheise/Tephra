@@ -1,0 +1,40 @@
+{
+ "id": "uvicorn",
+ "name": "Uvicorn",
+ "vendor": "Encode",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:encode:uvicorn"
+ ],
+ "website": "https://www.uvicorn.org/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "uvicorn",
+  "hinterland": [
+   "Uvicorn"
+  ]
+ },
+ "rules": [
+  {
+   "id": "uvicorn:1",
+   "field": "header:server",
+   "match": "(?i)^uvicorn$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "uvicorn:2",
+   "field": "header:server",
+   "match": "^uvicorn",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:uvicorn"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "bunnycdn",
+ "name": "Bunny CDN",
+ "kind": "app",
+ "category": "CDN",
+ "roles": [
+  "cdn"
+ ],
+ "website": "https://bunny.net/",
+ "legacy": {
+  "geophone": "bunnycdn"
+ },
+ "rules": [
+  {
+   "id": "bunnycdn:1",
+   "field": "header:server",
+   "match": "(?i)^BunnyCDN",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

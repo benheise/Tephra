@@ -1,0 +1,25 @@
+{
+ "id": "tyk",
+ "name": "Tyk",
+ "kind": "app",
+ "category": "API gateway",
+ "website": "https://tyk.io/",
+ "legacy": {
+  "geophone": "tyk"
+ },
+ "rules": [
+  {
+   "id": "tyk:1",
+   "field": "header:x-tyk-api-expires",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "tyk:2",
+   "field": "header:x-generator",
+   "match": "^tyk\\.io$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

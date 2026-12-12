@@ -1,0 +1,55 @@
+{
+ "id": "mediawiki",
+ "name": "MediaWiki",
+ "vendor": "Mediawiki",
+ "kind": "app",
+ "category": "Wiki",
+ "cpe": [
+  "cpe:2.3:a:mediawiki:mediawiki"
+ ],
+ "website": "https://www.mediawiki.org/",
+ "eol": "mediawiki",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "mediawiki",
+  "hinterland": [
+   "MediaWiki"
+  ]
+ },
+ "rules": [
+  {
+   "id": "mediawiki:1",
+   "field": "meta:generator",
+   "match": "^MediaWiki (?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "mediawiki:2",
+   "field": "body",
+   "match": "<h1>MediaWiki (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)</h1>",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "mediawiki:3",
+   "field": "body",
+   "match": "/load\\.php\\?[^\"]*modules=startup",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "mediawiki:4",
+   "field": "meta:generator",
+   "match": "^MediaWiki ?(?P<v>[0-9.]+)?",
+   "confidence": 100,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:meta-mediawiki"
+   ]
+  }
+ ]
+}

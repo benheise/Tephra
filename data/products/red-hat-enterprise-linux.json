@@ -1,0 +1,28 @@
+{
+ "id": "red-hat-enterprise-linux",
+ "name": "Red Hat Enterprise Linux",
+ "vendor": "Red Hat",
+ "kind": "os",
+ "category": "Operating system",
+ "cpe": [
+  "cpe:2.3:o:redhat:enterprise_linux"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Red Hat Enterprise Linux"
+  ]
+ },
+ "rules": [
+  {
+   "id": "red-hat-enterprise-linux:1",
+   "field": "header:server",
+   "match": "\\((?:Red Hat|Red Hat Enterprise Linux)\\)",
+   "confidence": 70,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:os-rhel"
+   ]
+  }
+ ]
+}

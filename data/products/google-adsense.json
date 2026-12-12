@@ -1,0 +1,19 @@
+{
+ "id": "google-adsense",
+ "name": "Google AdSense",
+ "kind": "app",
+ "category": "Advertising",
+ "website": "https://adsense.google.com/",
+ "legacy": {
+  "geophone": "google-adsense"
+ },
+ "rules": [
+  {
+   "id": "google-adsense:1",
+   "field": "script",
+   "match": "//pagead2\\.googlesyndication\\.com/pagead/js/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

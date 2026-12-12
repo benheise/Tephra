@@ -1,0 +1,27 @@
+{
+ "id": "turbo",
+ "name": "Turbo",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://turbo.hotwired.dev/",
+ "npm": "@hotwired/turbo",
+ "legacy": {
+  "geophone": "turbo"
+ },
+ "rules": [
+  {
+   "id": "turbo:1",
+   "field": "js",
+   "match": "Turbo (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)[\\t\\n\\f\\r ]+Copyright \\xA9 [0-9]{4} (?:37signals|Basecamp)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "turbo:2",
+   "field": "body",
+   "match": "<turbo-frame\\b",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "tengine",
+ "name": "Tengine",
+ "vendor": "Alibaba",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:alibaba:tengine"
+ ],
+ "website": "https://tengine.taobao.org/",
+ "implies": [
+  "nginx"
+ ],
+ "legacy": {
+  "geophone": "tengine",
+  "hinterland": [
+   "Tengine"
+  ]
+ },
+ "rules": [
+  {
+   "id": "tengine:1",
+   "field": "header:server",
+   "match": "(?i)^tengine(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "tengine:2",
+   "field": "header:server",
+   "match": "^Tengine(?:/(?P<v>[0-9.]+))?",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:tengine"
+   ]
+  }
+ ]
+}

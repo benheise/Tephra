@@ -1,0 +1,29 @@
+{
+ "id": "wp-really-simple-ssl",
+ "name": "Really Simple Security",
+ "kind": "app",
+ "category": "CMS",
+ "website": "https://wordpress.org/plugins/really-simple-ssl/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-really-simple-ssl"
+ },
+ "rules": [
+  {
+   "id": "wp-really-simple-ssl:1",
+   "field": "body",
+   "match": "/wp-content/plugins/really\\-simple\\-ssl/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-really-simple-ssl:2",
+   "field": "body",
+   "match": "/wp-content/plugins/really\\-simple\\-ssl/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

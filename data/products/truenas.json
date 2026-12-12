@@ -1,0 +1,27 @@
+{
+ "id": "truenas",
+ "name": "TrueNAS",
+ "vendor": "Ixsystems",
+ "kind": "app",
+ "category": "Storage appliance",
+ "roles": [
+  "storage"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:o:ixsystems:truenas_firmware"
+ ],
+ "website": "https://www.truenas.com/",
+ "legacy": {
+  "geophone": "truenas"
+ },
+ "rules": [
+  {
+   "id": "truenas:1",
+   "field": "title",
+   "match": "^TrueNAS$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

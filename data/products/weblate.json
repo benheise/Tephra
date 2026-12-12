@@ -1,0 +1,34 @@
+{
+ "id": "weblate",
+ "name": "Weblate",
+ "vendor": "Weblate",
+ "kind": "app",
+ "category": "Unclassified",
+ "cpe": [
+  "cpe:2.3:a:weblate:weblate"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Weblate"
+  ]
+ },
+ "rules": [
+  {
+   "id": "weblate:1",
+   "field": "body",
+   "match": "Powered by <a href=\"https://weblate\\.org/[^\"]*\">Weblate (?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)</a>",
+   "version_only": true,
+   "basis": "source",
+   "evidence": "weblate templates/footer.html \"Powered by {{ weblate_version_link }}\"; trans/context_processors.py builds it as <a href=\"WEBLATE_URL\">Weblate VERSION</a> unless the version is hidden (Hinterland v:weblate)",
+   "examples": [
+    {
+     "value": "Powered by <a href=\"https://weblate.org/\">Weblate 5.8.4</a>",
+     "version": "5.8.4"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:weblate"
+   ]
+  }
+ ]
+}

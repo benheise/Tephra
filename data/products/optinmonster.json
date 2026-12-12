@@ -1,0 +1,19 @@
+{
+ "id": "optinmonster",
+ "name": "OptinMonster",
+ "kind": "app",
+ "category": "Marketing",
+ "website": "https://optinmonster.com/",
+ "legacy": {
+  "geophone": "optinmonster"
+ },
+ "rules": [
+  {
+   "id": "optinmonster:1",
+   "field": "script",
+   "match": "//a\\.omappapi\\.com/app/js/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

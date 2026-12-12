@@ -1,0 +1,53 @@
+{
+ "id": "cockpit",
+ "name": "Cockpit",
+ "vendor": "Cockpit-project",
+ "kind": "app",
+ "category": "IT management",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:cockpit-project:cockpit"
+ ],
+ "website": "https://cockpit-project.org/",
+ "legacy": {
+  "geophone": "cockpit",
+  "identify_paths": [
+   "cockpit"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cockpit:1",
+   "field": "cookie",
+   "match": "^cockpit$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "cockpit:2",
+   "field": "path:/.body",
+   "match": "(?i)cockpit",
+   "and": [
+    {
+     "field": "path:/.status",
+     "match": "^(?:200)$"
+    }
+   ],
+   "probe": {
+    "path": "/",
+    "when": "identify",
+    "ports_hint": [
+     9090
+    ]
+   },
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://docs.cockpit-project.org/cockpit-guide/latest/guide/cockpit-manual.html",
+   "legacy": [
+    "identify-paths:cockpit"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "leaflet",
+ "name": "Leaflet",
+ "kind": "app",
+ "category": "Maps",
+ "website": "https://leafletjs.com/",
+ "npm": "leaflet",
+ "legacy": {
+  "geophone": "leaflet"
+ },
+ "rules": [
+  {
+   "id": "leaflet:1",
+   "field": "js",
+   "match": "\\* Leaflet (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:\\+[0-9A-Za-z_.]+)?, a JS library for interactive maps",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "portainer",
+ "name": "Portainer",
+ "vendor": "Portainer",
+ "kind": "app",
+ "category": "Container management",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:portainer:portainer"
+ ],
+ "website": "https://www.portainer.io/",
+ "legacy": {
+  "geophone": "portainer",
+  "hinterland": [
+   "Portainer"
+  ]
+ },
+ "rules": [
+  {
+   "id": "portainer:1",
+   "field": "title",
+   "match": "^Portainer$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "portainer:2",
+   "field": "title",
+   "match": "^Portainer",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-portainer"
+   ]
+  }
+ ]
+}

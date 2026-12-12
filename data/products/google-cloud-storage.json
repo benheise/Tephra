@@ -1,0 +1,27 @@
+{
+ "id": "google-cloud-storage",
+ "name": "Google Cloud Storage",
+ "kind": "app",
+ "category": "Object storage",
+ "roles": [
+  "data-store"
+ ],
+ "website": "https://cloud.google.com/storage",
+ "legacy": {
+  "geophone": "google-cloud-storage"
+ },
+ "rules": [
+  {
+   "id": "google-cloud-storage:1",
+   "field": "header:x-goog-generation",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "google-cloud-storage:2",
+   "field": "header:x-goog-storage-class",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

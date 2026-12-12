@@ -1,0 +1,28 @@
+{
+ "id": "hp-embedded-web-server",
+ "name": "HP Embedded Web Server",
+ "kind": "app",
+ "category": "Printing",
+ "roles": [
+  "embedded-device"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "HP Embedded Web Server"
+  ]
+ },
+ "rules": [
+  {
+   "id": "hp-embedded-web-server:1",
+   "field": "header:server",
+   "match": "HP HTTP Server|HP-ChaiSOE|HP-ChaiServer",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:hp-ews"
+   ]
+  }
+ ]
+}

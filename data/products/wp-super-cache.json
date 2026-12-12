@@ -1,0 +1,40 @@
+{
+ "id": "wp-super-cache",
+ "name": "WP Super Cache",
+ "vendor": "Automattic",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:automattic:wp_super_cache"
+ ],
+ "website": "https://wordpress.org/plugins/wp-super-cache/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-super-cache"
+ },
+ "rules": [
+  {
+   "id": "wp-super-cache:1",
+   "field": "body",
+   "match": "/wp-content/plugins/wp\\-super\\-cache/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-super-cache:2",
+   "field": "body",
+   "match": "/wp-content/plugins/wp\\-super\\-cache/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-super-cache:3",
+   "field": "body",
+   "match": "<!-- (?:Dynamic page generated|Cached page generated) by WP-Super-Cache",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

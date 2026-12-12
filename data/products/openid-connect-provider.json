@@ -1,0 +1,31 @@
+{
+ "id": "openid-connect-provider",
+ "name": "OpenID Connect provider",
+ "kind": "app",
+ "category": "Identity provider",
+ "roles": [
+  "idp"
+ ],
+ "legacy": {
+  "hinterland": [
+   "OpenID Connect provider"
+  ]
+ },
+ "rules": [
+  {
+   "id": "openid-connect-provider:1",
+   "field": "path:/.well-known/openid-configuration.body",
+   "match": "\"issuer\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\"[^\"]+\"",
+   "confidence": 90,
+   "probe": {
+    "path": "/.well-known/openid-configuration",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-oidc"
+   ]
+  }
+ ]
+}

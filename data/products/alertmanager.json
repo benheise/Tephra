@@ -1,0 +1,36 @@
+{
+ "id": "alertmanager",
+ "name": "Alertmanager",
+ "vendor": "Prometheus",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:prometheus:alertmanager"
+ ],
+ "website": "https://prometheus.io/docs/alerting/latest/alertmanager/",
+ "aliases": [
+  "Prometheus Alertmanager"
+ ],
+ "legacy": {
+  "geophone": "alertmanager",
+  "hinterland": [
+   "Prometheus Alertmanager"
+  ]
+ },
+ "rules": [
+  {
+   "id": "alertmanager:1",
+   "field": "title",
+   "match": "^Alertmanager$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone",
+   "legacy": [
+    "hinterland:b:t-alertmanager"
+   ],
+   "confidence": 90
+  }
+ ]
+}

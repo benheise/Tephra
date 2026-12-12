@@ -1,0 +1,27 @@
+{
+ "id": "meteor",
+ "name": "Meteor",
+ "vendor": "Meteor",
+ "kind": "app",
+ "category": "JavaScript framework",
+ "cpe": [
+  "cpe:2.3:a:meteor:meteor"
+ ],
+ "website": "https://www.meteor.com/",
+ "npm": "meteor-node-stubs",
+ "implies": [
+  "nodejs"
+ ],
+ "legacy": {
+  "geophone": "meteor"
+ },
+ "rules": [
+  {
+   "id": "meteor:1",
+   "field": "body",
+   "match": "__meteor_runtime_config__",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

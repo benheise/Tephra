@@ -1,0 +1,38 @@
+{
+ "id": "apache-flink",
+ "name": "Apache Flink",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "Unclassified",
+ "cpe": [
+  "cpe:2.3:a:apache:flink"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Apache Flink"
+  ]
+ },
+ "rules": [
+  {
+   "id": "apache-flink:1",
+   "field": "path:/config.body",
+   "match": "\"flink-version\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\"",
+   "version_only": true,
+   "probe": {
+    "path": "/config",
+    "when": "version"
+   },
+   "basis": "lab",
+   "evidence": "flink 1.20.5, 2.2.1 (jobmanager): the web dashboard reads GET /config, whose \"flink-version\" is the release (no login by default) (Hinterland v:flink-config)",
+   "examples": [
+    {
+     "value": "{\"refresh-interval\":3000,\"timezone-name\":\"Coordinated Universal Time\",\"timezone-offset\":0,\"flink-version\":\"1.20.5\",\"flink-revision\":\"0980485 @ 2026-06-08T09:21:06+02:00\"}",
+     "version": "1.20.5"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:flink-config"
+   ]
+  }
+ ]
+}

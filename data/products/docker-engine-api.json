@@ -1,0 +1,58 @@
+{
+ "id": "docker-engine-api",
+ "name": "Docker Engine API",
+ "vendor": "Docker",
+ "kind": "app",
+ "category": "Container management",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:docker:docker"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Docker Engine API"
+  ]
+ },
+ "rules": [
+  {
+   "id": "docker-engine-api:1",
+   "field": "header:server",
+   "match": "^Docker/(?P<v>[0-9.]+)",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:docker-api"
+   ]
+  },
+  {
+   "id": "docker-engine-api:2",
+   "field": "path:/version.body",
+   "match": "\"Version\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\"(?P<v>[0-9.]+)\"",
+   "and": [
+    {
+     "field": "path:/version.body",
+     "match": "\"ApiVersion\""
+    }
+   ],
+   "confidence": 100,
+   "roles": [
+    "mgmt"
+   ],
+   "probe": {
+    "path": "/version",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-docker"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "mkdocs-material",
+ "name": "Material for MkDocs",
+ "kind": "app",
+ "category": "Static site generator",
+ "website": "https://squidfunk.github.io/mkdocs-material/",
+ "implies": [
+  "mkdocs"
+ ],
+ "legacy": {
+  "geophone": "mkdocs-material"
+ },
+ "rules": [
+  {
+   "id": "mkdocs-material:1",
+   "field": "meta:generator",
+   "match": "mkdocs-material-(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

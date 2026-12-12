@@ -1,0 +1,35 @@
+{
+ "id": "haproxy",
+ "name": "HAProxy",
+ "vendor": "Haproxy",
+ "kind": "app",
+ "category": "Load balancer",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:haproxy:haproxy"
+ ],
+ "website": "https://www.haproxy.org/",
+ "eol": "haproxy",
+ "legacy": {
+  "geophone": "haproxy"
+ },
+ "rules": [
+  {
+   "id": "haproxy:1",
+   "field": "title",
+   "match": "^Statistics Report for HAProxy$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "haproxy:2",
+   "field": "body",
+   "match": "<h1><a href=\"http://www\\.haproxy\\.org/\" style=\"text-decoration: none;\">HAProxy version (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

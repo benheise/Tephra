@@ -1,0 +1,136 @@
+{
+ "id": "wordpress",
+ "name": "WordPress",
+ "vendor": "WordPress",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:wordpress:wordpress"
+ ],
+ "website": "https://wordpress.org/",
+ "eol": "wordpress",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "wordpress",
+  "hinterland": [
+   "WordPress"
+  ]
+ },
+ "rules": [
+  {
+   "id": "wordpress:1",
+   "field": "meta:generator",
+   "match": "^WordPress(?: (?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wordpress:2",
+   "field": "body",
+   "match": "/wp-(?:content|includes)/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wordpress:3",
+   "field": "header:link",
+   "match": "rel=\"https://api\\.w\\.org/\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:wp-link"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "wordpress:4",
+   "field": "body",
+   "match": "/wp-includes/js/wp-emoji-release\\.min\\.js\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)",
+   "version_only": true,
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wordpress:5",
+   "field": "body",
+   "match": "/wp-includes/css/dist/block-library/style\\.min\\.css\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)",
+   "version_only": true,
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wordpress:6",
+   "field": "header:x-redirect-by",
+   "match": "^WordPress",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:wp-redirect"
+   ]
+  },
+  {
+   "id": "wordpress:7",
+   "field": "header:x-pingback",
+   "match": "xmlrpc\\.php",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:wp-pingback"
+   ]
+  },
+  {
+   "id": "wordpress:9",
+   "field": "body",
+   "match": "/wp-content/|/wp-includes/",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-wp"
+   ]
+  },
+  {
+   "id": "wordpress:10",
+   "field": "script",
+   "match": "/wp-(?:content|includes)/",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:js-wp"
+   ]
+  },
+  {
+   "id": "wordpress:11",
+   "field": "meta:generator",
+   "match": "^WordPress ?(?P<v>[0-9.]+)?",
+   "confidence": 100,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "WordPress 6.4.2",
+     "version": "6.4.2"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:meta-wp"
+   ]
+  },
+  {
+   "id": "wordpress:12",
+   "field": "cookie",
+   "match": "^(?:wordpress_|wp-settings-)",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-wp"
+   ]
+  }
+ ]
+}

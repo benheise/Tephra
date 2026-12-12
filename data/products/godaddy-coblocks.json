@@ -1,0 +1,34 @@
+{
+ "id": "godaddy-coblocks",
+ "name": "GoDaddy CoBlocks",
+ "vendor": "Godaddy",
+ "kind": "app",
+ "category": "Unclassified",
+ "cpe": [
+  "cpe:2.3:a:godaddy:coblocks"
+ ],
+ "legacy": {
+  "hinterland": [
+   "GoDaddy CoBlocks"
+  ]
+ },
+ "rules": [
+  {
+   "id": "godaddy-coblocks:1",
+   "field": "body",
+   "match": "/wp-content/plugins/coblocks/dist/js/coblocks-animation\\.js\\?ver=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "wplab: 2.24.0 and 3.1.17, dist/js/coblocks-animation.js (the bundled GoDaddy Styles CSS carries its own version) (Hinterland v:wp-coblocks)",
+   "examples": [
+    {
+     "value": "<script src=\"https://www.example.org/wp-content/plugins/coblocks/dist/js/coblocks-animation.js?ver=2.24.0\" id=\"coblocks-animation-js\"></script>",
+     "version": "2.24.0"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:wp-coblocks"
+   ]
+  }
+ ]
+}

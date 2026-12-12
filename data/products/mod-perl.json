@@ -1,0 +1,27 @@
+{
+ "id": "mod-perl",
+ "name": "mod_perl",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "Library",
+ "cpe": [
+  "cpe:2.3:a:apache:mod_perl"
+ ],
+ "website": "https://perl.apache.org/",
+ "implies": [
+  "apache-httpd",
+  "perl"
+ ],
+ "legacy": {
+  "geophone": "mod-perl"
+ },
+ "rules": [
+  {
+   "id": "mod-perl:1",
+   "field": "header:server",
+   "match": "\\bmod_perl/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

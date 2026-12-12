@@ -1,0 +1,72 @@
+{
+ "id": "backbone",
+ "name": "Backbone.js",
+ "vendor": "Backbone Project",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:backbone_project:backbone"
+ ],
+ "website": "https://backbonejs.org/",
+ "npm": "backbone",
+ "cdnjs": "backbone.js",
+ "implies": [
+  "underscore"
+ ],
+ "legacy": {
+  "geophone": "backbone",
+  "hinterland": [
+   "Backbone.js"
+  ]
+ },
+ "rules": [
+  {
+   "id": "backbone:1",
+   "field": "js",
+   "match": "Backbone\\.js (?P<v>1\\.[0-9]+\\.[0-9]+)[\\t\\n\\f\\r ]+//",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "backbone:2",
+   "field": "js",
+   "match": "\\.VERSION=\"(?P<v>1\\.[0-9]+\\.[0-9]+)\";[0-9A-Za-z_$]+\\.\\$=[0-9A-Za-z_$]+;[0-9A-Za-z_$]+\\.noConflict=function\\(\\)\\{[0-9A-Za-z_$]+\\.Backbone=",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "backbone:3",
+   "field": "script",
+   "match": "(?i)(?:^|//)(?:cdnjs\\.cloudflare\\.com/ajax/libs/backbone\\.js/|cdn\\.jsdelivr\\.net/npm/backbone@|unpkg\\.com/backbone@)(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
+   "version_only": true,
+   "basis": "docs",
+   "evidence": "CDN path version (exact package release); the example version exists on that CDN (cdnjs: backbone.js) (npm: backbone) (Hinterland v:cdn-backbone)",
+   "examples": [
+    {
+     "value": "https://cdnjs.cloudflare.com/ajax/libs/backbone.js/1.4.1/backbone-min.js",
+     "version": "1.4.1"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:cdn-backbone"
+   ]
+  },
+  {
+   "id": "backbone:4",
+   "field": "script",
+   "match": "(?i)(?:^|/)(?:backbone)[.-](?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:[.-]min)?\\.js(?:[?#]|$)",
+   "version_only": true,
+   "basis": "docs",
+   "evidence": "release in the library file name (backbone-x.y.z[.min].js) (Hinterland v:file-backbone)",
+   "examples": [
+    {
+     "value": "/js/vendor/backbone-1.4.1.min.js",
+     "version": "1.4.1"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:file-backbone"
+   ]
+  }
+ ]
+}

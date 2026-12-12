@@ -1,0 +1,27 @@
+{
+ "id": "rstudio-server",
+ "name": "RStudio Server",
+ "kind": "app",
+ "category": "DevOps platform",
+ "roles": [
+  "devops"
+ ],
+ "legacy": {
+  "hinterland": [
+   "RStudio Server"
+  ]
+ },
+ "rules": [
+  {
+   "id": "rstudio-server:1",
+   "field": "title",
+   "match": "^RStudio",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-rstudio"
+   ]
+  }
+ ]
+}

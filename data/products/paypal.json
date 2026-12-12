@@ -1,0 +1,19 @@
+{
+ "id": "paypal",
+ "name": "PayPal",
+ "kind": "app",
+ "category": "Payments",
+ "website": "https://www.paypal.com/",
+ "legacy": {
+  "geophone": "paypal"
+ },
+ "rules": [
+  {
+   "id": "paypal:1",
+   "field": "script",
+   "match": "//www\\.paypal\\.com/sdk/js|//www\\.paypalobjects\\.com/api/checkout",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

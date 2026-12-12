@@ -1,0 +1,68 @@
+{
+ "id": "microsoft-ad-fs",
+ "name": "Microsoft AD FS",
+ "kind": "app",
+ "category": "Identity provider",
+ "roles": [
+  "idp"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Microsoft AD FS"
+  ]
+ },
+ "rules": [
+  {
+   "id": "microsoft-ad-fs:1",
+   "field": "cookie",
+   "match": "^MSIS",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-adfs"
+   ]
+  },
+  {
+   "id": "microsoft-ad-fs:2",
+   "field": "location",
+   "match": "(?i)/adfs/ls",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:l-adfs"
+   ]
+  },
+  {
+   "id": "microsoft-ad-fs:3",
+   "field": "path:/adfs/ls/idpinitiatedsignon.aspx.body",
+   "match": "(?i)/adfs/portal/|AD FS|idpinitiatedsignon",
+   "confidence": 90,
+   "probe": {
+    "path": "/adfs/ls/idpinitiatedsignon.aspx",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-adfs"
+   ]
+  },
+  {
+   "id": "microsoft-ad-fs:4",
+   "field": "path:/.well-known/openid-configuration.body",
+   "match": "(?i)\"issuer\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\"[^\"]*/adfs",
+   "confidence": 95,
+   "probe": {
+    "path": "/.well-known/openid-configuration",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-oidc-adfs"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "odoo",
+ "name": "Odoo",
+ "vendor": "Odoo",
+ "kind": "app",
+ "category": "ERP",
+ "cpe": [
+  "cpe:2.3:a:odoo:odoo"
+ ],
+ "website": "https://www.odoo.com/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "odoo",
+  "hinterland": [
+   "Odoo"
+  ]
+ },
+ "rules": [
+  {
+   "id": "odoo:1",
+   "field": "meta:generator",
+   "match": "^Odoo",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "odoo:2",
+   "field": "body",
+   "match": "<script[^>]*>[\\t\\n\\f\\r ]*var odoo = \\{",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "odoo:3",
+   "field": "title",
+   "match": "\\bOdoo\\b",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-odoo"
+   ]
+  }
+ ]
+}

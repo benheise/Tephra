@@ -1,0 +1,30 @@
+{
+ "id": "gatsby",
+ "name": "Gatsby",
+ "kind": "app",
+ "category": "Static site generator",
+ "website": "https://www.gatsbyjs.com/",
+ "npm": "gatsby",
+ "implies": [
+  "react"
+ ],
+ "legacy": {
+  "geophone": "gatsby"
+ },
+ "rules": [
+  {
+   "id": "gatsby:1",
+   "field": "body",
+   "match": "<div id=\"___gatsby\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "gatsby:2",
+   "field": "meta:generator",
+   "match": "^Gatsby (?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

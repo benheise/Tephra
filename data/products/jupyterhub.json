@@ -1,0 +1,56 @@
+{
+ "id": "jupyterhub",
+ "name": "JupyterHub",
+ "vendor": "Jupyter",
+ "kind": "app",
+ "category": "Notebook server",
+ "roles": [
+  "devops"
+ ],
+ "cpe": [
+  "cpe:2.3:a:jupyter:jupyterhub"
+ ],
+ "website": "https://jupyter.org/hub",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "jupyterhub",
+  "hinterland": [
+   "JupyterHub"
+  ]
+ },
+ "rules": [
+  {
+   "id": "jupyterhub:1",
+   "field": "title",
+   "match": "^JupyterHub$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "jupyterhub:2",
+   "field": "cookie",
+   "match": "^jupyterhub-session-id$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "jupyterhub:3",
+   "field": "header:x-jupyterhub-version",
+   "match": "^(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)$",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "quay.io/jupyterhub/jupyterhub 5.5.4, 6.1.1: X-JupyterHub-Version on every response (/, /hub/login, the 404) (Hinterland v:jupyterhub)",
+   "examples": [
+    {
+     "value": "5.5.4",
+     "version": "5.5.4"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:jupyterhub"
+   ]
+  }
+ ]
+}

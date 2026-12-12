@@ -1,0 +1,24 @@
+{
+ "id": "windows-ce",
+ "name": "Windows CE",
+ "kind": "os",
+ "category": "Operating system",
+ "legacy": {
+  "hinterland": [
+   "Windows CE"
+  ]
+ },
+ "rules": [
+  {
+   "id": "windows-ce:1",
+   "field": "header:server",
+   "match": "^Microsoft-WinCE/(?P<v>[0-9.]+)",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:wince"
+   ]
+  }
+ ]
+}

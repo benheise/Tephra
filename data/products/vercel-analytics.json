@@ -1,0 +1,26 @@
+{
+ "id": "vercel-analytics",
+ "name": "Vercel Analytics",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://vercel.com/analytics",
+ "legacy": {
+  "geophone": "vercel-analytics"
+ },
+ "rules": [
+  {
+   "id": "vercel-analytics:1",
+   "field": "script",
+   "match": "/_vercel/insights/script\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "vercel-analytics:2",
+   "field": "script",
+   "match": "/_vercel/speed-insights/script\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

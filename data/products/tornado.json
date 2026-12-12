@@ -1,0 +1,47 @@
+{
+ "id": "tornado",
+ "name": "Tornado",
+ "vendor": "Tornadoweb",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:tornadoweb:tornado"
+ ],
+ "website": "https://www.tornadoweb.org/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "tornado",
+  "hinterland": [
+   "Tornado"
+  ]
+ },
+ "rules": [
+  {
+   "id": "tornado:1",
+   "field": "header:server",
+   "match": "^TornadoServer(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "tornado:2",
+   "field": "cookie:_xsrf",
+   "match": "^2\\|[0-9a-f]{8}\\|",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "tornado:3",
+   "field": "header:server",
+   "match": "^TornadoServer/(?P<v>[0-9.]+)",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:tornado"
+   ]
+  }
+ ]
+}

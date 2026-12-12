@@ -1,0 +1,33 @@
+{
+ "id": "processwire",
+ "name": "ProcessWire",
+ "vendor": "Processwire",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:processwire:processwire"
+ ],
+ "website": "https://processwire.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "processwire"
+ },
+ "rules": [
+  {
+   "id": "processwire:1",
+   "field": "header:x-powered-by",
+   "match": "^ProcessWire CMS",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "processwire:2",
+   "field": "cookie",
+   "match": "^wire$|^wires$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

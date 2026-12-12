@@ -1,0 +1,22 @@
+{
+ "id": "ddos-guard",
+ "name": "DDoS-Guard",
+ "kind": "app",
+ "category": "WAF",
+ "roles": [
+  "waf"
+ ],
+ "website": "https://ddos-guard.net/",
+ "legacy": {
+  "geophone": "ddos-guard"
+ },
+ "rules": [
+  {
+   "id": "ddos-guard:1",
+   "field": "header:server",
+   "match": "(?i)^ddos-guard$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

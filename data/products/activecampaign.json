@@ -1,0 +1,19 @@
+{
+ "id": "activecampaign",
+ "name": "ActiveCampaign",
+ "kind": "app",
+ "category": "Marketing",
+ "website": "https://www.activecampaign.com/",
+ "legacy": {
+  "geophone": "activecampaign"
+ },
+ "rules": [
+  {
+   "id": "activecampaign:1",
+   "field": "script",
+   "match": "//[0-9A-Za-z_.]+\\.activehosted\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

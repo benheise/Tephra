@@ -1,0 +1,19 @@
+{
+ "id": "baidu-analytics",
+ "name": "Baidu Tongji",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://tongji.baidu.com/",
+ "legacy": {
+  "geophone": "baidu-analytics"
+ },
+ "rules": [
+  {
+   "id": "baidu-analytics:1",
+   "field": "script",
+   "match": "//hm\\.baidu\\.com/hm\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

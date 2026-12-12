@@ -1,0 +1,34 @@
+{
+ "id": "wp-duplicator",
+ "name": "Duplicator",
+ "vendor": "Snapcreek",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:awesomemotive:duplicator",
+  "cpe:2.3:a:snapcreek:duplicator"
+ ],
+ "website": "https://wordpress.org/plugins/duplicator/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-duplicator"
+ },
+ "rules": [
+  {
+   "id": "wp-duplicator:1",
+   "field": "body",
+   "match": "/wp-content/plugins/duplicator/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-duplicator:2",
+   "field": "body",
+   "match": "/wp-content/plugins/duplicator/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

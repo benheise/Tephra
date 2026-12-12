@@ -1,0 +1,61 @@
+{
+ "id": "phpmyadmin",
+ "name": "phpMyAdmin",
+ "vendor": "phpMyAdmin",
+ "kind": "app",
+ "category": "Database administration",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:phpmyadmin:phpmyadmin"
+ ],
+ "website": "https://www.phpmyadmin.net/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "phpmyadmin",
+  "hinterland": [
+   "phpMyAdmin"
+  ]
+ },
+ "rules": [
+  {
+   "id": "phpmyadmin:1",
+   "field": "cookie",
+   "match": "^phpMyAdmin$|^pma_",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "phpmyadmin:2",
+   "field": "title",
+   "match": "^phpMyAdmin$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "phpmyadmin:3",
+   "field": "body",
+   "match": "js/(?:dist/)?[0-9A-Za-z_/.-]+\\.js\\?v=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "phpmyadmin:4",
+   "field": "title",
+   "match": "phpMyAdmin",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-pma"
+   ]
+  }
+ ]
+}

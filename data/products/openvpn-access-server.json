@@ -1,0 +1,31 @@
+{
+ "id": "openvpn-access-server",
+ "name": "OpenVPN Access Server",
+ "vendor": "Openvpn",
+ "kind": "app",
+ "category": "VPN",
+ "roles": [
+  "vpn-portal"
+ ],
+ "cpe": [
+  "cpe:2.3:a:openvpn:openvpn_access_server"
+ ],
+ "legacy": {
+  "hinterland": [
+   "OpenVPN Access Server"
+  ]
+ },
+ "rules": [
+  {
+   "id": "openvpn-access-server:1",
+   "field": "title",
+   "match": "OpenVPN Access Server|^OpenVPN",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-openvpnas"
+   ]
+  }
+ ]
+}

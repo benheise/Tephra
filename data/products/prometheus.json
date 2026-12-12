@@ -1,0 +1,80 @@
+{
+ "id": "prometheus",
+ "name": "Prometheus",
+ "vendor": "Prometheus",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:prometheus:prometheus"
+ ],
+ "website": "https://prometheus.io/",
+ "eol": "prometheus",
+ "legacy": {
+  "geophone": "prometheus",
+  "hinterland": [
+   "Prometheus"
+  ]
+ },
+ "rules": [
+  {
+   "id": "prometheus:1",
+   "field": "title",
+   "match": "^Prometheus Time Series Collection and Processing Server$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "prometheus:2",
+   "field": "title",
+   "match": "^Prometheus$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "prometheus:3",
+   "field": "title",
+   "match": "^Prometheus(?: Time Series Collection and Processing Server)?$",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-prometheus"
+   ]
+  },
+  {
+   "id": "prometheus:4",
+   "field": "location",
+   "match": "^/graph$|/graph$",
+   "confidence": 75,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:l-prom"
+   ]
+  },
+  {
+   "id": "prometheus:5",
+   "field": "path:/api/v1/status/buildinfo.body",
+   "match": "\"version\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\"(?P<v>[0-9.]+)",
+   "and": [
+    {
+     "field": "path:/api/v1/status/buildinfo.body",
+     "match": "\"goVersion\""
+    }
+   ],
+   "confidence": 100,
+   "probe": {
+    "path": "/api/v1/status/buildinfo",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-prom"
+   ]
+  }
+ ]
+}

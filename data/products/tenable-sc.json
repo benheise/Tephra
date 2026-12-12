@@ -1,0 +1,28 @@
+{
+ "id": "tenable-sc",
+ "name": "Tenable.sc",
+ "vendor": "Tenable",
+ "kind": "app",
+ "category": "Security",
+ "cpe": [
+  "cpe:2.3:a:tenable:tenable.sc"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Tenable.sc"
+  ]
+ },
+ "rules": [
+  {
+   "id": "tenable-sc:1",
+   "field": "title",
+   "match": "Tenable\\.sc|SecurityCenter",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-tenablesc"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "supabase",
+ "name": "Supabase",
+ "kind": "app",
+ "category": "PaaS",
+ "website": "https://supabase.com/",
+ "legacy": {
+  "geophone": "supabase"
+ },
+ "rules": [
+  {
+   "id": "supabase:1",
+   "field": "body",
+   "match": "https://[a-z0-9]{20}\\.supabase\\.co\\b",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

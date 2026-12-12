@@ -1,0 +1,33 @@
+{
+ "id": "wp-gravity-forms",
+ "name": "Gravity Forms",
+ "vendor": "Gravityforms",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:gravityforms:gravity_forms"
+ ],
+ "website": "https://www.gravityforms.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-gravity-forms"
+ },
+ "rules": [
+  {
+   "id": "wp-gravity-forms:1",
+   "field": "body",
+   "match": "/wp-content/plugins/gravityforms/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-gravity-forms:2",
+   "field": "body",
+   "match": "/wp-content/plugins/gravityforms/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

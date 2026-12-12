@@ -1,0 +1,41 @@
+{
+ "id": "vault",
+ "name": "HashiCorp Vault",
+ "vendor": "HashiCorp",
+ "kind": "app",
+ "category": "Secrets management",
+ "roles": [
+  "secrets"
+ ],
+ "cpe": [
+  "cpe:2.3:a:hashicorp:vault"
+ ],
+ "website": "https://www.vaultproject.io/",
+ "eol": "hashicorp-vault",
+ "legacy": {
+  "geophone": "vault",
+  "hinterland": [
+   "HashiCorp Vault"
+  ]
+ },
+ "rules": [
+  {
+   "id": "vault:1",
+   "field": "body",
+   "match": "<meta name=\"vault/config/environment\"",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "vault:2",
+   "field": "title",
+   "match": "^Vault$",
+   "confidence": 80,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-vault"
+   ]
+  }
+ ]
+}

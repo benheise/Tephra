@@ -1,0 +1,19 @@
+{
+ "id": "livechat",
+ "name": "LiveChat",
+ "kind": "app",
+ "category": "Live chat",
+ "website": "https://www.livechat.com/",
+ "legacy": {
+  "geophone": "livechat"
+ },
+ "rules": [
+  {
+   "id": "livechat:1",
+   "field": "script",
+   "match": "//cdn\\.livechatinc\\.com/tracking\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

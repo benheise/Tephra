@@ -1,0 +1,26 @@
+{
+ "id": "posthog",
+ "name": "PostHog",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://posthog.com/",
+ "legacy": {
+  "geophone": "posthog"
+ },
+ "rules": [
+  {
+   "id": "posthog:1",
+   "field": "script",
+   "match": "//(?:us|eu)(?:-assets)?\\.i\\.posthog\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "posthog:2",
+   "field": "script",
+   "match": "//app\\.posthog\\.com/static/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

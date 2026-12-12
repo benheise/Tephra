@@ -1,0 +1,19 @@
+{
+ "id": "microsoft-httpapi",
+ "name": "Microsoft HTTP Server API",
+ "kind": "app",
+ "category": "Web server",
+ "website": "https://learn.microsoft.com/windows/win32/http/http-api-start-page",
+ "legacy": {
+  "geophone": "microsoft-httpapi"
+ },
+ "rules": [
+  {
+   "id": "microsoft-httpapi:1",
+   "field": "header:server",
+   "match": "^Microsoft-HTTPAPI(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

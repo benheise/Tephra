@@ -1,0 +1,61 @@
+{
+ "id": "zimbra",
+ "name": "Zimbra Collaboration",
+ "vendor": "Zimbra",
+ "kind": "app",
+ "category": "Webmail",
+ "roles": [
+  "mail"
+ ],
+ "cpe": [
+  "cpe:2.3:a:zimbra:collaboration"
+ ],
+ "website": "https://www.zimbra.com/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "zimbra",
+  "hinterland": [
+   "Zimbra Collaboration"
+  ]
+ },
+ "rules": [
+  {
+   "id": "zimbra:1",
+   "field": "cookie",
+   "match": "^ZM_TEST$|^ZM_AUTH_TOKEN$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "zimbra:2",
+   "field": "title",
+   "match": "^Zimbra Web Client Sign In$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "zimbra:3",
+   "field": "title",
+   "match": "\\bZimbra\\b",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-zimbra"
+   ]
+  },
+  {
+   "id": "zimbra:4",
+   "field": "cookie",
+   "match": "^ZM_(?:TEST|AUTH_TOKEN)$",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-zimbra"
+   ]
+  }
+ ]
+}

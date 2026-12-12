@@ -1,0 +1,90 @@
+{
+ "id": "splunk",
+ "name": "Splunk",
+ "vendor": "Splunk",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:splunk:splunk"
+ ],
+ "website": "https://www.splunk.com/",
+ "legacy": {
+  "geophone": "splunk",
+  "hinterland": [
+   "Splunk"
+  ]
+ },
+ "rules": [
+  {
+   "id": "splunk:1",
+   "field": "header:server",
+   "match": "^Splunkd$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "splunk:2",
+   "field": "cookie",
+   "match": "^splunkweb_csrf_token_[0-9]+$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "splunk:3",
+   "field": "title",
+   "match": "^Login \\| Splunk$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "splunk:4",
+   "field": "header:server",
+   "match": "^Splunkd",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:splunkd"
+   ]
+  },
+  {
+   "id": "splunk:5",
+   "field": "title",
+   "match": "\\bSplunk\\b",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-splunk"
+   ]
+  },
+  {
+   "id": "splunk:6",
+   "field": "cookie",
+   "match": "^splunkweb_csrf_token_",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-splunk"
+   ]
+  },
+  {
+   "id": "splunk:7",
+   "field": "cert.subject",
+   "match": "CN=SplunkServerDefaultCert|O=SplunkUser",
+   "confidence": 95,
+   "tags": [
+    "default-cert"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:x-splunk"
+   ]
+  }
+ ]
+}

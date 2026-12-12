@@ -1,0 +1,22 @@
+{
+ "id": "wordpress-com",
+ "name": "WordPress.com",
+ "kind": "app",
+ "category": "Hosting",
+ "website": "https://wordpress.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wordpress-com"
+ },
+ "rules": [
+  {
+   "id": "wordpress-com:1",
+   "field": "header:host-header",
+   "match": "^WordPress\\.com$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

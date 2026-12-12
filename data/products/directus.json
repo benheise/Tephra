@@ -1,0 +1,27 @@
+{
+ "id": "directus",
+ "name": "Directus",
+ "vendor": "Monospace",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:monospace:directus"
+ ],
+ "website": "https://directus.io/",
+ "npm": "directus",
+ "implies": [
+  "nodejs"
+ ],
+ "legacy": {
+  "geophone": "directus"
+ },
+ "rules": [
+  {
+   "id": "directus:1",
+   "field": "header:x-powered-by",
+   "match": "^Directus",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

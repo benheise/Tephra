@@ -1,0 +1,25 @@
+{
+ "id": "netlify",
+ "name": "Netlify",
+ "kind": "app",
+ "category": "Hosting",
+ "website": "https://www.netlify.com/",
+ "legacy": {
+  "geophone": "netlify"
+ },
+ "rules": [
+  {
+   "id": "netlify:1",
+   "field": "header:server",
+   "match": "(?i)^netlify$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "netlify:2",
+   "field": "header:x-nf-request-id",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

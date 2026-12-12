@@ -1,0 +1,47 @@
+{
+ "id": "dokuwiki",
+ "name": "DokuWiki",
+ "vendor": "Dokuwiki",
+ "kind": "app",
+ "category": "Wiki",
+ "cpe": [
+  "cpe:2.3:a:dokuwiki:dokuwiki"
+ ],
+ "website": "https://www.dokuwiki.org/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "dokuwiki",
+  "hinterland": [
+   "DokuWiki"
+  ]
+ },
+ "rules": [
+  {
+   "id": "dokuwiki:1",
+   "field": "meta:generator",
+   "match": "^DokuWiki",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "dokuwiki:2",
+   "field": "cookie",
+   "match": "^DokuWiki$|^DW[0-9a-f]{32}$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "dokuwiki:3",
+   "field": "meta:generator",
+   "match": "DokuWiki",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:meta-dokuwiki"
+   ]
+  }
+ ]
+}

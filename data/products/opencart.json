@@ -1,0 +1,33 @@
+{
+ "id": "opencart",
+ "name": "OpenCart",
+ "vendor": "Opencart",
+ "kind": "app",
+ "category": "E-commerce",
+ "cpe": [
+  "cpe:2.3:a:opencart:opencart"
+ ],
+ "website": "https://www.opencart.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "opencart"
+ },
+ "rules": [
+  {
+   "id": "opencart:1",
+   "field": "body",
+   "match": "Powered By <a href=\"https?://www\\.opencart\\.com\">OpenCart</a>",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "opencart:2",
+   "field": "cookie",
+   "match": "^OCSESSID$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

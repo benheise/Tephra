@@ -1,0 +1,23 @@
+{
+ "id": "canvas-lms",
+ "name": "Canvas LMS",
+ "vendor": "Instructure",
+ "kind": "app",
+ "category": "Learning management",
+ "cpe": [
+  "cpe:2.3:a:instructure:canvas_learning_management_service"
+ ],
+ "website": "https://www.instructure.com/canvas",
+ "legacy": {
+  "geophone": "canvas-lms"
+ },
+ "rules": [
+  {
+   "id": "canvas-lms:1",
+   "field": "cookie",
+   "match": "^_normandy_session$|^canvas_session$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

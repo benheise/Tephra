@@ -1,0 +1,43 @@
+{
+ "id": "werkzeug",
+ "name": "Werkzeug",
+ "vendor": "Palletsprojects",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:palletsprojects:werkzeug"
+ ],
+ "website": "https://werkzeug.palletsprojects.com/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "werkzeug",
+  "hinterland": [
+   "Werkzeug"
+  ]
+ },
+ "rules": [
+  {
+   "id": "werkzeug:1",
+   "field": "header:server",
+   "match": "(?i)^werkzeug(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "werkzeug:2",
+   "field": "header:server",
+   "match": "^Werkzeug/(?P<v>[0-9.]+)",
+   "confidence": 90,
+   "roles": [
+    "dev-server"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:werkzeug"
+   ]
+  }
+ ]
+}

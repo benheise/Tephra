@@ -1,0 +1,20 @@
+{
+ "id": "flatpickr",
+ "name": "flatpickr",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://flatpickr.js.org/",
+ "npm": "flatpickr",
+ "legacy": {
+  "geophone": "flatpickr"
+ },
+ "rules": [
+  {
+   "id": "flatpickr:1",
+   "field": "js",
+   "match": "/\\* flatpickr v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+),",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

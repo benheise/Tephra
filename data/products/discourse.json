@@ -1,0 +1,33 @@
+{
+ "id": "discourse",
+ "name": "Discourse",
+ "vendor": "Discourse",
+ "kind": "app",
+ "category": "Forum",
+ "cpe": [
+  "cpe:2.3:a:discourse:discourse"
+ ],
+ "website": "https://www.discourse.org/",
+ "implies": [
+  "rails"
+ ],
+ "legacy": {
+  "geophone": "discourse"
+ },
+ "rules": [
+  {
+   "id": "discourse:1",
+   "field": "meta:generator",
+   "match": "^Discourse (?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "discourse:2",
+   "field": "meta:discourse_theme_id",
+   "match": ".",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

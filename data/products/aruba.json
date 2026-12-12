@@ -1,0 +1,28 @@
+{
+ "id": "aruba",
+ "name": "Aruba",
+ "kind": "app",
+ "category": "Network appliance",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Aruba"
+  ]
+ },
+ "rules": [
+  {
+   "id": "aruba:1",
+   "field": "title",
+   "match": "\\bAruba\\b",
+   "confidence": 70,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-aruba"
+   ]
+  }
+ ]
+}

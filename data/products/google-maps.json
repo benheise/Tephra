@@ -1,0 +1,19 @@
+{
+ "id": "google-maps",
+ "name": "Google Maps",
+ "kind": "app",
+ "category": "Maps",
+ "website": "https://developers.google.com/maps",
+ "legacy": {
+  "geophone": "google-maps"
+ },
+ "rules": [
+  {
+   "id": "google-maps:1",
+   "field": "script",
+   "match": "//maps\\.googleapis\\.com/maps/api/js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

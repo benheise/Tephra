@@ -1,0 +1,33 @@
+{
+ "id": "wp-ninja-forms",
+ "name": "Ninja Forms",
+ "vendor": "Ninjaforms",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:ninjaforms:ninja_forms"
+ ],
+ "website": "https://wordpress.org/plugins/ninja-forms/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-ninja-forms"
+ },
+ "rules": [
+  {
+   "id": "wp-ninja-forms:1",
+   "field": "body",
+   "match": "/wp-content/plugins/ninja\\-forms/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-ninja-forms:2",
+   "field": "body",
+   "match": "/wp-content/plugins/ninja\\-forms/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

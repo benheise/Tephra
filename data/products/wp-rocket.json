@@ -1,0 +1,36 @@
+{
+ "id": "wp-rocket",
+ "name": "WP Rocket",
+ "kind": "app",
+ "category": "CMS",
+ "website": "https://wp-rocket.me/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-rocket"
+ },
+ "rules": [
+  {
+   "id": "wp-rocket:1",
+   "field": "body",
+   "match": "/wp-content/plugins/wp\\-rocket/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-rocket:2",
+   "field": "body",
+   "match": "/wp-content/plugins/wp\\-rocket/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-rocket:3",
+   "field": "body",
+   "match": "<!-- This website is like a Rocket, isn\\'t it\\?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

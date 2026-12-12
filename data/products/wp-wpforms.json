@@ -1,0 +1,33 @@
+{
+ "id": "wp-wpforms",
+ "name": "WPForms",
+ "vendor": "Wpforms",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:wpforms:contact_form"
+ ],
+ "website": "https://wpforms.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-wpforms"
+ },
+ "rules": [
+  {
+   "id": "wp-wpforms:1",
+   "field": "body",
+   "match": "/wp-content/plugins/wpforms\\-lite/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-wpforms:2",
+   "field": "body",
+   "match": "/wp-content/plugins/wpforms\\-lite/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

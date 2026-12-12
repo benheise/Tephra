@@ -1,0 +1,26 @@
+{
+ "id": "vimeo-player",
+ "name": "Vimeo",
+ "kind": "app",
+ "category": "Video player",
+ "website": "https://vimeo.com/",
+ "legacy": {
+  "geophone": "vimeo-player"
+ },
+ "rules": [
+  {
+   "id": "vimeo-player:1",
+   "field": "script",
+   "match": "//player\\.vimeo\\.com/api/player\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "vimeo-player:2",
+   "field": "body",
+   "match": "<iframe[^>]+src=\"https://player\\.vimeo\\.com/video/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

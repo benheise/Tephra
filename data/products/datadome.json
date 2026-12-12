@@ -1,0 +1,38 @@
+{
+ "id": "datadome",
+ "name": "DataDome",
+ "kind": "app",
+ "category": "Security",
+ "website": "https://datadome.co/",
+ "legacy": {
+  "geophone": "datadome"
+ },
+ "rules": [
+  {
+   "id": "datadome:1",
+   "field": "script",
+   "match": "//js\\.datadome\\.co/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "datadome:2",
+   "field": "cookie",
+   "match": "^datadome$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "datadome:3",
+   "field": "header:x-datadome",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "datadome:4",
+   "field": "header:x-dd-b",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

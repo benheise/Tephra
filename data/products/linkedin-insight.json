@@ -1,0 +1,19 @@
+{
+ "id": "linkedin-insight",
+ "name": "LinkedIn Insight Tag",
+ "kind": "app",
+ "category": "Advertising",
+ "website": "https://business.linkedin.com/marketing-solutions/insight-tag",
+ "legacy": {
+  "geophone": "linkedin-insight"
+ },
+ "rules": [
+  {
+   "id": "linkedin-insight:1",
+   "field": "script",
+   "match": "//snap\\.licdn\\.com/li\\.lms-analytics/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

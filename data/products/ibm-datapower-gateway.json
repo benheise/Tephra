@@ -1,0 +1,28 @@
+{
+ "id": "ibm-datapower-gateway",
+ "name": "IBM DataPower Gateway",
+ "vendor": "IBM",
+ "kind": "app",
+ "category": "Reverse proxy",
+ "cpe": [
+  "cpe:2.3:a:ibm:datapower_gateway"
+ ],
+ "legacy": {
+  "hinterland": [
+   "IBM DataPower Gateway"
+  ]
+ },
+ "rules": [
+  {
+   "id": "ibm-datapower-gateway:1",
+   "field": "header:x-backside-transport",
+   "match": "^(?:OK|FAIL)",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:datapower"
+   ]
+  }
+ ]
+}

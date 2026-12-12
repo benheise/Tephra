@@ -1,0 +1,34 @@
+{
+ "id": "istio",
+ "name": "Istio",
+ "vendor": "Istio",
+ "kind": "app",
+ "category": "Container management",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:istio:istio"
+ ],
+ "implies": [
+  "envoy"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Istio"
+  ]
+ },
+ "rules": [
+  {
+   "id": "istio:1",
+   "field": "header:server",
+   "match": "^istio-envoy",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:istio"
+   ]
+  }
+ ]
+}

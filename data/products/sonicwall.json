@@ -1,0 +1,36 @@
+{
+ "id": "sonicwall",
+ "name": "SonicWall",
+ "kind": "app",
+ "category": "VPN",
+ "roles": [
+  "vpn-portal"
+ ],
+ "website": "https://www.sonicwall.com/",
+ "legacy": {
+  "geophone": "sonicwall"
+ },
+ "rules": [
+  {
+   "id": "sonicwall:1",
+   "field": "header:server",
+   "match": "(?i)SonicWALL",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "sonicwall:2",
+   "field": "url",
+   "match": "/cgi-bin/welcome",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "sonicwall:3",
+   "field": "title",
+   "match": "^SonicWall - Virtual Office$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

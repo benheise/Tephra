@@ -1,0 +1,33 @@
+{
+ "id": "mantisbt",
+ "name": "MantisBT",
+ "vendor": "Mantisbt",
+ "kind": "app",
+ "category": "Issue tracker",
+ "cpe": [
+  "cpe:2.3:a:mantisbt:mantisbt"
+ ],
+ "website": "https://mantisbt.org/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "mantisbt"
+ },
+ "rules": [
+  {
+   "id": "mantisbt:1",
+   "field": "cookie",
+   "match": "^MANTIS_",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "mantisbt:2",
+   "field": "body",
+   "match": "Powered by Mantis Bug Tracker",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

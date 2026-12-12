@@ -1,0 +1,47 @@
+{
+ "id": "payara",
+ "name": "Payara Server",
+ "vendor": "Payara",
+ "kind": "app",
+ "category": "Application server",
+ "cpe": [
+  "cpe:2.3:a:payara:payara"
+ ],
+ "website": "https://www.payara.fish/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "payara",
+  "hinterland": [
+   "Payara Server"
+  ]
+ },
+ "rules": [
+  {
+   "id": "payara:1",
+   "field": "header:server",
+   "match": "(?i)^Payara Server(?:[\\t\\n\\f\\r ]+(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "payara:2",
+   "field": "header:x-powered-by",
+   "match": "(?i)Payara Server(?:[\\t\\n\\f\\r ]+(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "payara:3",
+   "field": "header:server",
+   "match": "^Payara",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:payara"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "underscore",
+ "name": "Underscore.js",
+ "vendor": "Underscorejs",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:underscorejs:underscore"
+ ],
+ "website": "https://underscorejs.org/",
+ "npm": "underscore",
+ "cdnjs": "underscore.js",
+ "legacy": {
+  "geophone": "underscore"
+ },
+ "rules": [
+  {
+   "id": "underscore:1",
+   "field": "js",
+   "match": "Underscore\\.js (?P<v>1\\.[0-9]+\\.[0-9]+)[\\t\\n\\f\\r ]+//[\\t\\n\\f\\r ]+https?://underscorejs\\.org",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

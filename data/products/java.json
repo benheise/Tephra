@@ -1,0 +1,26 @@
+{
+ "id": "java",
+ "name": "Java",
+ "kind": "app",
+ "category": "Programming language",
+ "website": "https://www.java.com/",
+ "legacy": {
+  "geophone": "java",
+  "hinterland": [
+   "Java"
+  ]
+ },
+ "rules": [
+  {
+   "id": "java:1",
+   "field": "cookie",
+   "match": "^JSESSIONID$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:c-java"
+   ],
+   "confidence": 70
+  }
+ ]
+}

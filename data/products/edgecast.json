@@ -1,0 +1,22 @@
+{
+ "id": "edgecast",
+ "name": "Edgio (Edgecast)",
+ "kind": "app",
+ "category": "CDN",
+ "roles": [
+  "cdn"
+ ],
+ "website": "https://edg.io/",
+ "legacy": {
+  "geophone": "edgecast"
+ },
+ "rules": [
+  {
+   "id": "edgecast:1",
+   "field": "header:server",
+   "match": "^(?:ECAcc|ECS|ECD) \\(",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

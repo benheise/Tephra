@@ -1,0 +1,27 @@
+{
+ "id": "unifi",
+ "name": "UniFi Network",
+ "vendor": "Ui",
+ "kind": "app",
+ "category": "Network appliance",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:ui:unifi_network_application"
+ ],
+ "website": "https://ui.com/",
+ "legacy": {
+  "geophone": "unifi"
+ },
+ "rules": [
+  {
+   "id": "unifi:1",
+   "field": "body",
+   "match": "<title>UniFi Network</title>|<title>UniFi OS</title>",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

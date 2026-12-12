@@ -1,0 +1,40 @@
+{
+ "id": "mod-ssl",
+ "name": "mod_ssl",
+ "vendor": "Modssl",
+ "kind": "app",
+ "category": "Library",
+ "cpe": [
+  "cpe:2.3:a:modssl:mod_ssl"
+ ],
+ "website": "https://httpd.apache.org/docs/current/mod/mod_ssl.html",
+ "implies": [
+  "apache-httpd"
+ ],
+ "legacy": {
+  "geophone": "mod-ssl",
+  "hinterland": [
+   "mod_ssl"
+  ]
+ },
+ "rules": [
+  {
+   "id": "mod-ssl:1",
+   "field": "header:server",
+   "match": "\\bmod_ssl/(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "mod-ssl:2",
+   "field": "header:server",
+   "match": "mod_ssl/(?P<v>[0-9.]+)",
+   "confidence": 80,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:modssl-comp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "id": "ivanti-connect-secure",
+ "name": "Ivanti Connect Secure",
+ "vendor": "Ivanti",
+ "kind": "app",
+ "category": "VPN",
+ "roles": [
+  "edge-appliance",
+  "vpn-portal"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:ivanti:connect_secure"
+ ],
+ "website": "https://www.ivanti.com/products/connect-secure-vpn",
+ "legacy": {
+  "geophone": "ivanti-connect-secure",
+  "hinterland": [
+   "Ivanti Connect Secure"
+  ]
+ },
+ "rules": [
+  {
+   "id": "ivanti-connect-secure:1",
+   "field": "url",
+   "match": "/dana-na/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "ivanti-connect-secure:2",
+   "field": "body",
+   "match": "/dana-na/auth/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "ivanti-connect-secure:3",
+   "field": "cookie",
+   "match": "^DSSignInURL$|^DSID$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "ivanti-connect-secure:4",
+   "field": "title",
+   "match": "Pulse Connect Secure|Ivanti Connect Secure|Pulse Secure",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-ivanti"
+   ]
+  },
+  {
+   "id": "ivanti-connect-secure:5",
+   "field": "body",
+   "match": "/dana-na/",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-ivanti"
+   ]
+  },
+  {
+   "id": "ivanti-connect-secure:6",
+   "field": "cookie",
+   "match": "^(?:DSSignInURL|DSID|DSLastAccess|DSFirstAccess)$",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-ivanti"
+   ]
+  },
+  {
+   "id": "ivanti-connect-secure:7",
+   "field": "location",
+   "match": "/dana-na/",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:l-ivanti"
+   ]
+  },
+  {
+   "id": "ivanti-connect-secure:8",
+   "field": "path:/dana-na/auth/url_default/welcome.cgi.body",
+   "match": "(?i)dana-na|Pulse Secure|Ivanti",
+   "confidence": 90,
+   "probe": {
+    "path": "/dana-na/auth/url_default/welcome.cgi",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-ivanti"
+   ]
+  }
+ ]
+}

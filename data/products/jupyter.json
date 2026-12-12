@@ -1,0 +1,46 @@
+{
+ "id": "jupyter",
+ "name": "Jupyter",
+ "vendor": "Jupyter",
+ "kind": "app",
+ "category": "Notebook server",
+ "roles": [
+  "devops"
+ ],
+ "cpe": [
+  "cpe:2.3:a:jupyter:notebook"
+ ],
+ "website": "https://jupyter.org/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "jupyter",
+  "hinterland": [
+   "Jupyter"
+  ]
+ },
+ "rules": [
+  {
+   "id": "jupyter:1",
+   "field": "body",
+   "match": "id=\"jupyter-config-data\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "jupyter:2",
+   "field": "title",
+   "match": "^(?:Jupyter(?:Lab| Notebook|Hub)?|Home Page - Select or create a notebook)",
+   "confidence": 90,
+   "roles": [
+    "shadow-it"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-jupyter"
+   ]
+  }
+ ]
+}

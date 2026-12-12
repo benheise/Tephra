@@ -1,0 +1,28 @@
+{
+ "id": "fortinet-fortigate",
+ "name": "Fortinet FortiGate",
+ "kind": "hw",
+ "category": "Firewall",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Fortinet FortiGate"
+  ]
+ },
+ "rules": [
+  {
+   "id": "fortinet-fortigate:1",
+   "field": "header:server",
+   "match": "^xxxxxxxx-xxxxx$",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:fortios"
+   ]
+  }
+ ]
+}

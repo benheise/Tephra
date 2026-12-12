@@ -1,0 +1,1986 @@
+{
+ "_note": "Written by tephra verify-cpe: each CPE stem was found in the NVD CPE dictionary on the date given; names counts its entries; deprecated means every entry is deprecated.",
+ "cpe": {
+  "cpe:2.3:a:acme:mini_httpd": {
+   "checked": "2026-12-12",
+   "names": 34
+  },
+  "cpe:2.3:a:acme:thttpd": {
+   "checked": "2026-12-12",
+   "names": 40
+  },
+  "cpe:2.3:a:adguard:adguardhome": {
+   "checked": "2026-12-12",
+   "names": 253
+  },
+  "cpe:2.3:a:adminer:adminer": {
+   "checked": "2026-12-12",
+   "names": 81
+  },
+  "cpe:2.3:a:adobe:coldfusion": {
+   "checked": "2026-12-12",
+   "names": 228
+  },
+  "cpe:2.3:a:adobe:commerce": {
+   "checked": "2026-12-12",
+   "names": 137
+  },
+  "cpe:2.3:a:adobe:experience_manager": {
+   "checked": "2026-12-12",
+   "names": 290
+  },
+  "cpe:2.3:a:agendaless:waitress": {
+   "checked": "2026-12-12",
+   "names": 45
+  },
+  "cpe:2.3:a:aioseo:all_in_one_seo": {
+   "checked": "2026-12-12",
+   "names": 279
+  },
+  "cpe:2.3:a:alibaba:tengine": {
+   "checked": "2026-12-12",
+   "names": 35
+  },
+  "cpe:2.3:a:alinto:sogo": {
+   "checked": "2026-12-12",
+   "names": 137
+  },
+  "cpe:2.3:a:allegrosoft:rompager": {
+   "checked": "2026-12-12",
+   "names": 4
+  },
+  "cpe:2.3:a:angular:angular": {
+   "checked": "2026-12-12",
+   "names": 1342,
+   "deprecated_by": [
+    "cpe:2.3:a:angularjs:angularjs"
+   ]
+  },
+  "cpe:2.3:a:angularjs:angular.js": {
+   "checked": "2026-12-12",
+   "names": 209,
+   "deprecated_by": [
+    "cpe:2.3:a:angularjs:angularjs"
+   ]
+  },
+  "cpe:2.3:a:angularjs:angularjs": {
+   "checked": "2026-12-12",
+   "names": 832,
+   "deprecated_by": [
+    "cpe:2.3:a:angular:angular"
+   ]
+  },
+  "cpe:2.3:a:apache:activemq": {
+   "checked": "2026-12-12",
+   "names": 126
+  },
+  "cpe:2.3:a:apache:airflow": {
+   "checked": "2026-12-12",
+   "names": 238
+  },
+  "cpe:2.3:a:apache:apisix": {
+   "checked": "2026-12-12",
+   "names": 75
+  },
+  "cpe:2.3:a:apache:couchdb": {
+   "checked": "2026-12-12",
+   "names": 106
+  },
+  "cpe:2.3:a:apache:flink": {
+   "checked": "2026-12-12",
+   "names": 250
+  },
+  "cpe:2.3:a:apache:guacamole": {
+   "checked": "2026-12-12",
+   "names": 74
+  },
+  "cpe:2.3:a:apache:http_server": {
+   "checked": "2026-12-12",
+   "names": 278,
+   "deprecated_by": [
+    "cpe:2.3:a:oracle:http_server"
+   ]
+  },
+  "cpe:2.3:a:apache:jspwiki": {
+   "checked": "2026-12-12",
+   "names": 114
+  },
+  "cpe:2.3:a:apache:mod_fcgid": {
+   "checked": "2026-12-12",
+   "names": 10
+  },
+  "cpe:2.3:a:apache:mod_perl": {
+   "checked": "2026-12-12",
+   "names": 64
+  },
+  "cpe:2.3:a:apache:nifi": {
+   "checked": "2026-12-12",
+   "names": 210
+  },
+  "cpe:2.3:a:apache:solr": {
+   "checked": "2026-12-12",
+   "names": 138
+  },
+  "cpe:2.3:a:apache:spark": {
+   "checked": "2026-12-12",
+   "names": 262
+  },
+  "cpe:2.3:a:apache:struts": {
+   "checked": "2026-12-12",
+   "names": 215
+  },
+  "cpe:2.3:a:apache:superset": {
+   "checked": "2026-12-12",
+   "names": 289
+  },
+  "cpe:2.3:a:apache:tomcat": {
+   "checked": "2026-12-12",
+   "names": 822
+  },
+  "cpe:2.3:a:apache:tomcat_jk_connector": {
+   "checked": "2026-12-12",
+   "names": 16
+  },
+  "cpe:2.3:a:apache:traffic_server": {
+   "checked": "2026-12-12",
+   "names": 231
+  },
+  "cpe:2.3:a:apple:cups": {
+   "checked": "2026-12-12",
+   "names": 140
+  },
+  "cpe:2.3:a:argoproj:argo_cd": {
+   "checked": "2026-12-12",
+   "names": 585
+  },
+  "cpe:2.3:a:atlassian:bamboo": {
+   "checked": "2026-12-12",
+   "names": 380
+  },
+  "cpe:2.3:a:atlassian:bitbucket": {
+   "checked": "2026-12-12",
+   "names": 493
+  },
+  "cpe:2.3:a:atlassian:confluence_data_center": {
+   "checked": "2026-12-12",
+   "names": 602
+  },
+  "cpe:2.3:a:atlassian:confluence_server": {
+   "checked": "2026-12-12",
+   "names": 501
+  },
+  "cpe:2.3:a:atlassian:crowd": {
+   "checked": "2026-12-12",
+   "names": 280
+  },
+  "cpe:2.3:a:atlassian:jira": {
+   "checked": "2026-12-12",
+   "names": 598,
+   "deprecated_by": [
+    "cpe:2.3:a:atlassian:jira_server"
+   ]
+  },
+  "cpe:2.3:a:atlassian:jira_data_center": {
+   "checked": "2026-12-12",
+   "names": 393
+  },
+  "cpe:2.3:a:atlassian:jira_server": {
+   "checked": "2026-12-12",
+   "names": 309
+  },
+  "cpe:2.3:a:authelia:authelia": {
+   "checked": "2026-12-12",
+   "names": 225
+  },
+  "cpe:2.3:a:automattic:akismet": {
+   "checked": "2026-12-12",
+   "names": 55
+  },
+  "cpe:2.3:a:automattic:jetpack": {
+   "checked": "2026-12-12",
+   "names": 372
+  },
+  "cpe:2.3:a:automattic:woopayments": {
+   "checked": "2026-12-12",
+   "names": 133
+  },
+  "cpe:2.3:a:automattic:wp_super_cache": {
+   "checked": "2026-12-12",
+   "names": 91
+  },
+  "cpe:2.3:a:autoptimize:autoptimize": {
+   "checked": "2026-12-12",
+   "names": 84
+  },
+  "cpe:2.3:a:awesomemotive:duplicator": {
+   "checked": "2026-12-12",
+   "names": 470
+  },
+  "cpe:2.3:a:axios:axios": {
+   "checked": "2026-12-12",
+   "names": 136
+  },
+  "cpe:2.3:a:backbone_project:backbone": {
+   "checked": "2026-12-12",
+   "names": 30
+  },
+  "cpe:2.3:a:barracuda:web_application_firewall": {
+   "checked": "2026-12-12",
+   "names": 2
+  },
+  "cpe:2.3:a:bbpress:bbpress": {
+   "checked": "2026-12-12",
+   "names": 38
+  },
+  "cpe:2.3:a:bitrix24:bitrix_site_manager": {
+   "checked": "2026-12-12",
+   "names": 2
+  },
+  "cpe:2.3:a:bitwarden:bitwarden": {
+   "checked": "2026-12-12",
+   "names": 36
+  },
+  "cpe:2.3:a:bludit:bludit": {
+   "checked": "2026-12-12",
+   "names": 113
+  },
+  "cpe:2.3:a:boa:boa": {
+   "checked": "2026-12-12",
+   "names": 7
+  },
+  "cpe:2.3:a:bold-themes:bold_page_builder": {
+   "checked": "2026-12-12",
+   "names": 320
+  },
+  "cpe:2.3:a:boldgrid:w3_total_cache": {
+   "checked": "2026-12-12",
+   "names": 98
+  },
+  "cpe:2.3:a:bookstackapp:bookstack": {
+   "checked": "2026-12-12",
+   "names": 238
+  },
+  "cpe:2.3:a:bootstrap-table:bootstrap_table": {
+   "checked": "2026-12-12",
+   "names": 61
+  },
+  "cpe:2.3:a:brainstormforce:astra": {
+   "checked": "2026-12-12",
+   "names": 318
+  },
+  "cpe:2.3:a:broadcom:rabbitmq_server": {
+   "checked": "2026-12-12",
+   "names": 603
+  },
+  "cpe:2.3:a:broadcom:siteminder": {
+   "checked": "2026-12-12",
+   "names": 5
+  },
+  "cpe:2.3:a:buddypress:buddypress": {
+   "checked": "2026-12-12",
+   "names": 249
+  },
+  "cpe:2.3:a:cacti:cacti": {
+   "checked": "2026-12-12",
+   "names": 123
+  },
+  "cpe:2.3:a:caddyserver:caddy": {
+   "checked": "2026-12-12",
+   "names": 142
+  },
+  "cpe:2.3:a:cakephp:cakephp": {
+   "checked": "2026-12-12",
+   "names": 599
+  },
+  "cpe:2.3:a:caucho:resin": {
+   "checked": "2026-12-12",
+   "names": 99
+  },
+  "cpe:2.3:a:cesanta:mongoose": {
+   "checked": "2026-12-12",
+   "names": 59
+  },
+  "cpe:2.3:a:chartjs:chart.js": {
+   "checked": "2026-12-12",
+   "names": 58
+  },
+  "cpe:2.3:a:checkmk:checkmk": {
+   "checked": "2026-12-12",
+   "names": 352
+  },
+  "cpe:2.3:a:cherokee-project:cherokee_web_server": {
+   "checked": "2026-12-12",
+   "names": 16
+  },
+  "cpe:2.3:a:cherrypy:cherrypy": {
+   "checked": "2026-12-12",
+   "names": 3
+  },
+  "cpe:2.3:a:cisco:adaptive_security_appliance_software": {
+   "checked": "2026-12-12",
+   "names": 680,
+   "deprecated": true,
+   "deprecated_by": [
+    "cpe:2.3:o:cisco:adaptive_security_appliance_software"
+   ]
+  },
+  "cpe:2.3:a:cisco:identity_services_engine": {
+   "checked": "2026-12-12",
+   "names": 275
+  },
+  "cpe:2.3:a:cisco:integrated_management_controller": {
+   "checked": "2026-12-12",
+   "names": 12
+  },
+  "cpe:2.3:a:cisco:unified_communications_manager": {
+   "checked": "2026-12-12",
+   "names": 335
+  },
+  "cpe:2.3:a:citrix:netscaler_application_delivery_controller": {
+   "checked": "2026-12-12",
+   "names": 108
+  },
+  "cpe:2.3:a:citrix:netscaler_gateway": {
+   "checked": "2026-12-12",
+   "names": 59
+  },
+  "cpe:2.3:a:citrix:storefront_server": {
+   "checked": "2026-12-12",
+   "names": 26
+  },
+  "cpe:2.3:a:ckeditor:ckeditor": {
+   "checked": "2026-12-12",
+   "names": 140
+  },
+  "cpe:2.3:a:cockpit-project:cockpit": {
+   "checked": "2026-12-12",
+   "names": 230
+  },
+  "cpe:2.3:a:codeigniter:codeigniter": {
+   "checked": "2026-12-12",
+   "names": 146
+  },
+  "cpe:2.3:a:codemirror:codemirror": {
+   "checked": "2026-12-12",
+   "names": 148
+  },
+  "cpe:2.3:a:coder:code-server": {
+   "checked": "2026-12-12",
+   "names": 32
+  },
+  "cpe:2.3:a:colorlib:fancybox": {
+   "checked": "2026-12-12",
+   "names": 54
+  },
+  "cpe:2.3:a:concretecms:concrete_cms": {
+   "checked": "2026-12-12",
+   "names": 134
+  },
+  "cpe:2.3:a:connectwise:screenconnect": {
+   "checked": "2026-12-12",
+   "names": 144
+  },
+  "cpe:2.3:a:contao:contao": {
+   "checked": "2026-12-12",
+   "names": 637
+  },
+  "cpe:2.3:a:cpanel:cpanel": {
+   "checked": "2026-12-12",
+   "names": 1330
+  },
+  "cpe:2.3:a:craftcms:craft_cms": {
+   "checked": "2026-12-12",
+   "names": 1609
+  },
+  "cpe:2.3:a:crushftp:crushftp": {
+   "checked": "2026-12-12",
+   "names": 292
+  },
+  "cpe:2.3:a:cure53:dompurify": {
+   "checked": "2026-12-12",
+   "names": 135
+  },
+  "cpe:2.3:a:d3.js_project:d3.js": {
+   "checked": "2026-12-12",
+   "names": 2
+  },
+  "cpe:2.3:a:dani-garcia:vaultwarden": {
+   "checked": "2026-12-12",
+   "names": 84
+  },
+  "cpe:2.3:a:datatables:datatables.net": {
+   "checked": "2026-12-12",
+   "names": 37
+  },
+  "cpe:2.3:a:delinea:secret_server": {
+   "checked": "2026-12-12",
+   "names": 150
+  },
+  "cpe:2.3:a:dena:h2o": {
+   "checked": "2026-12-12",
+   "names": 74
+  },
+  "cpe:2.3:a:deno:deno": {
+   "checked": "2026-12-12",
+   "names": 416
+  },
+  "cpe:2.3:a:directadmin:directadmin": {
+   "checked": "2026-12-12",
+   "names": 323
+  },
+  "cpe:2.3:a:discourse:discourse": {
+   "checked": "2026-12-12",
+   "names": 971
+  },
+  "cpe:2.3:a:djangoproject:django": {
+   "checked": "2026-12-12",
+   "names": 446
+  },
+  "cpe:2.3:a:dnnsoftware:dotnetnuke": {
+   "checked": "2026-12-12",
+   "names": 305
+  },
+  "cpe:2.3:a:docker:docker": {
+   "checked": "2026-12-12",
+   "names": 355
+  },
+  "cpe:2.3:a:docker:registry": {
+   "checked": "2026-12-12",
+   "names": 10
+  },
+  "cpe:2.3:a:dokuwiki:dokuwiki": {
+   "checked": "2026-12-12",
+   "names": 131
+  },
+  "cpe:2.3:a:drupal:drupal": {
+   "checked": "2026-12-12",
+   "names": 773
+  },
+  "cpe:2.3:a:eclipse:glassfish": {
+   "checked": "2026-12-12",
+   "names": 56
+  },
+  "cpe:2.3:a:eclipse:jetty": {
+   "checked": "2026-12-12",
+   "names": 733
+  },
+  "cpe:2.3:a:elastic:elasticsearch": {
+   "checked": "2026-12-12",
+   "names": 533
+  },
+  "cpe:2.3:a:elastic:kibana": {
+   "checked": "2026-12-12",
+   "names": 576
+  },
+  "cpe:2.3:a:elegantthemes:divi": {
+   "checked": "2026-12-12",
+   "names": 4
+  },
+  "cpe:2.3:a:elementor:elementor_pro": {
+   "checked": "2026-12-12",
+   "names": 5
+  },
+  "cpe:2.3:a:elementor:website_builder": {
+   "checked": "2026-12-12",
+   "names": 864
+  },
+  "cpe:2.3:a:embedthis:appweb": {
+   "checked": "2026-12-12",
+   "names": 79
+  },
+  "cpe:2.3:a:embedthis:goahead": {
+   "checked": "2026-12-12",
+   "names": 50
+  },
+  "cpe:2.3:a:emberjs:ember.js": {
+   "checked": "2026-12-12",
+   "names": 400
+  },
+  "cpe:2.3:a:emby:emby.releases": {
+   "checked": "2026-12-12",
+   "names": 384
+  },
+  "cpe:2.3:a:encode:uvicorn": {
+   "checked": "2026-12-12",
+   "names": 117
+  },
+  "cpe:2.3:a:envoyproxy:envoy": {
+   "checked": "2026-12-12",
+   "names": 303
+  },
+  "cpe:2.3:a:erlang:erlang\\/otp": {
+   "checked": "2026-12-12",
+   "names": 569
+  },
+  "cpe:2.3:a:expressionengine:expressionengine": {
+   "checked": "2026-12-12",
+   "names": 251
+  },
+  "cpe:2.3:a:expressjs:express": {
+   "checked": "2026-12-12",
+   "names": 15,
+   "deprecated": true,
+   "deprecated_by": [
+    "cpe:2.3:a:openjsf:express"
+   ]
+  },
+  "cpe:2.3:a:f5:big-ip_access_policy_manager": {
+   "checked": "2026-12-12",
+   "names": 269
+  },
+  "cpe:2.3:a:f5:big-ip_application_security_manager": {
+   "checked": "2026-12-12",
+   "names": 272
+  },
+  "cpe:2.3:a:f5:big-ip_local_traffic_manager": {
+   "checked": "2026-12-12",
+   "names": 274
+  },
+  "cpe:2.3:a:f5:nginx": {
+   "checked": "2026-12-12",
+   "names": 582
+  },
+  "cpe:2.3:a:f5:nginx_unit": {
+   "checked": "2026-12-12",
+   "names": 48
+  },
+  "cpe:2.3:a:facebook:hhvm": {
+   "checked": "2026-12-12",
+   "names": 478
+  },
+  "cpe:2.3:a:facebook:react": {
+   "checked": "2026-12-12",
+   "names": 150
+  },
+  "cpe:2.3:a:fancybox_project:fancybox": {
+   "checked": "2026-12-12",
+   "names": 1,
+   "deprecated": true,
+   "deprecated_by": [
+    "cpe:2.3:a:colorlib:fancybox"
+   ]
+  },
+  "cpe:2.3:a:fastlinemedia:beaver_builder": {
+   "checked": "2026-12-12",
+   "names": 191
+  },
+  "cpe:2.3:a:filemanagerpro:file_manager": {
+   "checked": "2026-12-12",
+   "names": 159
+  },
+  "cpe:2.3:a:flarum:flarum": {
+   "checked": "2026-12-12",
+   "names": 44
+  },
+  "cpe:2.3:a:forgejo:forgejo": {
+   "checked": "2026-12-12",
+   "names": 1
+  },
+  "cpe:2.3:a:fortinet:fortiadc": {
+   "checked": "2026-12-12",
+   "names": 139
+  },
+  "cpe:2.3:a:fortinet:fortianalyzer": {
+   "checked": "2026-12-12",
+   "names": 141
+  },
+  "cpe:2.3:a:fortinet:fortiauthenticator": {
+   "checked": "2026-12-12",
+   "names": 71
+  },
+  "cpe:2.3:a:fortinet:fortimail": {
+   "checked": "2026-12-12",
+   "names": 138
+  },
+  "cpe:2.3:a:fortinet:fortimanager": {
+   "checked": "2026-12-12",
+   "names": 157
+  },
+  "cpe:2.3:a:fortinet:fortinac": {
+   "checked": "2026-12-12",
+   "names": 74
+  },
+  "cpe:2.3:a:fortinet:fortiproxy": {
+   "checked": "2026-12-12",
+   "names": 107
+  },
+  "cpe:2.3:a:fortinet:fortisandbox": {
+   "checked": "2026-12-12",
+   "names": 78
+  },
+  "cpe:2.3:a:fortinet:fortisiem": {
+   "checked": "2026-12-12",
+   "names": 101
+  },
+  "cpe:2.3:a:fortinet:fortiweb": {
+   "checked": "2026-12-12",
+   "names": 156
+  },
+  "cpe:2.3:a:fortra:goanywhere_managed_file_transfer": {
+   "checked": "2026-12-12",
+   "names": 35
+  },
+  "cpe:2.3:a:generatepress:generatepress": {
+   "checked": "2026-12-12",
+   "names": 254
+  },
+  "cpe:2.3:a:getbootstrap:bootstrap": {
+   "checked": "2026-12-12",
+   "names": 93
+  },
+  "cpe:2.3:a:getgrav:grav": {
+   "checked": "2026-12-12",
+   "names": 350
+  },
+  "cpe:2.3:a:ghost:ghost": {
+   "checked": "2026-12-12",
+   "names": 899
+  },
+  "cpe:2.3:a:gitea:gitea": {
+   "checked": "2026-12-12",
+   "names": 395
+  },
+  "cpe:2.3:a:gitlab:gitlab": {
+   "checked": "2026-12-12",
+   "names": 3464
+  },
+  "cpe:2.3:a:goauthentik:authentik": {
+   "checked": "2026-12-12",
+   "names": 447
+  },
+  "cpe:2.3:a:godaddy:coblocks": {
+   "checked": "2026-12-12",
+   "names": 121
+  },
+  "cpe:2.3:a:gogs:gogs": {
+   "checked": "2026-12-12",
+   "names": 91
+  },
+  "cpe:2.3:a:gohugo:hugo": {
+   "checked": "2026-12-12",
+   "names": 1301
+  },
+  "cpe:2.3:a:google:site_kit": {
+   "checked": "2026-12-12",
+   "names": 115
+  },
+  "cpe:2.3:a:grafana:grafana": {
+   "checked": "2026-12-12",
+   "names": 1289
+  },
+  "cpe:2.3:a:gravityforms:gravity_forms": {
+   "checked": "2026-12-12",
+   "names": 3
+  },
+  "cpe:2.3:a:graylog:graylog": {
+   "checked": "2026-12-12",
+   "names": 471
+  },
+  "cpe:2.3:a:gunicorn:gunicorn": {
+   "checked": "2026-12-12",
+   "names": 74
+  },
+  "cpe:2.3:a:handlebarsjs:handlebars": {
+   "checked": "2026-12-12",
+   "names": 89
+  },
+  "cpe:2.3:a:haproxy:haproxy": {
+   "checked": "2026-12-12",
+   "names": 696
+  },
+  "cpe:2.3:a:hashicorp:consul": {
+   "checked": "2026-12-12",
+   "names": 580
+  },
+  "cpe:2.3:a:hashicorp:nomad": {
+   "checked": "2026-12-12",
+   "names": 314
+  },
+  "cpe:2.3:a:hashicorp:vault": {
+   "checked": "2026-12-12",
+   "names": 443
+  },
+  "cpe:2.3:a:highlightjs:highlight.js": {
+   "checked": "2026-12-12",
+   "names": 91
+  },
+  "cpe:2.3:a:home-assistant:home-assistant": {
+   "checked": "2026-12-12",
+   "names": 785
+  },
+  "cpe:2.3:a:horde:groupware": {
+   "checked": "2026-12-12",
+   "names": 178
+  },
+  "cpe:2.3:a:hu-manity:cookie_notice_\\\u0026_compliance_for_gdpr_\\/_ccpa": {
+   "checked": "2026-12-12",
+   "names": 88
+  },
+  "cpe:2.3:a:ibm:datapower_gateway": {
+   "checked": "2026-12-12",
+   "names": 207
+  },
+  "cpe:2.3:a:ibm:http_server": {
+   "checked": "2026-12-12",
+   "names": 92
+  },
+  "cpe:2.3:a:ibm:security_verify_access": {
+   "checked": "2026-12-12",
+   "names": 30
+  },
+  "cpe:2.3:a:ibm:websphere_application_server": {
+   "checked": "2026-12-12",
+   "names": 483
+  },
+  "cpe:2.3:a:icinga:icinga_web_2": {
+   "checked": "2026-12-12",
+   "names": 44
+  },
+  "cpe:2.3:a:igniterealtime:openfire": {
+   "checked": "2026-12-12",
+   "names": 106
+  },
+  "cpe:2.3:a:incsub:forminator": {
+   "checked": "2026-12-12",
+   "names": 394
+  },
+  "cpe:2.3:a:instructure:canvas_learning_management_service": {
+   "checked": "2026-12-12",
+   "names": 1
+  },
+  "cpe:2.3:a:invisioncommunity:invision_power_board": {
+   "checked": "2026-12-12",
+   "names": 112
+  },
+  "cpe:2.3:a:invisionpower:invision_power_board": {
+   "checked": "2026-12-12",
+   "names": 28,
+   "deprecated": true,
+   "deprecated_by": [
+    "cpe:2.3:a:invisioncommunity:invision_power_board"
+   ]
+  },
+  "cpe:2.3:a:ispconfig:ispconfig": {
+   "checked": "2026-12-12",
+   "names": 112
+  },
+  "cpe:2.3:a:istio:istio": {
+   "checked": "2026-12-12",
+   "names": 472
+  },
+  "cpe:2.3:a:ivanti:connect_secure": {
+   "checked": "2026-12-12",
+   "names": 280
+  },
+  "cpe:2.3:a:ivanti:endpoint_manager_mobile": {
+   "checked": "2026-12-12",
+   "names": 83
+  },
+  "cpe:2.3:a:jekyllrb:jekyll": {
+   "checked": "2026-12-12",
+   "names": 109
+  },
+  "cpe:2.3:a:jellyfin:jellyfin": {
+   "checked": "2026-12-12",
+   "names": 97
+  },
+  "cpe:2.3:a:jenkins:jenkins": {
+   "checked": "2026-12-12",
+   "names": 2328
+  },
+  "cpe:2.3:a:jetbrains:teamcity": {
+   "checked": "2026-12-12",
+   "names": 160
+  },
+  "cpe:2.3:a:jetbrains:youtrack": {
+   "checked": "2026-12-12",
+   "names": 370
+  },
+  "cpe:2.3:a:jfrog:artifactory": {
+   "checked": "2026-12-12",
+   "names": 696
+  },
+  "cpe:2.3:a:johnsoncontrols:metasys": {
+   "checked": "2026-12-12",
+   "names": 2
+  },
+  "cpe:2.3:a:joinmastodon:mastodon": {
+   "checked": "2026-12-12",
+   "names": 344
+  },
+  "cpe:2.3:a:joomla:joomla\\!": {
+   "checked": "2026-12-12",
+   "names": 703
+  },
+  "cpe:2.3:a:jquery:jquery": {
+   "checked": "2026-12-12",
+   "names": 294
+  },
+  "cpe:2.3:a:jqueryui:jquery_ui": {
+   "checked": "2026-12-12",
+   "names": 95
+  },
+  "cpe:2.3:a:jqueryvalidation:jquery_validation": {
+   "checked": "2026-12-12",
+   "names": 29
+  },
+  "cpe:2.3:a:jszip_project:jszip": {
+   "checked": "2026-12-12",
+   "names": 38
+  },
+  "cpe:2.3:a:jupyter:jupyterhub": {
+   "checked": "2026-12-12",
+   "names": 91
+  },
+  "cpe:2.3:a:jupyter:notebook": {
+   "checked": "2026-12-12",
+   "names": 158
+  },
+  "cpe:2.3:a:katex:katex": {
+   "checked": "2026-12-12",
+   "names": 88
+  },
+  "cpe:2.3:a:kemptechnologies:loadmaster": {
+   "checked": "2026-12-12",
+   "names": 7,
+   "deprecated": true,
+   "deprecated_by": [
+    "cpe:2.3:o:progress:loadmaster"
+   ]
+  },
+  "cpe:2.3:a:kentico:xperience": {
+   "checked": "2026-12-12",
+   "names": 941
+  },
+  "cpe:2.3:a:knockoutjs:knockout": {
+   "checked": "2026-12-12",
+   "names": 45
+  },
+  "cpe:2.3:a:konghq:kong_gateway": {
+   "checked": "2026-12-12",
+   "names": 62
+  },
+  "cpe:2.3:a:kriesi:enfold": {
+   "checked": "2026-12-12",
+   "names": 203
+  },
+  "cpe:2.3:a:kubernetes:kubernetes": {
+   "checked": "2026-12-12",
+   "names": 1115
+  },
+  "cpe:2.3:a:laravel:framework": {
+   "checked": "2026-12-12",
+   "names": 1153
+  },
+  "cpe:2.3:a:laravel:laravel": {
+   "checked": "2026-12-12",
+   "names": 761
+  },
+  "cpe:2.3:a:laravel:livewire": {
+   "checked": "2026-12-12",
+   "names": 256
+  },
+  "cpe:2.3:a:lenovo:xclarity_controller": {
+   "checked": "2026-12-12",
+   "names": 17
+  },
+  "cpe:2.3:a:lfprojects:mlflow": {
+   "checked": "2026-12-12",
+   "names": 182
+  },
+  "cpe:2.3:a:librenms:librenms": {
+   "checked": "2026-12-12",
+   "names": 173
+  },
+  "cpe:2.3:a:liferay:liferay_portal": {
+   "checked": "2026-12-12",
+   "names": 383
+  },
+  "cpe:2.3:a:lightbend:play_framework": {
+   "checked": "2026-12-12",
+   "names": 205
+  },
+  "cpe:2.3:a:lighttpd:lighttpd": {
+   "checked": "2026-12-12",
+   "names": 96
+  },
+  "cpe:2.3:a:linuxfoundation:argo-cd": {
+   "checked": "2026-12-12",
+   "names": 283,
+   "deprecated": true,
+   "deprecated_by": [
+    "cpe:2.3:a:argoproj:argo_cd"
+   ]
+  },
+  "cpe:2.3:a:linuxfoundation:harbor": {
+   "checked": "2026-12-12",
+   "names": 339
+  },
+  "cpe:2.3:a:linuxfoundation:jaeger": {
+   "checked": "2026-12-12",
+   "names": 34
+  },
+  "cpe:2.3:a:litespeedtech:litespeed_cache": {
+   "checked": "2026-12-12",
+   "names": 209
+  },
+  "cpe:2.3:a:litespeedtech:litespeed_web_server": {
+   "checked": "2026-12-12",
+   "names": 78
+  },
+  "cpe:2.3:a:lodash:lodash": {
+   "checked": "2026-12-12",
+   "names": 197
+  },
+  "cpe:2.3:a:lwip_project:lwip": {
+   "checked": "2026-12-12",
+   "names": 32
+  },
+  "cpe:2.3:a:magento:magento": {
+   "checked": "2026-12-12",
+   "names": 241
+  },
+  "cpe:2.3:a:mantisbt:mantisbt": {
+   "checked": "2026-12-12",
+   "names": 192
+  },
+  "cpe:2.3:a:mariadb:mariadb": {
+   "checked": "2026-12-12",
+   "names": 541
+  },
+  "cpe:2.3:a:marked_project:marked": {
+   "checked": "2026-12-12",
+   "names": 253
+  },
+  "cpe:2.3:a:mathjs:mathjs": {
+   "checked": "2026-12-12",
+   "names": 299
+  },
+  "cpe:2.3:a:matomo:matomo": {
+   "checked": "2026-12-12",
+   "names": 239
+  },
+  "cpe:2.3:a:mattermost:mattermost_server": {
+   "checked": "2026-12-12",
+   "names": 1357
+  },
+  "cpe:2.3:a:mediawiki:mediawiki": {
+   "checked": "2026-12-12",
+   "names": 495
+  },
+  "cpe:2.3:a:mermaid_project:mermaid": {
+   "checked": "2026-12-12",
+   "names": 302
+  },
+  "cpe:2.3:a:metabase:metabase": {
+   "checked": "2026-12-12",
+   "names": 2956
+  },
+  "cpe:2.3:a:meteor:meteor": {
+   "checked": "2026-12-12",
+   "names": 1
+  },
+  "cpe:2.3:a:microsoft:active_directory_federation_services": {
+   "checked": "2026-12-12",
+   "names": 5
+  },
+  "cpe:2.3:a:microsoft:asp.net": {
+   "checked": "2026-12-12",
+   "names": 4
+  },
+  "cpe:2.3:a:microsoft:asp.net_core": {
+   "checked": "2026-12-12",
+   "names": 263
+  },
+  "cpe:2.3:a:microsoft:asp.net_model_view_controller": {
+   "checked": "2026-12-12",
+   "names": 14
+  },
+  "cpe:2.3:a:microsoft:exchange_server": {
+   "checked": "2026-12-12",
+   "names": 143
+  },
+  "cpe:2.3:a:microsoft:internet_information_services": {
+   "checked": "2026-12-12",
+   "names": 13
+  },
+  "cpe:2.3:a:microsoft:power_bi_report_server": {
+   "checked": "2026-12-12",
+   "names": 5
+  },
+  "cpe:2.3:a:microsoft:sharepoint_server": {
+   "checked": "2026-12-12",
+   "names": 49
+  },
+  "cpe:2.3:a:microsoft:sql_server_reporting_services": {
+   "checked": "2026-12-12",
+   "names": 3
+  },
+  "cpe:2.3:a:microsoft:windows_admin_center": {
+   "checked": "2026-12-12",
+   "names": 25
+  },
+  "cpe:2.3:a:minio:minio": {
+   "checked": "2026-12-12",
+   "names": 539
+  },
+  "cpe:2.3:a:mkdocs:mkdocs": {
+   "checked": "2026-12-12",
+   "names": 48
+  },
+  "cpe:2.3:a:modssl:mod_ssl": {
+   "checked": "2026-12-12",
+   "names": 56
+  },
+  "cpe:2.3:a:modwsgi:mod_wsgi": {
+   "checked": "2026-12-12",
+   "names": 104
+  },
+  "cpe:2.3:a:mojolicious:mojolicious": {
+   "checked": "2026-12-12",
+   "names": 750
+  },
+  "cpe:2.3:a:momentjs:moment": {
+   "checked": "2026-12-12",
+   "names": 89
+  },
+  "cpe:2.3:a:mongo-express_project:mongo-express": {
+   "checked": "2026-12-12",
+   "names": 74
+  },
+  "cpe:2.3:a:mongodb:mongodb": {
+   "checked": "2026-12-12",
+   "names": 846
+  },
+  "cpe:2.3:a:mono-project:mono": {
+   "checked": "2026-12-12",
+   "names": 342
+  },
+  "cpe:2.3:a:monospace:directus": {
+   "checked": "2026-12-12",
+   "names": 446
+  },
+  "cpe:2.3:a:monsterinsights:monsterinsights": {
+   "checked": "2026-12-12",
+   "names": 170
+  },
+  "cpe:2.3:a:moodle:moodle": {
+   "checked": "2026-12-12",
+   "names": 578
+  },
+  "cpe:2.3:a:mootools:mootools": {
+   "checked": "2026-12-12",
+   "names": 32
+  },
+  "cpe:2.3:a:mozilla:bugzilla": {
+   "checked": "2026-12-12",
+   "names": 239
+  },
+  "cpe:2.3:a:mybb:mybb": {
+   "checked": "2026-12-12",
+   "names": 120
+  },
+  "cpe:2.3:a:n8n:n8n": {
+   "checked": "2026-12-12",
+   "names": 3168
+  },
+  "cpe:2.3:a:nagios:nagios": {
+   "checked": "2026-12-12",
+   "names": 70
+  },
+  "cpe:2.3:a:netapp:ontap": {
+   "checked": "2026-12-12",
+   "names": 44
+  },
+  "cpe:2.3:a:netdata:netdata": {
+   "checked": "2026-12-12",
+   "names": 144
+  },
+  "cpe:2.3:a:netgate:pfsense": {
+   "checked": "2026-12-12",
+   "names": 47
+  },
+  "cpe:2.3:a:nextcloud:nextcloud_server": {
+   "checked": "2026-12-12",
+   "names": 1616
+  },
+  "cpe:2.3:a:nginx:nginx": {
+   "checked": "2026-12-12",
+   "names": 543,
+   "deprecated": true,
+   "deprecated_by": [
+    "cpe:2.3:a:f5:nginx"
+   ]
+  },
+  "cpe:2.3:a:ninjaforms:ninja_forms": {
+   "checked": "2026-12-12",
+   "names": 363
+  },
+  "cpe:2.3:a:no-margin-for-errors:prettyphoto": {
+   "checked": "2026-12-12",
+   "names": 2
+  },
+  "cpe:2.3:a:nodebb:nodebb": {
+   "checked": "2026-12-12",
+   "names": 450
+  },
+  "cpe:2.3:a:nodejs:node.js": {
+   "checked": "2026-12-12",
+   "names": 1714
+  },
+  "cpe:2.3:a:nodered:node-red": {
+   "checked": "2026-12-12",
+   "names": 93
+  },
+  "cpe:2.3:a:nuxt:nuxt": {
+   "checked": "2026-12-12",
+   "names": 309
+  },
+  "cpe:2.3:a:observium:observium": {
+   "checked": "2026-12-12",
+   "names": 3
+  },
+  "cpe:2.3:a:oceanwp:oceanwp": {
+   "checked": "2026-12-12",
+   "names": 199
+  },
+  "cpe:2.3:a:octobercms:october": {
+   "checked": "2026-12-12",
+   "names": 573
+  },
+  "cpe:2.3:a:odoo:odoo": {
+   "checked": "2026-12-12",
+   "names": 25
+  },
+  "cpe:2.3:a:openbsd:openssh": {
+   "checked": "2026-12-12",
+   "names": 300
+  },
+  "cpe:2.3:a:opencart:opencart": {
+   "checked": "2026-12-12",
+   "names": 68
+  },
+  "cpe:2.3:a:openjsf:express": {
+   "checked": "2026-12-12",
+   "names": 295
+  },
+  "cpe:2.3:a:openmediavault:openmediavault": {
+   "checked": "2026-12-12",
+   "names": 4
+  },
+  "cpe:2.3:a:openproject:openproject": {
+   "checked": "2026-12-12",
+   "names": 287
+  },
+  "cpe:2.3:a:openresty:openresty": {
+   "checked": "2026-12-12",
+   "names": 191
+  },
+  "cpe:2.3:a:openssl:openssl": {
+   "checked": "2026-12-12",
+   "names": 387
+  },
+  "cpe:2.3:a:openvpn:openvpn_access_server": {
+   "checked": "2026-12-12",
+   "names": 74
+  },
+  "cpe:2.3:a:openwrt:luci": {
+   "checked": "2026-12-12",
+   "names": 22
+  },
+  "cpe:2.3:a:opnsense:opnsense": {
+   "checked": "2026-12-12",
+   "names": 457
+  },
+  "cpe:2.3:a:oracle:access_manager": {
+   "checked": "2026-12-12",
+   "names": 6
+  },
+  "cpe:2.3:a:oracle:e-business_suite": {
+   "checked": "2026-12-12",
+   "names": 55
+  },
+  "cpe:2.3:a:oracle:fusion_middleware": {
+   "checked": "2026-12-12",
+   "names": 95
+  },
+  "cpe:2.3:a:oracle:http_server": {
+   "checked": "2026-12-12",
+   "names": 40
+  },
+  "cpe:2.3:a:oracle:iplanet_web_server": {
+   "checked": "2026-12-12",
+   "names": 3
+  },
+  "cpe:2.3:a:oracle:mysql": {
+   "checked": "2026-12-12",
+   "names": 776
+  },
+  "cpe:2.3:a:oracle:peoplesoft_enterprise_peopletools": {
+   "checked": "2026-12-12",
+   "names": 20
+  },
+  "cpe:2.3:a:oracle:weblogic_server": {
+   "checked": "2026-12-12",
+   "names": 141
+  },
+  "cpe:2.3:a:oscommerce:oscommerce": {
+   "checked": "2026-12-12",
+   "names": 60
+  },
+  "cpe:2.3:a:owasp:modsecurity": {
+   "checked": "2026-12-12",
+   "names": 118
+  },
+  "cpe:2.3:a:owncloud:owncloud": {
+   "checked": "2026-12-12",
+   "names": 678,
+   "deprecated_by": [
+    "cpe:2.3:a:owncloud:owncloud_client",
+    "cpe:2.3:a:owncloud:owncloud_server"
+   ]
+  },
+  "cpe:2.3:a:owncloud:owncloud_client": {
+   "checked": "2026-12-12",
+   "names": 173,
+   "deprecated_by": [
+    "cpe:2.3:a:owncloud:owncloud_desktop_client"
+   ]
+  },
+  "cpe:2.3:a:owncloud:owncloud_server": {
+   "checked": "2026-12-12",
+   "names": 518
+  },
+  "cpe:2.3:a:paessler:prtg_network_monitor": {
+   "checked": "2026-12-12",
+   "names": 239
+  },
+  "cpe:2.3:a:palletsprojects:flask": {
+   "checked": "2026-12-12",
+   "names": 62
+  },
+  "cpe:2.3:a:palletsprojects:werkzeug": {
+   "checked": "2026-12-12",
+   "names": 103
+  },
+  "cpe:2.3:a:papercut:papercut_mf": {
+   "checked": "2026-12-12",
+   "names": 215
+  },
+  "cpe:2.3:a:papercut:papercut_ng": {
+   "checked": "2026-12-12",
+   "names": 201
+  },
+  "cpe:2.3:a:parall:jspdf": {
+   "checked": "2026-12-12",
+   "names": 43
+  },
+  "cpe:2.3:a:passbolt:passbolt_api": {
+   "checked": "2026-12-12",
+   "names": 111
+  },
+  "cpe:2.3:a:payara:payara": {
+   "checked": "2026-12-12",
+   "names": 131
+  },
+  "cpe:2.3:a:perl:perl": {
+   "checked": "2026-12-12",
+   "names": 626
+  },
+  "cpe:2.3:a:pgadmin:pgadmin_4": {
+   "checked": "2026-12-12",
+   "names": 128
+  },
+  "cpe:2.3:a:php:php": {
+   "checked": "2026-12-12",
+   "names": 1641
+  },
+  "cpe:2.3:a:phpbb:phpbb": {
+   "checked": "2026-12-12",
+   "names": 109
+  },
+  "cpe:2.3:a:phpmyadmin:phpmyadmin": {
+   "checked": "2026-12-12",
+   "names": 391
+  },
+  "cpe:2.3:a:phusion:passenger": {
+   "checked": "2026-12-12",
+   "names": 456
+  },
+  "cpe:2.3:a:phusionpassenger:phusion_passenger": {
+   "checked": "2026-12-12",
+   "names": 28
+  },
+  "cpe:2.3:a:pi-hole:pi-hole": {
+   "checked": "2026-12-12",
+   "names": 125
+  },
+  "cpe:2.3:a:piwigo:piwigo": {
+   "checked": "2026-12-12",
+   "names": 301
+  },
+  "cpe:2.3:a:pixelyoursite:pixelyoursite": {
+   "checked": "2026-12-12",
+   "names": 277
+  },
+  "cpe:2.3:a:playframework:play_framework": {
+   "checked": "2026-12-12",
+   "names": 127,
+   "deprecated": true,
+   "deprecated_by": [
+    "cpe:2.3:a:lightbend:play_framework"
+   ]
+  },
+  "cpe:2.3:a:plesk:plesk": {
+   "checked": "2026-12-12",
+   "names": 164
+  },
+  "cpe:2.3:a:plex:media_server": {
+   "checked": "2026-12-12",
+   "names": 22
+  },
+  "cpe:2.3:a:plone:plone": {
+   "checked": "2026-12-12",
+   "names": 163
+  },
+  "cpe:2.3:a:polylang_plugin_project:polylang": {
+   "checked": "2026-12-12",
+   "names": 3
+  },
+  "cpe:2.3:a:portainer:portainer": {
+   "checked": "2026-12-12",
+   "names": 421
+  },
+  "cpe:2.3:a:postgresql:postgresql": {
+   "checked": "2026-12-12",
+   "names": 600
+  },
+  "cpe:2.3:a:prestashop:prestashop": {
+   "checked": "2026-12-12",
+   "names": 233
+  },
+  "cpe:2.3:a:prismjs:prism": {
+   "checked": "2026-12-12",
+   "names": 43
+  },
+  "cpe:2.3:a:processwire:processwire": {
+   "checked": "2026-12-12",
+   "names": 17
+  },
+  "cpe:2.3:a:progress:moveit_transfer": {
+   "checked": "2026-12-12",
+   "names": 117
+  },
+  "cpe:2.3:a:progress:sitefinity": {
+   "checked": "2026-12-12",
+   "names": 460
+  },
+  "cpe:2.3:a:progress:whatsup_gold": {
+   "checked": "2026-12-12",
+   "names": 38
+  },
+  "cpe:2.3:a:prometheus:alertmanager": {
+   "checked": "2026-12-12",
+   "names": 1
+  },
+  "cpe:2.3:a:prometheus:prometheus": {
+   "checked": "2026-12-12",
+   "names": 323
+  },
+  "cpe:2.3:a:prototypejs:prototype": {
+   "checked": "2026-12-12",
+   "names": 30
+  },
+  "cpe:2.3:a:proxmox:virtual_environment": {
+   "checked": "2026-12-12",
+   "names": 43
+  },
+  "cpe:2.3:a:puma:puma": {
+   "checked": "2026-12-12",
+   "names": 157
+  },
+  "cpe:2.3:a:puppet:puppet_enterprise": {
+   "checked": "2026-12-12",
+   "names": 176
+  },
+  "cpe:2.3:a:python:python": {
+   "checked": "2026-12-12",
+   "names": 670
+  },
+  "cpe:2.3:a:qnap:qts": {
+   "checked": "2026-12-12",
+   "names": 63,
+   "deprecated": true,
+   "deprecated_by": [
+    "cpe:2.3:o:qnap:qts"
+   ]
+  },
+  "cpe:2.3:a:rack:rack": {
+   "checked": "2026-12-12",
+   "names": 182
+  },
+  "cpe:2.3:a:rankmath:seo": {
+   "checked": "2026-12-12",
+   "names": 359
+  },
+  "cpe:2.3:a:rapid7:nexpose": {
+   "checked": "2026-12-12",
+   "names": 300
+  },
+  "cpe:2.3:a:really-simple-plugins:complianz": {
+   "checked": "2026-12-12",
+   "names": 154
+  },
+  "cpe:2.3:a:redash:redash": {
+   "checked": "2026-12-12",
+   "names": 71
+  },
+  "cpe:2.3:a:redhat:ceph": {
+   "checked": "2026-12-12",
+   "names": 334
+  },
+  "cpe:2.3:a:redhat:jboss_enterprise_application_platform": {
+   "checked": "2026-12-12",
+   "names": 95
+  },
+  "cpe:2.3:a:redhat:keycloak": {
+   "checked": "2026-12-12",
+   "names": 201
+  },
+  "cpe:2.3:a:redhat:openshift": {
+   "checked": "2026-12-12",
+   "names": 76
+  },
+  "cpe:2.3:a:redhat:undertow": {
+   "checked": "2026-12-12",
+   "names": 324
+  },
+  "cpe:2.3:a:redhat:wildfly": {
+   "checked": "2026-12-12",
+   "names": 80
+  },
+  "cpe:2.3:a:redirection:redirection": {
+   "checked": "2026-12-12",
+   "names": 82
+  },
+  "cpe:2.3:a:redis:redis": {
+   "checked": "2026-12-12",
+   "names": 298
+  },
+  "cpe:2.3:a:redmine:redmine": {
+   "checked": "2026-12-12",
+   "names": 194
+  },
+  "cpe:2.3:a:requarks:wiki.js": {
+   "checked": "2026-12-12",
+   "names": 165
+  },
+  "cpe:2.3:a:requirejs:requirejs": {
+   "checked": "2026-12-12",
+   "names": 71
+  },
+  "cpe:2.3:a:revealjs:reveal.js": {
+   "checked": "2026-12-12",
+   "names": 28
+  },
+  "cpe:2.3:a:rocket.chat:rocket.chat": {
+   "checked": "2026-12-12",
+   "names": 1319
+  },
+  "cpe:2.3:a:rocklobster:contact_form_7": {
+   "checked": "2026-12-12",
+   "names": 56
+  },
+  "cpe:2.3:a:roundcube:webmail": {
+   "checked": "2026-12-12",
+   "names": 233
+  },
+  "cpe:2.3:a:ruby-lang:webrick": {
+   "checked": "2026-12-12",
+   "names": 19
+  },
+  "cpe:2.3:a:rubyonrails:rails": {
+   "checked": "2026-12-12",
+   "names": 509
+  },
+  "cpe:2.3:a:sailsjs:sails": {
+   "checked": "2026-12-12",
+   "names": 251
+  },
+  "cpe:2.3:a:sap:netweaver": {
+   "checked": "2026-12-12",
+   "names": 105,
+   "deprecated_by": [
+    "cpe:2.3:a:sap:netweaver_application_server_java"
+   ]
+  },
+  "cpe:2.3:a:sap:netweaver_application_server": {
+   "checked": "2026-12-12",
+   "names": 1
+  },
+  "cpe:2.3:a:sap:netweaver_application_server_java": {
+   "checked": "2026-12-12",
+   "names": 28
+  },
+  "cpe:2.3:a:sap:openui5": {
+   "checked": "2026-12-12",
+   "names": 390
+  },
+  "cpe:2.3:a:seafile:seafile_server": {
+   "checked": "2026-12-12",
+   "names": 343
+  },
+  "cpe:2.3:a:select2:select2": {
+   "checked": "2026-12-12",
+   "names": 41
+  },
+  "cpe:2.3:a:sensiolabs:symfony": {
+   "checked": "2026-12-12",
+   "names": 879
+  },
+  "cpe:2.3:a:shopware:shopware": {
+   "checked": "2026-12-12",
+   "names": 353
+  },
+  "cpe:2.3:a:silverstripe:silverstripe": {
+   "checked": "2026-12-12",
+   "names": 438
+  },
+  "cpe:2.3:a:simplemachines:simple_machines_forum": {
+   "checked": "2026-12-12",
+   "names": 100
+  },
+  "cpe:2.3:a:sitecore:experience_platform": {
+   "checked": "2026-12-12",
+   "names": 52
+  },
+  "cpe:2.3:a:slab:quill": {
+   "checked": "2026-12-12",
+   "names": 153
+  },
+  "cpe:2.3:a:smartbear:swagger-ui": {
+   "checked": "2026-12-12",
+   "names": 188
+  },
+  "cpe:2.3:a:smartbear:swagger_ui": {
+   "checked": "2026-12-12",
+   "names": 165
+  },
+  "cpe:2.3:a:snapcreek:duplicator": {
+   "checked": "2026-12-12",
+   "names": 270,
+   "deprecated_by": [
+    "cpe:2.3:a:awesomemotive:duplicator"
+   ]
+  },
+  "cpe:2.3:a:solarwinds:orion_platform": {
+   "checked": "2026-12-12",
+   "names": 58
+  },
+  "cpe:2.3:a:solarwinds:serv-u": {
+   "checked": "2026-12-12",
+   "names": 41
+  },
+  "cpe:2.3:a:sonarsource:sonarqube": {
+   "checked": "2026-12-12",
+   "names": 196
+  },
+  "cpe:2.3:a:sonatype:nexus_repository_manager": {
+   "checked": "2026-12-12",
+   "names": 289
+  },
+  "cpe:2.3:a:splunk:splunk": {
+   "checked": "2026-12-12",
+   "names": 401
+  },
+  "cpe:2.3:a:squid-cache:squid": {
+   "checked": "2026-12-12",
+   "names": 297
+  },
+  "cpe:2.3:a:squirrelmail:squirrelmail": {
+   "checked": "2026-12-12",
+   "names": 53
+  },
+  "cpe:2.3:a:statamic:statamic": {
+   "checked": "2026-12-12",
+   "names": 642
+  },
+  "cpe:2.3:a:stellarwp:the_events_calendar": {
+   "checked": "2026-12-12",
+   "names": 243
+  },
+  "cpe:2.3:a:strapi:strapi": {
+   "checked": "2026-12-12",
+   "names": 1122
+  },
+  "cpe:2.3:a:suse:rancher": {
+   "checked": "2026-12-12",
+   "names": 822
+  },
+  "cpe:2.3:a:swiperjs:swiper": {
+   "checked": "2026-12-12",
+   "names": 383
+  },
+  "cpe:2.3:a:synology:diskstation_manager": {
+   "checked": "2026-12-12",
+   "names": 158,
+   "deprecated": true,
+   "deprecated_by": [
+    "cpe:2.3:o:synology:diskstation_manager"
+   ]
+  },
+  "cpe:2.3:a:tablepress:tablepress": {
+   "checked": "2026-12-12",
+   "names": 62
+  },
+  "cpe:2.3:a:tenable:nessus": {
+   "checked": "2026-12-12",
+   "names": 186
+  },
+  "cpe:2.3:a:tenable:tenable.sc": {
+   "checked": "2026-12-12",
+   "names": 13
+  },
+  "cpe:2.3:a:theme-fusion:avada": {
+   "checked": "2026-12-12",
+   "names": 172
+  },
+  "cpe:2.3:a:themepunch:slider_revolution": {
+   "checked": "2026-12-12",
+   "names": 136
+  },
+  "cpe:2.3:a:thimpress:learnpress": {
+   "checked": "2026-12-12",
+   "names": 131
+  },
+  "cpe:2.3:a:tiangolo:fastapi": {
+   "checked": "2026-12-12",
+   "names": 181
+  },
+  "cpe:2.3:a:tiny:tinymce": {
+   "checked": "2026-12-12",
+   "names": 325
+  },
+  "cpe:2.3:a:tornadoweb:tornado": {
+   "checked": "2026-12-12",
+   "names": 82
+  },
+  "cpe:2.3:a:traefik:traefik": {
+   "checked": "2026-12-12",
+   "names": 569,
+   "deprecated_by": [
+    "cpe:2.3:a:traefik:traefik_enterprise"
+   ]
+  },
+  "cpe:2.3:a:traefik:traefik_enterprise": {
+   "checked": "2026-12-12",
+   "names": 196
+  },
+  "cpe:2.3:a:tridium:niagara": {
+   "checked": "2026-12-12",
+   "names": 10
+  },
+  "cpe:2.3:a:trustwave:modsecurity": {
+   "checked": "2026-12-12",
+   "names": 119,
+   "deprecated": true,
+   "deprecated_by": [
+    "cpe:2.3:a:owasp:modsecurity"
+   ]
+  },
+  "cpe:2.3:a:twisted:twisted": {
+   "checked": "2026-12-12",
+   "names": 92
+  },
+  "cpe:2.3:a:twistedmatrix:twisted": {
+   "checked": "2026-12-12",
+   "names": 73,
+   "deprecated": true,
+   "deprecated_by": [
+    "cpe:2.3:a:twisted:twisted"
+   ]
+  },
+  "cpe:2.3:a:typo3:typo3": {
+   "checked": "2026-12-12",
+   "names": 705
+  },
+  "cpe:2.3:a:ui:unifi": {
+   "checked": "2026-12-12",
+   "names": 2
+  },
+  "cpe:2.3:a:ui:unifi_network_application": {
+   "checked": "2026-12-12",
+   "names": 73
+  },
+  "cpe:2.3:a:ultimatemember:ultimate_member": {
+   "checked": "2026-12-12",
+   "names": 310
+  },
+  "cpe:2.3:a:umbraco:umbraco_cms": {
+   "checked": "2026-12-12",
+   "names": 596
+  },
+  "cpe:2.3:a:underscorejs:underscore": {
+   "checked": "2026-12-12",
+   "names": 38
+  },
+  "cpe:2.3:a:updraftplus:updraftplus": {
+   "checked": "2026-12-12",
+   "names": 265
+  },
+  "cpe:2.3:a:uptime-kuma_project:uptime-kuma": {
+   "checked": "2026-12-12",
+   "names": 95
+  },
+  "cpe:2.3:a:uptime.kuma:uptime_kuma": {
+   "checked": "2026-12-12",
+   "names": 137
+  },
+  "cpe:2.3:a:vaadin:vaadin": {
+   "checked": "2026-12-12",
+   "names": 1411
+  },
+  "cpe:2.3:a:varnish-software:varnish_cache": {
+   "checked": "2026-12-12",
+   "names": 37
+  },
+  "cpe:2.3:a:vbulletin:vbulletin": {
+   "checked": "2026-12-12",
+   "names": 85
+  },
+  "cpe:2.3:a:veeam:veeam_backup_\\\u0026_replication": {
+   "checked": "2026-12-12",
+   "names": 51
+  },
+  "cpe:2.3:a:vercel:next.js": {
+   "checked": "2026-12-12",
+   "names": 3725
+  },
+  "cpe:2.3:a:veronalabs:wp_statistics": {
+   "checked": "2026-12-12",
+   "names": 199
+  },
+  "cpe:2.3:a:videojs:video.js": {
+   "checked": "2026-12-12",
+   "names": 321
+  },
+  "cpe:2.3:a:vmware:horizon": {
+   "checked": "2026-12-12",
+   "names": 122
+  },
+  "cpe:2.3:a:vmware:rabbitmq": {
+   "checked": "2026-12-12",
+   "names": 389,
+   "deprecated_by": [
+    "cpe:2.3:a:broadcom:rabbitmq_server"
+   ]
+  },
+  "cpe:2.3:a:vmware:spring_boot": {
+   "checked": "2026-12-12",
+   "names": 400
+  },
+  "cpe:2.3:a:vmware:vcenter_server": {
+   "checked": "2026-12-12",
+   "names": 245
+  },
+  "cpe:2.3:a:wazuh:wazuh": {
+   "checked": "2026-12-12",
+   "names": 143
+  },
+  "cpe:2.3:a:web2py:web2py": {
+   "checked": "2026-12-12",
+   "names": 153
+  },
+  "cpe:2.3:a:webdesi9:file_manager": {
+   "checked": "2026-12-12",
+   "names": 74,
+   "deprecated": true,
+   "deprecated_by": [
+    "cpe:2.3:a:filemanagerpro:file_manager"
+   ]
+  },
+  "cpe:2.3:a:weblate:weblate": {
+   "checked": "2026-12-12",
+   "names": 184
+  },
+  "cpe:2.3:a:webmin:webmin": {
+   "checked": "2026-12-12",
+   "names": 215
+  },
+  "cpe:2.3:a:wftpserver:wing_ftp_server": {
+   "checked": "2026-12-12",
+   "names": 195
+  },
+  "cpe:2.3:a:woocommerce:woocommerce": {
+   "checked": "2026-12-12",
+   "names": 1027
+  },
+  "cpe:2.3:a:wordfence:wordfence_security": {
+   "checked": "2026-12-12",
+   "names": 217
+  },
+  "cpe:2.3:a:wordpress:gutenberg": {
+   "checked": "2026-12-12",
+   "names": 478
+  },
+  "cpe:2.3:a:wordpress:wordpress": {
+   "checked": "2026-12-12",
+   "names": 1336
+  },
+  "cpe:2.3:a:wpbakery:page_builder": {
+   "checked": "2026-12-12",
+   "names": 178
+  },
+  "cpe:2.3:a:wpdeveloper:essential_addons_for_elementor": {
+   "checked": "2026-12-12",
+   "names": 744
+  },
+  "cpe:2.3:a:wpforms:contact_form": {
+   "checked": "2026-12-12",
+   "names": 1
+  },
+  "cpe:2.3:a:wpml:wpml": {
+   "checked": "2026-12-12",
+   "names": 142
+  },
+  "cpe:2.3:a:wpmudev:smush_image_compression_and_optimization": {
+   "checked": "2026-12-12",
+   "names": 105
+  },
+  "cpe:2.3:a:xenforo:xenforo": {
+   "checked": "2026-12-12",
+   "names": 56
+  },
+  "cpe:2.3:a:xwiki:xwiki": {
+   "checked": "2026-12-12",
+   "names": 671
+  },
+  "cpe:2.3:a:yahoo:yui": {
+   "checked": "2026-12-12",
+   "names": 36
+  },
+  "cpe:2.3:a:yiiframework:yii": {
+   "checked": "2026-12-12",
+   "names": 70
+  },
+  "cpe:2.3:a:yoast:yoast_seo": {
+   "checked": "2026-12-12",
+   "names": 388
+  },
+  "cpe:2.3:a:zabbix:zabbix": {
+   "checked": "2026-12-12",
+   "names": 1184
+  },
+  "cpe:2.3:a:zen-cart:zen_cart": {
+   "checked": "2026-12-12",
+   "names": 51
+  },
+  "cpe:2.3:a:zimbra:collaboration": {
+   "checked": "2026-12-12",
+   "names": 183
+  },
+  "cpe:2.3:a:zope:zope": {
+   "checked": "2026-12-12",
+   "names": 182
+  },
+  "cpe:2.3:o:canonical:ubuntu_linux": {
+   "checked": "2026-12-12",
+   "names": 127
+  },
+  "cpe:2.3:o:checkpoint:gaia_os": {
+   "checked": "2026-12-12",
+   "names": 152
+  },
+  "cpe:2.3:o:cisco:adaptive_security_appliance_software": {
+   "checked": "2026-12-12",
+   "names": 1105
+  },
+  "cpe:2.3:o:cisco:ios": {
+   "checked": "2026-12-12",
+   "names": 6487
+  },
+  "cpe:2.3:o:cisco:ios_xe": {
+   "checked": "2026-12-12",
+   "names": 1094
+  },
+  "cpe:2.3:o:citrix:hypervisor": {
+   "checked": "2026-12-12",
+   "names": 1
+  },
+  "cpe:2.3:o:debian:debian_linux": {
+   "checked": "2026-12-12",
+   "names": 65
+  },
+  "cpe:2.3:o:fortinet:fortios": {
+   "checked": "2026-12-12",
+   "names": 271
+  },
+  "cpe:2.3:o:ixsystems:truenas_firmware": {
+   "checked": "2026-12-12",
+   "names": 34
+  },
+  "cpe:2.3:o:juniper:junos": {
+   "checked": "2026-12-12",
+   "names": 1154
+  },
+  "cpe:2.3:o:linux:linux_kernel": {
+   "checked": "2026-12-12",
+   "names": 6572,
+   "deprecated_by": [
+    "cpe:2.3:o:mcafee:endpoint_security_for_linux_threat_prevention"
+   ]
+  },
+  "cpe:2.3:o:mcafee:endpoint_security_for_linux_threat_prevention": {
+   "checked": "2026-12-12",
+   "names": 21,
+   "deprecated": true,
+   "deprecated_by": [
+    "cpe:2.3:a:mcafee:endpoint_security_for_linux_threat_prevention"
+   ]
+  },
+  "cpe:2.3:o:mikrotik:routeros": {
+   "checked": "2026-12-12",
+   "names": 922
+  },
+  "cpe:2.3:o:openwrt:openwrt": {
+   "checked": "2026-12-12",
+   "names": 102
+  },
+  "cpe:2.3:o:paloaltonetworks:pan-os": {
+   "checked": "2026-12-12",
+   "names": 847
+  },
+  "cpe:2.3:o:progress:loadmaster": {
+   "checked": "2026-12-12",
+   "names": 61
+  },
+  "cpe:2.3:o:qnap:qts": {
+   "checked": "2026-12-12",
+   "names": 490
+  },
+  "cpe:2.3:o:redhat:enterprise_linux": {
+   "checked": "2026-12-12",
+   "names": 184
+  },
+  "cpe:2.3:o:sonicwall:sonicos": {
+   "checked": "2026-12-12",
+   "names": 136
+  },
+  "cpe:2.3:o:sophos:sfos": {
+   "checked": "2026-12-12",
+   "names": 35
+  },
+  "cpe:2.3:o:synology:diskstation_manager": {
+   "checked": "2026-12-12",
+   "names": 181
+  },
+  "cpe:2.3:o:vmware:esxi": {
+   "checked": "2026-12-12",
+   "names": 551
+  },
+  "cpe:2.3:o:watchguard:fireware": {
+   "checked": "2026-12-12",
+   "names": 189
+  }
+ }
+}

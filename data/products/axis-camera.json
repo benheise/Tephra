@@ -1,0 +1,28 @@
+{
+ "id": "axis-camera",
+ "name": "Axis camera",
+ "kind": "hw",
+ "category": "IoT device",
+ "roles": [
+  "embedded-device"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Axis camera"
+  ]
+ },
+ "rules": [
+  {
+   "id": "axis-camera:1",
+   "field": "title",
+   "match": "^AXIS\\b|AXIS .*Network Camera",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-axis"
+   ]
+  }
+ ]
+}

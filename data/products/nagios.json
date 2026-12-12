@@ -1,0 +1,58 @@
+{
+ "id": "nagios",
+ "name": "Nagios",
+ "vendor": "Nagios",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:nagios:nagios"
+ ],
+ "website": "https://www.nagios.org/",
+ "legacy": {
+  "geophone": "nagios",
+  "hinterland": [
+   "Nagios"
+  ]
+ },
+ "rules": [
+  {
+   "id": "nagios:1",
+   "field": "header:www-authenticate",
+   "match": "(?i)realm=\"Nagios Access\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "nagios:2",
+   "field": "title",
+   "match": "^Nagios(?: Core)?$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "nagios:3",
+   "field": "title",
+   "match": "^Nagios",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-nagios"
+   ]
+  },
+  {
+   "id": "nagios:4",
+   "field": "header:www-authenticate",
+   "match": "realm=\"Nagios Access\"",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:a-nagios"
+   ]
+  }
+ ]
+}

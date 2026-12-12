@@ -1,0 +1,34 @@
+{
+ "id": "microsoft-winrm",
+ "name": "Microsoft WinRM",
+ "kind": "app",
+ "category": "Remote access",
+ "roles": [
+  "remote-access"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Microsoft WinRM"
+  ]
+ },
+ "rules": [
+  {
+   "id": "microsoft-winrm:1",
+   "field": "header:server",
+   "match": "^Microsoft-HTTPAPI/",
+   "ports": [
+    5985,
+    5986
+   ],
+   "confidence": 85,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:winrm"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "openproject",
+ "name": "OpenProject",
+ "vendor": "Openproject",
+ "kind": "app",
+ "category": "Issue tracker",
+ "cpe": [
+  "cpe:2.3:a:openproject:openproject"
+ ],
+ "website": "https://www.openproject.org/",
+ "implies": [
+  "rails"
+ ],
+ "legacy": {
+  "geophone": "openproject"
+ },
+ "rules": [
+  {
+   "id": "openproject:1",
+   "field": "cookie",
+   "match": "^_open_project_session$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "openproject:2",
+   "field": "meta:application-name",
+   "match": "^OpenProject$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "woocommerce",
+ "name": "WooCommerce",
+ "vendor": "Woocommerce",
+ "kind": "app",
+ "category": "E-commerce",
+ "cpe": [
+  "cpe:2.3:a:woocommerce:woocommerce"
+ ],
+ "website": "https://woocommerce.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "woocommerce"
+ },
+ "rules": [
+  {
+   "id": "woocommerce:1",
+   "field": "body",
+   "match": "/wp-content/plugins/woocommerce/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "woocommerce:2",
+   "field": "body",
+   "match": "/wp-content/plugins/woocommerce/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "woocommerce:3",
+   "field": "meta:generator",
+   "match": "^WooCommerce (?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

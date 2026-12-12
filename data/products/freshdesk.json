@@ -1,0 +1,19 @@
+{
+ "id": "freshdesk",
+ "name": "Freshdesk",
+ "kind": "app",
+ "category": "Customer support",
+ "website": "https://www.freshworks.com/freshdesk/",
+ "legacy": {
+  "geophone": "freshdesk"
+ },
+ "rules": [
+  {
+   "id": "freshdesk:1",
+   "field": "script",
+   "match": "//widget\\.freshworks\\.com/widgets/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

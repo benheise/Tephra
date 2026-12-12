@@ -1,0 +1,43 @@
+{
+ "id": "check-point-gaia",
+ "name": "Check Point Gaia",
+ "vendor": "Checkpoint",
+ "kind": "app",
+ "category": "Firewall",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:o:checkpoint:gaia_os"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Check Point Gaia"
+  ]
+ },
+ "rules": [
+  {
+   "id": "check-point-gaia:1",
+   "field": "header:server",
+   "match": "^Check Point SVN foundation",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:checkpoint-srv"
+   ]
+  },
+  {
+   "id": "check-point-gaia:2",
+   "field": "title",
+   "match": "\\bGaia\\b|Check Point",
+   "confidence": 80,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-gaia"
+   ]
+  }
+ ]
+}

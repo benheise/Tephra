@@ -1,0 +1,23 @@
+{
+ "id": "deno",
+ "name": "Deno",
+ "vendor": "Deno",
+ "kind": "app",
+ "category": "Runtime",
+ "cpe": [
+  "cpe:2.3:a:deno:deno"
+ ],
+ "website": "https://deno.com/",
+ "legacy": {
+  "geophone": "deno"
+ },
+ "rules": [
+  {
+   "id": "deno:1",
+   "field": "header:server",
+   "match": "^deno(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

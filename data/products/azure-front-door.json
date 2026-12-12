@@ -1,0 +1,28 @@
+{
+ "id": "azure-front-door",
+ "name": "Azure Front Door",
+ "kind": "app",
+ "category": "CDN",
+ "roles": [
+  "cdn"
+ ],
+ "website": "https://azure.microsoft.com/products/frontdoor",
+ "legacy": {
+  "geophone": "azure-front-door",
+  "hinterland": [
+   "Azure Front Door"
+  ]
+ },
+ "rules": [
+  {
+   "id": "azure-front-door:1",
+   "field": "header:x-azure-ref",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:afd"
+   ],
+   "confidence": 90
+  }
+ ]
+}

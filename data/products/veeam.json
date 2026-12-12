@@ -1,0 +1,22 @@
+{
+ "id": "veeam",
+ "name": "Veeam",
+ "kind": "app",
+ "category": "IT management",
+ "roles": [
+  "mgmt"
+ ],
+ "website": "https://www.veeam.com/",
+ "legacy": {
+  "geophone": "veeam"
+ },
+ "rules": [
+  {
+   "id": "veeam:1",
+   "field": "body",
+   "match": "<title>Veeam ",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

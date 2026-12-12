@@ -1,0 +1,18 @@
+{
+ "id": "pantheon",
+ "name": "Pantheon",
+ "kind": "app",
+ "category": "Hosting",
+ "website": "https://pantheon.io/",
+ "legacy": {
+  "geophone": "pantheon"
+ },
+ "rules": [
+  {
+   "id": "pantheon:1",
+   "field": "header:x-pantheon-styx-hostname",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

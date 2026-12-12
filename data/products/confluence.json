@@ -1,0 +1,112 @@
+{
+ "id": "confluence",
+ "name": "Confluence",
+ "vendor": "Atlassian",
+ "kind": "app",
+ "category": "Wiki",
+ "cpe": [
+  "cpe:2.3:a:atlassian:confluence_data_center",
+  "cpe:2.3:a:atlassian:confluence_server"
+ ],
+ "website": "https://www.atlassian.com/software/confluence",
+ "eol": "confluence",
+ "implies": [
+  "java"
+ ],
+ "aliases": [
+  "Atlassian Confluence"
+ ],
+ "legacy": {
+  "geophone": "confluence",
+  "hinterland": [
+   "Atlassian Confluence"
+  ]
+ },
+ "rules": [
+  {
+   "id": "confluence:1",
+   "field": "header:x-confluence-request-time",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:confluence-hdr"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "confluence:2",
+   "field": "meta:confluence-base-url",
+   "match": ".",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "confluence:3",
+   "field": "meta:ajs-version-number",
+   "match": "^(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "version_only": true,
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "confluence:5",
+   "field": "title",
+   "match": "\\bConfluence\\b",
+   "confidence": 75,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-confluence"
+   ]
+  },
+  {
+   "id": "confluence:6",
+   "field": "body",
+   "match": "name=\"ajs-version-number\" content=\"(?P<v>[0-9.]+)\"",
+   "and": [
+    {
+     "field": "body",
+     "match": "(?i)confluence"
+    }
+   ],
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-confluence-ver"
+   ]
+  },
+  {
+   "id": "confluence:7",
+   "field": "meta:generator",
+   "match": "Confluence",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:meta-confluence"
+   ]
+  },
+  {
+   "id": "confluence:8",
+   "field": "path:/rest/applinks/1.0/manifest.body",
+   "match": "<version>(?P<v>[0-9.]+)</version>",
+   "and": [
+    {
+     "field": "path:/rest/applinks/1.0/manifest.body",
+     "match": "<typeId>confluence</typeId>"
+    }
+   ],
+   "confidence": 100,
+   "probe": {
+    "path": "/rest/applinks/1.0/manifest",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-atl-conf"
+   ]
+  }
+ ]
+}

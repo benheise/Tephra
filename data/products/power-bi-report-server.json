@@ -1,0 +1,28 @@
+{
+ "id": "power-bi-report-server",
+ "name": "Power BI Report Server",
+ "vendor": "Microsoft",
+ "kind": "app",
+ "category": "Web application",
+ "cpe": [
+  "cpe:2.3:a:microsoft:power_bi_report_server"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Power BI Report Server"
+  ]
+ },
+ "rules": [
+  {
+   "id": "power-bi-report-server:1",
+   "field": "title",
+   "match": "^Power BI Report Server",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-pbirs"
+   ]
+  }
+ ]
+}

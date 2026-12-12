@@ -1,0 +1,31 @@
+{
+ "id": "mongodb",
+ "name": "MongoDB",
+ "vendor": "MongoDB",
+ "kind": "app",
+ "category": "Database",
+ "roles": [
+  "data-store"
+ ],
+ "cpe": [
+  "cpe:2.3:a:mongodb:mongodb"
+ ],
+ "legacy": {
+  "hinterland": [
+   "MongoDB"
+  ]
+ },
+ "rules": [
+  {
+   "id": "mongodb:1",
+   "field": "body",
+   "match": "trying to access MongoDB over HTTP on the native driver port",
+   "confidence": 100,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-mongo"
+   ]
+  }
+ ]
+}

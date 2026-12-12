@@ -1,0 +1,53 @@
+{
+ "id": "webmin",
+ "name": "Webmin",
+ "vendor": "Webmin",
+ "kind": "app",
+ "category": "Hosting panel",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:webmin:webmin"
+ ],
+ "website": "https://webmin.com/",
+ "implies": [
+  "perl"
+ ],
+ "legacy": {
+  "geophone": "webmin",
+  "hinterland": [
+   "Webmin"
+  ]
+ },
+ "rules": [
+  {
+   "id": "webmin:1",
+   "field": "header:server",
+   "match": "^MiniServ(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "webmin:2",
+   "field": "title",
+   "match": "^Login to Webmin$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "webmin:3",
+   "field": "header:server",
+   "match": "^MiniServ/(?P<v>[0-9.]+)",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:webmin"
+   ]
+  }
+ ]
+}

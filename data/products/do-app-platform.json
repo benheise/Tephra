@@ -1,0 +1,24 @@
+{
+ "id": "do-app-platform",
+ "name": "DigitalOcean App Platform",
+ "kind": "app",
+ "category": "PaaS",
+ "website": "https://www.digitalocean.com/products/app-platform",
+ "legacy": {
+  "geophone": "do-app-platform"
+ },
+ "rules": [
+  {
+   "id": "do-app-platform:1",
+   "field": "header:x-do-app-origin",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "do-app-platform:2",
+   "field": "header:x-do-orig-status",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

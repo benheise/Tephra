@@ -1,0 +1,58 @@
+{
+ "id": "coldfusion",
+ "name": "Adobe ColdFusion",
+ "vendor": "Adobe",
+ "kind": "app",
+ "category": "Application server",
+ "cpe": [
+  "cpe:2.3:a:adobe:coldfusion"
+ ],
+ "website": "https://www.adobe.com/products/coldfusion-family.html",
+ "legacy": {
+  "geophone": "coldfusion",
+  "hinterland": [
+   "Adobe ColdFusion"
+  ]
+ },
+ "rules": [
+  {
+   "id": "coldfusion:1",
+   "field": "cookie",
+   "match": "^CFID$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "coldfusion:2",
+   "field": "cookie",
+   "match": "^CFTOKEN$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "coldfusion:3",
+   "field": "url",
+   "match": "\\.cfm(?:\\?|$)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "coldfusion:4",
+   "field": "url",
+   "match": "/CFIDE/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "coldfusion:5",
+   "field": "cookie",
+   "match": "^(?:CFID|CFTOKEN)$",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-coldfusion"
+   ]
+  }
+ ]
+}

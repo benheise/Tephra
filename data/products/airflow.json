@@ -1,0 +1,101 @@
+{
+ "id": "airflow",
+ "name": "Apache Airflow",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "Workflow automation",
+ "roles": [
+  "devops"
+ ],
+ "cpe": [
+  "cpe:2.3:a:apache:airflow"
+ ],
+ "website": "https://airflow.apache.org/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "airflow",
+  "hinterland": [
+   "Apache Airflow"
+  ],
+  "identify_paths": [
+   "airflow-health-v2",
+   "airflow-health-v3"
+  ]
+ },
+ "rules": [
+  {
+   "id": "airflow:1",
+   "field": "title",
+   "match": "^(?:Sign In - )?Airflow$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "airflow:2",
+   "field": "body",
+   "match": "/static/pin_32\\.png",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "airflow:3",
+   "field": "title",
+   "match": "\\bAirflow\\b",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-airflow"
+   ]
+  },
+  {
+   "id": "airflow:4",
+   "field": "path:/health.body",
+   "match": "\"metadatabase\"",
+   "and": [
+    {
+     "field": "path:/health.body",
+     "match": "\"scheduler\""
+    }
+   ],
+   "probe": {
+    "path": "/health",
+    "when": "identify",
+    "ports_hint": [
+     8080
+    ]
+   },
+   "basis": "lab",
+   "evidence": "docker apache/airflow:2.9.3 standalone -> /health 200, body has \"metadatabase\" and \"scheduler\" (both healthy) (2026-11-08); signal from https://airflow.apache.org/docs/apache-airflow/stable/administration-and-deployment/logging-monitoring/check-health.html",
+   "legacy": [
+    "identify-paths:airflow-health-v2"
+   ]
+  },
+  {
+   "id": "airflow:5",
+   "field": "path:/api/v2/monitor/health.body",
+   "match": "\"metadatabase\"",
+   "and": [
+    {
+     "field": "path:/api/v2/monitor/health.body",
+     "match": "\"scheduler\""
+    }
+   ],
+   "probe": {
+    "path": "/api/v2/monitor/health",
+    "when": "identify",
+    "ports_hint": [
+     8080
+    ]
+   },
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://airflow.apache.org/docs/apache-airflow/3.0.4/administration-and-deployment/logging-monitoring/check-health.html",
+   "legacy": [
+    "identify-paths:airflow-health-v3"
+   ]
+  }
+ ]
+}

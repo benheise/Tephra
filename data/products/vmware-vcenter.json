@@ -1,0 +1,64 @@
+{
+ "id": "vmware-vcenter",
+ "name": "VMware vCenter Server",
+ "vendor": "VMware",
+ "kind": "app",
+ "category": "Virtualization",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:vmware:vcenter_server"
+ ],
+ "website": "https://www.vmware.com/products/vcenter.html",
+ "legacy": {
+  "geophone": "vmware-vcenter",
+  "hinterland": [
+   "VMware vCenter Server"
+  ]
+ },
+ "rules": [
+  {
+   "id": "vmware-vcenter:1",
+   "field": "body",
+   "match": "Launch vSphere Client",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "vmware-vcenter:2",
+   "field": "url",
+   "match": "/ui/login|/websso/SAML2/SSO/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "vmware-vcenter:3",
+   "field": "title",
+   "match": "vSphere|ID_VC_Welcome|VMware vCenter",
+   "confidence": 85,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-vcenter"
+   ]
+  },
+  {
+   "id": "vmware-vcenter:4",
+   "field": "location",
+   "match": "/websso/SAML2/SSO/",
+   "confidence": 90,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:l-vcenter"
+   ]
+  }
+ ]
+}

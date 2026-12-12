@@ -1,0 +1,40 @@
+{
+ "id": "wp-yoast-seo",
+ "name": "Yoast SEO",
+ "vendor": "Yoast",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:yoast:yoast_seo"
+ ],
+ "website": "https://yoast.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-yoast-seo"
+ },
+ "rules": [
+  {
+   "id": "wp-yoast-seo:1",
+   "field": "body",
+   "match": "/wp-content/plugins/wordpress\\-seo/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-yoast-seo:2",
+   "field": "body",
+   "match": "/wp-content/plugins/wordpress\\-seo/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-yoast-seo:3",
+   "field": "body",
+   "match": "<!-- This site is optimized with the Yoast SEO(?: Premium)? plugin v(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "sonicwall-sonicos",
+ "name": "SonicWall SonicOS",
+ "vendor": "SonicWall",
+ "kind": "app",
+ "category": "Firewall",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:o:sonicwall:sonicos"
+ ],
+ "legacy": {
+  "hinterland": [
+   "SonicWall SonicOS"
+  ]
+ },
+ "rules": [
+  {
+   "id": "sonicwall-sonicos:1",
+   "field": "header:server",
+   "match": "(?i)^SonicWALL",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:sonicwall-srv"
+   ]
+  },
+  {
+   "id": "sonicwall-sonicos:2",
+   "field": "title",
+   "match": "SonicWall|SonicWALL",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-sonicwall"
+   ]
+  },
+  {
+   "id": "sonicwall-sonicos:3",
+   "field": "cert.subject",
+   "match": "HTTPS Management Certificate for SonicWALL",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:x-sonicwall"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "bootstrap-table",
+ "name": "Bootstrap Table",
+ "vendor": "Bootstrap-table",
+ "kind": "app",
+ "category": "Unclassified",
+ "cpe": [
+  "cpe:2.3:a:bootstrap-table:bootstrap_table"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Bootstrap Table"
+  ]
+ },
+ "rules": [
+  {
+   "id": "bootstrap-table:1",
+   "field": "script",
+   "match": "(?i)(?:^|//)(?:cdnjs\\.cloudflare\\.com/ajax/libs/bootstrap\\-table/|cdn\\.jsdelivr\\.net/npm/bootstrap\\-table@|unpkg\\.com/bootstrap\\-table@)(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
+   "version_only": true,
+   "basis": "docs",
+   "evidence": "CDN path version (exact package release); the example version exists on that CDN (cdnjs: bootstrap-table) (npm: bootstrap-table) (Hinterland v:cdn-bootstrap-table)",
+   "examples": [
+    {
+     "value": "https://cdnjs.cloudflare.com/ajax/libs/bootstrap-table/1.22.1/bootstrap-table.min.js",
+     "version": "1.22.1"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:cdn-bootstrap-table"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "statcounter",
+ "name": "StatCounter",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://statcounter.com/",
+ "legacy": {
+  "geophone": "statcounter"
+ },
+ "rules": [
+  {
+   "id": "statcounter:1",
+   "field": "script",
+   "match": "//(?:www|secure)\\.statcounter\\.com/counter/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "october-cms",
+ "name": "October CMS",
+ "vendor": "Octobercms",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:octobercms:october"
+ ],
+ "website": "https://octobercms.com/",
+ "implies": [
+  "laravel"
+ ],
+ "legacy": {
+  "geophone": "october-cms"
+ },
+ "rules": [
+  {
+   "id": "october-cms:1",
+   "field": "cookie",
+   "match": "^october_session$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

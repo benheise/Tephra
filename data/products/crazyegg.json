@@ -1,0 +1,19 @@
+{
+ "id": "crazyegg",
+ "name": "Crazy Egg",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://www.crazyegg.com/",
+ "legacy": {
+  "geophone": "crazyegg"
+ },
+ "rules": [
+  {
+   "id": "crazyegg:1",
+   "field": "script",
+   "match": "//script\\.crazyegg\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "perimeterx",
+ "name": "HUMAN Bot Defender (PerimeterX)",
+ "kind": "app",
+ "category": "Security",
+ "website": "https://www.humansecurity.com/",
+ "legacy": {
+  "geophone": "perimeterx"
+ },
+ "rules": [
+  {
+   "id": "perimeterx:1",
+   "field": "script",
+   "match": "//client\\.(?:perimeterx\\.net|px-cdn\\.net)/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "perimeterx:2",
+   "field": "cookie",
+   "match": "^_px[23]$|^_pxhd$|^_pxvid$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

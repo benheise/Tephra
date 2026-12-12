@@ -1,0 +1,108 @@
+{
+ "id": "gitea",
+ "name": "Gitea",
+ "vendor": "Gitea",
+ "kind": "app",
+ "category": "Source control",
+ "roles": [
+  "devops"
+ ],
+ "cpe": [
+  "cpe:2.3:a:gitea:gitea"
+ ],
+ "website": "https://about.gitea.com/",
+ "legacy": {
+  "geophone": "gitea",
+  "hinterland": [
+   "Gitea"
+  ]
+ },
+ "rules": [
+  {
+   "id": "gitea:1",
+   "field": "cookie",
+   "match": "^i_like_gitea$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone",
+   "legacy": [
+    "hinterland:b:c-gitea"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "gitea:2",
+   "field": "body",
+   "match": "Powered by Gitea(?:[\\t\\n\\f\\r ]+Version:[\\t\\n\\f\\r ]*(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "gitea:3",
+   "field": "meta:author",
+   "match": "^Gitea - Git with a cup of tea$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "gitea:4",
+   "field": "body",
+   "match": "\"appVer\":[\\t\\n\\f\\r ]*\"(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "gitea:5",
+   "field": "body",
+   "match": ">Powered by Gitea</a>[\\t\\n\\f\\r ]*<span>[\\t\\n\\f\\r ]*Version:[\\t\\n\\f\\r ]*(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "gitea:6",
+   "field": "title",
+   "match": "Gitea(?:: Git with a cup of tea)?$",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-gitea"
+   ]
+  },
+  {
+   "id": "gitea:8",
+   "field": "body",
+   "match": ">Powered by Gitea</a>[\\t\\n\\f\\r ]*(?:<span>[\\t\\n\\f\\r ]*)?Version:[\\t\\n\\f\\r ]*(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)[\\t\\n\\f\\r ]",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "gitea/gitea 1.22.3, 1.27.3: page footer \"Powered by Gitea ... Version: <AppVer>\" for anonymous visitors (default SHOW_FOOTER_VERSION = true); the webappanalyzer Gitea pattern (\"(c) Gitea Version:\") predates this footer, so its captured version still wins where it matches; development builds (1.28.0+dev-...) are not matched (Hinterland v:gitea-footer)",
+   "examples": [
+    {
+     "value": "<a target=\"_blank\" href=\"https://about.gitea.com\">Powered by Gitea</a>\n\t\t\n\t\t\n\t\t\t<span>\n\t\t\tVersion:\n\t\t\t\n\t\t\t\t1.27.3\n\t\t\t\n\t\t\t</span>",
+     "version": "1.27.3"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:gitea-footer"
+   ]
+  },
+  {
+   "id": "gitea:9",
+   "field": "script",
+   "match": "(?:^|/)assets/js/(?:index|webcomponents)\\.js\\?v=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)$",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "gitea/gitea 1.22.3: every page loads /assets/js/index.js?v=<AppVer> (also with SHOW_FOOTER_VERSION = false); 1.27.3 uses hashed file names instead. Forgejo, which Gitea rules also detect through the i_like_gitea cookie, appends ~gitea-<base>, which this pattern does not accept (Hinterland v:gitea-asset)",
+   "examples": [
+    {
+     "value": "/assets/js/index.js?v=1.22.3",
+     "version": "1.22.3"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:gitea-asset"
+   ]
+  }
+ ]
+}

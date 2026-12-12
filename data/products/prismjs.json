@@ -1,0 +1,32 @@
+{
+ "id": "prismjs",
+ "name": "Prism",
+ "vendor": "Prismjs",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:prismjs:prism"
+ ],
+ "website": "https://prismjs.com/",
+ "npm": "prismjs",
+ "cdnjs": "prism",
+ "legacy": {
+  "geophone": "prismjs"
+ },
+ "rules": [
+  {
+   "id": "prismjs:1",
+   "field": "script",
+   "match": "/prism(?:\\.min)?\\.js(?:\\?|$)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "prismjs:2",
+   "field": "js",
+   "match": "Begin prism-core\\.js",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

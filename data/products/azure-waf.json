@@ -1,0 +1,47 @@
+{
+ "id": "azure-waf",
+ "name": "Azure Application Gateway",
+ "kind": "app",
+ "category": "WAF",
+ "roles": [
+  "waf"
+ ],
+ "website": "https://azure.microsoft.com/products/application-gateway",
+ "legacy": {
+  "geophone": "azure-waf",
+  "hinterland": [
+   "Azure Application Gateway"
+  ]
+ },
+ "rules": [
+  {
+   "id": "azure-waf:1",
+   "field": "header:server",
+   "match": "^Microsoft-Azure-Application-Gateway/v[0-9]",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "azure-waf:2",
+   "field": "header:server",
+   "match": "^Microsoft-Azure-Application-Gateway",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:azappgw"
+   ]
+  },
+  {
+   "id": "azure-waf:3",
+   "field": "body",
+   "match": "Microsoft-Azure-Application-Gateway",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-azappgw"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "entra-id",
+ "name": "Microsoft Entra ID",
+ "kind": "app",
+ "category": "Identity provider",
+ "roles": [
+  "idp"
+ ],
+ "website": "https://www.microsoft.com/security/business/identity-access/microsoft-entra-id",
+ "legacy": {
+  "geophone": "entra-id"
+ },
+ "rules": [
+  {
+   "id": "entra-id:1",
+   "field": "url",
+   "match": "^https://login\\.microsoftonline\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

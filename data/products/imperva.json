@@ -1,0 +1,46 @@
+{
+ "id": "imperva",
+ "name": "Imperva",
+ "kind": "app",
+ "category": "WAF",
+ "roles": [
+  "waf"
+ ],
+ "website": "https://www.imperva.com/",
+ "legacy": {
+  "geophone": "imperva",
+  "hinterland": [
+   "Imperva"
+  ]
+ },
+ "rules": [
+  {
+   "id": "imperva:1",
+   "field": "header:x-iinfo",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:imperva-hdr"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "imperva:2",
+   "field": "cookie",
+   "match": "^incap_ses_|^visid_incap_",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "imperva:4",
+   "field": "cookie",
+   "match": "^(?:incap_ses_|visid_incap_|nlbi_)",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-imperva"
+   ]
+  }
+ ]
+}

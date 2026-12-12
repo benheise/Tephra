@@ -1,0 +1,23 @@
+{
+ "id": "cherokee",
+ "name": "Cherokee",
+ "vendor": "Cherokee-project",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:cherokee-project:cherokee_web_server"
+ ],
+ "website": "https://cherokee-project.com/",
+ "legacy": {
+  "geophone": "cherokee"
+ },
+ "rules": [
+  {
+   "id": "cherokee:1",
+   "field": "header:server",
+   "match": "^Cherokee(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

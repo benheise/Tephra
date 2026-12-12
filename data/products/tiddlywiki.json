@@ -1,0 +1,19 @@
+{
+ "id": "tiddlywiki",
+ "name": "TiddlyWiki",
+ "kind": "app",
+ "category": "Wiki",
+ "website": "https://tiddlywiki.com/",
+ "legacy": {
+  "geophone": "tiddlywiki"
+ },
+ "rules": [
+  {
+   "id": "tiddlywiki:1",
+   "field": "meta:application-name",
+   "match": "^TiddlyWiki$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

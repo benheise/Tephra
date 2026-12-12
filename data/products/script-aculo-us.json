@@ -1,0 +1,30 @@
+{
+ "id": "script-aculo-us",
+ "name": "script.aculo.us",
+ "kind": "app",
+ "category": "Unclassified",
+ "legacy": {
+  "hinterland": [
+   "script.aculo.us"
+  ]
+ },
+ "rules": [
+  {
+   "id": "script-aculo-us:1",
+   "field": "script",
+   "match": "(?i)(?:^|//)(?:cdnjs\\.cloudflare\\.com/ajax/libs/scriptaculous/|ajax\\.googleapis\\.com/ajax/libs/scriptaculous/)(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
+   "version_only": true,
+   "basis": "docs",
+   "evidence": "CDN path version (exact package release); the example version exists on that CDN (cdnjs: scriptaculous) (Hinterland v:cdn-scriptaculous)",
+   "examples": [
+    {
+     "value": "https://ajax.googleapis.com/ajax/libs/scriptaculous/1.9.0/scriptaculous.js",
+     "version": "1.9.0"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:cdn-scriptaculous"
+   ]
+  }
+ ]
+}

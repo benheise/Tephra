@@ -1,0 +1,48 @@
+{
+ "id": "rabbitmq",
+ "name": "RabbitMQ",
+ "vendor": "VMware",
+ "kind": "app",
+ "category": "Message broker",
+ "roles": [
+  "data-store"
+ ],
+ "cpe": [
+  "cpe:2.3:a:broadcom:rabbitmq_server",
+  "cpe:2.3:a:vmware:rabbitmq"
+ ],
+ "website": "https://www.rabbitmq.com/",
+ "eol": "rabbitmq",
+ "implies": [
+  "erlang"
+ ],
+ "legacy": {
+  "geophone": "rabbitmq",
+  "hinterland": [
+   "RabbitMQ"
+  ]
+ },
+ "rules": [
+  {
+   "id": "rabbitmq:1",
+   "field": "title",
+   "match": "^RabbitMQ Management$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "rabbitmq:2",
+   "field": "title",
+   "match": "RabbitMQ Management",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-rabbitmq"
+   ]
+  }
+ ]
+}

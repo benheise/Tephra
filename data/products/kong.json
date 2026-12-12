@@ -1,0 +1,63 @@
+{
+ "id": "kong",
+ "name": "Kong Gateway",
+ "vendor": "Konghq",
+ "kind": "app",
+ "category": "API gateway",
+ "cpe": [
+  "cpe:2.3:a:konghq:kong_gateway"
+ ],
+ "website": "https://konghq.com/",
+ "implies": [
+  "openresty"
+ ],
+ "legacy": {
+  "geophone": "kong",
+  "hinterland": [
+   "Kong Gateway"
+  ]
+ },
+ "rules": [
+  {
+   "id": "kong:1",
+   "field": "header:server",
+   "match": "^kong/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "kong:2",
+   "field": "header:via",
+   "match": "\\bkong/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "kong:3",
+   "field": "header:x-kong-response-latency",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "kong:4",
+   "field": "header:x-kong-proxy-latency",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone",
+   "legacy": [
+    "hinterland:b:kong-hdr"
+   ],
+   "confidence": 90
+  },
+  {
+   "id": "kong:5",
+   "field": "header:server",
+   "match": "^kong/(?P<v>[0-9.]+)",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:kong-srv"
+   ]
+  }
+ ]
+}

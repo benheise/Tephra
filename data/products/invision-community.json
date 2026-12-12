@@ -1,0 +1,34 @@
+{
+ "id": "invision-community",
+ "name": "Invision Community",
+ "vendor": "Invisionpower",
+ "kind": "app",
+ "category": "Forum",
+ "cpe": [
+  "cpe:2.3:a:invisioncommunity:invision_power_board",
+  "cpe:2.3:a:invisionpower:invision_power_board"
+ ],
+ "website": "https://invisioncommunity.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "invision-community"
+ },
+ "rules": [
+  {
+   "id": "invision-community:1",
+   "field": "cookie",
+   "match": "^ips4_",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "invision-community:2",
+   "field": "body",
+   "match": "ipsSprite|ips\\.setup",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

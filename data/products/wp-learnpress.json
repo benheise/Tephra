@@ -1,0 +1,33 @@
+{
+ "id": "wp-learnpress",
+ "name": "LearnPress",
+ "vendor": "Thimpress",
+ "kind": "app",
+ "category": "Learning management",
+ "cpe": [
+  "cpe:2.3:a:thimpress:learnpress"
+ ],
+ "website": "https://wordpress.org/plugins/learnpress/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-learnpress"
+ },
+ "rules": [
+  {
+   "id": "wp-learnpress:1",
+   "field": "body",
+   "match": "/wp-content/plugins/learnpress/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-learnpress:2",
+   "field": "body",
+   "match": "/wp-content/plugins/learnpress/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

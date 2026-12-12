@@ -1,0 +1,26 @@
+{
+ "id": "grav",
+ "name": "Grav",
+ "vendor": "Getgrav",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:getgrav:grav"
+ ],
+ "website": "https://getgrav.org/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "grav"
+ },
+ "rules": [
+  {
+   "id": "grav:1",
+   "field": "meta:generator",
+   "match": "^GravCMS",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

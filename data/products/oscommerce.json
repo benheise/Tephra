@@ -1,0 +1,26 @@
+{
+ "id": "oscommerce",
+ "name": "osCommerce",
+ "vendor": "Oscommerce",
+ "kind": "app",
+ "category": "E-commerce",
+ "cpe": [
+  "cpe:2.3:a:oscommerce:oscommerce"
+ ],
+ "website": "https://www.oscommerce.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "oscommerce"
+ },
+ "rules": [
+  {
+   "id": "oscommerce:1",
+   "field": "cookie",
+   "match": "^osCsid$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

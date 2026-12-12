@@ -1,0 +1,26 @@
+{
+ "id": "ftp-server",
+ "name": "FTP server",
+ "kind": "app",
+ "category": "Managed file transfer",
+ "roles": [
+  "mft"
+ ],
+ "legacy": {
+  "hinterland": [
+   "FTP server"
+  ]
+ },
+ "rules": [
+  {
+   "id": "ftp-server:1",
+   "field": "banner.ftp",
+   "confidence": 45,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:bn-ftp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "symfony",
+ "name": "Symfony",
+ "vendor": "Sensiolabs",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:sensiolabs:symfony"
+ ],
+ "website": "https://symfony.com/",
+ "eol": "symfony",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "symfony",
+  "hinterland": [
+   "Symfony"
+  ]
+ },
+ "rules": [
+  {
+   "id": "symfony:1",
+   "field": "body",
+   "match": "<div[^>]+class=\"sf-toolbar",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "symfony:2",
+   "field": "header:x-debug-token-link",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "symfony:3",
+   "field": "body",
+   "match": "Welcome to</small> Symfony <span class=\"version\">(?P<g1>[0-9]+\\.[0-9]+\\.[0-9]+)</span>|You are using Symfony <strong>(?P<g2>[0-9]+\\.[0-9]+\\.[0-9]+)</strong> version",
+   "version": "{g1}{g2}",
+   "version_only": true,
+   "basis": "source",
+   "evidence": "symfony HttpKernel/Resources/welcome.html.php (the page shown while no homepage route exists): 5.4/6.4 \"Welcome to Symfony <span class=version>\", 7.x \"You are using Symfony <strong>x.y.z</strong> version\" (Hinterland v:symfony)",
+   "examples": [
+    {
+     "value": "<h1><small>Welcome to</small> Symfony <span class=\"version\">6.4.3</span></h1>",
+     "version": "6.4.3"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:symfony"
+   ]
+  }
+ ]
+}

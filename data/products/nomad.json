@@ -1,0 +1,40 @@
+{
+ "id": "nomad",
+ "name": "HashiCorp Nomad",
+ "vendor": "HashiCorp",
+ "kind": "app",
+ "category": "Orchestration",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:hashicorp:nomad"
+ ],
+ "website": "https://www.nomadproject.io/",
+ "legacy": {
+  "geophone": "nomad",
+  "hinterland": [
+   "HashiCorp Nomad"
+  ]
+ },
+ "rules": [
+  {
+   "id": "nomad:1",
+   "field": "body",
+   "match": "<meta name=\"nomad-ui/config/environment\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "nomad:2",
+   "field": "title",
+   "match": "^Nomad$",
+   "confidence": 80,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-nomad"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "dell-idrac",
+ "name": "Dell iDRAC",
+ "kind": "app",
+ "category": "Out-of-band management",
+ "roles": [
+  "bmc",
+  "mgmt"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Dell iDRAC"
+  ]
+ },
+ "rules": [
+  {
+   "id": "dell-idrac:1",
+   "field": "title",
+   "match": "iDRAC ?(?P<v>[0-9]+)?|Integrated Dell Remote Access Controller",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-idrac"
+   ]
+  },
+  {
+   "id": "dell-idrac:2",
+   "field": "cert.subject",
+   "match": "OU=Remote Access Group,O=Dell Inc\\.",
+   "confidence": 90,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:x-idrac"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "goanywhere-mft",
+ "name": "GoAnywhere MFT",
+ "vendor": "Fortra",
+ "kind": "app",
+ "category": "Managed file transfer",
+ "roles": [
+  "mft"
+ ],
+ "cpe": [
+  "cpe:2.3:a:fortra:goanywhere_managed_file_transfer"
+ ],
+ "website": "https://www.goanywhere.com/",
+ "implies": [
+  "java"
+ ],
+ "aliases": [
+  "Fortra GoAnywhere MFT"
+ ],
+ "legacy": {
+  "geophone": "goanywhere-mft",
+  "hinterland": [
+   "Fortra GoAnywhere MFT"
+  ]
+ },
+ "rules": [
+  {
+   "id": "goanywhere-mft:1",
+   "field": "url",
+   "match": "/goanywhere/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "goanywhere-mft:2",
+   "field": "body",
+   "match": "<title>GoAnywhere",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "goanywhere-mft:3",
+   "field": "title",
+   "match": "GoAnywhere",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-goanywhere"
+   ]
+  }
+ ]
+}

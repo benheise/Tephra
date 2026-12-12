@@ -1,0 +1,27 @@
+{
+ "id": "check-point-mobile-access",
+ "name": "Check Point Mobile Access",
+ "kind": "app",
+ "category": "VPN",
+ "roles": [
+  "vpn-portal"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Check Point Mobile Access"
+  ]
+ },
+ "rules": [
+  {
+   "id": "check-point-mobile-access:1",
+   "field": "title",
+   "match": "SSL Network Extender",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-snx"
+   ]
+  }
+ ]
+}

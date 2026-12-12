@@ -1,0 +1,19 @@
+{
+ "id": "cookieyes",
+ "name": "CookieYes",
+ "kind": "app",
+ "category": "Cookie consent",
+ "website": "https://www.cookieyes.com/",
+ "legacy": {
+  "geophone": "cookieyes"
+ },
+ "rules": [
+  {
+   "id": "cookieyes:1",
+   "field": "script",
+   "match": "//cdn-cookieyes\\.com/client_data/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

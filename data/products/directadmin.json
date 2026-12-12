@@ -1,0 +1,26 @@
+{
+ "id": "directadmin",
+ "name": "DirectAdmin",
+ "vendor": "Directadmin",
+ "kind": "app",
+ "category": "Hosting panel",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:directadmin:directadmin"
+ ],
+ "website": "https://www.directadmin.com/",
+ "legacy": {
+  "geophone": "directadmin"
+ },
+ "rules": [
+  {
+   "id": "directadmin:1",
+   "field": "header:server",
+   "match": "^DirectAdmin Daemon(?: v(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

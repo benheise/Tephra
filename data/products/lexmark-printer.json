@@ -1,0 +1,28 @@
+{
+ "id": "lexmark-printer",
+ "name": "Lexmark printer",
+ "kind": "hw",
+ "category": "Printing",
+ "roles": [
+  "embedded-device"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Lexmark printer"
+  ]
+ },
+ "rules": [
+  {
+   "id": "lexmark-printer:1",
+   "field": "title",
+   "match": "\\bLexmark\\b",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-lexmark"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "squarespace",
+ "name": "Squarespace",
+ "kind": "app",
+ "category": "Website builder",
+ "website": "https://www.squarespace.com/",
+ "legacy": {
+  "geophone": "squarespace"
+ },
+ "rules": [
+  {
+   "id": "squarespace:1",
+   "field": "body",
+   "match": "static1\\.squarespace\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "squarespace:2",
+   "field": "header:server",
+   "match": "^Squarespace$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

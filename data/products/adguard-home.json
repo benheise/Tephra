@@ -1,0 +1,23 @@
+{
+ "id": "adguard-home",
+ "name": "AdGuard Home",
+ "vendor": "Adguard",
+ "kind": "app",
+ "category": "DNS filtering",
+ "cpe": [
+  "cpe:2.3:a:adguard:adguardhome"
+ ],
+ "website": "https://adguard.com/adguard-home/overview.html",
+ "legacy": {
+  "geophone": "adguard-home"
+ },
+ "rules": [
+  {
+   "id": "adguard-home:1",
+   "field": "title",
+   "match": "^(?:Setup )?AdGuard Home$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  }
+ ]
+}

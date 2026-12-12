@@ -1,0 +1,43 @@
+{
+ "id": "fortiweb",
+ "name": "FortiWeb",
+ "vendor": "Fortinet",
+ "kind": "app",
+ "category": "WAF",
+ "roles": [
+  "waf"
+ ],
+ "cpe": [
+  "cpe:2.3:a:fortinet:fortiweb"
+ ],
+ "website": "https://www.fortinet.com/products/web-application-firewall/fortiweb",
+ "legacy": {
+  "geophone": "fortiweb",
+  "hinterland": [
+   "FortiWeb"
+  ]
+ },
+ "rules": [
+  {
+   "id": "fortiweb:1",
+   "field": "cookie",
+   "match": "^FORTIWAFSID$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "fortiweb:2",
+   "field": "title",
+   "match": "\\bFortiWeb\\b",
+   "confidence": 90,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-forti"
+   ]
+  }
+ ]
+}

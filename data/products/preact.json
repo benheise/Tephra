@@ -1,0 +1,12 @@
+{
+ "id": "preact",
+ "name": "Preact",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://preactjs.com/",
+ "npm": "preact",
+ "legacy": {
+  "geophone": "preact"
+ },
+ "rules": []
+}

@@ -1,0 +1,30 @@
+{
+ "id": "mono",
+ "name": "Mono",
+ "vendor": "Mono-project",
+ "kind": "app",
+ "category": "Runtime",
+ "cpe": [
+  "cpe:2.3:a:mono-project:mono"
+ ],
+ "website": "https://www.mono-project.com/",
+ "legacy": {
+  "geophone": "mono"
+ },
+ "rules": [
+  {
+   "id": "mono:1",
+   "field": "header:x-powered-by",
+   "match": "^Mono$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "mono:2",
+   "field": "header:server",
+   "match": "\\bMono\\.WebServer",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

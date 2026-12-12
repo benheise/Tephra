@@ -1,0 +1,20 @@
+{
+ "id": "zepto",
+ "name": "Zepto.js",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://zeptojs.com/",
+ "npm": "zepto",
+ "legacy": {
+  "geophone": "zepto"
+ },
+ "rules": [
+  {
+   "id": "zepto:1",
+   "field": "js",
+   "match": "/\\* Zepto v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) - ",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

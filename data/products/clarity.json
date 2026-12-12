@@ -1,0 +1,19 @@
+{
+ "id": "clarity",
+ "name": "Microsoft Clarity",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://clarity.microsoft.com/",
+ "legacy": {
+  "geophone": "clarity"
+ },
+ "rules": [
+  {
+   "id": "clarity:1",
+   "field": "script",
+   "match": "//www\\.clarity\\.ms/tag/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "wp-updraftplus",
+ "name": "UpdraftPlus",
+ "vendor": "Updraftplus",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:updraftplus:updraftplus"
+ ],
+ "website": "https://wordpress.org/plugins/updraftplus/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-updraftplus"
+ },
+ "rules": [
+  {
+   "id": "wp-updraftplus:1",
+   "field": "body",
+   "match": "/wp-content/plugins/updraftplus/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-updraftplus:2",
+   "field": "body",
+   "match": "/wp-content/plugins/updraftplus/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

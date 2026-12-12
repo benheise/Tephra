@@ -1,0 +1,34 @@
+{
+ "id": "cisco-ise",
+ "name": "Cisco ISE",
+ "vendor": "Cisco",
+ "kind": "app",
+ "category": "Identity provider",
+ "roles": [
+  "idp"
+ ],
+ "cpe": [
+  "cpe:2.3:a:cisco:identity_services_engine"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Cisco ISE"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cisco-ise:1",
+   "field": "title",
+   "match": "Identity Services Engine",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-ise"
+   ]
+  }
+ ]
+}

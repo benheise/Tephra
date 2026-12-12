@@ -1,0 +1,34 @@
+{
+ "id": "veeam-backup-replication",
+ "name": "Veeam Backup & Replication",
+ "vendor": "Veeam",
+ "kind": "app",
+ "category": "Backup",
+ "roles": [
+  "backup"
+ ],
+ "cpe": [
+  "cpe:2.3:a:veeam:veeam_backup_\\&_replication"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Veeam Backup & Replication"
+  ]
+ },
+ "rules": [
+  {
+   "id": "veeam-backup-replication:1",
+   "field": "title",
+   "match": "Veeam Backup",
+   "confidence": 90,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-veeam"
+   ]
+  }
+ ]
+}

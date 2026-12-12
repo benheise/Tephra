@@ -1,0 +1,19 @@
+{
+ "id": "weebly",
+ "name": "Weebly",
+ "kind": "app",
+ "category": "Website builder",
+ "website": "https://www.weebly.com/",
+ "legacy": {
+  "geophone": "weebly"
+ },
+ "rules": [
+  {
+   "id": "weebly:1",
+   "field": "body",
+   "match": "//cdn[0-9]+\\.editmysite\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

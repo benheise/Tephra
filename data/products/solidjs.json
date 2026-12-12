@@ -1,0 +1,12 @@
+{
+ "id": "solidjs",
+ "name": "SolidJS",
+ "kind": "app",
+ "category": "JavaScript framework",
+ "website": "https://www.solidjs.com/",
+ "npm": "solid-js",
+ "legacy": {
+  "geophone": "solidjs"
+ },
+ "rules": []
+}

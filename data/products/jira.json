@@ -1,0 +1,36 @@
+{
+ "id": "jira",
+ "name": "Jira",
+ "vendor": "Atlassian",
+ "kind": "app",
+ "category": "Issue tracker",
+ "cpe": [
+  "cpe:2.3:a:atlassian:jira_data_center",
+  "cpe:2.3:a:atlassian:jira_server"
+ ],
+ "website": "https://www.atlassian.com/software/jira",
+ "eol": "jira-software",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "jira"
+ },
+ "rules": [
+  {
+   "id": "jira:1",
+   "field": "meta:application-name",
+   "match": "^JIRA$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "jira:2",
+   "field": "meta:ajs-version-number",
+   "match": "^(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "version_only": true,
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

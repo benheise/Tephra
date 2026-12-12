@@ -1,0 +1,36 @@
+{
+ "id": "algolia",
+ "name": "Algolia",
+ "kind": "app",
+ "category": "Search engine",
+ "roles": [
+  "data-store"
+ ],
+ "website": "https://www.algolia.com/",
+ "legacy": {
+  "geophone": "algolia"
+ },
+ "rules": [
+  {
+   "id": "algolia:1",
+   "field": "script",
+   "match": "//cdn\\.jsdelivr\\.net/npm/algoliasearch",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "algolia:2",
+   "field": "script",
+   "match": "//cdn\\.jsdelivr\\.net/npm/@docsearch/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "algolia:3",
+   "field": "body",
+   "match": "[0-9A-Za-z_-]+-dsn\\.algolia\\.net|\\.algolianet\\.com",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

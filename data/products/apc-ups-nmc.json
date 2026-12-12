@@ -1,0 +1,28 @@
+{
+ "id": "apc-ups-nmc",
+ "name": "APC UPS (NMC)",
+ "kind": "hw",
+ "category": "Power management",
+ "roles": [
+  "embedded-device"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "APC UPS (NMC)"
+  ]
+ },
+ "rules": [
+  {
+   "id": "apc-ups-nmc:1",
+   "field": "title",
+   "match": "^APC \\||Network Management Card",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-apc"
+   ]
+  }
+ ]
+}

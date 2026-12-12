@@ -1,0 +1,33 @@
+{
+ "id": "wp-redirection",
+ "name": "Redirection",
+ "vendor": "Redirection",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:redirection:redirection"
+ ],
+ "website": "https://wordpress.org/plugins/redirection/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-redirection"
+ },
+ "rules": [
+  {
+   "id": "wp-redirection:1",
+   "field": "body",
+   "match": "/wp-content/plugins/redirection/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-redirection:2",
+   "field": "body",
+   "match": "/wp-content/plugins/redirection/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

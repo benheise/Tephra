@@ -1,0 +1,26 @@
+{
+ "id": "gitbook",
+ "name": "GitBook",
+ "kind": "app",
+ "category": "Documentation",
+ "website": "https://www.gitbook.com/",
+ "legacy": {
+  "geophone": "gitbook"
+ },
+ "rules": [
+  {
+   "id": "gitbook:1",
+   "field": "meta:generator",
+   "match": "^GitBook ?(?P<v>[0-9]+(?:\\.[0-9]+)+)?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "gitbook:2",
+   "field": "body",
+   "match": "class=\"gitbook-root\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

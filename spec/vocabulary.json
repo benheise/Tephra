@@ -53,6 +53,7 @@
   "docs": "from vendor documentation, RFCs or IANA registries, not checked against a running copy",
   "field": "detected on hosts identified as the product independently (Geophone field test)",
   "capture": "from a sanitised lab or field capture (tools/sanitize-capture.py); the capture is named in evidence",
+  "observed": "seen on a production service the vendor operates (its own site, or a hosted platform or edge it runs), fetched with a plain request and nothing crafted; the URL, the date and the value seen are named in evidence",
   "unrecorded": "imported from Hinterland's built-in pack, written for Hinterland; the kind of evidence was not recorded. Upgrade to another basis when the rule is next checked"
  },
  "roles": {

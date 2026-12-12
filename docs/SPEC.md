@@ -201,10 +201,10 @@ characters, and only `A-Z a-z 0-9 + / - _ =`. `-` and `_` become `+` and `/`, tr
 
 Every rule records the kind of evidence behind it (`spec/vocabulary.json` `basis`): `lab` (seen in a running copy;
 the capture is named), `source` (the product's own code or templates), `npm` (the published package files), `docs`
-(vendor documentation, RFCs, IANA), `field` (Geophone's field test), `capture` (a sanitised capture), and
-`unrecorded` for rules imported from Hinterland's built-in pack, whose kind of evidence was not recorded. An
-`unrecorded` rule should be upgraded when it is next checked. `CLEAN-ROOM.md` says what may and may not serve as
-evidence.
+(vendor documentation, RFCs, IANA), `field` (Geophone's field test), `capture` (a sanitised capture), `observed`
+(a production service the vendor operates, fetched with a plain request), and `unrecorded` for rules imported from
+Hinterland's built-in pack, whose kind of evidence was not recorded. An `unrecorded` rule should be upgraded when it
+is next checked. `CLEAN-ROOM.md` says what may and may not serve as evidence.
 
 ## 10. Prefilter
 

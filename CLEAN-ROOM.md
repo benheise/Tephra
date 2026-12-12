@@ -27,6 +27,7 @@ Each rule has a `basis` and `evidence` (docs/SPEC.md, section 9):
 | `npm` | the files the package publishes on npm |
 | `field` | Geophone's field test (`scripts/fingerprint-field.py`): hosts identified as the product independently |
 | `capture` | a sanitised lab or field capture (`tools/sanitize-capture.py` in the tool repositories) |
+| `observed` | a production service the vendor operates (its own site, or a hosted platform or edge it runs), fetched with a plain request: no forged headers, malformed paths or other crafted input; give the URL, the date and the value seen |
 
 US government data is usable as is: the NVD CPE dictionary and CISA KEV.
 
@@ -50,7 +51,11 @@ Sibylline's 8-word overlap lint). It runs **only in CI** (`.github/workflows/ove
 upstream sets at pinned commits; its report names Tephra rule IDs and upstream file names, never upstream content.
 The person or session authoring rules never runs it locally and never reads upstream data. A flagged rule is
 rewritten from primary evidence or, where the overlap is an unavoidable fact (a product's literal page title, seen
-in our lab), listed in `tools/overlap/allow.json` with that evidence.
+in our lab), listed in `tools/overlap/allow.json` with that evidence. Each finding is confirmed on its own: there is
+no bulk allowance. An allowance records the kinds of overlap it covers, the basis, the evidence, the review date and
+a hash of the rule's field and patterns as reviewed; it lapses when the pattern changes, so a changed rule is
+reviewed again. `check.py --verify-allow` checks the allowances against the library without upstream data, and CI
+runs it.
 
 ## 6. Hinterland's sample-evidenced version rules
 

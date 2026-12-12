@@ -65,6 +65,8 @@ jobs:
           python3 -I -m py_compile python/tephra.py tools/import/seed.py tools/import/corpus.py tools/overlap/check.py tools/targets/kev_targets.py tools/check_vendored.py tools/release/check.py
           python3 -m unittest discover -s python -v
           python3 -m unittest discover -s tools/overlap -v
+      - name: Overlap allowances match the reviewed patterns (no upstream data)
+        run: python3 tools/overlap/check.py --verify-allow --library dist/tephra.json
       - name: shellcheck
         run: shellcheck tools/vendor.sh
 

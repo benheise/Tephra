@@ -11,17 +11,27 @@ overlap and the upstream project and file; it never prints upstream content.
 
 Two kinds of overlap:
   identical       the patterns are the same after normalisation (flags, anchors, group syntax, shorthand classes and
-                  case removed). Fails the check unless tools/overlap/allow.json lists the rule with a reason.
+                  case removed). Fails the check unless tools/overlap/allow.json allows the rule.
   shared-literal  the patterns share a literal run of --min-literal characters or more. Reported; fails only with
                   --strict. Product facts (a literal page title) can share a run legitimately: review, then rewrite
                   or allow.
+
+An allowance in tools/overlap/allow.json records the review: the kinds of overlap it covers, the basis and evidence,
+the date, and patterns_sha256, a hash of the rule's field and patterns as reviewed (pattern_hash). It applies only
+while the hash matches, so a rule whose pattern changes is reviewed again. --verify-allow checks the allowances
+against the library alone (no upstream data): every allowed rule exists and its hash is current.
+
+  python3 tools/overlap/check.py --verify-allow --library dist/tephra.json
 """
 import argparse
 import glob
+import hashlib
 import json
 import os
 import re
 import sys
+
+KINDS = ("identical", "shared-literal")
 
 FLAG = re.compile(r"\(\?[imsxu-]+\)")
 GROUP = re.compile(r"\(\?(?:P?<[A-Za-z_][A-Za-z0-9_]*>|:|[imsx-]+:)")
@@ -186,16 +196,65 @@ def whatweb(root):
 
 # ---------------------------------------------------------------------------------------------- the check
 
-def tephra_patterns(library):
+def pattern_hash(rule):
+    """SHA-256 (hex) of a rule's field, match and conditions, the part of a rule an allowance reviewed."""
+    doc = [rule.get("field", ""), rule.get("match", ""), [[c.get("field", ""), c.get("match", "")] for c in rule.get("and", [])]]
+    return hashlib.sha256(json.dumps(doc, separators=(",", ":"), ensure_ascii=False).encode("utf-8")).hexdigest()
+
+
+def library_rules(library):
+    """Rule ID -> rule, for the rules the check compares (generated rules are the build's, not authored)."""
     lib = json.load(open(library, encoding="utf-8"))
-    for p in lib["products"]:
-        for r in p["rules"]:
-            if r.get("generated"):
-                continue
-            pats = [r.get("match", "")] + [c.get("match", "") for c in r.get("and", [])]
-            for pat in pats:
-                if pat:
-                    yield r["id"], pat
+    return {r["id"]: r for p in lib["products"] for r in p["rules"] if not r.get("generated")}
+
+
+def tephra_patterns(library):
+    for rid, r in library_rules(library).items():
+        pats = [r.get("match", "")] + [c.get("match", "") for c in r.get("and", [])]
+        for pat in pats:
+            if pat:
+                yield rid, pat
+
+
+def load_allow(path):
+    if not os.path.exists(path):
+        return {}
+    return json.load(open(path, encoding="utf-8")).get("rules", {})
+
+
+def allowance(allow, rules, rid, kind):
+    """(allowed, why): whether allow.json covers this finding, and if not, why an entry did not apply."""
+    a = allow.get(rid)
+    if a is None:
+        return False, ""
+    if not isinstance(a, dict) or not a.get("patterns_sha256") or not a.get("evidence"):
+        return False, "allowance has no patterns_sha256 or evidence"
+    if rid not in rules or a["patterns_sha256"] != pattern_hash(rules[rid]):
+        return False, "allowance is stale: the pattern changed since review"
+    if kind not in a.get("kinds", []):
+        return False, "allowance does not cover %s" % kind
+    return True, ""
+
+
+def verify_allow(library, allow):
+    """Problems with allow.json that need no upstream data: unknown rules, stale hashes, missing fields."""
+    rules = library_rules(library)
+    probs = []
+    for rid, a in sorted(allow.items()):
+        if rid not in rules:
+            probs.append("%s: allowed rule is not in the library" % rid)
+            continue
+        if not isinstance(a, dict):
+            probs.append("%s: allowance must be an object" % rid)
+            continue
+        for k in ("patterns_sha256", "kinds", "basis", "evidence", "reviewed"):
+            if not a.get(k):
+                probs.append("%s: allowance has no %s" % (rid, k))
+        if any(k not in KINDS for k in a.get("kinds", [])):
+            probs.append("%s: unknown kind in %s" % (rid, a.get("kinds")))
+        if a.get("patterns_sha256") and a["patterns_sha256"] != pattern_hash(rules[rid]):
+            probs.append("%s: allowance is stale: the pattern changed since review" % rid)
+    return probs
 
 
 def run(library, sources, min_literal):
@@ -243,7 +302,16 @@ def main(argv=None):
     ap.add_argument("--allow", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "allow.json"))
     ap.add_argument("--strict", action="store_true", help="fail on shared-literal findings too")
     ap.add_argument("--json", help="write the findings to this file")
+    ap.add_argument("--verify-allow", action="store_true", help="check allow.json against the library only and exit")
     a = ap.parse_args(argv)
+
+    allow = load_allow(a.allow)
+    if a.verify_allow:
+        probs = verify_allow(a.library, allow)
+        for p in probs:
+            print(p)
+        print("allow.json: %d allowance(s), %d problem(s)" % (len(allow), len(probs)))
+        return 1 if probs else 0
 
     def sources():
         for r in a.webappanalyzer:
@@ -258,13 +326,17 @@ def main(argv=None):
             yield from whatweb(r)
 
     findings, count, unparsed = run(a.library, sources(), a.min_literal)
-    allow = json.load(open(a.allow, encoding="utf-8")).get("rules", {}) if os.path.exists(a.allow) else {}
+    rules = library_rules(a.library)
     failing = 0
     for f in findings:
-        allowed = f["rule"] in allow
+        allowed, why = allowance(allow, rules, f["rule"], f["kind"])
+        f["allowed"] = allowed
         bad = not allowed and (f["kind"] == "identical" or a.strict)
         failing += bad
-        print("%s %-14s %-40s %s%s" % ("FAIL" if bad else "note", f["kind"], f["rule"], f["upstream"], " (allowed)" if allowed else ""))
+        print("%s %-14s %-40s %s%s" % ("FAIL" if bad else "note", f["kind"], f["rule"], f["upstream"],
+                                       " (allowed)" if allowed else (" (%s)" % why if why else "")))
+    for p in verify_allow(a.library, allow):
+        print("allow.json: %s" % p)
     for u in unparsed:
         print("could not parse %s" % u)
     if a.json:

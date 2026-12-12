@@ -11,7 +11,7 @@ the same layer at sites hundreds of kilometres apart.
 
 | | |
 |---|---|
-| `data/products/` | the library source: 866 products, 1,688 rules (1,792 in the build, with the generated CDN rules) |
+| `data/products/` | the library source: 860 products, 1,598 rules (1,711 in the build, with the generated CDN rules) |
 | `dist/tephra.json` | the built library consumers vendor (`tephra build`) |
 | `docs/SPEC.md` | the format, field vocabulary, regex dialect, matching and version rules: the contract |
 | `CLEAN-ROOM.md` | how rules are written and checked, and what may never be read |
@@ -59,20 +59,22 @@ and a vendoring path with a checksum check. What the seed is and is not:
 - **Seed:** Geophone's 656 technologies, Hinterland's built-in rules and its version rules (container, source,
   WordPress-lab and CDN-path evidence), and the 27 identify-paths entries, merged by CPE and name. 472 CPEs, all found
   in the NVD CPE dictionary (13 are deprecated there; their successors were added beside them).
-- **Basis:** 138 rules `lab`, 123 `npm`, 16 `source`, 905 `docs`, and 506 `unrecorded` (Hinterland's built-ins, whose
-  kind of evidence the pack did not record). The overlap check is the control for those.
-- **Overlap check, first run** (`docs/reports/overlap-2026-12-12.md`): 227 rules are identical to an upstream
-  pattern after normalisation (106 of them 12 characters or fewer: cookie names, header names, titles) and 195
-  share a literal run of 24+ characters. 110 of the identical ones came from Geophone and 109 from Hinterland's
-  built-ins. Each is to be rewritten from primary evidence or allowed with that evidence; the Overlap workflow fails
-  until then.
+- **Basis:** 198 rules `lab`, 145 `source`, 127 `npm`, 706 `docs`, 40 `observed` (a production service the vendor
+  runs, fetched with a plain request), and 382 `unrecorded` (Hinterland's built-ins, whose kind of evidence the pack
+  did not record). The overlap check is the control for those.
+- **Overlap check, first run** (`docs/reports/overlap-2026-12-12.md`): 227 rules were identical to an upstream
+  pattern after normalisation and 195 shared a literal run of 24+ characters (422 findings, 416 rules after the
+  seed's merges). **Review** (`docs/reports/overlap-review-2026-12-12.md`): each one was confirmed on its own from
+  primary evidence: 280 confirmed, 49 rewritten, 87 retired (52 with no primary evidence, 18 duplicates, 17 replaced
+  by the generated CDN rules). `tools/overlap/allow.json` ties each allowance to a hash of the reviewed pattern.
 - **Held back:** 46 Hinterland version rules (41 products) whose evidence came from published samples
   (`data/reverify-queue.json`).
 - **P2 targets** (`docs/reports/p2-kev-targets.md`, KEV 2026.12.11): 1,689 network-reachable CPE products. Tephra
   detects 18 of the top 25 and 29 of the top 50, but gives a version for only 7 and 11 of them. Many of the 1,548
   uncovered entries are one firmware CPE per device model (Zyxel ATP, SonicWall SMA) that one rule family covers.
-- **Gaps:** 20 products have only version-only rules: their detection came from the GPL/BSD packs (`lint -v`
-  lists them). 421 products have no vendor name yet.
+- **Gaps:** 15 products have only version-only rules (`lint -v` lists them): most lost their detection with the
+  GPL/BSD packs, and Cisco IMC, Cisco ISE, Konica Minolta MFPs and Polycom phones lost theirs in the overlap review,
+  for want of primary evidence. 419 products have no vendor name yet.
 
 ## Decisions (Ben's)
 
@@ -85,8 +87,8 @@ and a vendoring path with a checksum check. What the seed is and is not:
    Recommended: aggregate counts only, stated in the acceptable-use terms.
 4. **Go library boundary:** the engine uses the standard library only, so this does not block Craton.
 5. **Counsel review** of the clean-room and provenance process.
-6. **Overlap findings:** whether short identical patterns that are bare facts (cookie and header names) may be
-   allowed in bulk after a lab or documentation check, or must each be confirmed.
+6. **Overlap findings:** decided: each finding is confirmed on its own, with no bulk allowance (done, see the
+   review report).
 
 ## Next
 

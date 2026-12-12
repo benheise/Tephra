@@ -3802,7 +3802,7 @@
    "latest": "2026-11-06",
    "ransomware": 3,
    "network": true,
-   "tephra": "sonicwall-sonicos",
+   "tephra": "sonicwall",
    "status": "detect"
   },
   {
@@ -5195,7 +5195,7 @@
    "ransomware": 0,
    "network": true,
    "tephra": "cisco-ise",
-   "status": "detect"
+   "status": "version-only"
   },
   {
    "cpe": "cpe:2.3:a:cisco:identity_services_engine_passive_identity_connector",
@@ -26339,7 +26339,7 @@
    "ransomware": 0,
    "network": true,
    "tephra": "websphere",
-   "status": "detect+version"
+   "status": "detect"
   },
   {
    "cpe": "cpe:2.3:a:oracle:communications_converged_application_server",
@@ -29855,7 +29855,7 @@
    "ransomware": 0,
    "network": true,
    "tephra": "wp-duplicator",
-   "status": "detect+version"
+   "status": "detect"
   },
   {
    "cpe": "cpe:2.3:a:bqe:billquick_web_suite",

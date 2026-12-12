@@ -29,3 +29,4 @@ AGENTS.md export-ignore
 /tools/targets export-ignore
 /tools/schema export-ignore
 /docs/reports export-ignore
+/tools/sidebyside export-ignore

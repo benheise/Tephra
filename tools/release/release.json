@@ -38,6 +38,7 @@
     "tephra/tephra_test.go",
     "tools/targets/",
     "tools/schema/",
+    "tools/sidebyside/",
     "docs/reports/"
   ],
   "dockerignore": []

@@ -50,23 +50,6 @@
    ]
   },
   {
-   "id": "netdata:4",
-   "field": "header:server",
-   "match": "(?i)^Netdata Embedded HTTP Server v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)$",
-   "version_only": true,
-   "basis": "lab",
-   "evidence": "netdata/netdata v1.47.5, v2.12.3: Server header on GET / (and every response of the agent); nightly builds (v2.12.0-12-nightly) are not matched (Hinterland v:netdata-server)",
-   "examples": [
-    {
-     "value": "Netdata Embedded HTTP Server v2.12.3",
-     "version": "2.12.3"
-    }
-   ],
-   "legacy": [
-    "hinterland:v:netdata-server"
-   ]
-  },
-  {
    "id": "netdata:5",
    "field": "path:/api/v1/info.body",
    "match": "\"version\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\"v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\"",

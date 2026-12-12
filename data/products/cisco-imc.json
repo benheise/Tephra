@@ -17,20 +17,5 @@
    "Cisco IMC"
   ]
  },
- "rules": [
-  {
-   "id": "cisco-imc:1",
-   "field": "title",
-   "match": "Cisco Integrated Management Controller|^Cisco IMC",
-   "confidence": 90,
-   "roles": [
-    "mgmt"
-   ],
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
-   "legacy": [
-    "hinterland:b:t-cimc"
-   ]
-  }
- ]
+ "rules": []
 }

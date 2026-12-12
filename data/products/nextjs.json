@@ -62,17 +62,6 @@
    "legacy": [
     "hinterland:b:nextjs-xpb"
    ]
-  },
-  {
-   "id": "nextjs:5",
-   "field": "body",
-   "match": "__NEXT_DATA__",
-   "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
-   "legacy": [
-    "hinterland:b:body-next"
-   ]
   }
  ]
 }

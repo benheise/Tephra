@@ -74,20 +74,6 @@
    ]
   },
   {
-   "id": "cisco-asa:6",
-   "field": "cookie",
-   "match": "^webvpn",
-   "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
-   "legacy": [
-    "hinterland:b:c-asavpn"
-   ],
-   "roles": [
-    "vpn-portal"
-   ]
-  },
-  {
    "id": "cisco-asa:7",
    "field": "location",
    "match": "/\\+CSCOE\\+/",
@@ -99,17 +85,6 @@
    ],
    "roles": [
     "vpn-portal"
-   ]
-  },
-  {
-   "id": "cisco-asa:8",
-   "field": "cert.subject",
-   "match": "CN=ASA Temporary Self Signed Certificate",
-   "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
-   "legacy": [
-    "hinterland:b:x-asa"
    ]
   },
   {

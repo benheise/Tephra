@@ -24,24 +24,6 @@
    "match": "/portal/webclient/",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
-   "id": "vmware-horizon:2",
-   "field": "title",
-   "match": "^VMware Horizon$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
-   "id": "vmware-horizon:3",
-   "field": "title",
-   "match": "^VMware Horizon",
-   "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
-   "legacy": [
-    "hinterland:b:t-horizon"
-   ]
   }
  ]
 }

@@ -44,17 +44,6 @@
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   },
   {
-   "id": "cloudflare:4",
-   "field": "header:server",
-   "match": "^cloudflare",
-   "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
-   "legacy": [
-    "hinterland:b:cloudflare"
-   ]
-  },
-  {
    "id": "cloudflare:6",
    "field": "cookie",
    "match": "^(?:__cfduid|__cf_bm|cf_clearance)$",

@@ -35,17 +35,6 @@
    ]
   },
   {
-   "id": "elasticsearch:2",
-   "field": "header:x-elastic-product",
-   "match": "^Elasticsearch",
-   "confidence": 100,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
-   "legacy": [
-    "hinterland:b:elastic-prod"
-   ]
-  },
-  {
    "id": "elasticsearch:3",
    "field": "body",
    "match": "\"number\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\"(?P<v>[0-9.]+)\"",

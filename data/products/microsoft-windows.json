@@ -64,24 +64,6 @@
    "legacy": [
     "hinterland:b:ntlm-windows"
    ]
-  },
-  {
-   "id": "microsoft-windows:5",
-   "field": "snmp.sysdescr",
-   "match": "(?m)^Hardware: .*Software: Windows Version (?P<g1>[0-9]+\\.[0-9]+) \\(Build (?P<g2>[0-9]+)",
-   "version": "{g1}.{g2}",
-   "confidence": 85,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
-   "examples": [
-    {
-     "value": "Hardware: Intel64 Family 6 Model 85 Stepping 7 AT/AT COMPATIBLE - Software: Windows Version 6.3 (Build 17763 Multiprocessor Free)",
-     "version": "6.3.17763"
-    }
-   ],
-   "legacy": [
-    "hinterland:b:snmp-windows"
-   ]
   }
  ]
 }

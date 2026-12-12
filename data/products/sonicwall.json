@@ -24,13 +24,6 @@
  },
  "rules": [
   {
-   "id": "sonicwall:1",
-   "field": "header:server",
-   "match": "(?i)SonicWALL",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
    "id": "sonicwall:2",
    "field": "url",
    "match": "/cgi-bin/welcome",
@@ -51,17 +44,6 @@
    ]
   },
   {
-   "id": "sonicwall:4",
-   "field": "header:server",
-   "match": "(?i)^SonicWALL",
-   "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
-   "legacy": [
-    "hinterland:b:sonicwall-srv"
-   ]
-  },
-  {
    "id": "sonicwall:5",
    "field": "title",
    "match": "SonicWall|SonicWALL",
@@ -70,17 +52,6 @@
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
    "legacy": [
     "hinterland:b:t-sonicwall"
-   ]
-  },
-  {
-   "id": "sonicwall:6",
-   "field": "cert.subject",
-   "match": "HTTPS Management Certificate for SonicWALL",
-   "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
-   "legacy": [
-    "hinterland:b:x-sonicwall"
    ]
   }
  ]

@@ -27,17 +27,6 @@
    ]
   },
   {
-   "id": "azure-waf:2",
-   "field": "header:server",
-   "match": "^Microsoft-Azure-Application-Gateway",
-   "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
-   "legacy": [
-    "hinterland:b:azappgw"
-   ]
-  },
-  {
    "id": "azure-waf:3",
    "field": "body",
    "match": "Microsoft-Azure-Application-Gateway",

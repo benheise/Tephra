@@ -16,13 +16,6 @@
  },
  "rules": [
   {
-   "id": "envoy:1",
-   "field": "header:server",
-   "match": "(?i)^envoy$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
    "id": "envoy:2",
    "field": "header:x-envoy-upstream-service-time",
    "basis": "docs",

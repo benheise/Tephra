@@ -26,13 +26,6 @@
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   },
   {
-   "id": "xwiki:2",
-   "field": "meta:generator",
-   "match": "^XWiki",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
    "id": "xwiki:3",
    "field": "body",
    "match": "webjars\\\\?/wiki%3Axwiki\\\\?/xwiki-platform-[a-z-]+\\\\?/(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)\\\\?/",

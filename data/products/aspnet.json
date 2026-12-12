@@ -22,20 +22,6 @@
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   },
   {
-   "id": "aspnet:2",
-   "field": "header:x-powered-by",
-   "match": "(?i)^ASP\\.NET$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
-   "id": "aspnet:3",
-   "field": "cookie",
-   "match": "(?i)^ASP\\.NET_SessionId$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
    "id": "aspnet:4",
    "field": "body",
    "match": "<input[^>]+name=\"__VIEWSTATE\"",

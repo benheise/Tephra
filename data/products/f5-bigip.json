@@ -41,13 +41,6 @@
    "confidence": 95
   },
   {
-   "id": "f5-bigip:2",
-   "field": "header:server",
-   "match": "^BigIP$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
    "id": "f5-bigip:3",
    "field": "cookie",
    "match": "^MRHSession$|^LastMRH_Session$",

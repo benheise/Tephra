@@ -13,13 +13,6 @@
  },
  "rules": [
   {
-   "id": "mono:1",
-   "field": "header:x-powered-by",
-   "match": "^Mono$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
    "id": "mono:2",
    "field": "header:server",
    "match": "\\bMono\\.WebServer",

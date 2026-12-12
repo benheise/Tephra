@@ -29,13 +29,6 @@
    "confidence": 95
   },
   {
-   "id": "graylog:2",
-   "field": "title",
-   "match": "^Graylog Web Interface$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
    "id": "graylog:4",
    "field": "title",
    "match": "^Graylog",

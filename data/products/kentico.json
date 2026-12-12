@@ -21,13 +21,6 @@
    "match": "^CMSPreferredCulture$|^CMSCsrfCookie$",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
-   "id": "kentico:2",
-   "field": "meta:generator",
-   "match": "^Kentico",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   }
  ]
 }

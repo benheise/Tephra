@@ -26,13 +26,6 @@
      "value": "NodeBB"
     }
    ]
-  },
-  {
-   "id": "nodebb:2",
-   "field": "meta:generator",
-   "match": "^NodeBB",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   }
  ]
 }

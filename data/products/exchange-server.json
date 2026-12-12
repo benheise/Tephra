@@ -52,17 +52,6 @@
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   },
   {
-   "id": "exchange-server:4",
-   "field": "header:x-owa-version",
-   "match": "(?P<v>[0-9.]+)",
-   "confidence": 100,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
-   "legacy": [
-    "hinterland:b:owa-ver"
-   ]
-  },
-  {
    "id": "exchange-server:5",
    "field": "header:x-feserver",
    "confidence": 85,
@@ -128,21 +117,6 @@
    ],
    "roles": [
     "mgmt"
-   ]
-  },
-  {
-   "id": "exchange-server:11",
-   "field": "path:/owa/auth/logon.aspx.header:x-owa-version",
-   "match": "(?P<v>[0-9.]+)",
-   "confidence": 100,
-   "probe": {
-    "path": "/owa/auth/logon.aspx",
-    "when": "identify"
-   },
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
-   "legacy": [
-    "hinterland:b:p-owa"
    ]
   },
   {

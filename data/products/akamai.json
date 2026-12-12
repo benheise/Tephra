@@ -15,13 +15,6 @@
  },
  "rules": [
   {
-   "id": "akamai:1",
-   "field": "header:server",
-   "match": "(?i)^AkamaiGHost",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
    "id": "akamai:2",
    "field": "header:x-akamai-transformed",
    "basis": "docs",

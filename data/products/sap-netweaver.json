@@ -34,24 +34,6 @@
    ]
   },
   {
-   "id": "sap-netweaver:2",
-   "field": "header:sap-server",
-   "match": "^true$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
-   "id": "sap-netweaver:3",
-   "field": "header:server",
-   "match": "SAP NetWeaver Application Server|SAP J2EE Engine",
-   "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
-   "legacy": [
-    "hinterland:b:sapnw"
-   ]
-  },
-  {
    "id": "sap-netweaver:4",
    "field": "cookie",
    "match": "^(?:sap-usercontext|MYSAPSSO2|SAP_SESSIONID)",

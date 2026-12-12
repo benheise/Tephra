@@ -1,0 +1,52 @@
+{
+ "name": "geophone-npm-bootstrap-5.3.9-bootstrap_min_js",
+ "source": "Geophone sidecar/fingerprints/corpus/npm/bootstrap-5.3.9-bootstrap_min_js.json: npm:bootstrap@5.3.9 dist/js/bootstrap.min.js, captured 2026-12-11",
+ "notes": "Excerpt of a file published on npm; package licence: MIT.",
+ "options": {},
+ "http": {
+  "url": "https://static.example/bootstrap.min.js",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "application/javascript"
+   ]
+  ],
+  "body": "/*!\n  * Bootstrap v5.3.9 (https://getbootstrap.com/)\n  * Copyright 2011-2026 The Bootstrap Authors (https://github.com/twbs/bootstrap/graphs/contributors)\n  * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)\n  */\n!function(t,e){\"object\"==typeof exports&&\"undefined\"!=typeof module?module.exports=e(require(\"@popperjs/core\")):\"function\"==typeof define&&define.amd?define([\"@popperjs/core\"],e):(t=\"undefined\"!=typeof globalThis?globalThis:t||self).bootstrap=e(t.Popper)}(this,function(t){\"use strict\";function e(t){const e=Object.create(null,{[Symbol.toStringTag]:{value:\"Module\"}});if(t)for(const i in t)if(\"default\"!==i){const s=Object.getOwnPropertyDescriptor(t,i);Object.defineProperty(e,i,s.get?s:{enumerable:!0,get:()=>t[i]})}return e.default=t,Object.freeze(e)}const i=e(t),s=new Map,n={set(t,e,i){s.has(t)||s.set(t,new Map);const n=s.get(t);n.has(e)||0===n.size?n.set(e,i):console.error(`Bootstrap doesn't allow more than one instance per element. Bound instance: ${Array.from(n.keys())[0]}.`)},get:(t,e)=>s.has(t)&&s.get(t).get(e)||null,remove(t,e){if(!s.has(t))return;const i=s.get(t);i.delete(e),0===i.size&&s.delete(t)}},o=\"transitionend\",r=t=>(t&&window.CSS&&window.CSS.escape&&(t=t.replace(/#([^\\s\"#']+)/g,(t,e)=>`#${CSS.escape(e)}`)),t),a=t=>null==t?`${t}`:Object.prototype.toString.call(t).match(/\\s([a-z]+)/i)[1].toLowerCase(),l=t=>{t.dispatchEvent(new Event(o))},c=t=>!(!t||\"object\"!=typeof t)&&(void 0!==t.jquery&&(t=t[0]),void 0!==t.nodeType),h=t=>c(t)?t.jqu\n/* … */\nKEY);for(const t of Object.getOwnPropertyNames(this))this[t]=null}_queueCallback(t,e,i=!0){w(t,e,i)}_getConfig(t){return t=this._mergeConfigObj(t,this._element),t=this._configAfterMerge(t),this._typeCheckConfig(t),t}static getInstance(t){return n.get(h(t),this.DATA_KEY)}static getOrCreateInstance(t,e={}){return this.getInstance(t)||new this(t,\"object\"==typeof e?e:null)}static get VERSION(){return\"5.3.9\"}static get DATA_KEY(){return`bs.${this.NAME}`}static get EVENT_KEY(){return`.${this.DATA_KEY}`}static eventName(t){return`${t}${this.EVENT_KEY}`}}const K=t=>{let e=t.getAttribute(\"data-bs-target\");if(!e||\"#\"===e){let i=t.getAttribute(\"href\");if(!i||!i.includes(\"#\")&&!i.startsWith(\".\"))return null;i.includes(\"#\")&&!i.startsWith(\"#\")&&(i=`#${i.split(\"#\")[1]}`),e=i&&\"#\"!==i?i.trim():null}return e?e"
+ },
+ "require": {
+  "bootstrap": "5.3.9"
+ },
+ "extracted": {
+  "header:content-type": [
+   "application/javascript"
+  ],
+  "script": [
+   "https://static.example/bootstrap.min.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://static.example/bootstrap.min.js"
+  ]
+ },
+ "expect": [
+  {
+   "product": "bootstrap",
+   "version": "5.3.9",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:getbootstrap:bootstrap:5.3.9:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "bootstrap:1",
+    "bootstrap:4"
+   ]
+  }
+ ]
+}

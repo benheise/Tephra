@@ -1,0 +1,49 @@
+{
+ "name": "geophone-npm-alpinejs-3.13.5-cdn_min_js",
+ "source": "Geophone sidecar/fingerprints/corpus/npm/alpinejs-3.13.5-cdn_min_js.json: npm:alpinejs@3.13.5 dist/cdn.min.js, captured 2026-12-11",
+ "notes": "Excerpt of a file published on npm; package licence: MIT.",
+ "options": {},
+ "http": {
+  "url": "https://static.example/cdn.min.js",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "application/javascript"
+   ]
+  ],
+  "body": "(()=>{var rt=!1,nt=!1,q=[],it=-1;function Vt(e){Sn(e)}function Sn(e){q.includes(e)||q.push(e),An()}function ve(e){let t=q.indexOf(e);t!==-1&&t>it&&q.splice(t,1)}function An(){!nt&&!rt&&(rt=!0,queueMicrotask(On))}function On(){rt=!1,nt=!0;for(let e=0;e<q.length;e++)q[e](),it=e;q.length=0,it=-1,nt=!1}var T,N,L,st,ot=!0;function qt(e){ot=!1,e(),ot=!0}function Ut(e){T=e.reactive,L=e.release,N=t=>e.effect(t,{scheduler:r=>{ot?Vt(r):r()}}),st=e.raw}function at(e){N=e}function Wt(e){let t=()=>{};return[n=>{let i=N(n);return e._x_effects||(e._x_effects=new Set,e._x_runEffects=()=>{e._x_effects.forEach(o=>o())}),e._x_effects.add(i),t=()=>{i!==void 0&&(e._x_effects.delete(i),L(i))},i},()=>{t()}]}function Se(e,t){let r=!0,n,i=N(()=>{let o=e();JSON.stringify(o),r?n=o:queueMicrotask(()=>{t(o,n),n=o}),r=!1});return()=>L(i)}function U(e,t,r={}){e.dispatchEvent(new CustomEvent(t,{detail:r,bubbles:!0,composed:!0,cancelable:!0}))}function O(e,t){if(typeof ShadowRoot==\"function\"&&e instanceof ShadowRoot){Array.from(e.children).forEach(i=>O(i,t));return}let r=!1;if(t(e,()=>r=!0),r)return;let n=e.firstElementChild;for(;n;)O(n,t,!1),n=n.nextElementSibling}function v(e,...t){console.warn(`Alpine Warning: ${e}`,...t)}var Gt=!1;function Jt(){Gt&&v(\"Alpine has already been initialized on this page. Calling Alpine.start() more than once can cause problems.\"),Gt=!0,document.body||v(\"Unable to initialize. Trying to load Alpine before `<body>` is available. Did you forget to add `defer` in Alpine's `<scrip\n/* … */\n.name}`,value:`\"${s.value}\"`}:s),ue(e,i,r).map(s=>{n.push(s.runCleanups),s()}),()=>{for(;n.length;)n.pop()()}}var Kr={};function Hr(e,t){Kr[e]=t}function Vr(e,t){return Object.entries(Kr).forEach(([r,n])=>{Object.defineProperty(e,r,{get(){return(...i)=>n.bind(t)(...i)},enumerable:!1})}),e}var ei={get reactive(){return T},get release(){return L},get effect(){return N},get raw(){return st},version:\"3.13.5\",flushAndStopDeferringMutations:lr,dontAutoEvaluateFunctions:ke,disableEffectScheduling:qt,startObservingMutations:le,stopObservingMutations:dt,setReactivityEngine:Ut,onAttributeRemoved:Re,onAttributesAdded:Ce,closestDataStack:j,skipDuringClone:D,onlyDuringClone:Sr,addRootSelector:Ae,addInitSelector:Oe,interceptClone:z,addScopeToNode:P,deferMutations:cr,mapAttributes:re,evaluateLater:x,interceptI"
+ },
+ "require": {
+  "alpinejs": "3.13.5"
+ },
+ "extracted": {
+  "header:content-type": [
+   "application/javascript"
+  ],
+  "script": [
+   "https://static.example/cdn.min.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://static.example/cdn.min.js"
+  ]
+ },
+ "expect": [
+  {
+   "product": "alpinejs",
+   "version": "3.13.5",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "alpinejs:1"
+   ]
+  }
+ ]
+}

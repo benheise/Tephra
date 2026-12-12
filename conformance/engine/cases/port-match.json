@@ -1,0 +1,30 @@
+{
+ "name": "engine-port-match",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "a port-scoped rule on its port",
+ "options": {},
+ "port": 2323,
+ "observation": {
+  "banner": [
+   "ETA ready\r\n"
+  ]
+ },
+ "require": {
+  "eta": ""
+ },
+ "expect": [
+  {
+   "product": "eta",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "eta:1"
+   ]
+  }
+ ]
+}

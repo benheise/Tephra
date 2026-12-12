@@ -1,0 +1,51 @@
+{
+ "name": "geophone-npm-jquery-4.1.0-jquery_min_js",
+ "source": "Geophone sidecar/fingerprints/corpus/npm/jquery-4.1.0-jquery_min_js.json: npm:jquery@4.1.0 dist/jquery.min.js, captured 2026-12-11",
+ "notes": "Excerpt of a file published on npm; package licence: MIT.",
+ "options": {},
+ "http": {
+  "url": "https://static.example/jquery.min.js",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "application/javascript"
+   ]
+  ],
+  "body": "/*! jQuery v4.1.0 | (c) OpenJS Foundation and other contributors | jquery.com/license */\n!function(e,t){\"use strict\";\"object\"==typeof module&&\"object\"==typeof module.exports?module.exports=t(e,!0):t(e)}(\"u\">typeof window?window:this,function(e,t){\"use strict\";if(!e.document)throw Error(\"jQuery requires a window with a document\");var n=[],r=Object.getPrototypeOf,i=n.slice,o=n.flat?function(e){return n.flat.call(e)}:function(e){return n.concat.apply([],e)},s=n.push,a=n.indexOf,u={},l=u.toString,c=u.hasOwnProperty,f=c.toString,p=f.call(Object),d={};function h(e){return null==e?e+\"\":\"object\"==typeof e?u[l.call(e)]||\"object\":typeof e}function g(e){return null!=e&&e===e.window}function v(e){var t=!!e&&e.length,n=h(e);return!(\"function\"==typeof e||g(e))&&(\"array\"===n||0===t||\"number\"==typeof t&&t>0&&t-1 in e)}var y=e.document,m={type:!0,src:!0,nonce:!0,noModule:!0};function x(e,t,n){var r,i=(n=n||y).createElement(\"script\");for(r in i.text=e,m)t&&t[r]&&(i[r]=t[r]);n.head.appendChild(i).parentNode&&i.parentNode.removeChild(i)}var b=\"4.1.0\",w=/HTML$/i,T=function(e,t){return new T.fn.init(e,t)};function C(e,t){return e.nodeName&&e.nodeName.toLowerCase()===t.toLowerCase()}T.fn=T.prototype={jquery:b,constructor:T,length:0,toArray:function(){return i.call(this)},get:function(e){return null==e?i.call(this):e<0?this[e+this.length]:this[e]},pushStack:function(e){var t=T.merge(this.constructor(),e);return t.prevObject=this,t},each:function(e){return T.each(this,e)},map:function(e){return this."
+ },
+ "require": {
+  "jquery": "4.1.0"
+ },
+ "extracted": {
+  "header:content-type": [
+   "application/javascript"
+  ],
+  "script": [
+   "https://static.example/jquery.min.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://static.example/jquery.min.js"
+  ]
+ },
+ "expect": [
+  {
+   "product": "jquery",
+   "version": "4.1.0",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:4.1.0:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "name": "geophone-npm-lodash-4.17.21-lodash_js",
+ "source": "Geophone sidecar/fingerprints/corpus/npm/lodash-4.17.21-lodash_js.json: npm:lodash@4.17.21 lodash.js, captured 2026-12-11",
+ "notes": "Excerpt of a file published on npm; package licence: MIT.",
+ "options": {},
+ "http": {
+  "url": "https://static.example/lodash.js",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "application/javascript"
+   ]
+  ],
+  "body": "/**\n * @license\n * Lodash <https://lodash.com/>\n * Copyright OpenJS Foundation and other contributors <https://openjsf.org/>\n * Released under MIT license <https://lodash.com/license>\n * Based on Underscore.js 1.8.3 <http://underscorejs.org/LICENSE>\n * Copyright Jeremy Ashkenas, DocumentCloud and Investigative Reporters & Editors\n */\n;(function() {\n\n  /** Used as a safe reference for `undefined` in pre-ES5 environments. */\n  var undefined;\n\n  /** Used as the semantic version number. */\n  var VERSION = '4.17.21';\n\n  /** Used as the size to enable large array optimizations. */\n  var LARGE_ARRAY_SIZE = 200;\n\n  /** Error message constants. */\n  var CORE_ERROR_TEXT = 'Unsupported core-js use. Try https://npms.io/search?q=ponyfill.',\n      FUNC_ERROR_TEXT = 'Expected a function',\n      INVALID_TEMPL_VAR_ERROR_TEXT = 'Invalid `variable` option passed into `_.template`';\n\n  /** Used to stand-in for `undefined` hash values. */\n  var HASH_UNDEFINED = '__lodash_hash_undefined__';\n\n  /** Used as the maximum memoize cache size. */\n  var MAX_MEMOIZE_SIZE = 500;\n\n  /** Used as the internal argument placeholder. */\n  var PLACEHOLDER = '__lodash_placeholder__';\n\n  /** Used to compose bitmasks for cloning. */\n  var CLONE_DEEP_FLAG = 1,\n      CLONE_FLAT_FLAG = 2,\n      CLONE_SYMBOLS_FLAG = 4;\n\n  /** Used to compose bitmasks for value comparisons. */\n  var COMPARE_PARTIAL_FLAG = 1,\n      COMPARE_UNORDERED_FLAG = 2;\n\n  /** Used to compose bitmasks for function metadata. */\n  var WRAP_BIND_FLAG = "
+ },
+ "require": {
+  "lodash": "4.17.21"
+ },
+ "extracted": {
+  "header:content-type": [
+   "application/javascript"
+  ],
+  "script": [
+   "https://static.example/lodash.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://static.example/lodash.js"
+  ]
+ },
+ "expect": [
+  {
+   "product": "lodash",
+   "version": "4.17.21",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:lodash:lodash:4.17.21:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "lodash:1",
+    "lodash:3"
+   ]
+  }
+ ]
+}

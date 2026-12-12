@@ -1,0 +1,78 @@
+{
+ "name": "engine-refine",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "a version-only version that refines the detection rule's version replaces it",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "Alpha/2"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<html>\nalpha-build 2.4.1\n</html>"
+ },
+ "require": {
+  "alpha": "2.4.1"
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:server": [
+   "Alpha/2"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "alpha",
+   "version": "2.4.1",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:example:alpha:2.4.1:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "alpha:1",
+    "alpha:3"
+   ]
+  },
+  {
+   "product": "beta",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "gamma",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  }
+ ]
+}

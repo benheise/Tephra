@@ -1,0 +1,49 @@
+{
+ "name": "geophone-npm-hotwired_turbo-8.0.23-turbo_es2017-umd_js",
+ "source": "Geophone sidecar/fingerprints/corpus/npm/hotwired_turbo-8.0.23-turbo_es2017-umd_js.json: npm:@hotwired/turbo@8.0.23 dist/turbo.es2017-umd.js, captured 2026-12-11",
+ "notes": "Excerpt of a file published on npm; package licence: MIT.",
+ "options": {},
+ "http": {
+  "url": "https://static.example/turbo.es2017-umd.js",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "application/javascript"
+   ]
+  ],
+  "body": "/*!\nTurbo 8.0.23\nCopyright © 2026 37signals LLC\n */\n(function (global, factory) {\n  typeof exports === 'object' && typeof module !== 'undefined' ? factory(exports) :\n  typeof define === 'function' && define.amd ? define(['exports'], factory) :\n  (global = typeof globalThis !== 'undefined' ? globalThis : global || self, factory(global.Turbo = {}));\n})(this, (function (exports) { 'use strict';\n\n  const FrameLoadingStyle = {\n    eager: \"eager\",\n    lazy: \"lazy\"\n  };\n\n  /**\n   * Contains a fragment of HTML which is updated based on navigation within\n   * it (e.g. via links or form submissions).\n   *\n   * @customElement turbo-frame\n   * @example\n   *   <turbo-frame id=\"messages\">\n   *     <a href=\"/messages/expanded\">\n   *       Show all expanded messages in this frame.\n   *     </a>\n   *\n   *     <form action=\"/messages\">\n   *       Show response from this form within this frame.\n   *     </form>\n   *   </turbo-frame>\n   */\n  class FrameElement extends HTMLElement {\n    static delegateConstructor = undefined\n\n    loaded = Promise.resolve()\n\n    static get observedAttributes() {\n      return [\"disabled\", \"loading\", \"src\"]\n    }\n\n    constructor() {\n      super();\n      this.delegate = new FrameElement.delegateConstructor(this);\n    }\n\n    connectedCallback() {\n      this.delegate.connect();\n    }\n\n    disconnectedCallback() {\n      this.delegate.disconnect();\n    }\n\n    reload() {\n      return this.delegate.sourceURLReloaded()\n    }\n\n    attributeChangedCallback(name) {\n      if "
+ },
+ "require": {
+  "turbo": "8.0.23"
+ },
+ "extracted": {
+  "header:content-type": [
+   "application/javascript"
+  ],
+  "script": [
+   "https://static.example/turbo.es2017-umd.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://static.example/turbo.es2017-umd.js"
+  ]
+ },
+ "expect": [
+  {
+   "product": "turbo",
+   "version": "8.0.23",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "turbo:1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "name": "engine-presence",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "a rule without match fires when the field is present, whatever its value",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "X-Alpha",
+    ""
+   ]
+  ],
+  "body": ""
+ },
+ "require": {
+  "alpha": ""
+ },
+ "extracted": {
+  "header:x-alpha": [
+   ""
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "alpha",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:example:alpha:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "alpha:2"
+   ]
+  },
+  {
+   "product": "beta",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "gamma",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  }
+ ]
+}

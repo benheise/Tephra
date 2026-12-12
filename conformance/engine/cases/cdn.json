@@ -1,0 +1,51 @@
+{
+ "name": "engine-cdn",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "the generated CDN rule reads the version from a jsDelivr URL",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<script src=\"https://cdn.jsdelivr.net/npm/xi-lib@1.5.0/dist/xi.min.js\"></script>"
+ },
+ "require": {
+  "xi": "1.5.0"
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "script": [
+   "https://cdn.jsdelivr.net/npm/xi-lib@1.5.0/dist/xi.min.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "xi",
+   "version": "1.5.0",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:example:xi_lib:1.5.0:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "xi:cdn"
+   ]
+  }
+ ]
+}

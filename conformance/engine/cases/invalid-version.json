@@ -1,0 +1,46 @@
+{
+ "name": "engine-invalid-version",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "a captured value that is not a version is dropped; the product is still detected",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "X-Omicron",
+    "omicron latest build"
+   ]
+  ],
+  "body": ""
+ },
+ "require": {
+  "omicron": ""
+ },
+ "extracted": {
+  "header:x-omicron": [
+   "omicron latest build"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "omicron",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "omicron:1"
+   ]
+  }
+ ]
+}

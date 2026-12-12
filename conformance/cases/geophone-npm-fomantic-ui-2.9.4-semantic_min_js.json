@@ -1,0 +1,49 @@
+{
+ "name": "geophone-npm-fomantic-ui-2.9.4-semantic_min_js",
+ "source": "Geophone sidecar/fingerprints/corpus/npm/fomantic-ui-2.9.4-semantic_min_js.json: npm:fomantic-ui@2.9.4 dist/semantic.min.js, captured 2026-12-11",
+ "notes": "Excerpt of a file published on npm; package licence: MIT.",
+ "options": {},
+ "http": {
+  "url": "https://static.example/semantic.min.js",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "application/javascript"
+   ]
+  ],
+  "body": "/*\n * # Fomantic UI - 2.9.4\n * https://github.com/fomantic/Fomantic-UI\n * https://fomantic-ui.com/\n *\n * Copyright 2025 Contributors\n * Released under the MIT license\n * https://opensource.org/licenses/MIT\n *\n */\n!function(p,h,v){\"use strict\";h=void 0!==h&&h.Math===Math?h:globalThis,p.fn.site=function(e){var l,i=Date.now(),o=[],t=e,n=\"string\"==typeof t,c=[].slice.call(arguments,1),r=p.isPlainObject(e)?p.extend(!0,{},p.site.settings,e):p.extend({},p.site.settings),a=r.namespace,d=r.error,s=\"module-\"+a,u=p(v),f=this,m=u.data(s),g={initialize:function(){g.instantiate()},instantiate:function(){g.verbose(\"Storing instance of site\",g),m=g,u.data(s,g)},normalize:function(){},fix:{consoleClear:function(){g.debug(\"Disabling programmatic console clearing\"),h.console.clear=function(){}}},moduleExists:function(e){return void 0!==p.fn[e]&&void 0!==p.fn[e].settings},enabled:{modules:function(e){var n=[];return e=e||r.modules,p.each(e,function(e,t){g.moduleExists(t)&&n.push(t)}),n}},disabled:{modules:function(e){var n=[];return e=e||r.modules,p.each(e,function(e,t){g.moduleExists(t)||n.push(t)}),n}},change:{setting:function(i,o,e,a){e=\"string\"==typeof e?\"all\"===e?r.modules:[e]:e||r.modules,a=void 0===a||a,p.each(e,function(e,t){var n=!g.moduleExists(t)||(p.fn[t].settings.namespace||!1);g.moduleExists(t)&&(g.verbose(\"Changing default setting\",i,o,t),p.fn[t].settings[i]=o,a&&n&&0<(n=p(\":data(module-\"+n+\")\")).length&&(g.verbose(\"Modifying existing settings\",n),n[t](\"setting\",i,o)))})},settings"
+ },
+ "require": {
+  "fomantic-ui": "2.9.4"
+ },
+ "extracted": {
+  "header:content-type": [
+   "application/javascript"
+  ],
+  "script": [
+   "https://static.example/semantic.min.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://static.example/semantic.min.js"
+  ]
+ },
+ "expect": [
+  {
+   "product": "fomantic-ui",
+   "version": "2.9.4",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "fomantic-ui:1"
+   ]
+  }
+ ]
+}

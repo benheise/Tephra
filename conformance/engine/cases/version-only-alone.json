@@ -1,0 +1,33 @@
+{
+ "name": "engine-version-only-alone",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "a version-only rule never detects a product by itself",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "X-Beta-Version",
+    "3.1"
+   ]
+  ],
+  "body": ""
+ },
+ "require": {},
+ "absent": [
+  "beta"
+ ],
+ "extracted": {
+  "header:x-beta-version": [
+   "3.1"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": []
+}

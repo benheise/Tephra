@@ -1,0 +1,29 @@
+{
+ "name": "engine-fixed-version",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "a version written into the rule ranks lowest",
+ "options": {},
+ "observation": {
+  "favicon.md5": [
+   "0123456789abcdef0123456789abcdef"
+  ]
+ },
+ "require": {
+  "lambda": "2.0+"
+ },
+ "expect": [
+  {
+   "product": "lambda",
+   "version": "2.0+",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "lambda:3"
+   ]
+  }
+ ]
+}

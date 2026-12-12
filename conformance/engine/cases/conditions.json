@@ -1,0 +1,62 @@
+{
+ "name": "engine-conditions",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "a cookie rule with a header condition and a negated one",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Set-Cookie",
+    "DELTASESS=abc; Path=/; HttpOnly"
+   ],
+   [
+    "X-Frame-Options",
+    "SAMEORIGIN"
+   ]
+  ],
+  "body": ""
+ },
+ "require": {
+  "delta": ""
+ },
+ "extracted": {
+  "cookie": [
+   "DELTASESS"
+  ],
+  "cookie:deltasess": [
+   "abc"
+  ],
+  "header:set-cookie": [
+   "DELTASESS=abc; Path=/; HttpOnly"
+  ],
+  "header:x-frame-options": [
+   "SAMEORIGIN"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "delta",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [
+    "api-docs",
+    "mgmt"
+   ],
+   "tags": [],
+   "rules": [
+    "delta:2"
+   ]
+  }
+ ]
+}

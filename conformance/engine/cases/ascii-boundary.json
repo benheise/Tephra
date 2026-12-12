@@ -1,0 +1,46 @@
+{
+ "name": "engine-ascii-boundary",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "\\b is an ASCII word boundary in every engine: a non-ASCII letter before the word is a boundary",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<p>éNUSERVER</p>"
+ },
+ "require": {
+  "nu": ""
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "nu",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nu:1"
+   ]
+  }
+ ]
+}

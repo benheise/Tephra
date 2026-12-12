@@ -1,0 +1,63 @@
+{
+ "name": "engine-link-and-cookie-value",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "link hrefs with rel stylesheet, and a cookie's value",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Set-Cookie",
+    "rho_session=r1.abcdef; Path=/"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<link rel=\"stylesheet\" href=\"/rho/2.3/rho.css\">"
+ },
+ "require": {
+  "rho": "2.3"
+ },
+ "extracted": {
+  "cookie": [
+   "rho_session"
+  ],
+  "cookie:rho_session": [
+   "r1.abcdef"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:set-cookie": [
+   "rho_session=r1.abcdef; Path=/"
+  ],
+  "link": [
+   "/rho/2.3/rho.css"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "rho",
+   "version": "2.3",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "rho:1",
+    "rho:2"
+   ]
+  }
+ ]
+}

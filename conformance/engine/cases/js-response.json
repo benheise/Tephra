@@ -1,0 +1,51 @@
+{
+ "name": "engine-js-response",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "a JavaScript response: its body is the js field and its URL the script field",
+ "options": {},
+ "http": {
+  "url": "https://static.example/xi.min.js",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "application/javascript"
+   ]
+  ],
+  "body": "/*! xi-lib v1.4.2 | MIT */\nvar xi=1;"
+ },
+ "require": {
+  "xi": "1.4.2"
+ },
+ "extracted": {
+  "header:content-type": [
+   "application/javascript"
+  ],
+  "script": [
+   "https://static.example/xi.min.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://static.example/xi.min.js"
+  ]
+ },
+ "expect": [
+  {
+   "product": "xi",
+   "version": "1.4.2",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:example:xi_lib:1.4.2:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "xi:1"
+   ]
+  }
+ ]
+}

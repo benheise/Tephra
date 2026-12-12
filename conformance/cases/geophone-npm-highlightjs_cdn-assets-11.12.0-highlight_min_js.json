@@ -1,0 +1,51 @@
+{
+ "name": "geophone-npm-highlightjs_cdn-assets-11.12.0-highlight_min_js",
+ "source": "Geophone sidecar/fingerprints/corpus/npm/highlightjs_cdn-assets-11.12.0-highlight_min_js.json: npm:@highlightjs/cdn-assets@11.12.0 highlight.min.js, captured 2026-12-11",
+ "notes": "Excerpt of a file published on npm; package licence: BSD-3-Clause.",
+ "options": {},
+ "http": {
+  "url": "https://static.example/highlight.min.js",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "application/javascript"
+   ]
+  ],
+  "body": "/*!\n  Highlight.js v11.12.0 (git: f7f7d3803b)\n  (c) 2006-2026 Josh Goebel <hello@joshgoebel.com> and other contributors\n  License: BSD-3-Clause\n */\nvar hljs=function(){\"use strict\";function e(n){\nreturn n instanceof Map?n.clear=n.delete=n.set=()=>{\nthrow Error(\"map is read-only\")}:n instanceof Set&&(n.add=n.clear=n.delete=()=>{\nthrow Error(\"set is read-only\")\n}),Object.freeze(n),Object.getOwnPropertyNames(n).forEach(t=>{\nconst a=n[t],i=typeof a;\"object\"!==i&&\"function\"!==i||Object.isFrozen(a)||e(a)\n}),n}class n{constructor(e){\nvoid 0===e.data&&(e.data={}),this.data=e.data,this.isMatchIgnored=!1}\nignoreMatch(){this.isMatchIgnored=!0}}function t(e){\nreturn e.replace(/&/g,\"&amp;\").replace(/</g,\"&lt;\").replace(/>/g,\"&gt;\").replace(/\"/g,\"&quot;\").replace(/'/g,\"&#x27;\")\n}function a(e,...n){const t=Object.create(null);for(const n in e)t[n]=e[n]\n;return n.forEach(e=>{for(const n in e)t[n]=e[n]}),t}const i=e=>!!e.scope\n;class r{constructor(e,n){\nthis.buffer=\"\",this.classPrefix=n.classPrefix,e.walk(this)}addText(e){\nthis.buffer+=t(e)}openNode(e){if(!i(e))return;const n=((e,{prefix:n})=>{\nif(e.startsWith(\"language:\"))return e.replace(\"language:\",\"language-\")\n;if(e.includes(\".\")){const t=e.split(\".\")\n;return[`${n}${t.shift()}`,...t.map((e,n)=>`${e}${\"_\".repeat(n+1)}`)].join(\" \")}\nreturn`${n}${e}`})(e.scope,{prefix:this.classPrefix});this.span(n)}closeNode(e){\ni(e)&&(this.buffer+=\"</span>\")}value(){return this.buffer}span(e){\nthis.buffer+=`<span class=\"${e}\">`}}const s=(e={})=>{const n={c\n/* … */\nElement\"]&&(e[\"before:highlightElement\"]=n=>{\ne[\"before:highlightBlock\"](Object.assign({block:n.el},n))\n}),e[\"after:highlightBlock\"]&&!e[\"after:highlightElement\"]&&(e[\"after:highlightElement\"]=n=>{\ne[\"after:highlightBlock\"](Object.assign({block:n.el},n))})})(e),r.push(e)},\nremovePlugin:e=>{const n=r.indexOf(e);-1!==n&&r.splice(n,1)}}),t.debugMode=()=>{\ns=!1},t.safeMode=()=>{s=!0},t.versionString=\"11.12.0\",t.regex={concat:b,\nlookahead:d,either:m,optional:u,anyNumberOfTimes:g}\n;for(const n in C)\"object\"==typeof C[n]&&e(C[n]);return Object.assign(t,C),t\n},ne=ee({});ne.newInstance=()=>ee({});const te=\"[A-Za-z$_][0-9A-Za-z$_]*\",ae={\nscope:\"number\",\nmatch:\"([-+]?)(\\\\b0[xX][a-fA-F0-9]+|(\\\\b\\\\d+(\\\\.\\\\d*)?|\\\\.\\\\d+)([eE][-+]?\\\\d+)?)|NaN|[-+]?Infinity\",\nrelevance:0\n},ie=[\"as\",\"in\",\"of\",\"if\",\"for\",\"while\",\"f"
+ },
+ "require": {
+  "highlightjs": "11.12.0"
+ },
+ "extracted": {
+  "header:content-type": [
+   "application/javascript"
+  ],
+  "script": [
+   "https://static.example/highlight.min.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://static.example/highlight.min.js"
+  ]
+ },
+ "expect": [
+  {
+   "product": "highlightjs",
+   "version": "11.12.0",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:highlightjs:highlight.js:11.12.0:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "highlightjs:1"
+   ]
+  }
+ ]
+}

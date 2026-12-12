@@ -1,0 +1,46 @@
+{
+ "name": "engine-template-int",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "a version template with the int filter",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "rcmail.set_env({thetaver=10620;})"
+ },
+ "require": {
+  "theta": "1.6.20"
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "theta",
+   "version": "1.6.20",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "theta:1"
+   ]
+  }
+ ]
+}

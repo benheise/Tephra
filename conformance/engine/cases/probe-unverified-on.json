@@ -1,0 +1,55 @@
+{
+ "name": "engine-probe-unverified-on",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "with include_unverified, the probe's fields are matched",
+ "options": {
+  "include_unverified": true
+ },
+ "probes": {
+  "/kappa/status": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "Content-Type",
+     "application/json"
+    ],
+    [
+     "X-Kappa-Version",
+     "4.5"
+    ]
+   ],
+   "body": "{\"kappa\":true}"
+  }
+ },
+ "require": {
+  "kappa": "4.5"
+ },
+ "extracted": {
+  "path:/kappa/status.header:content-type": [
+   "application/json"
+  ],
+  "path:/kappa/status.header:x-kappa-version": [
+   "4.5"
+  ],
+  "path:/kappa/status.status": [
+   "200"
+  ]
+ },
+ "expect": [
+  {
+   "product": "kappa",
+   "version": "4.5",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "kappa:1",
+    "kappa:2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "name": "engine-no-boundary",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "no word boundary inside a word",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<p>xnuserverx</p>"
+ },
+ "require": {},
+ "absent": [
+  "nu"
+ ],
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": []
+}

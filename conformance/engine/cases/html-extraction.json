@@ -1,0 +1,106 @@
+{
+ "name": "engine-html-extraction",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "title, meta, script and link extraction: comments removed, entities decoded, white space collapsed, quoting styles, a meta without content skipped; a quoted <script inside inline JS is still read (regex extraction, documented)",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<!-- <title>Commented out</title> <meta name=\"generator\" content=\"Fake\"> -->\n<html><head>\n<TITLE data-x=\"1\">\n   Delta&#32;Panel &amp; more&nbsp;</TITLE>\n<meta NAME=\"Generator\" content='Alpha CMS 5'>\n<meta property=og:site_name content=Example>\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n<meta name=\"description\">\n<meta name=\"iota-config\" content=\"\">\n<script src=\"/a.js?x=1&amp;y=2\"></script>\n<script>var s = \"<script src='/inline-fake.js'>\";</script>\n<link rel=\"preload stylesheet\" href=\"/b.css\">\n<link rel=\"icon\" href=\"/favicon.ico\">\n<link rel=\"modulepreload\" href='/c.mjs'/>\n</head><body>x</body></html>"
+ },
+ "require": {
+  "alpha": ""
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "link": [
+   "/b.css",
+   "/c.mjs"
+  ],
+  "meta:generator": [
+   "Alpha CMS 5"
+  ],
+  "meta:iota-config": [
+   ""
+  ],
+  "meta:og:site_name": [
+   "Example"
+  ],
+  "meta:x-ua-compatible": [
+   "IE=edge"
+  ],
+  "script": [
+   "/a.js?x=1&y=2",
+   "/inline-fake.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Delta Panel & more "
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "alpha",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 70,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:example:alpha:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "alpha:4"
+   ]
+  },
+  {
+   "product": "beta",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 70,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "epsilon",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 50,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "epsilon:1"
+   ]
+  },
+  {
+   "product": "gamma",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 70,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  }
+ ]
+}

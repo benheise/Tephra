@@ -1,0 +1,16 @@
+{
+ "name": "engine-port-other",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "a port-scoped rule on another port",
+ "port": 23,
+ "observation": {
+  "banner": [
+   "ETA ready\r\n"
+  ]
+ },
+ "require": {},
+ "absent": [
+  "eta"
+ ],
+ "expect": []
+}

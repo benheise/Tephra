@@ -1,0 +1,39 @@
+{
+ "name": "engine-probe-unverified-off",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "unverified rules do not run by default",
+ "options": {},
+ "probes": {
+  "/kappa/status": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "Content-Type",
+     "application/json"
+    ],
+    [
+     "X-Kappa-Version",
+     "4.5"
+    ]
+   ],
+   "body": "{\"kappa\":true}"
+  }
+ },
+ "require": {},
+ "absent": [
+  "kappa"
+ ],
+ "extracted": {
+  "path:/kappa/status.header:content-type": [
+   "application/json"
+  ],
+  "path:/kappa/status.header:x-kappa-version": [
+   "4.5"
+  ],
+  "path:/kappa/status.status": [
+   "200"
+  ]
+ },
+ "expect": []
+}

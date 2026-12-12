@@ -1,0 +1,51 @@
+{
+ "name": "geophone-npm-video.js-8.23.4-video_min_js",
+ "source": "Geophone sidecar/fingerprints/corpus/npm/video.js-8.23.4-video_min_js.json: npm:video.js@8.23.4 dist/video.min.js, captured 2026-12-11",
+ "notes": "Excerpt of a file published on npm; package licence: Apache-2.0.",
+ "options": {},
+ "http": {
+  "url": "https://static.example/video.min.js",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "application/javascript"
+   ]
+  ],
+  "body": "/**\n * @license\n * Video.js 8.23.4 <http://videojs.com/>\n * Copyright Brightcove, Inc. <https://www.brightcove.com/>\n * Available under Apache License Version 2.0\n * <https://github.com/videojs/video.js/blob/main/LICENSE>\n *\n * Includes vtt.js <https://github.com/mozilla/vtt.js>\n * Available under Apache License Version 2.0\n * <https://github.com/mozilla/vtt.js/blob/main/LICENSE>\n */\n!function(e,t){\"object\"==typeof exports&&\"undefined\"!=typeof module?module.exports=t():\"function\"==typeof define&&define.amd?define(t):(e=\"undefined\"!=typeof globalThis?globalThis:e||self).videojs=t()}(this,function(){var M=\"8.23.4\";let U={},B=function(e,t){return U[e]=U[e]||[],t&&(U[e]=U[e].concat(t)),U[e]};function F(e,t){return!((t=B(e).indexOf(t))<=-1||(U[e]=U[e].slice(),U[e].splice(t,1),0))}let q={prefixed:!0};var j=[[\"requestFullscreen\",\"exitFullscreen\",\"fullscreenElement\",\"fullscreenEnabled\",\"fullscreenchange\",\"fullscreenerror\",\"fullscreen\"],[\"webkitRequestFullscreen\",\"webkitExitFullscreen\",\"webkitFullscreenElement\",\"webkitFullscreenEnabled\",\"webkitfullscreenchange\",\"webkitfullscreenerror\",\"-webkit-full-screen\"]],V=j[0];let H;for(let e=0;e<j.length;e++)if(j[e][1]in document){H=j[e];break}if(H){for(let e=0;e<H.length;e++)q[V[e]]=H[e];q.prefixed=H[0]!==V[0]}let z=[];function $(e){return Y(e)?Object.keys(e):[]}let o=function s(r,n=\":\",a=\"\"){let t=\"info\",i;function o(...e){i(\"log\",t,e)}var l,d,h;return i=(l=r,h=a,(t,i,s)=>{var e,i=d.levels[i],r=new RegExp(`^(${i})$`);let n=l;if(\"log\"!==t&&s.un"
+ },
+ "require": {
+  "video-js": "8.23.4"
+ },
+ "extracted": {
+  "header:content-type": [
+   "application/javascript"
+  ],
+  "script": [
+   "https://static.example/video.min.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://static.example/video.min.js"
+  ]
+ },
+ "expect": [
+  {
+   "product": "video-js",
+   "version": "8.23.4",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:videojs:video.js:8.23.4:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "video-js:1"
+   ]
+  }
+ ]
+}

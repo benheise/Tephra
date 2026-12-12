@@ -1,0 +1,49 @@
+{
+ "name": "geophone-npm-vue-3.5.47-vue_runtime_global_prod_js",
+ "source": "Geophone sidecar/fingerprints/corpus/npm/vue-3.5.47-vue_runtime_global_prod_js.json: npm:vue@3.5.47 dist/vue.runtime.global.prod.js, captured 2026-12-11",
+ "notes": "Excerpt of a file published on npm; package licence: MIT.",
+ "options": {},
+ "http": {
+  "url": "https://static.example/vue.runtime.global.prod.js",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "application/javascript"
+   ]
+  ],
+  "body": "/**\n* vue v3.5.47\n* (c) 2018-present Yuxi (Evan) You and Vue contributors\n* @license MIT\n**/var Vue=function(e){\"use strict\";var t,n;let l,r,i,o,s,a,u,c,f,d,p,h;function g(e){let t=Object.create(null);for(let n of e.split(\",\"))t[n]=1;return e=>e in t}let v={},m=[],_=()=>{},y=()=>!1,b=e=>111===e.charCodeAt(0)&&110===e.charCodeAt(1)&&(e.charCodeAt(2)>122||97>e.charCodeAt(2)),S=e=>e.startsWith(\"onUpdate:\"),C=Object.assign,x=(e,t)=>{let n=e.indexOf(t);n>-1&&e.splice(n,1)},w=Object.prototype.hasOwnProperty,k=(e,t)=>w.call(e,t),T=Array.isArray,E=e=>\"function\"==typeof e,A=e=>\"string\"==typeof e,R=e=>\"symbol\"==typeof e,O=e=>null!==e&&\"object\"==typeof e,N=e=>(O(e)||E(e))&&E(e.then)&&E(e.catch),P=Object.prototype.toString,M=e=>A(e)&&\"NaN\"!==e&&\"-\"!==e[0]&&\"\"+parseInt(e,10)===e,L=g(\",key,ref,ref_for,ref_key,onVnodeBeforeMount,onVnodeMounted,onVnodeBeforeUpdate,onVnodeUpdated,onVnodeBeforeUnmount,onVnodeUnmounted\"),I=e=>{let t=Object.create(null),n=0;return l=>{let r=t[l];return void 0!==r?r:(++n>1e4&&(t=Object.create(null),n=1),t[l]=e(l))}},j=/-\\w/g,F=I(e=>e.replace(j,e=>e.slice(1).toUpperCase())),D=/\\B([A-Z])/g,V=I(e=>e.replace(D,\"-$1\").toLowerCase()),U=I(e=>e.charAt(0).toUpperCase()+e.slice(1)),B=I(e=>e?`on${U(e)}`:\"\"),$=(e,t)=>!Object.is(e,t),H=(e,...t)=>{for(let n=0;n<e.length;n++)e[n](...t)},W=(e,t,n,l=!1)=>{Object.defineProperty(e,t,{configurable:!0,enumerable:!1,writable:l,value:n})},K=e=>{let t=parseFloat(e);return isNaN(t)?e:t},z=e=>{let t=A(e)?Number(e):0/0;return isNaN(t)?e:t}\n/* … */\n,rj);function rK(e,t,n){try{rf(-1);let l=arguments.length;if(2!==l)return l>3?n=Array.prototype.slice.call(arguments,2):3===l&&rh(n)&&(n=[n]),ry(e,t,n);if(!O(t)||T(t))return ry(e,null,t);if(rh(t))return ry(e,null,[t]);return ry(e,t)}finally{rf(1)}}function rz(e,t){let n=e.memo;if(n.length!=t.length)return!1;for(let e=0;e<n.length;e++)if($(n[e],t[e]))return!1;return rc>0&&rs&&rs.push(e),!0}let rq=\"3.5.47\",rG=\"u\">typeof window&&window.trustedTypes;if(rG)try{h=rG.createPolicy(\"vue\",{createHTML:e=>e})}catch(e){}let rX=h?e=>h.createHTML(e):e=>e,rJ=\"u\">typeof document?document:null,rZ=rJ&&rJ.createElement(\"template\"),rY={insert:(e,t,n)=>{t.insertBefore(e,n||null)},remove:e=>{let t=e.parentNode;t&&t.removeChild(e)},createElement:(e,t,n,l)=>{let r=\"svg\"===t?rJ.createElementNS(\"http://www.w3.org/2000/svg"
+ },
+ "require": {
+  "vue": "3.5.47"
+ },
+ "extracted": {
+  "header:content-type": [
+   "application/javascript"
+  ],
+  "script": [
+   "https://static.example/vue.runtime.global.prod.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://static.example/vue.runtime.global.prod.js"
+  ]
+ },
+ "expect": [
+  {
+   "product": "vue",
+   "version": "3.5.47",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "vue:2"
+   ]
+  }
+ ]
+}

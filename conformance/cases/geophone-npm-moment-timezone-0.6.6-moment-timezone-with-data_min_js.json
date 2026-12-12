@@ -1,0 +1,62 @@
+{
+ "name": "geophone-npm-moment-timezone-0.6.6-moment-timezone-with-data_min_js",
+ "source": "Geophone sidecar/fingerprints/corpus/npm/moment-timezone-0.6.6-moment-timezone-with-data_min_js.json: npm:moment-timezone@0.6.6 builds/moment-timezone-with-data.min.js, captured 2026-12-11",
+ "notes": "Excerpt of a file published on npm; package licence: MIT.",
+ "options": {},
+ "http": {
+  "url": "https://static.example/moment-timezone-with-data.min.js",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "application/javascript"
+   ]
+  ],
+  "body": "!function(M,z){\"use strict\";\"object\"==typeof module&&module.exports?module.exports=z(require(\"moment\")):\"function\"==typeof define&&define.amd?define([\"moment\"],z):z(M.moment)}(this,function(n){\"use strict\";void 0===n.version&&n.default&&(n=n.default);var f,N,c,z,W={},A={},q={},d={},R={},B=!1,X=!1,o=!1,M=(n&&\"string\"==typeof n.version||D(\"Moment Timezone requires Moment.js. See https://momentjs.com/timezone/docs/#/use-it/browser/\"),n.version.split(\".\")),b=+M[0],p=+M[1];function a(M){return 96<M?M-87:64<M?M-29:M-48}function O(M){var z=0,b=M.split(\".\"),p=b[0],O=b[1]||\"\",A=1,c=0,b=1;for(45===M.charCodeAt(0)&&(b=-(z=1));z<p.length;z++)c=60*c+a(p.charCodeAt(z));for(z=0;z<O.length;z++)A/=60,c+=a(O.charCodeAt(z))*A;return c*b}function L(M){for(var z=0;z<M.length;z++)M[z]=O(M[z])}function i(M,z){for(var b=[],p=0;p<z.length;p++)b[p]=M[z[p]];return b}function u(M){for(var M=M.split(\"|\"),z=M[2].split(\" \"),b=M[3].split(\"\"),p=M[4].split(\" \"),O=(L(z),L(b),L(p),p),A=b.length,c=0;c<A;c++)O[c]=Math.round((O[c-1]||0)+6e4*O[c]);return O[A-1]=1/0,{name:M[0],abbrs:i(M[1].split(\" \"),b),offsets:i(z,b),untils:p,population:0|M[5]}}function e(M){M&&this._set(u(M))}(b<2||2==b&&p<6)&&D(\"Moment Timezone requires Moment.js >= 2.6.0. You are using Moment.js \"+n.version+\". See momentjs.com\"),e.prototype={_set:function(M){this.name=M.name,this.abbrs=M.abbrs,this.untils=M.untils,this.offsets=M.offsets,this.population=M.population},_index:function(M){M=function(M,z){var b,p=z.length;if(M<z[0])return 0;if(1<p&&z\n/* … */\nE(b):null,O=p&&A?y(z,b):O&&A?y(z,b,!0):n.utc.apply(null,z);return!n.isMoment(M)&&P(O)&&(A||!p&&(A=E(b)))&&O.add(A.parse(O),\"minutes\"),O.tz(b),O}r._set({name:\"UTC\",abbrs:[\"UTC\"],untils:[1/0],offsets:[0],population:0}),l.prototype.scoreOffsetAt=function(M){this.offsetScore+=Math.abs(this.zone.utcOffset(M.at)-M.offset),this.zone.abbr(M.at).replace(/[^A-Z]/g,\"\")!==M.abbr&&this.abbrScore++},h.version=\"0.6.6\",h.dataVersion=\"\",h._zones=W,h._links=A,h._names=d,h._countries=q,h.add=m,h.link=C,h.load=S,h.zone=E,h.zoneExists=g,h.guess=function(M){return z=z&&!M?z:I()},h.names=function(){var M,z=[];for(M in d)T(d,M)&&(W[M]||W[A[M]])&&d[M]&&z.push(d[M]);return z.sort()},h.Zone=e,h.unpack=u,h.unpackBase60=O,h.needsOffset=P,h.moveInvalidForward=!0,h.moveAmbiguousForward=!1,h.countries=function(){return Object"
+ },
+ "require": {
+  "moment-timezone": "0.6.6"
+ },
+ "extracted": {
+  "header:content-type": [
+   "application/javascript"
+  ],
+  "script": [
+   "https://static.example/moment-timezone-with-data.min.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://static.example/moment-timezone-with-data.min.js"
+  ]
+ },
+ "expect": [
+  {
+   "product": "moment",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:momentjs:moment:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "moment-timezone",
+   "version": "0.6.6",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "moment-timezone:1"
+   ]
+  }
+ ]
+}

@@ -10,7 +10,8 @@
  "website": "https://spring.io/projects/spring-boot",
  "eol": "spring-boot",
  "implies": [
-  "java"
+  "java",
+  "spring-framework"
  ],
  "legacy": {
   "geophone": "spring-boot",

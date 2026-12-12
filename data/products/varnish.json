@@ -5,7 +5,8 @@
  "kind": "app",
  "category": "Cache",
  "cpe": [
-  "cpe:2.3:a:varnish-software:varnish_cache"
+  "cpe:2.3:a:varnish-software:varnish_cache",
+  "cpe:2.3:a:varnish_cache_project:varnish_cache"
  ],
  "website": "https://varnish-cache.org/",
  "eol": "varnish",

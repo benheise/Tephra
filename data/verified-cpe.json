@@ -512,6 +512,10 @@
    "checked": "2026-12-12",
    "names": 569
   },
+  "cpe:2.3:a:exim:exim": {
+   "checked": "2026-12-12",
+   "names": 186
+  },
   "cpe:2.3:a:expressionengine:expressionengine": {
    "checked": "2026-12-12",
    "names": 251
@@ -643,6 +647,10 @@
   "cpe:2.3:a:gitlab:gitlab": {
    "checked": "2026-12-12",
    "names": 3464
+  },
+  "cpe:2.3:a:gnu:mailman": {
+   "checked": "2026-12-12",
+   "names": 104
   },
   "cpe:2.3:a:goauthentik:authentik": {
    "checked": "2026-12-12",
@@ -863,6 +871,10 @@
   "cpe:2.3:a:kriesi:enfold": {
    "checked": "2026-12-12",
    "names": 203
+  },
+  "cpe:2.3:a:kubernetes:ingress-nginx": {
+   "checked": "2026-12-12",
+   "names": 144
   },
   "cpe:2.3:a:kubernetes:kubernetes": {
    "checked": "2026-12-12",
@@ -1351,13 +1363,25 @@
    "checked": "2026-12-12",
    "names": 421
   },
+  "cpe:2.3:a:postfix:postfix": {
+   "checked": "2026-12-12",
+   "names": 403
+  },
   "cpe:2.3:a:postgresql:postgresql": {
    "checked": "2026-12-12",
    "names": 600
   },
+  "cpe:2.3:a:postorius_project:postorius": {
+   "checked": "2026-12-12",
+   "names": 32
+  },
   "cpe:2.3:a:prestashop:prestashop": {
    "checked": "2026-12-12",
    "names": 233
+  },
+  "cpe:2.3:a:prisma:graphql-playground-html": {
+   "checked": "2026-12-12",
+   "names": 49
   },
   "cpe:2.3:a:prismjs:prism": {
    "checked": "2026-12-12",
@@ -1366,6 +1390,10 @@
   "cpe:2.3:a:processwire:processwire": {
    "checked": "2026-12-12",
    "names": 17
+  },
+  "cpe:2.3:a:proftpd:proftpd": {
+   "checked": "2026-12-12",
+   "names": 128
   },
   "cpe:2.3:a:progress:moveit_transfer": {
    "checked": "2026-12-12",
@@ -1498,6 +1526,10 @@
   "cpe:2.3:a:roundcube:webmail": {
    "checked": "2026-12-12",
    "names": 233
+  },
+  "cpe:2.3:a:ruby-lang:ruby": {
+   "checked": "2026-12-12",
+   "names": 1106
   },
   "cpe:2.3:a:ruby-lang:webrick": {
    "checked": "2026-12-12",
@@ -1748,6 +1780,10 @@
    "checked": "2026-12-12",
    "names": 37
   },
+  "cpe:2.3:a:varnish_cache_project:varnish_cache": {
+   "checked": "2026-12-12",
+   "names": 105
+  },
   "cpe:2.3:a:vbulletin:vbulletin": {
    "checked": "2026-12-12",
    "names": 85
@@ -1782,6 +1818,10 @@
   "cpe:2.3:a:vmware:spring_boot": {
    "checked": "2026-12-12",
    "names": 400
+  },
+  "cpe:2.3:a:vmware:spring_framework": {
+   "checked": "2026-12-12",
+   "names": 360
   },
   "cpe:2.3:a:vmware:vcenter_server": {
    "checked": "2026-12-12",

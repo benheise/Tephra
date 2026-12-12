@@ -83,7 +83,8 @@
    "confidence": 90,
    "implied": false,
    "cpe": [
-    "cpe:2.3:a:varnish-software:varnish_cache:*:*:*:*:*:*:*:*"
+    "cpe:2.3:a:varnish-software:varnish_cache:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:varnish_cache_project:varnish_cache:*:*:*:*:*:*:*:*"
    ],
    "roles": [],
    "tags": [],

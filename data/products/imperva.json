@@ -41,6 +41,19 @@
    "legacy": [
     "hinterland:b:c-imperva"
    ]
+  },
+  {
+   "id": "imperva:5",
+   "field": "header:x-cdn",
+   "match": "^Imperva$",
+   "confidence": 95,
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://www.imperva.com/ answers x-cdn: Imperva with x-iinfo and the visid_incap_/incap_ses_ cookies",
+   "examples": [
+    {
+     "value": "Imperva"
+    }
+   ]
   }
  ]
 }

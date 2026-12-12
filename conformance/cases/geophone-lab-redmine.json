@@ -208,7 +208,9 @@
    "version_conflict": false,
    "confidence": 85,
    "implied": true,
-   "cpe": [],
+   "cpe": [
+    "cpe:2.3:a:ruby-lang:ruby:*:*:*:*:*:*:*:*"
+   ],
    "roles": [],
    "tags": [],
    "rules": []

@@ -34,6 +34,22 @@
    "legacy": [
     "hinterland:b:t-traefik"
    ]
+  },
+  {
+   "id": "traefik:3",
+   "field": "cert.subject",
+   "match": "CN=TRAEFIK DEFAULT CERT",
+   "confidence": 95,
+   "tags": [
+    "default-cert"
+   ],
+   "basis": "source",
+   "evidence": "traefik/traefik pkg/tls/generate/generate.go:17-18,83 (commit 6b49c6c, 2026-12-10): const DefaultDomain = \"TRAEFIK DEFAULT CERT\" is the CommonName of the generated default certificate (checked in pkg/tls/tlsmanager.go:362 and integration/https_test.go:914)",
+   "examples": [
+    {
+     "value": "CN=TRAEFIK DEFAULT CERT"
+    }
+   ]
   }
  ]
 }

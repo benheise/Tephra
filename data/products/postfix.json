@@ -1,0 +1,34 @@
+{
+ "id": "postfix",
+ "name": "Postfix",
+ "vendor": "Postfix",
+ "kind": "app",
+ "category": "Mail server",
+ "roles": [
+  "mail"
+ ],
+ "cpe": [
+  "cpe:2.3:a:postfix:postfix"
+ ],
+ "website": "https://www.postfix.org/",
+ "legacy": {
+  "hinterland": [
+   "Postfix"
+  ]
+ },
+ "rules": [
+  {
+   "id": "postfix:1",
+   "field": "banner.smtp",
+   "match": "\\bESMTP Postfix\\b",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: debian:stable@sha256:a32b8984739287d78c4783b0825bdaaad187d157b16a98e0c0c5e5f2675d81fa, package installed from deb.debian.org (trixie), daemon started with the packaged configuration, greeting read on connect: postfix 3.10.13-0+deb13u1 greets '220 vm ESMTP Postfix (Debian)' (smtpd_banner $myhostname ESMTP $mail_name ($mail_version is not in the default banner)",
+   "examples": [
+    {
+     "value": "220 vm ESMTP Postfix (Debian)"
+    }
+   ]
+  }
+ ]
+}

@@ -23,6 +23,19 @@
     "hinterland:b:afd"
    ],
    "confidence": 90
+  },
+  {
+   "id": "azure-front-door:2",
+   "field": "body",
+   "match": "^The request is blocked\\.",
+   "confidence": 60,
+   "basis": "docs",
+   "evidence": "Microsoft Learn 'Policy settings for Web Application Firewall on Azure Front Door' (fetched 2026-12-12): by default a blocked request gets a 403 with the message 'The request is blocked.' and a reference string for logging",
+   "examples": [
+    {
+     "value": "The request is blocked."
+    }
+   ]
   }
  ]
 }

@@ -26,6 +26,19 @@
    "legacy": [
     "hinterland:b:c-f5asm"
    ]
+  },
+  {
+   "id": "f5-advanced-waf-asm:2",
+   "field": "body",
+   "match": "The requested URL was rejected\\. Please consult with your administrator\\.",
+   "confidence": 95,
+   "basis": "docs",
+   "evidence": "F5 clouddocs 'Blocking Response Pages' (BIG-IP Next WAF, fetched 2026-12-12): the default blocking page body is 'The requested URL was rejected. Please consult with your administrator. <br><br>Your support ID is: <%TS.request.ID()%>'",
+   "examples": [
+    {
+     "value": "The requested URL was rejected. Please consult with your administrator. <br><br>Your support ID is: <%TS.request.ID()%><br><br> <a href='javascript:history.back();'>[Go Back]</a></body></html>"
+    }
+   ]
   }
  ]
 }

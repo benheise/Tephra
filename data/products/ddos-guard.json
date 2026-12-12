@@ -22,6 +22,25 @@
      "value": "ddos-guard"
     }
    ]
+  },
+  {
+   "id": "ddos-guard:2",
+   "field": "cookie",
+   "match": "^__ddg[0-9]+_$|^__ddgid_$|^__ddgmark_$",
+   "confidence": 95,
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://ddos-guard.net/ answers server: ddos-guard and sets __ddg8_, __ddg10_, __ddg9_, __ddgid_, __ddgmark_, __ddg5_ and __ddg1_",
+   "examples": [
+    {
+     "value": "__ddg1_"
+    },
+    {
+     "value": "__ddgid_"
+    },
+    {
+     "value": "__ddgmark_"
+    }
+   ]
   }
  ]
 }

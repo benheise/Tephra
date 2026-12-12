@@ -1,25 +1,9 @@
 {
  "id": "dell-poweredge-server",
  "name": "Dell PowerEdge server",
+ "vendor": "Dell",
  "kind": "hw",
  "category": "Server hardware",
  "appliance": true,
- "legacy": {
-  "hinterland": [
-   "Dell PowerEdge server"
-  ]
- },
- "rules": [
-  {
-   "id": "dell-poweredge-server:1",
-   "field": "title",
-   "match": "iDRAC ?([0-9]+)?|Integrated Dell Remote Access Controller",
-   "confidence": 70,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
-   "legacy": [
-    "hinterland:b:t-idrac"
-   ]
-  }
- ]
+ "rules": []
 }

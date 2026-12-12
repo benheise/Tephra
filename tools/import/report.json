@@ -140,11 +140,6 @@
    "added": "cpe:2.3:a:argoproj:argo_cd"
   },
   {
-   "product": "cisco-asa",
-   "deprecated": "cpe:2.3:a:cisco:adaptive_security_appliance_software",
-   "added": "cpe:2.3:o:cisco:adaptive_security_appliance_software"
-  },
-  {
    "product": "express",
    "deprecated": "cpe:2.3:a:expressjs:express",
    "added": "cpe:2.3:a:openjsf:express"
@@ -210,11 +205,6 @@
    "added": "cpe:2.3:a:filemanagerpro:file_manager"
   },
   {
-   "product": "atlassian-jira",
-   "deprecated": "cpe:2.3:a:atlassian:jira",
-   "added": "cpe:2.3:a:atlassian:jira_server"
-  },
-  {
    "product": "linux",
    "deprecated": "cpe:2.3:o:linux:linux_kernel",
    "added": "cpe:2.3:o:mcafee:endpoint_security_for_linux_threat_prevention"
@@ -240,6 +230,10 @@
   {
    "kept": "azure-front-door:1",
    "dropped": "azure-front-door:2"
+  },
+  {
+   "kept": "cisco-asa:2",
+   "dropped": "cisco-asa:5"
   },
   {
    "kept": "cloudflare:1",
@@ -318,6 +312,10 @@
    "dropped": "jenkins:5"
   },
   {
+   "kept": "jira:1",
+   "dropped": "jira:5"
+  },
+  {
    "kept": "kibana:1",
    "dropped": "kibana:5"
   },
@@ -380,6 +378,10 @@
   {
    "kept": "wordpress:3",
    "dropped": "wordpress:8"
+  },
+  {
+   "kept": "fortigate:4",
+   "dropped": "fortigate:11"
   }
  ],
  "geophone_patched": [
@@ -391,6 +393,8 @@
  ],
  "hinterland_manual": [
   "b:t-apache-default",
+  "b:t-idrac",
+  "b:t-proxmox",
   "b:t-manageengine",
   "b:t-forti",
   "b:bn-mysql",
@@ -404,6 +408,34 @@
   {
    "from": "exchange-ecp",
    "into": "owa"
+  },
+  {
+   "from": "fortinet-fortigate",
+   "into": "fortigate-sslvpn"
+  },
+  {
+   "from": "sonicwall-sonicos",
+   "into": "sonicwall"
+  },
+  {
+   "from": "atlassian-jira",
+   "into": "jira"
+  },
+  {
+   "from": "nuxt-js",
+   "into": "nuxt"
+  },
+  {
+   "from": "proxmox-2",
+   "into": "proxmox"
+  },
+  {
+   "from": "cisco-asa-2",
+   "into": "cisco-asa"
+  },
+  {
+   "from": "jboss-2",
+   "into": "jboss"
   }
  ],
  "renamed": [

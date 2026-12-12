@@ -15,13 +15,15 @@
  "aliases": [
   "FortiGate",
   "FortiGate SSL VPN",
+  "Fortinet FortiGate",
   "Fortinet FortiOS"
  ],
  "legacy": {
   "geophone": "fortigate-sslvpn",
   "hinterland": [
    "Fortinet FortiOS",
-   "FortiGate"
+   "FortiGate",
+   "Fortinet FortiGate"
   ]
  },
  "rules": [

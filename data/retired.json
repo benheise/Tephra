@@ -1,5 +1,13 @@
 {
  "_note": "Product and rule IDs that were removed. They are never used again (docs/SPEC.md, section 1); tephra lint refuses them. Give the reason and the date.",
- "products": {},
+ "products": {
+  "atlassian-jira": "merged into jira before the first release (2026-12-12)",
+  "cisco-asa-2": "merged into cisco-asa before the first release (2026-12-12)",
+  "fortinet-fortigate": "merged into fortigate before the first release (2026-12-12)",
+  "jboss-2": "merged into jboss before the first release (2026-12-12)",
+  "nuxt-js": "merged into nuxt before the first release (2026-12-12)",
+  "proxmox-2": "merged into proxmox before the first release (2026-12-12)",
+  "sonicwall-sonicos": "merged into sonicwall before the first release (2026-12-12)"
+ },
  "rules": {}
 }

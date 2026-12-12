@@ -1391,6 +1391,10 @@
    "checked": "2026-12-12",
    "names": 30
   },
+  "cpe:2.3:a:proxmox:backup_server": {
+   "checked": "2026-12-12",
+   "names": 8
+  },
   "cpe:2.3:a:proxmox:virtual_environment": {
    "checked": "2026-12-12",
    "names": 43

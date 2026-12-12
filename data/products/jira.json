@@ -5,6 +5,7 @@
  "kind": "app",
  "category": "Issue tracker",
  "cpe": [
+  "cpe:2.3:a:atlassian:jira",
   "cpe:2.3:a:atlassian:jira_data_center",
   "cpe:2.3:a:atlassian:jira_server"
  ],
@@ -13,8 +14,14 @@
  "implies": [
   "java"
  ],
+ "aliases": [
+  "Atlassian Jira"
+ ],
  "legacy": {
-  "geophone": "jira"
+  "geophone": "jira",
+  "hinterland": [
+   "Atlassian Jira"
+  ]
  },
  "rules": [
   {
@@ -22,7 +29,11 @@
    "field": "meta:application-name",
    "match": "^JIRA$",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:meta-appname-jira"
+   ],
+   "confidence": 95
   },
   {
    "id": "jira:2",
@@ -31,6 +42,60 @@
    "version_only": true,
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "jira:3",
+   "field": "title",
+   "match": "\\b(?:JIRA|Jira)\\b",
+   "confidence": 75,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-jira"
+   ]
+  },
+  {
+   "id": "jira:4",
+   "field": "body",
+   "match": "data-name=\"jira\" data-version=\"(?P<v>[0-9.]+)\"",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-jira-ver"
+   ]
+  },
+  {
+   "id": "jira:6",
+   "field": "cookie",
+   "match": "^atlassian\\.xsrf\\.token$",
+   "confidence": 80,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-jira"
+   ]
+  },
+  {
+   "id": "jira:7",
+   "field": "path:/rest/applinks/1.0/manifest.body",
+   "match": "<version>(?P<v>[0-9.]+)</version>",
+   "and": [
+    {
+     "field": "path:/rest/applinks/1.0/manifest.body",
+     "match": "<typeId>jira</typeId>"
+    }
+   ],
+   "confidence": 100,
+   "probe": {
+    "path": "/rest/applinks/1.0/manifest",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-atl-jira"
+   ]
   }
  ]
 }

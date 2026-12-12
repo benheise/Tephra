@@ -1,6 +1,6 @@
 {
  "id": "jboss",
- "name": "JBoss EAP",
+ "name": "Red Hat JBoss (EAP, AS)",
  "vendor": "Red Hat",
  "kind": "app",
  "category": "Application server",
@@ -11,8 +11,15 @@
  "implies": [
   "java"
  ],
+ "aliases": [
+  "JBoss",
+  "JBoss EAP"
+ ],
  "legacy": {
-  "geophone": "jboss"
+  "geophone": "jboss",
+  "hinterland": [
+   "JBoss"
+  ]
  },
  "rules": [
   {
@@ -21,6 +28,17 @@
    "match": "(?i)JBoss(?:-EAP)?(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "jboss:2",
+   "field": "header:server",
+   "match": "^JBoss",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:jboss-srv"
+   ]
   }
  ]
 }

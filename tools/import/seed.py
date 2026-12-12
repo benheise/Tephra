@@ -136,6 +136,16 @@ MANUAL = {
             ("Proxy", "FortiProxy", "cpe:2.3:a:fortinet:fortiproxy:*"),
             ("Sandbox", "FortiSandbox", "cpe:2.3:a:fortinet:fortisandbox:*")]
     ],
+    "b:t-proxmox": [
+        ({"n": "Proxmox Virtual Environment", "c": "Virtualization", "k": 95, "flag": "MgmtInterface",
+          "p": "cpe:2.3:a:proxmox:virtual_environment:*"}, {"r": r"Proxmox Virtual Environment"}),
+        ({"n": "Proxmox Backup Server", "c": "Backup", "k": 95, "flag": "MgmtInterface",
+          "p": "cpe:2.3:a:proxmox:backup_server:*"}, {"r": r"Proxmox Backup Server"}),
+    ],
+    "b:t-idrac": [
+        ({"n": "Dell iDRAC", "c": "Out-of-band mgmt", "v": "{1}", "k": 95, "flag": "MgmtInterface"},
+         {"r": r"iDRAC ?(\d+)?|Integrated Dell Remote Access Controller"}),
+    ],
     "b:snmp-junos": [
         ({"t": "os", "n": "Juniper Junos OS", "c": "OS", "v": "{1}", "p": "cpe:2.3:o:juniper:junos:{v}", "k": 90},
          {"r": r"Juniper Networks, Inc\. \S+ .*JUNOS (\d[\w.\-]+)"}),
@@ -176,14 +186,24 @@ MULTILINE_FIELDS = {"body", "js", "css", "robots", "banner", "snmp.sysdescr"}
 
 # Product id renames after merging, where the first source's id names only part of the merged product, and the
 # roles that move from the product to the rules that show them (the product is more than that one interface).
-MERGE_INTO = {"exchange-ecp": "owa"}
+MERGE_INTO = {"exchange-ecp": "owa", "fortinet-fortigate": "fortigate-sslvpn", "sonicwall-sonicos": "sonicwall",
+              "atlassian-jira": "jira", "nuxt-js": "nuxt", "proxmox-2": "proxmox", "cisco-asa-2": "cisco-asa",
+              "jboss-2": "jboss"}
+# Links the sources did not make: iDRAC runs only on PowerEdge servers (Hinterland wrote it as a second output).
+IMPLIES_ADD = {"dell-idrac": ["dell-poweredge-server"]}
+NEW_PRODUCTS = {"dell-poweredge-server": ("Dell PowerEdge server", "Dell", "hw", "Server hardware")}
 ID_RENAMES = {"owa": "exchange-server", "fortigate-sslvpn": "fortigate"}
 NAME_FIXES = {"exchange-server": ("Microsoft Exchange Server", "Mail server"),
-              "fortigate": ("Fortinet FortiGate (FortiOS)", "Firewall")}
-PRODUCT_ROLES = {"fortigate": ["edge-appliance"], "exchange-server": ["mail"]}
+              "fortigate": ("Fortinet FortiGate (FortiOS)", "Firewall"),
+              "sonicwall": ("SonicWall SonicOS", "Firewall"), "cisco-asa": ("Cisco ASA", "Firewall"),
+              "jboss": ("Red Hat JBoss (EAP, AS)", "Application server")}
+PRODUCT_ROLES = {"fortigate": ["edge-appliance"], "exchange-server": ["mail"], "sonicwall": ["edge-appliance"],
+                 "cisco-asa": ["edge-appliance"]}
 RULE_ROLES = {  # product -> (pattern on the rule's field and match, role the rule shows)
     "fortigate": [(r"remote/login|SVPN|FortiToken|fgt_lang", "vpn-portal")],
     "exchange-server": [(r"(?i)/ecp/|ecp", "mgmt")],
+    "sonicwall": [(r"Virtual Office|/cgi-bin/welcome", "vpn-portal")],
+    "cisco-asa": [(r"CSCOE|webvpn|SSL VPN Service", "vpn-portal"), (r"ASDM", "mgmt")],
 }
 
 # Flag-only Hinterland rules describe a condition of the service, not a product.
@@ -873,6 +893,12 @@ def finish(lib):
             for f in ("implies", "excludes", "requires"):
                 q[f] = [dst if x == src else x for x in q[f]]
         lib.report["merged"].append({"from": src, "into": dst})
+    for pid, (name, vendor, kind, cat) in NEW_PRODUCTS.items():
+        if pid not in lib.products:
+            lib.new_product(pid, name, cat, kind=kind, vendor=vendor)
+    for pid, targets in IMPLIES_ADD.items():
+        if pid in lib.products:
+            lib.products[pid]["implies"] = sorted(set(lib.products[pid]["implies"]) | set(targets))
     # renames
     for old, new in ID_RENAMES.items():
         if old in lib.products and new not in lib.products:

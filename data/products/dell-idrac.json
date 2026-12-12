@@ -8,6 +8,9 @@
   "mgmt"
  ],
  "appliance": true,
+ "implies": [
+  "dell-poweredge-server"
+ ],
  "legacy": {
   "hinterland": [
    "Dell iDRAC"

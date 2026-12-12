@@ -1,0 +1,34 @@
+{
+ "id": "proxmox-backup-server",
+ "name": "Proxmox Backup Server",
+ "vendor": "Proxmox",
+ "kind": "app",
+ "category": "Backup",
+ "roles": [
+  "backup"
+ ],
+ "cpe": [
+  "cpe:2.3:a:proxmox:backup_server"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Proxmox Backup Server"
+  ]
+ },
+ "rules": [
+  {
+   "id": "proxmox-backup-server:1",
+   "field": "title",
+   "match": "Proxmox Backup Server",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-proxmox"
+   ]
+  }
+ ]
+}

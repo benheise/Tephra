@@ -1,16 +1,26 @@
 {
  "id": "nuxt",
  "name": "Nuxt",
+ "vendor": "Nuxt",
  "kind": "app",
  "category": "JavaScript framework",
+ "cpe": [
+  "cpe:2.3:a:nuxt:nuxt"
+ ],
  "website": "https://nuxt.com/",
  "npm": "nuxt",
  "eol": "nuxt",
  "implies": [
   "vue"
  ],
+ "aliases": [
+  "Nuxt.js"
+ ],
  "legacy": {
-  "geophone": "nuxt"
+  "geophone": "nuxt",
+  "hinterland": [
+   "Nuxt.js"
+  ]
  },
  "rules": [
   {
@@ -26,6 +36,17 @@
    "match": "/_nuxt/",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "nuxt:3",
+   "field": "body",
+   "match": "window\\.__NUXT__",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-nuxt"
+   ]
   }
  ]
 }

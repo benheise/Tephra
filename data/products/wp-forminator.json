@@ -18,16 +18,31 @@
   {
    "id": "wp-forminator:1",
    "field": "body",
-   "match": "/wp-content/plugins/forminator/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "match": "/wp-content/plugins/forminator/(?:assets/forminator\\-ui/css/forminator\\-icons\\.min\\.css|assets/forminator\\-ui/css/src/forminator\\-utilities\\.min\\.css)\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "source",
+   "evidence": "forminator 1.58.6 from WordPress.org: front-end asset enqueued with the plugin's version constant, library/helpers/helper-core.php:365-366 (fui_enqueue_style, library/render/class-assets-enqueue.php:240, defaults to FORMINATOR_VERSION); the plugin's other assets include admin-only files and bundled libraries, so the rule names the front-end file",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/forminator/assets/forminator-ui/css/forminator-icons.min.css?ver=1.58.6",
+     "version": "1.58.6"
+    },
+    {
+     "value": "/wp-content/plugins/forminator/assets/forminator-ui/css/src/forminator-utilities.min.css?ver=1.58.6",
+     "version": "1.58.6"
+    }
+   ]
   },
   {
    "id": "wp-forminator:2",
    "field": "body",
    "match": "/wp-content/plugins/forminator/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: forminator 1.58.6 (https://downloads.wordpress.org/plugin/forminator.1.58.6.zip) unpacks to the top-level folder forminator/, so WordPress serves its files from /wp-content/plugins/forminator/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/forminator/readme.txt"
+    }
+   ]
   }
  ]
 }

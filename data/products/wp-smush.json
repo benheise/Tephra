@@ -18,16 +18,27 @@
   {
    "id": "wp-smush:1",
    "field": "body",
-   "match": "/wp-content/plugins/wp\\-smushit/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "match": "/wp-content/plugins/wp-smushit/app/assets/js/smush\\-lazy\\-load\\.min\\.js\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "source",
+   "evidence": "wp-smushit 4.4.1 from WordPress.org: front-end asset enqueued with the plugin's version constant, core/lazy-load/class-lazy-load-controller.php:365-375 (wp_enqueue_script smush-lazy-load, WP_SMUSH_VERSION); the plugin's other assets include admin-only files and bundled libraries, so the rule names the front-end file",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/wp-smushit/app/assets/js/smush-lazy-load.min.js?ver=4.4.1",
+     "version": "4.4.1"
+    }
+   ]
   },
   {
    "id": "wp-smush:2",
    "field": "body",
    "match": "/wp-content/plugins/wp\\-smushit/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: wp-smushit 4.4.1 (https://downloads.wordpress.org/plugin/wp-smushit.4.4.1.zip) unpacks to the top-level folder wp-smushit/, so WordPress serves its files from /wp-content/plugins/wp-smushit/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/wp-smushit/readme.txt"
+    }
+   ]
   }
  ]
 }

@@ -16,18 +16,16 @@
  },
  "rules": [
   {
-   "id": "wp-redirection:1",
-   "field": "body",
-   "match": "/wp-content/plugins/redirection/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
    "id": "wp-redirection:2",
    "field": "body",
    "match": "/wp-content/plugins/redirection/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: redirection 5.10.1 (https://downloads.wordpress.org/plugin/redirection.5.10.1.zip) unpacks to the top-level folder redirection/, so WordPress serves its files from /wp-content/plugins/redirection/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/redirection/readme.txt"
+    }
+   ]
   }
  ]
 }

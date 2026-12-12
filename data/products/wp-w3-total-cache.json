@@ -33,8 +33,13 @@
    "id": "wp-w3-total-cache:3",
    "field": "body",
    "match": "<!--[\\t\\n\\f\\r ]*Performance optimized by W3 Total Cache",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; w3-total-cache 2.11.1 ends the page with <!--\\r\\nPerformance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/... (Generic_Plugin.php:1036-1052)",
+   "examples": [
+    {
+     "value": "<!--\r\nPerformance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin"
+    }
+   ]
   }
  ]
 }

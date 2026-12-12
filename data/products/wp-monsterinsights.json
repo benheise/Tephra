@@ -16,18 +16,16 @@
  },
  "rules": [
   {
-   "id": "wp-monsterinsights:1",
-   "field": "body",
-   "match": "/wp-content/plugins/google\\-analytics\\-for\\-wordpress/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
    "id": "wp-monsterinsights:2",
    "field": "body",
    "match": "/wp-content/plugins/google\\-analytics\\-for\\-wordpress/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: google-analytics-for-wordpress 11.3.1 (https://downloads.wordpress.org/plugin/google-analytics-for-wordpress.11.3.1.zip) unpacks to the top-level folder google-analytics-for-wordpress/, so WordPress serves its files from /wp-content/plugins/google-analytics-for-wordpress/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/google-analytics-for-wordpress/readme.txt"
+    }
+   ]
   },
   {
    "id": "wp-monsterinsights:3",

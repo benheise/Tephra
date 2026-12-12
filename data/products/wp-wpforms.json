@@ -18,16 +18,31 @@
   {
    "id": "wp-wpforms:1",
    "field": "body",
-   "match": "/wp-content/plugins/wpforms\\-lite/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "match": "/wp-content/plugins/wpforms-lite/(?:assets/css/frontend/modern/wpforms\\-full\\.min\\.css|assets/css/frontend/classic/wpforms\\-full\\.min\\.css)\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "source",
+   "evidence": "wpforms-lite 2.0.5.3 from WordPress.org: front-end asset enqueued with the plugin's version constant, src/Frontend/Frontend.php:1803-1809 (wp_enqueue_style wpforms-full, assets/css/frontend/{render_engine}/wpforms-full{min}.css, WPFORMS_VERSION; render engines classic and modern); the plugin's other assets include admin-only files and bundled libraries, so the rule names the front-end file",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/wpforms-lite/assets/css/frontend/modern/wpforms-full.min.css?ver=2.0.5.3",
+     "version": "2.0.5.3"
+    },
+    {
+     "value": "/wp-content/plugins/wpforms-lite/assets/css/frontend/classic/wpforms-full.min.css?ver=2.0.5.3",
+     "version": "2.0.5.3"
+    }
+   ]
   },
   {
    "id": "wp-wpforms:2",
    "field": "body",
    "match": "/wp-content/plugins/wpforms\\-lite/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: wpforms-lite 2.0.5.3 (https://downloads.wordpress.org/plugin/wpforms-lite.2.0.5.3.zip) unpacks to the top-level folder wpforms-lite/, so WordPress serves its files from /wp-content/plugins/wpforms-lite/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/wpforms-lite/readme.txt"
+    }
+   ]
   }
  ]
 }

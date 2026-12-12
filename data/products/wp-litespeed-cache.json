@@ -16,18 +16,16 @@
  },
  "rules": [
   {
-   "id": "wp-litespeed-cache:1",
-   "field": "body",
-   "match": "/wp-content/plugins/litespeed\\-cache/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
    "id": "wp-litespeed-cache:2",
    "field": "body",
    "match": "/wp-content/plugins/litespeed\\-cache/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: litespeed-cache 7.9.5 (https://downloads.wordpress.org/plugin/litespeed-cache.7.9.5.zip) unpacks to the top-level folder litespeed-cache/, so WordPress serves its files from /wp-content/plugins/litespeed-cache/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/litespeed-cache/readme.txt"
+    }
+   ]
   },
   {
    "id": "wp-litespeed-cache:3",

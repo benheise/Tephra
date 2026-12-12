@@ -16,18 +16,16 @@
  },
  "rules": [
   {
-   "id": "wp-super-cache:1",
-   "field": "body",
-   "match": "/wp-content/plugins/wp\\-super\\-cache/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
    "id": "wp-super-cache:2",
    "field": "body",
    "match": "/wp-content/plugins/wp\\-super\\-cache/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: wp-super-cache 3.1.7 (https://downloads.wordpress.org/plugin/wp-super-cache.3.1.7.zip) unpacks to the top-level folder wp-super-cache/, so WordPress serves its files from /wp-content/plugins/wp-super-cache/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/wp-super-cache/readme.txt"
+    }
+   ]
   },
   {
    "id": "wp-super-cache:3",

@@ -18,16 +18,31 @@
   {
    "id": "wp-jetpack:1",
    "field": "body",
-   "match": "/wp-content/plugins/jetpack/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "match": "/wp-content/plugins/jetpack/(?:_inc/build/likes/style\\.min\\.css|modules/likes/style\\.css)\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "source",
+   "evidence": "jetpack 16.5 from WordPress.org: front-end asset enqueued with the plugin's version constant, modules/likes.php:185-189 (wp_enqueue_style jetpack_likes, Assets::get_file_url_for_environment, JETPACK__VERSION); the plugin's other assets include admin-only files and bundled libraries, so the rule names the front-end file",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/jetpack/_inc/build/likes/style.min.css?ver=16.5",
+     "version": "16.5"
+    },
+    {
+     "value": "/wp-content/plugins/jetpack/modules/likes/style.css?ver=16.5",
+     "version": "16.5"
+    }
+   ]
   },
   {
    "id": "wp-jetpack:2",
    "field": "body",
    "match": "/wp-content/plugins/jetpack/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: jetpack 16.5 (https://downloads.wordpress.org/plugin/jetpack.16.5.zip) unpacks to the top-level folder jetpack/, so WordPress serves its files from /wp-content/plugins/jetpack/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/jetpack/readme.txt"
+    }
+   ]
   }
  ]
 }

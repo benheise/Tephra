@@ -14,16 +14,27 @@
   {
    "id": "wp-mailchimp-for-wp:1",
    "field": "body",
-   "match": "/wp-content/plugins/mailchimp\\-for\\-wp/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "match": "/wp-content/plugins/mailchimp-for-wp/assets/js/forms\\.js\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "source",
+   "evidence": "mailchimp-for-wp 4.15.0 from WordPress.org: front-end asset enqueued with the plugin's version constant, includes/forms/class-asset-manager.php:43 (wp_register_script mc4wp-forms-api, MC4WP_VERSION); the plugin's other assets include admin-only files and bundled libraries, so the rule names the front-end file",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/mailchimp-for-wp/assets/js/forms.js?ver=4.15.0",
+     "version": "4.15.0"
+    }
+   ]
   },
   {
    "id": "wp-mailchimp-for-wp:2",
    "field": "body",
    "match": "/wp-content/plugins/mailchimp\\-for\\-wp/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: mailchimp-for-wp 4.15.0 (https://downloads.wordpress.org/plugin/mailchimp-for-wp.4.15.0.zip) unpacks to the top-level folder mailchimp-for-wp/, so WordPress serves its files from /wp-content/plugins/mailchimp-for-wp/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/mailchimp-for-wp/readme.txt"
+    }
+   ]
   }
  ]
 }

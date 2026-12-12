@@ -16,18 +16,16 @@
  },
  "rules": [
   {
-   "id": "wp-akismet:1",
-   "field": "body",
-   "match": "/wp-content/plugins/akismet/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
    "id": "wp-akismet:2",
    "field": "body",
    "match": "/wp-content/plugins/akismet/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: akismet 5.7.2 (https://downloads.wordpress.org/plugin/akismet.5.7.2.zip) unpacks to the top-level folder akismet/, so WordPress serves its files from /wp-content/plugins/akismet/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/akismet/readme.txt"
+    }
+   ]
   }
  ]
 }

@@ -296,6 +296,654 @@
    "evidence": "VWO's official WordPress plugin (visual-web-optimizer 4.17, author Wingify), visual-website-optimizer.php line 220: the async SmartCode loads https://dev.visualwebsiteoptimizer.com/j.php (and /lib/, /ee.gif on the same host); help.vwo.com 'What is VWO SmartCode?' describes the snippet",
    "reviewed": "2026-12-12"
   },
+  "woocommerce:1": {
+   "patterns_sha256": "5c8c3006aa60c04cabae4fb96adfa1388198d101ea0aea9b4f35dc5a5d1e0bf8",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; woocommerce 11.3.2 loads assets/css/woocommerce.css, assets/css/woocommerce-layout.css, assets/css/woocommerce-smallscreen.css, assets/css/woocommerce-blocktheme.css, assets/js/frontend/woocommerce.min.js with ?ver=11.3.2; the same pages load js-cookie and blockUI as ?ver=2.1.4-wc.11.3.2 and 2.7.0-wc.11.3.2, which the old pattern read as 2.1.4 and 2.7.0",
+   "reviewed": "2026-12-12"
+  },
+  "woocommerce:2": {
+   "patterns_sha256": "8ecd453e974a7d649d74e1a55842083842b913e5f0dec49d5b82bcba4b3a9d8e",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/woocommerce/ (e.g. /wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks.css?ver=wc-11.3.2). WordPress.org plugin directory: woocommerce 11.3.2 (https://downloads.wordpress.org/plugin/woocommerce.11.3.2.zip) unpacks to the top-level folder woocommerce/, so WordPress serves its files from /wp-content/plugins/woocommerce/",
+   "reviewed": "2026-12-12"
+  },
+  "wordpress:3": {
+   "patterns_sha256": "9fde2a2d456e9bd3c9c1e02e116ae8da7d63e6557566d6a83198961afc20589e",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b): the front page answers with Link: <http://127.0.0.1:8081/index.php?rest_route=/>; rel=\"https://api.w.org/\" (wp-includes/rest-api.php:1219, rest_output_link_header)",
+   "reviewed": "2026-12-12"
+  },
+  "wordpress:4": {
+   "patterns_sha256": "007f5da3229ae7b14d31e1eaf41405bb0464d52bc58c2d3d9d6554ec29b1646b",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b): the front page references /wp-includes/js/wp-emoji-release.min.js?ver=7.2 (scripts default to get_bloginfo('version'), wp-includes/script-loader.php:730)",
+   "reviewed": "2026-12-12"
+  },
+  "wordpress:5": {
+   "patterns_sha256": "bb75dd223035e00cce6b31bd48147427736460a5fc5d27144d94cb11a776ee52",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "WordPress 7.2 wp-includes/script-loader.php:1795-1810 registers wp-block-library as /wp-includes/css/dist/block-library/style$suffix.css with no version of its own, and styles default to get_bloginfo('version') (line 1556); themes that load separate core block assets get common$suffix.css instead",
+   "reviewed": "2026-12-12"
+  },
+  "wordpress:6": {
+   "patterns_sha256": "f2bff8b1c9552041aa0042e64aed54e99c8c9e4f62917494651634bcbba15206",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b): GET /wp-admin/ while logged out answers 302 with X-Redirect-By: WordPress (wp_redirect, wp-includes/pluggable.php:1533-1545)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-akismet:2": {
+   "patterns_sha256": "c09da418b9bc8c711dc3400df85f35670d9edadcbe9d157328fcb800a881a1c1",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: akismet 5.7.2 (https://downloads.wordpress.org/plugin/akismet.5.7.2.zip) unpacks to the top-level folder akismet/, so WordPress serves its files from /wp-content/plugins/akismet/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-autoptimize:2": {
+   "patterns_sha256": "e81411861ec88b5ba2214037f08e491eaada0702a8fcbe4c9c014e4fed065662",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: autoptimize 3.1.18 (https://downloads.wordpress.org/plugin/autoptimize.3.1.18.zip) unpacks to the top-level folder autoptimize/, so WordPress serves its files from /wp-content/plugins/autoptimize/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-bbpress:1": {
+   "patterns_sha256": "c11cbe6cd6e4b8718e091f55fcea63e7681bb5a78df3531a03a7d65648f4222d",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; bbpress 2.6.23 loads templates/default/css/bbpress.min.css with ?ver=2.6.23",
+   "reviewed": "2026-12-12"
+  },
+  "wp-bbpress:2": {
+   "patterns_sha256": "759059d5f902b9cfd6cb4439571ac1c25c6bc7116a27b230bbca4d49f71e643e",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/bbpress/ (e.g. /wp-content/plugins/bbpress/templates/default/css/bbpress.min.css?ver=2.6.23). WordPress.org plugin directory: bbpress 2.6.23 (https://downloads.wordpress.org/plugin/bbpress.2.6.23.zip) unpacks to the top-level folder bbpress/, so WordPress serves its files from /wp-content/plugins/bbpress/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-buddypress:1": {
+   "patterns_sha256": "e03164f9b8bce113abd1569ae4ca300e00b7258606d799066cfbf5d8f7bcb3e6",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; buddypress 14.5.7 loads bp-core/css/admin-bar.min.css with ?ver=14.5.7",
+   "reviewed": "2026-12-12"
+  },
+  "wp-buddypress:2": {
+   "patterns_sha256": "31517ddcdbcad070ec4fc9f05d2a5129d9a50d65205e52eff2e2a1ab81831918",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/buddypress/ (e.g. /wp-content/plugins/buddypress/bp-core/css/admin-bar.min.css?ver=14.5.7). WordPress.org plugin directory: buddypress 14.5.7 (https://downloads.wordpress.org/plugin/buddypress.14.5.7.zip) unpacks to the top-level folder buddypress/, so WordPress serves its files from /wp-content/plugins/buddypress/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-complianz:2": {
+   "patterns_sha256": "9e40d49eb38eec59260b5069f2ed4b401b4a4d38a3b32d1be9c9e16691dea80c",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/complianz-gdpr/ (e.g. /wp-content/plugins/complianz-gdpr/assets/css/cookieblocker.min.css?ver=1797091790). WordPress.org plugin directory: complianz-gdpr 7.5.9 (https://downloads.wordpress.org/plugin/complianz-gdpr.7.5.9.zip) unpacks to the top-level folder complianz-gdpr/, so WordPress serves its files from /wp-content/plugins/complianz-gdpr/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-contact-form-7:1": {
+   "patterns_sha256": "f2ef840810f66ed82a3ba16b30c9e277755cb89c390acddb3fe55cfd29c7e97c",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; contact-form-7 6.2.6 loads includes/css/styles.css, includes/js/index.js, includes/swv/js/index.js with ?ver=6.2.6",
+   "reviewed": "2026-12-12"
+  },
+  "wp-contact-form-7:2": {
+   "patterns_sha256": "4150054e70586a3601d9ba9537657fcee0c9b40fc23058ea2b93613dd1ffc371",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/contact-form-7/ (e.g. /wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.2.6). WordPress.org plugin directory: contact-form-7 6.2.6 (https://downloads.wordpress.org/plugin/contact-form-7.6.2.6.zip) unpacks to the top-level folder contact-form-7/, so WordPress serves its files from /wp-content/plugins/contact-form-7/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-cookie-notice:1": {
+   "patterns_sha256": "3e5c665973a251a483a6501b66e42dbc2ceea6a69225a81275e35f2be437773e",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; cookie-notice 3.1.24 loads css/front.min.css, js/front.min.js with ?ver=3.1.24",
+   "reviewed": "2026-12-12"
+  },
+  "wp-cookie-notice:2": {
+   "patterns_sha256": "441efb50fb111b16ed34078da7bcb98b45b167471e8b8481aaf1c051599afa98",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/cookie-notice/ (e.g. /wp-content/plugins/cookie-notice/css/front.min.css?ver=3.1.24). WordPress.org plugin directory: cookie-notice 3.1.24 (https://downloads.wordpress.org/plugin/cookie-notice.3.1.24.zip) unpacks to the top-level folder cookie-notice/, so WordPress serves its files from /wp-content/plugins/cookie-notice/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-duplicator:2": {
+   "patterns_sha256": "99ea43e6e3220a74d40626939cbd10237048fe30c3be98e0a435dab48fa88fe3",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: duplicator 5.3.0 (https://downloads.wordpress.org/plugin/duplicator.5.3.0.zip) unpacks to the top-level folder duplicator/, so WordPress serves its files from /wp-content/plugins/duplicator/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-elementor-pro:1": {
+   "patterns_sha256": "57bc54a1ef57433114416d8de4ded6aef94e34bdc8fbea16bcfe468c6543ceee",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "observed",
+   "evidence": "elementor.com (observed 2026-12-12) loads /wp-content/plugins/elementor-pro/assets/js/frontend.min.js, elements-handlers.min.js and carousel-handler.min.js with ?ver=4.4.2, and Elementor's Pro changelog (elementor.com/pro/changelog/) lists 4.4.2 (2026-11-24); the same page loads assets/lib/lottie/lottie.min.js?ver=5.6.6, a library version, so the rule names the Pro scripts instead of any file under the folder",
+   "reviewed": "2026-12-12"
+  },
+  "wp-elementor-pro:2": {
+   "patterns_sha256": "f5d1914eaf6a76a814808f6b7b39b9e7aaac784b3baef06b7cdb807fe05747a4",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "elementor.com (Elementor's own site, observed 2026-12-12) loads /wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.4.2 and other assets from /wp-content/plugins/elementor-pro/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-elementor:1": {
+   "patterns_sha256": "f1c88ba03a587254db443cf609cd6df861ab622fc877ea5b09dfca045ee93fa8",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; with a page built in Elementor (heading widget), elementor 4.4.3 loads assets/css/frontend.min.css, assets/js/frontend.min.js, frontend-modules.min.js and webpack.runtime.min.js with ?ver=4.4.3 (includes/frontend.php registers elementor-frontend with ELEMENTOR_VERSION)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-elementor:2": {
+   "patterns_sha256": "86f2768838e6abdbf47e6cc00d17a31e864d6f9a25592b1b51a14e6bc03c97cf",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/elementor/ (e.g. /wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.3). WordPress.org plugin directory: elementor 4.4.3 (https://downloads.wordpress.org/plugin/elementor.4.4.3.zip) unpacks to the top-level folder elementor/, so WordPress serves its files from /wp-content/plugins/elementor/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-essential-addons:2": {
+   "patterns_sha256": "14910b6bac6f461eb2d8ad096aeb4446682c17e9505496df2fd8c6c654bd0c8d",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: essential-addons-for-elementor-lite 6.8.12 (https://downloads.wordpress.org/plugin/essential-addons-for-elementor-lite.6.8.12.zip) unpacks to the top-level folder essential-addons-for-elementor-lite/, so WordPress serves its files from /wp-content/plugins/essential-addons-for-elementor-lite/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-essential-addons:3": {
+   "patterns_sha256": "51a529b03bcbd765b0a0e77013d1ce5672f4e6094d1b672f6fd6555d5cc17a6e",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "essential-addons-for-elementor-lite 6.8.12 from WordPress.org, includes/Classes/Asset_Builder.php:382-383: wp_register_script/style eael-general for assets/front-end/js/view/general.min.js and assets/front-end/css/view/general.min.css with EAEL_PLUGIN_VERSION",
+   "reviewed": "2026-12-12"
+  },
+  "wp-forminator:1": {
+   "patterns_sha256": "7ee28ff3bbadb91a74a9a10052e7a88b832800f5200b16974239874184770071",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "source",
+   "evidence": "forminator 1.58.6 from WordPress.org: front-end asset enqueued with the plugin's version constant, library/helpers/helper-core.php:365-366 (fui_enqueue_style, library/render/class-assets-enqueue.php:240, defaults to FORMINATOR_VERSION); the plugin's other assets include admin-only files and bundled libraries, so the rule names the front-end file",
+   "reviewed": "2026-12-12"
+  },
+  "wp-forminator:2": {
+   "patterns_sha256": "aedbf968ad4dff1ceecd168f92e9bb4699a8b8b9ce1aed9b6a7da0cbfe984abd",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: forminator 1.58.6 (https://downloads.wordpress.org/plugin/forminator.1.58.6.zip) unpacks to the top-level folder forminator/, so WordPress serves its files from /wp-content/plugins/forminator/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-gravity-forms:1": {
+   "patterns_sha256": "85fb3d6a38538fe02ea2ced339f705eb772fd7a8ddf98f31822f50adfa64d01e",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "observed",
+   "evidence": "www.gravityforms.com (observed 2026-12-12) loads js/gravityforms.min.js, js/jquery.json.min.js and js/placeholders.jquery.min.js with ?ver=3.2.1, and the Gravity Forms changelog (docs.gravityforms.com/gravityforms-change-log/) lists 3.2.1 (2026-10-28); the plugin's assets/js/dist/ files carry content hashes instead, so the rule names gravityforms.min.js",
+   "reviewed": "2026-12-12"
+  },
+  "wp-gravity-forms:2": {
+   "patterns_sha256": "91bfdecd675a34b09232b564608cf622d3e68964609561de4f56c4a9218dff7c",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "www.gravityforms.com (Rocketgenius's own site, observed 2026-12-12) loads /wp-content/plugins/gravityforms/js/gravityforms.min.js?ver=3.2.1 and theme CSS from /wp-content/plugins/gravityforms/assets/css/dist/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-jetpack:1": {
+   "patterns_sha256": "b0aa8c9871b53aa4c740949f1501ede64aff7eaf47fb3995293ab7f87aabbe8e",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "source",
+   "evidence": "jetpack 16.5 from WordPress.org: front-end asset enqueued with the plugin's version constant, modules/likes.php:185-189 (wp_enqueue_style jetpack_likes, Assets::get_file_url_for_environment, JETPACK__VERSION); the plugin's other assets include admin-only files and bundled libraries, so the rule names the front-end file",
+   "reviewed": "2026-12-12"
+  },
+  "wp-jetpack:2": {
+   "patterns_sha256": "443f5c863f34cdfa205ea6cc5549ea309eef1f10280b40aa448e8733421c7e83",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: jetpack 16.5 (https://downloads.wordpress.org/plugin/jetpack.16.5.zip) unpacks to the top-level folder jetpack/, so WordPress serves its files from /wp-content/plugins/jetpack/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-learnpress:1": {
+   "patterns_sha256": "d9d195a9c27e2b326db6332731f017d46e53b076c1b894a28a37281fe4bd9ced",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; learnpress 4.5.1 loads assets/css/learnpress-block.min.css, assets/css/widgets.min.css, assets/js/dist/loadAJAX.min.js with ?ver=4.5.1",
+   "reviewed": "2026-12-12"
+  },
+  "wp-learnpress:2": {
+   "patterns_sha256": "b4a615440a0f7404f17438eecb543727fea81ce0ae35caa2fddec4c417eb71fa",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/learnpress/ (e.g. /wp-content/plugins/learnpress/assets/css/learnpress-block.min.css?ver=4.5.1). WordPress.org plugin directory: learnpress 4.5.1 (https://downloads.wordpress.org/plugin/learnpress.4.5.1.zip) unpacks to the top-level folder learnpress/, so WordPress serves its files from /wp-content/plugins/learnpress/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-litespeed-cache:2": {
+   "patterns_sha256": "b8ae6d3a6cc191f31d040661f819e4a83039f5cb00a9e0841b5453f22fcf113b",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: litespeed-cache 7.9.5 (https://downloads.wordpress.org/plugin/litespeed-cache.7.9.5.zip) unpacks to the top-level folder litespeed-cache/, so WordPress serves its files from /wp-content/plugins/litespeed-cache/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-mailchimp-for-wp:1": {
+   "patterns_sha256": "f3e4615d65aa014c7127a15b5ca076db43be7cf7d78b3ff254894f80dd493735",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "source",
+   "evidence": "mailchimp-for-wp 4.15.0 from WordPress.org: front-end asset enqueued with the plugin's version constant, includes/forms/class-asset-manager.php:43 (wp_register_script mc4wp-forms-api, MC4WP_VERSION); the plugin's other assets include admin-only files and bundled libraries, so the rule names the front-end file",
+   "reviewed": "2026-12-12"
+  },
+  "wp-mailchimp-for-wp:2": {
+   "patterns_sha256": "8536416fd1684107d1f9abd2829f035e898cb81bdd0153b8f8db2d61eae70f78",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: mailchimp-for-wp 4.15.0 (https://downloads.wordpress.org/plugin/mailchimp-for-wp.4.15.0.zip) unpacks to the top-level folder mailchimp-for-wp/, so WordPress serves its files from /wp-content/plugins/mailchimp-for-wp/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-monsterinsights:2": {
+   "patterns_sha256": "eafa8b9eb4fd23f3eccaf54ffa2449f0abe2e9dc361ba001b66961985b4328ca",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: google-analytics-for-wordpress 11.3.1 (https://downloads.wordpress.org/plugin/google-analytics-for-wordpress.11.3.1.zip) unpacks to the top-level folder google-analytics-for-wordpress/, so WordPress serves its files from /wp-content/plugins/google-analytics-for-wordpress/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-ninja-forms:2": {
+   "patterns_sha256": "3070325971ed39463b5fc866f70021a5ac22d01a748c07d506eb66bee3e8eb64",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: ninja-forms 3.16.2 (https://downloads.wordpress.org/plugin/ninja-forms.3.16.2.zip) unpacks to the top-level folder ninja-forms/, so WordPress serves its files from /wp-content/plugins/ninja-forms/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-rank-math:2": {
+   "patterns_sha256": "4f3a451ed35c0f175d2d7a1f7cc4834044f81d6b070ffb9bdb82549f20e4f8a3",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: seo-by-rank-math 1.0.284 (https://downloads.wordpress.org/plugin/seo-by-rank-math.1.0.284.zip) unpacks to the top-level folder seo-by-rank-math/, so WordPress serves its files from /wp-content/plugins/seo-by-rank-math/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-rank-math:3": {
+   "patterns_sha256": "1c36ce9444974d783a73adecfaef80b82589c417cc83a0bf46b66f3be19f9fdd",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "seo-by-rank-math 1.0.284 from WordPress.org, includes/frontend/class-head.php:421-423: echo \"\\n<!-- \" . esc_html__( 'Search Engine Optimization by Rank Math - https://rankmath.com/' ) . \" -->\\n\" (the PRO build prints 'Rank Math PRO - https://rankmath.com/')",
+   "reviewed": "2026-12-12"
+  },
+  "wp-redirection:2": {
+   "patterns_sha256": "b2728c3120d3516bdbef4bb462d8f03e3662cceafb13c9564b7b08e5c59f7872",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: redirection 5.10.1 (https://downloads.wordpress.org/plugin/redirection.5.10.1.zip) unpacks to the top-level folder redirection/, so WordPress serves its files from /wp-content/plugins/redirection/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-revslider:2": {
+   "patterns_sha256": "023270de1dadac799aa081116db3de0b0ec8a743ccb9da8acd5a7af0b51eb51c",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "www.sliderrevolution.com (ThemePunch's own site, observed 2026-12-12) loads /wp-content/plugins/revslider/core/public/css/sr7.css and core/public/js/libs/tptools.js",
+   "reviewed": "2026-12-12"
+  },
+  "wp-rocket:2": {
+   "patterns_sha256": "f28ccdbe5298b11ba3231bd84fa58255b91e446098803e3d3c5170595dfc3961",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "wp-rocket.me (WP Media's own site, observed 2026-12-12) loads /wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js; WP Media publishes the plugin source as github.com/wp-media/wp-rocket",
+   "reviewed": "2026-12-12"
+  },
+  "wp-site-kit:2": {
+   "patterns_sha256": "743dcf80dda62f3a29a2dba0f7b0af9036c856e4be6b156ba9589f24aba42579",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: google-site-kit 1.193.0 (https://downloads.wordpress.org/plugin/google-site-kit.1.193.0.zip) unpacks to the top-level folder google-site-kit/, so WordPress serves its files from /wp-content/plugins/google-site-kit/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-smush:1": {
+   "patterns_sha256": "d8786426645f07943a65ceea6bca6740194f70588c457f7b9f970d769c15efdc",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "source",
+   "evidence": "wp-smushit 4.4.1 from WordPress.org: front-end asset enqueued with the plugin's version constant, core/lazy-load/class-lazy-load-controller.php:365-375 (wp_enqueue_script smush-lazy-load, WP_SMUSH_VERSION); the plugin's other assets include admin-only files and bundled libraries, so the rule names the front-end file",
+   "reviewed": "2026-12-12"
+  },
+  "wp-smush:2": {
+   "patterns_sha256": "cf3db228b58394f206303ce35ade30cb67b328e89fe2bad9ed5e1337af64b62c",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: wp-smushit 4.4.1 (https://downloads.wordpress.org/plugin/wp-smushit.4.4.1.zip) unpacks to the top-level folder wp-smushit/, so WordPress serves its files from /wp-content/plugins/wp-smushit/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-super-cache:2": {
+   "patterns_sha256": "512634d659c2a9a9bf7e979e0d8973de75a0c67d82cc28fc89dedf6a4966225c",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: wp-super-cache 3.1.7 (https://downloads.wordpress.org/plugin/wp-super-cache.3.1.7.zip) unpacks to the top-level folder wp-super-cache/, so WordPress serves its files from /wp-content/plugins/wp-super-cache/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-the-events-calendar:1": {
+   "patterns_sha256": "68538f27088db99a2eda274ee9611bb15002ef97be86cb323487098318fba8c7",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the events archive (?post_type=tribe_events) loads build/css/views-full.css, views-skeleton.css and views-print.css with ?ver=6.18.6 (the plugin version), while its JavaScript carries content hashes and common/ assets carry the common library's 6.14.3",
+   "reviewed": "2026-12-12"
+  },
+  "wp-the-events-calendar:2": {
+   "patterns_sha256": "e67d5aae83d47d052c9952f89613efe1943bf87fe609e1000ffb0cd53327ecad",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/the-events-calendar/ (e.g. /wp-content/plugins/the-events-calendar/common/build/js/user-agent.js?ver=da75d0bdea6dde3898df). WordPress.org plugin directory: the-events-calendar 6.18.6 (https://downloads.wordpress.org/plugin/the-events-calendar.6.18.6.zip) unpacks to the top-level folder the-events-calendar/, so WordPress serves its files from /wp-content/plugins/the-events-calendar/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-the-events-calendar:3": {
+   "patterns_sha256": "533f32cba716f25b4c76974a5f2df75edfb3639ab89d388a2cdfa95f92e97973",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; a single event page loads build/css/tribe-events-single-skeleton.css and tribe-events-single-full.css with ?ver=6.18.6",
+   "reviewed": "2026-12-12"
+  },
+  "wp-twentytwentyfour-theme:1": {
+   "patterns_sha256": "f38c42e157ce4c3ba68f64c8b69ace620218c1964a51db9e3f4fdbe6a00f2ecf",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "Twenty Twenty-Four functions.php (bundled 1.7, lines 164-169): twentytwentyfour_block_stylesheets() registers assets/css/button-outline.css with 'ver' => wp_get_theme( get_template() )->get( 'Version' ), the theme's own version; WordPress inlines the block style when it is small (lab 7.2: inlined), so the versioned URL appears only when the inline size limit is passed",
+   "reviewed": "2026-12-12"
+  },
+  "wp-twentytwentyfour-theme:2": {
+   "patterns_sha256": "e8ac72b7cfd62f08e77f3774cfb87217faf4c31a25bc7b715d7f66079de84a8b",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Four 1.7 active; front page, sample post and wp-login.php captured; the front page references /wp-content/themes/twentytwentyfour/assets/fonts/ and /assets/images/; WordPress.org theme zip twentytwentyfour 1.6 unpacks to twentytwentyfour/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-ultimate-member:1": {
+   "patterns_sha256": "347b0e87d73776896fc09a6d7c02cf5b55eac91385ba801e1238f8391a10f2c6",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; ultimate-member 2.14.3 loads assets/css/common.min.css, assets/css/um-styles.min.css, assets/js/common-frontend.min.js, assets/js/um-scripts.min.js with ?ver=2.14.3; the same pages load 20 library files under the folder with their own versions (select2 4.0.13, pickadate 3.6.2, Font Awesome 6.5.2, ...), so any-file matching gave wrong versions",
+   "reviewed": "2026-12-12"
+  },
+  "wp-ultimate-member:2": {
+   "patterns_sha256": "70fdd66f576f996c0631b7b48825e0dd881595c9fa37d5cee456da2f7941df0a",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/ultimate-member/ (e.g. /wp-content/plugins/ultimate-member/assets/css/common.min.css?ver=2.14.3). WordPress.org plugin directory: ultimate-member 2.14.3 (https://downloads.wordpress.org/plugin/ultimate-member.2.14.3.zip) unpacks to the top-level folder ultimate-member/, so WordPress serves its files from /wp-content/plugins/ultimate-member/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-w3-total-cache:3": {
+   "patterns_sha256": "af96c248bbaa264ba2a0a58ba8f8cbb7a5d499c412fc55c7d914f148bf71e10c",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; w3-total-cache 2.11.1 ends the page with <!--\\r\\nPerformance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/... (Generic_Plugin.php:1036-1052)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-woo-payments:2": {
+   "patterns_sha256": "acda7b1134b9a5d98544e072c52d8e6fde239a4b6ce9d09b8dd13a5ce0ccfa9a",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/woocommerce-payments/ (e.g. /wp-content/plugins/woocommerce-payments/dist/). WordPress.org plugin directory: woocommerce-payments 11.3.1 (https://downloads.wordpress.org/plugin/woocommerce-payments.11.3.1.zip) unpacks to the top-level folder woocommerce-payments/, so WordPress serves its files from /wp-content/plugins/woocommerce-payments/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-wordfence:2": {
+   "patterns_sha256": "637fac0bcf6c4d2b59cca6a7bdd998155cb4b549372c3ae2290ac74f538140da",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: wordfence 9.2.1 (https://downloads.wordpress.org/plugin/wordfence.9.2.1.zip) unpacks to the top-level folder wordfence/, so WordPress serves its files from /wp-content/plugins/wordfence/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-wp-statistics:1": {
+   "patterns_sha256": "8bdb41f8dc9a646be9634eb88a7443e78d27b5b4285813a35b0f70cd73aa6c6c",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; wp-statistics 14.17.2 loads assets/js/tracker.js with ?ver=14.17.2",
+   "reviewed": "2026-12-12"
+  },
+  "wp-wp-statistics:2": {
+   "patterns_sha256": "aa3d004d9691031b2c3eeacf93150984618d98076e077e6d9141ae22b2bde63a",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/wp-statistics/ (e.g. /wp-content/plugins/wp-statistics/assets/js/tracker.js?ver=14.17.2). WordPress.org plugin directory: wp-statistics 14.17.2 (https://downloads.wordpress.org/plugin/wp-statistics.14.17.2.zip) unpacks to the top-level folder wp-statistics/, so WordPress serves its files from /wp-content/plugins/wp-statistics/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-wpforms:1": {
+   "patterns_sha256": "2ddf7cdf330e08f50cf46a0c87d971b3af69642448b9e785415d7ee67458d5c3",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "source",
+   "evidence": "wpforms-lite 2.0.5.3 from WordPress.org: front-end asset enqueued with the plugin's version constant, src/Frontend/Frontend.php:1803-1809 (wp_enqueue_style wpforms-full, assets/css/frontend/{render_engine}/wpforms-full{min}.css, WPFORMS_VERSION; render engines classic and modern); the plugin's other assets include admin-only files and bundled libraries, so the rule names the front-end file",
+   "reviewed": "2026-12-12"
+  },
+  "wp-wpforms:2": {
+   "patterns_sha256": "23ccfbbbb20518ce196b51e7ee0a88885bd3a25a7b49067627f9925fc8d929dd",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: wpforms-lite 2.0.5.3 (https://downloads.wordpress.org/plugin/wpforms-lite.2.0.5.3.zip) unpacks to the top-level folder wpforms-lite/, so WordPress serves its files from /wp-content/plugins/wpforms-lite/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-wpml:2": {
+   "patterns_sha256": "8dd33a30c0dced291af8f943124ad1a4c1f96b1cddf0ae69fdb654c9adf34c37",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "WordPress.org SVN keeps WPML's closed plugin as sitepress-multilingual-cms (trunk sitepress.php: 'Plugin Name: WPML Multilingual CMS', Version 2.0.4.1), so it installs to /wp-content/plugins/sitepress-multilingual-cms/; wpml.org support answers tell users to delete the 'sitepress-multilingual-cms' plugin folder",
+   "reviewed": "2026-12-12"
+  },
+  "wp-yoast-seo:2": {
+   "patterns_sha256": "e99f4960b08b45e4dcb4047df592d599477eca497118df88a0897fc883c39eaa",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: wordpress-seo 29.0 (https://downloads.wordpress.org/plugin/wordpress-seo.29.0.zip) unpacks to the top-level folder wordpress-seo/, so WordPress serves its files from /wp-content/plugins/wordpress-seo/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-yoast-seo:3": {
+   "patterns_sha256": "e16dfc2e3e06ac7f35de943120430550081db655a176b829153203501324bdc8",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; wordpress-seo 29.0 prints <!-- This site is optimized with the Yoast SEO plugin v29.0 - https://yoast.com/product/yoast-seo-wordpress/ -->. src/presenters/debug/marker-open-presenter.php builds it as '<!-- This site is optimized with the %1$s %2$s - %3$s -->'; with Premium the version part is 'v' . WPSEO_PREMIUM_VERSION . ' (Yoast SEO v' . WPSEO_VERSION . ')', so the rule reads the free plugin's version in both forms",
+   "reviewed": "2026-12-12"
+  },
   "x-pixel:1": {
    "patterns_sha256": "1a4642a60b20dbb77872904883a5e2daad9b0522cfe5ddf1b7fdf12c639eb62a",
    "kinds": [

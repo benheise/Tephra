@@ -16,18 +16,16 @@
  },
  "rules": [
   {
-   "id": "wp-wordfence:1",
-   "field": "body",
-   "match": "/wp-content/plugins/wordfence/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
    "id": "wp-wordfence:2",
    "field": "body",
    "match": "/wp-content/plugins/wordfence/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: wordfence 9.2.1 (https://downloads.wordpress.org/plugin/wordfence.9.2.1.zip) unpacks to the top-level folder wordfence/, so WordPress serves its files from /wp-content/plugins/wordfence/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/wordfence/readme.txt"
+    }
+   ]
   }
  ]
 }

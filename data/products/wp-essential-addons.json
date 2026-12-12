@@ -19,30 +19,32 @@
  },
  "rules": [
   {
-   "id": "wp-essential-addons:1",
-   "field": "body",
-   "match": "/wp-content/plugins/essential\\-addons\\-for\\-elementor\\-lite/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
    "id": "wp-essential-addons:2",
    "field": "body",
    "match": "/wp-content/plugins/essential\\-addons\\-for\\-elementor\\-lite/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: essential-addons-for-elementor-lite 6.8.12 (https://downloads.wordpress.org/plugin/essential-addons-for-elementor-lite.6.8.12.zip) unpacks to the top-level folder essential-addons-for-elementor-lite/, so WordPress serves its files from /wp-content/plugins/essential-addons-for-elementor-lite/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/essential-addons-for-elementor-lite/readme.txt"
+    }
+   ]
   },
   {
    "id": "wp-essential-addons:3",
    "field": "body",
    "match": "/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/(?:css|js)/view/general\\.min\\.(?:css|js)\\?ver=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "version_only": true,
-   "basis": "lab",
-   "evidence": "wplab: 6.0.4 and 6.8.8, front-end general.min.css/js (Hinterland v:wp-essential-addons)",
+   "basis": "source",
+   "evidence": "essential-addons-for-elementor-lite 6.8.12 from WordPress.org, includes/Classes/Asset_Builder.php:382-383: wp_register_script/style eael-general for assets/front-end/js/view/general.min.js and assets/front-end/css/view/general.min.css with EAEL_PLUGIN_VERSION",
    "examples": [
     {
-     "value": "<link rel='stylesheet' id='eael-general-css' href='https://www.example.org/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/css/view/general.min.css?ver=6.0.4' media='all' />",
-     "version": "6.0.4"
+     "value": "/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/css/view/general.min.css?ver=6.8.12",
+     "version": "6.8.12"
+    },
+    {
+     "value": "/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/js/view/general.min.js?ver=6.8.12",
+     "version": "6.8.12"
     }
    ],
    "legacy": [

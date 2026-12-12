@@ -18,16 +18,27 @@
   {
    "id": "wp-gravity-forms:1",
    "field": "body",
-   "match": "/wp-content/plugins/gravityforms/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "match": "/wp-content/plugins/gravityforms/js/gravityforms\\.min\\.js\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "observed",
+   "evidence": "www.gravityforms.com (observed 2026-12-12) loads js/gravityforms.min.js, js/jquery.json.min.js and js/placeholders.jquery.min.js with ?ver=3.2.1, and the Gravity Forms changelog (docs.gravityforms.com/gravityforms-change-log/) lists 3.2.1 (2026-10-28); the plugin's assets/js/dist/ files carry content hashes instead, so the rule names gravityforms.min.js",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/gravityforms/js/gravityforms.min.js?ver=3.2.1",
+     "version": "3.2.1"
+    }
+   ]
   },
   {
    "id": "wp-gravity-forms:2",
    "field": "body",
    "match": "/wp-content/plugins/gravityforms/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "observed",
+   "evidence": "www.gravityforms.com (Rocketgenius's own site, observed 2026-12-12) loads /wp-content/plugins/gravityforms/js/gravityforms.min.js?ver=3.2.1 and theme CSS from /wp-content/plugins/gravityforms/assets/css/dist/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/gravityforms/js/gravityforms.min.js?ver=3.2.1"
+    }
+   ]
   }
  ]
 }

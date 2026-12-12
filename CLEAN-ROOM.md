@@ -14,6 +14,8 @@ Nothing else.
 - Never open their pattern, regex, version or example files while writing rules. This includes Hinterland's
   `WebInventory.rules.wappalyzer.json` and `WebInventory.rules.recog.json`, which are converted copies.
 - Get the checklist from a script that outputs product names and categories only, and work from that output.
+  That script is `tools/overlap/checklist.py`; it runs in the Overlap workflow (artifact `coverage-checklist`) and
+  marks each name with the Tephra product that covers it.
 
 ## 2. Write every rule from primary evidence, and record which kind
 

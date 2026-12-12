@@ -48,3 +48,18 @@ jobs:
         with:
           name: overlap-report
           path: ${{ runner.temp }}/overlap.json
+      - name: Coverage checklist (names and categories only, CLEAN-ROOM.md section 1)
+        if: always()
+        run: |
+          u="$RUNNER_TEMP/upstream"
+          python3 tools/overlap/checklist.py --library dist/tephra.json --data data/products \
+            --webappanalyzer "$u/webappanalyzer" --recog "$u/recog" --fingerprintx "$u/fingerprintx" \
+            --nuclei "$u/nuclei" --whatweb "$u/whatweb" --json "$RUNNER_TEMP/checklist.json" --md "$RUNNER_TEMP/checklist.md"
+          cat "$RUNNER_TEMP/checklist.md" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: coverage-checklist
+          path: |
+            ${{ runner.temp }}/checklist.json
+            ${{ runner.temp }}/checklist.md

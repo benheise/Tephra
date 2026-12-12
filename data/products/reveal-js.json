@@ -7,28 +7,12 @@
  "cpe": [
   "cpe:2.3:a:revealjs:reveal.js"
  ],
+ "npm": "reveal.js",
+ "cdnjs": "reveal.js",
  "legacy": {
   "hinterland": [
    "Reveal.js"
   ]
  },
- "rules": [
-  {
-   "id": "reveal-js:1",
-   "field": "script",
-   "match": "(?i)(?:^|//)(?:cdnjs\\.cloudflare\\.com/ajax/libs/reveal\\.js/|cdn\\.jsdelivr\\.net/npm/reveal\\.js@|unpkg\\.com/reveal\\.js@)(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
-   "version_only": true,
-   "basis": "docs",
-   "evidence": "CDN path version (exact package release); the example version exists on that CDN (cdnjs: reveal.js) (npm: reveal.js) (Hinterland v:cdn-revealjs)",
-   "examples": [
-    {
-     "value": "https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.6.1/reveal.min.js",
-     "version": "4.6.1"
-    }
-   ],
-   "legacy": [
-    "hinterland:v:cdn-revealjs"
-   ]
-  }
- ]
+ "rules": []
 }

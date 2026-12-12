@@ -13,7 +13,12 @@
    "field": "script",
    "match": "//cdn-cookieyes\\.com/client_data/",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "CookieYes documentation, 'How to Add Cookie Banner on Gatsby Website' (cookieyes.com/documentation/cookie-banner-on-gatsby/): the installation script tag is src='https://cdn-cookieyes.com/client_data/XXXXXXXX/script.js', XXXXXXXX being the website key",
+   "examples": [
+    {
+     "value": "https://cdn-cookieyes.com/client_data/XXXXXXXX/script.js"
+    }
+   ]
   }
  ]
 }

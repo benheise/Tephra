@@ -14,13 +14,6 @@
    "match": "//cdn\\.cookielaw\\.org/",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
-  },
-  {
-   "id": "onetrust:2",
-   "field": "script",
-   "match": "//optanon\\.blob\\.core\\.windows\\.net/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   }
  ]
 }

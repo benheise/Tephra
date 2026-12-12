@@ -13,7 +13,12 @@
    "field": "script",
    "match": "//widget\\.intercom\\.io/widget/",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "vendor installation snippet at https://developers.intercom.com/installing-intercom/web/installation (retrieved 2026-12-12)",
+   "examples": [
+    {
+     "value": "https://widget.intercom.io/widget/APP_ID"
+    }
+   ]
   },
   {
    "id": "intercom:2",

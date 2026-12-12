@@ -13,7 +13,12 @@
    "field": "script",
    "match": "//www\\.googletagmanager\\.com/gtm\\.js",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "Google Tag Manager help \"Get started with Tag Manager\" https://support.google.com/tagmanager/answer/14847097 (retrieved 2026-12-12): <script async src=\"https://www.googletagmanager.com/gtm.js?id=GTM-AB12CDE3\">",
+   "examples": [
+    {
+     "value": "https://www.googletagmanager.com/gtm.js?id=GTM-AB12CDE3"
+    }
+   ]
   },
   {
    "id": "gtm:2",

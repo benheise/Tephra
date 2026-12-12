@@ -7,6 +7,8 @@
  "cpe": [
   "cpe:2.3:a:yahoo:yui"
  ],
+ "npm": "yui",
+ "cdnjs": "yui",
  "legacy": {
   "hinterland": [
    "YUI"
@@ -16,14 +18,14 @@
   {
    "id": "yui:1",
    "field": "script",
-   "match": "(?i)(?:^|//)(?:cdnjs\\.cloudflare\\.com/ajax/libs/yui/|cdn\\.jsdelivr\\.net/npm/yui@|unpkg\\.com/yui@|yui\\.yahooapis\\.com/)(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
+   "match": "^(?:https?:)?//yui\\.yahooapis\\.com/(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
    "version_only": true,
-   "basis": "docs",
-   "evidence": "CDN path version (exact package release); the example version exists on that CDN (cdnjs: yui) (npm: yui) (Hinterland v:cdn-yui)",
+   "basis": "source",
+   "evidence": "YUI 3 source github.com/yui/yui3 at 9a8fe96 loads http://yui.yahooapis.com/3.7.3/build/yui/yui.js (src/graphics/tests/manual/performance/rect.html); cdnjs, jsDelivr and unpkg URLs are read by the generated yui:cdn rule (package names checked 2026-12-12: npm registry yui (latest 3.18.1, repository http://github.com/yui/yui3.git); cdnjs registry yui (latest 3.18.1, repository https://github.com/yui/yui3.git))",
    "examples": [
     {
-     "value": "https://yui.yahooapis.com/3.18.1/build/yui/yui-min.js",
-     "version": "3.18.1"
+     "value": "http://yui.yahooapis.com/3.7.3/build/yui/yui.js",
+     "version": "3.7.3"
     }
    ],
    "legacy": [

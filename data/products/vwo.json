@@ -12,8 +12,13 @@
    "id": "vwo:1",
    "field": "script",
    "match": "//dev\\.visualwebsiteoptimizer\\.com/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "VWO's official WordPress plugin (visual-web-optimizer 4.17, author Wingify), visual-website-optimizer.php line 220: the async SmartCode loads https://dev.visualwebsiteoptimizer.com/j.php (and /lib/, /ee.gif on the same host); help.vwo.com 'What is VWO SmartCode?' describes the snippet",
+   "examples": [
+    {
+     "value": "https://dev.visualwebsiteoptimizer.com/j.php?a=123456&u=https%3A%2F%2Fexample.com%2F&vn=2.2"
+    }
+   ]
   },
   {
    "id": "vwo:2",

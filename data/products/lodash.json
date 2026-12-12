@@ -56,23 +56,6 @@
    "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
   },
   {
-   "id": "lodash:6",
-   "field": "script",
-   "match": "(?i)(?:^|//)(?:cdnjs\\.cloudflare\\.com/ajax/libs/lodash\\.js/|cdn\\.jsdelivr\\.net/npm/lodash@|unpkg\\.com/lodash@)(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
-   "version_only": true,
-   "basis": "docs",
-   "evidence": "CDN path version (exact package release); the example version exists on that CDN (cdnjs: lodash.js) (npm: lodash) (Hinterland v:cdn-lodash)",
-   "examples": [
-    {
-     "value": "https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.21/lodash.min.js",
-     "version": "4.17.21"
-    }
-   ],
-   "legacy": [
-    "hinterland:v:cdn-lodash"
-   ]
-  },
-  {
    "id": "lodash:7",
    "field": "script",
    "match": "(?i)(?:^|/)(?:lodash)[.-](?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:[.-]min)?\\.js(?:[?#]|$)",

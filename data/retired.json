@@ -9,5 +9,24 @@
   "proxmox-2": "merged into proxmox before the first release (2026-12-12)",
   "sonicwall-sonicos": "merged into sonicwall before the first release (2026-12-12)"
  },
- "rules": {}
+ "rules": {
+  "backbone:3": "replaced by the generated backbone:cdn rule, which reads the same public CDN URL layouts from the product's npm and cdnjs names (overlap review 2026-12-12)",
+  "bootstrap-table:1": "replaced by the generated bootstrap-table:cdn rule, which reads the same public CDN URL layouts from the product's npm and cdnjs names (overlap review 2026-12-12)",
+  "d3:2": "replaced by the generated d3:cdn rule, which reads the same public CDN URL layouts from the product's npm and cdnjs names (overlap review 2026-12-12)",
+  "jspdf:1": "replaced by the generated jspdf:cdn rule, which reads the same public CDN URL layouts from the product's npm and cdnjs names (overlap review 2026-12-12)",
+  "jszip:1": "replaced by the generated jszip:cdn rule, which reads the same public CDN URL layouts from the product's npm and cdnjs names (overlap review 2026-12-12)",
+  "lodash:6": "replaced by the generated lodash:cdn rule, which reads the same public CDN URL layouts from the product's npm and cdnjs names (overlap review 2026-12-12)",
+  "marked:2": "replaced by the generated marked:cdn rule, which reads the same public CDN URL layouts from the product's npm and cdnjs names (overlap review 2026-12-12)",
+  "math-js:1": "replaced by the generated math-js:cdn rule, which reads the same public CDN URL layouts from the product's npm and cdnjs names (overlap review 2026-12-12)",
+  "mermaid:2": "replaced by the generated mermaid:cdn rule, which reads the same public CDN URL layouts from the product's npm and cdnjs names (overlap review 2026-12-12)",
+  "moment:4": "replaced by the generated moment:cdn rule, which reads the same public CDN URL layouts from the product's npm and cdnjs names (overlap review 2026-12-12)",
+  "mootools:1": "replaced by the generated mootools:cdn rule, which reads the same public CDN URL layouts from the product's npm and cdnjs names (overlap review 2026-12-12)",
+  "onetrust:2": "No primary source shows OneTrust serving scripts from optanon.blob.core.windows.net. OneTrust's developer docs mention the host only for logo images (Get Preference Center UI, urlQRCode), and every documented install loads otSDKStub.js from cdn.cookielaw.org (onetrust:1) or another listed OneTrust CDN (overlap review 2026-12-12)",
+  "prettyphoto:1": "replaced by the generated prettyphoto:cdn rule, which reads the same public CDN URL layouts from the product's npm and cdnjs names (overlap review 2026-12-12)",
+  "reveal-js:1": "replaced by the generated reveal-js:cdn rule, which reads the same public CDN URL layouts from the product's npm and cdnjs names (overlap review 2026-12-12)",
+  "script-aculo-us:1": "replaced by the generated script-aculo-us:cdn rule, which reads the same public CDN URL layouts from the product's npm and cdnjs names (overlap review 2026-12-12)",
+  "select2:2": "replaced by the generated select2:cdn rule, which reads the same public CDN URL layouts from the product's npm and cdnjs names (overlap review 2026-12-12)",
+  "swiper:3": "replaced by the generated swiper:cdn rule, which reads the same public CDN URL layouts from the product's npm and cdnjs names (overlap review 2026-12-12)",
+  "tinymce:4": "replaced by the generated tinymce:cdn rule, which reads the same public CDN URL layouts from the product's npm and cdnjs names (overlap review 2026-12-12)"
+ }
 }

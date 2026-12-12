@@ -1,4 +1,331 @@
 {
- "_note": "Rules the overlap check flags whose overlap is an unavoidable fact (CLEAN-ROOM.md, section 5). Each entry: rule id -> the primary evidence that the pattern is ours (lab capture, vendor doc) and the date reviewed.",
- "rules": {}
+ "_note": "Rules the overlap check flagged whose pattern was confirmed or rewritten from primary evidence (CLEAN-ROOM.md, section 5; docs/reports/overlap-review-2026-12-12.md). Each entry: the kinds of overlap it covers, the basis and evidence, the review date and patterns_sha256, the hash of the rule's field and patterns as reviewed (tools/overlap/check.py pattern_hash). An allowance lapses when the pattern changes; check.py --verify-allow reports stale entries.",
+ "rules": {
+  "cloudflare-insights:1": {
+   "patterns_sha256": "063769e2f783e3fdf293b6a8cde2710e94e94a7fd8df7d3f5cf9bf2906e63454",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "vendor installation snippet at https://developers.cloudflare.com/web-analytics/get-started/ (retrieved 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "cookieyes:1": {
+   "patterns_sha256": "b16573ea7ca58b4352a1c0684d5e3b26bc9016206f75f739c087f69b6254b588",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "CookieYes documentation, 'How to Add Cookie Banner on Gatsby Website' (cookieyes.com/documentation/cookie-banner-on-gatsby/): the installation script tag is src='https://cdn-cookieyes.com/client_data/XXXXXXXX/script.js', XXXXXXXX being the website key",
+   "reviewed": "2026-12-12"
+  },
+  "datadog-rum:1": {
+   "patterns_sha256": "7af1c035bb5f0ba5eaa71e49732fc2bea8974612ba63842c21d2f2c2f9296bad",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "vendor installation snippet at https://docs.datadoghq.com/real_user_monitoring/browser/setup/client/ (retrieved 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "datatables:2": {
+   "patterns_sha256": "8178703de80bab1f9fe238425359fb279efbfb9b7911c4e8462fb514f9f6c846",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "docs",
+   "evidence": "DataTables CDN index https://cdn.datatables.net/ (retrieved 2026-12-12) lists cdn.datatables.net/3.1.8/js/dataTables.min.js; cdnjs, jsDelivr and unpkg URLs are read by the generated datatables:cdn rule (package names checked 2026-12-12: npm registry datatables.net (latest 3.1.8, repository git+https://github.com/DataTables/DataTablesSrc.git); cdnjs registry datatables (latest 2.3.7, repository https://github.com/DataTables/DataTables.git))",
+   "reviewed": "2026-12-12"
+  },
+  "ecwid:1": {
+   "patterns_sha256": "657883c9b5166b12581c58c0811b803ea8224e7973c766bc01e2eebc1790be83",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Ecwid developer docs, 'Dynamic loading for storefront widget' (docs.ecwid.com/api-reference/rest-api/storefront-widget-details/dynamic-loading-for-storefront-widget): script.src = 'https://app.ecwid.com/script.js?1003' (1003 is the demo store ID)",
+   "reviewed": "2026-12-12"
+  },
+  "firebase:1": {
+   "patterns_sha256": "292f785591e170ffbbe4ea27cbbb5a8675dd22014873e563e328cc4f3a330bf7",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "vendor installation snippet at https://firebase.google.com/docs/web/alt-setup (retrieved 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "freshchat:1": {
+   "patterns_sha256": "55680935ba350f840418900f177ebb4491f37426f67a9215c9860bfc01c8ec9b",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "vendor installation snippet at https://developers.freshchat.com/web-sdk/ (retrieved 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "google-ad-manager:1": {
+   "patterns_sha256": "be04bc30d9b4d2e48a6e36ead14b729ac9e268c7062905792020c7e0d42ea41e",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "vendor installation snippet at https://developers.google.com/publisher-tag/guides/get-started (retrieved 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "google-ad-manager:2": {
+   "patterns_sha256": "9aabb28befa4770fc0787b42f82616c4261e73b6ad8e2304329af6ea20a21ac8",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Google Publisher Tag developer guide, 'Avoiding Common Implementation Mistakes' (developers.google.com/publisher-tag/common_implementation_mistakes), scenario 2 sample loads GPT from (useSSL ? 'https:' : 'http:') + '//www.googletagservices.com/tag/js/gpt.js'; the URL still serves the GPT loader (2026-12-12: 200 text/javascript, begins with the googletag bootstrap)",
+   "reviewed": "2026-12-12"
+  },
+  "google-ads:1": {
+   "patterns_sha256": "3c764d8c372fbdb63c109a1839bc22acec84113f8c66015a4810cec608ef2b8a",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "vendor installation snippet at https://support.google.com/google-ads/answer/6331304 (retrieved 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "google-adsense:1": {
+   "patterns_sha256": "196fec602cbef32904f0310d7966e14634f883fcea62790a4a82116ec44645b5",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "AdSense help https://support.google.com/adsense/answer/9274516 (retrieved 2026-12-12): <script async src=\"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1234567890123456\">",
+   "reviewed": "2026-12-12"
+  },
+  "google-analytics:1": {
+   "patterns_sha256": "e59757fa46491da61bb2faac5526da0cc3456ca0f93bbfdf656ade85ee6f391e",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "docs",
+   "evidence": "Google Tag Platform docs https://developers.google.com/tag-platform/devguides/existing (retrieved 2026-12-12): https://www.googletagmanager.com/gtag/js?id=TAG_ID; Google's googleanalytics/autotrack README (github.com/googleanalytics/autotrack): https://www.google-analytics.com/analytics.js. The legacy ga.js branch was dropped: no Google source documents it any more",
+   "reviewed": "2026-12-12"
+  },
+  "google-recaptcha-enterprise:1": {
+   "patterns_sha256": "a86d75e0c5f0dd7817e7aa3825fca74964ada315dcf80469e51a7f1117068c73",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "vendor installation snippet at https://cloud.google.com/recaptcha/docs/instrument-web-pages (retrieved 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "gtm:1": {
+   "patterns_sha256": "1537badf6eeacce3a35ad81756e02b345a9df5720b8d8f30734de4af49d2ff75",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Google Tag Manager help \"Get started with Tag Manager\" https://support.google.com/tagmanager/answer/14847097 (retrieved 2026-12-12): <script async src=\"https://www.googletagmanager.com/gtm.js?id=GTM-AB12CDE3\">",
+   "reviewed": "2026-12-12"
+  },
+  "hotjar:1": {
+   "patterns_sha256": "3207380ed8d73b6669da5ba92c6833d0796699c338ac996fcd844342ffa73ee5",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "npm",
+   "evidence": "Hotjar's own package @hotjar/browser 1.0.9 (npm; repository github.com/hotjar/hotjar-js) loads \"https://static.hotjar.com/c/hotjar-\" + site id (checked 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "intercom:1": {
+   "patterns_sha256": "13cdadd535c15ab21b0b7c49f346721a7eadaba0eabdb6195af6f73546e35177",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "vendor installation snippet at https://developers.intercom.com/installing-intercom/web/installation (retrieved 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "launchdarkly:1": {
+   "patterns_sha256": "51a6d50b14f40059c55dbc491e5070b0572394fc57167f58198d4020b826f47d",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "LaunchDarkly docs, 'Using LaunchDarkly with Salesforce Lightning Web Components' (launchdarkly.com/docs/guides/sdk/lightning-web-components): download the SDK from https://unpkg.com/launchdarkly-js-client-sdk@<VERSION>/dist/ldclient.min.js; the JavaScript SDK reference names launchdarkly-js-client-sdk as the pre-4.x package and documents the script-tag method",
+   "reviewed": "2026-12-12"
+  },
+  "linkedin-insight:1": {
+   "patterns_sha256": "b0117acdb53345fae92509e35c405de7c85fb51bea46677810ea55c7a0b87d32",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "docs",
+   "evidence": "LinkedIn Help https://www.linkedin.com/help/lms/answer/a425696 (retrieved 2026-12-12) names snap.licdn.com as the Insight Tag's domain; LinkedIn Business https://business.linkedin.com/advertise/ads/insight-tag says the tag downloads insight.min.js. No LinkedIn page shows the full path, so the rule now asks for only those two facts",
+   "reviewed": "2026-12-12"
+  },
+  "mailchimp:1": {
+   "patterns_sha256": "ff43fa7d2bdb82cbe4f3b369df6cd214ff312962af6a77b21564da64cb3b3f66",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Mailchimp Marketing API reference, 'Add connected site' (mailchimp.com/developer/marketing/api/connected-sites/create): site_script.url is https://chimpstatic.com/mcjs-connected/js/users/{user-hash}/{site-hash}.js and site_script.fragment loads it",
+   "reviewed": "2026-12-12"
+  },
+  "mailchimp:2": {
+   "patterns_sha256": "a9d2a0eceba2fff5b99fb1816fb4fb5d12cdd8be3f16d9fdee94becf18f9f22b",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "observed",
+   "evidence": "downloads.mailchimp.com (Mailchimp's host, CloudFront in front of S3) and the S3 path s3.amazonaws.com/downloads.mailchimp.com serve the same /js/mc-validate.js, byte for byte (143,249 bytes, sha256 b15aceb04dbf5604...; Server: AmazonS3; observed 2026-12-12), and /js/signup-forms/popup/unique-methods/embed.js comes from the same host. No Mailchimp page documents the URL, so the rule rests on the vendor-owned host; the S3 path form is added because the bucket carries the host's name and content",
+   "reviewed": "2026-12-12"
+  },
+  "nuxt:2": {
+   "patterns_sha256": "d46c3664a00268761db7299bc2649dda707ea22e23f6d6838648b78b59700026",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "npm",
+   "evidence": "@nuxt/schema 4.7.1 (npm) dist/index.mjs line 132: buildAssetsDir defaults to \"/_nuxt/\" (checked 2026-12-12); nuxt.com itself serves /_nuxt/ assets",
+   "reviewed": "2026-12-12"
+  },
+  "quantcast:1": {
+   "patterns_sha256": "6a17be31292f1e64d467345df74c05b3bcccd4de2ee1f83ea423316633160c72",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Quantcast Help Center, 'Installing Live Tag' (help.quantcast.com/docs/installing-q-pixel): elem.src = (document.location.protocol == 'https:' ? 'https://secure' : 'http://edge') + '.quantserve.com/quant.js'",
+   "reviewed": "2026-12-12"
+  },
+  "segment:1": {
+   "patterns_sha256": "849df689e3e357b5af9e8e00f7d9d0e1cbf1202d65bda4a8c07e5c4bfac64436",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "vendor installation snippet at https://segment.com/docs/connections/sources/catalog/libraries/website/javascript/quickstart/ (retrieved 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "snowplow:1": {
+   "patterns_sha256": "3fd63426a2007ac8295713e26abf9645d30ccecaa468b80359126946640a2fef",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "vendor installation snippet at https://docs.snowplow.io/docs/sources/trackers/javascript-trackers/web-tracker/tracker-setup/hosting-the-javascript-tracker/third-party-cdn-hosting/ (retrieved 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "snowplow:2": {
+   "patterns_sha256": "638e672fb27012a0006cb1e659c9edce083d39149c15b9208bb2059350e7fe26",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "docs",
+   "evidence": "Snowplow's wiki (github.com/snowplow/snowplow.wiki), setup-guide/common/Hosted-assets.md before commit 8fe271b3 (2020-09-30, 'Remove all references to Snowplow CDN'): the tracker is hosted at http(s)://d1fc8wv8zag5ca.cloudfront.net/2.10.2/sp.js against its full version; the host still answers (2026-12-12: /2.8.2/sp.js 301 to cdn.jsdelivr.net/gh/snowplow/sp-js-assets@2.8.2/sp.js). Version read from the path",
+   "reviewed": "2026-12-12"
+  },
+  "statcounter:1": {
+   "patterns_sha256": "6bed5b12148ac6e52ca579202a7aeda5aa628d5dff2347e1d0f9ec6a1ca83c3f",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "StatCounter's official WordPress plugin (official-statcounter-plugin-for-wordpress, author StatCounter), tag 2.0.5 StatCounter-Wordpress-Plugin.php lines 253 and 257: src=http://www.statcounter.com/counter/counter.js and src=https://secure.statcounter.com/counter/counter.js; 2.2.0 uses https://www.statcounter.com/counter/counter.js",
+   "reviewed": "2026-12-12"
+  },
+  "vercel-analytics:1": {
+   "patterns_sha256": "564fae13133351c0d24bef99fb13eb5a1368d96cf70426f66fd9711fdddf1041",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "npm",
+   "evidence": "@vercel/analytics 2.0.1 (npm) dist/index.mjs loads \"/_vercel/insights/script.js\" (checked 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "vercel-analytics:2": {
+   "patterns_sha256": "0ca426ad60d8945217d5a911d97753e21da06281d9e9a77523ee0d260d024a3a",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "npm",
+   "evidence": "@vercel/speed-insights 2.1.1 (npm) dist/index.mjs loads \"/_vercel/speed-insights/script.js\" (checked 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "vwo:1": {
+   "patterns_sha256": "7a4424d494c9c6b293ca62f318fc9b6fb06831b0f9d94bcd8efb135255bed6dd",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "VWO's official WordPress plugin (visual-web-optimizer 4.17, author Wingify), visual-website-optimizer.php line 220: the async SmartCode loads https://dev.visualwebsiteoptimizer.com/j.php (and /lib/, /ee.gif on the same host); help.vwo.com 'What is VWO SmartCode?' describes the snippet",
+   "reviewed": "2026-12-12"
+  },
+  "x-pixel:1": {
+   "patterns_sha256": "1a4642a60b20dbb77872904883a5e2daad9b0522cfe5ddf1b7fdf12c639eb62a",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "X Business help \"Conversion tracking for websites\" https://business.x.com/help/conversion-tracking-for-websites: base code sets u.src='https://static.ads-twitter.com/uwt.js' (the site refuses automated fetches; text read from the search index, 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "yui:1": {
+   "patterns_sha256": "12021d99463fc4fc473e67a8ba9ecf97c91d199cef1bef4b094356df4c53e867",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "source",
+   "evidence": "YUI 3 source github.com/yui/yui3 at 9a8fe96 loads http://yui.yahooapis.com/3.7.3/build/yui/yui.js (src/graphics/tests/manual/performance/rect.html); cdnjs, jsDelivr and unpkg URLs are read by the generated yui:cdn rule (package names checked 2026-12-12: npm registry yui (latest 3.18.1, repository http://github.com/yui/yui3.git); cdnjs registry yui (latest 3.18.1, repository https://github.com/yui/yui3.git))",
+   "reviewed": "2026-12-12"
+  },
+  "zendesk:1": {
+   "patterns_sha256": "2865287876d229264048dd3b837369f999ce04ea99f12310324a98f38ec799d3",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Zendesk developer docs, Web Widget (Classic) quickstart https://developer.zendesk.com/documentation/classic-web-widget-sdks/web-widget/quickstart-tutorials/web-widget-javascript-apis/ (retrieved 2026-12-12): <script id=\"ze-snippet\" src=\"https://static.zdassets.com/ekr/snippet.js?key=YOUR_SNIPPET_KEY\">",
+   "reviewed": "2026-12-12"
+  }
+ }
 }

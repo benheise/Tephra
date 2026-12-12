@@ -9,6 +9,7 @@
  ],
  "website": "https://select2.org/",
  "npm": "select2",
+ "cdnjs": "select2",
  "legacy": {
   "geophone": "select2",
   "hinterland": [
@@ -22,23 +23,6 @@
    "match": "/\\*! Select2 (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9a-z.]+)?) \\|",
    "basis": "npm",
    "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
-  },
-  {
-   "id": "select2:2",
-   "field": "script",
-   "match": "(?i)(?:^|//)(?:cdnjs\\.cloudflare\\.com/ajax/libs/select2/|cdn\\.jsdelivr\\.net/npm/select2@|unpkg\\.com/select2@)(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
-   "version_only": true,
-   "basis": "docs",
-   "evidence": "CDN path version (exact package release); the example version exists on that CDN (cdnjs: select2) (npm: select2) (Hinterland v:cdn-select2)",
-   "examples": [
-    {
-     "value": "https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/js/select2.min.js",
-     "version": "4.0.13"
-    }
-   ],
-   "legacy": [
-    "hinterland:v:cdn-select2"
-   ]
   },
   {
    "id": "select2:3",

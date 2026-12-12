@@ -14,7 +14,13 @@
    "field": "script",
    "match": "//www\\.gstatic\\.com/firebasejs/(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "vendor installation snippet at https://firebase.google.com/docs/web/alt-setup (retrieved 2026-12-12)",
+   "examples": [
+    {
+     "value": "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js",
+     "version": "13.4.0"
+    }
+   ]
   },
   {
    "id": "firebase:2",

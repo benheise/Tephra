@@ -12,8 +12,16 @@
    "id": "statcounter:1",
    "field": "script",
    "match": "//(?:www|secure)\\.statcounter\\.com/counter/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "StatCounter's official WordPress plugin (official-statcounter-plugin-for-wordpress, author StatCounter), tag 2.0.5 StatCounter-Wordpress-Plugin.php lines 253 and 257: src=http://www.statcounter.com/counter/counter.js and src=https://secure.statcounter.com/counter/counter.js; 2.2.0 uses https://www.statcounter.com/counter/counter.js",
+   "examples": [
+    {
+     "value": "http://www.statcounter.com/counter/counter.js"
+    },
+    {
+     "value": "https://secure.statcounter.com/counter/counter.js"
+    }
+   ]
   }
  ]
 }

@@ -13,14 +13,30 @@
    "field": "script",
    "match": "//chimpstatic\\.com/mcjs-connected/",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "Mailchimp Marketing API reference, 'Add connected site' (mailchimp.com/developer/marketing/api/connected-sites/create): site_script.url is https://chimpstatic.com/mcjs-connected/js/users/{user-hash}/{site-hash}.js and site_script.fragment loads it",
+   "examples": [
+    {
+     "value": "https://chimpstatic.com/mcjs-connected/js/users/{user-hash}/{site-hash}.js"
+    }
+   ]
   },
   {
    "id": "mailchimp:2",
    "field": "script",
-   "match": "//downloads\\.mailchimp\\.com/js/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "match": "//(?:s3\\.amazonaws\\.com/)?downloads\\.mailchimp\\.com/js/",
+   "basis": "observed",
+   "evidence": "downloads.mailchimp.com (Mailchimp's host, CloudFront in front of S3) and the S3 path s3.amazonaws.com/downloads.mailchimp.com serve the same /js/mc-validate.js, byte for byte (143,249 bytes, sha256 b15aceb04dbf5604...; Server: AmazonS3; observed 2026-12-12), and /js/signup-forms/popup/unique-methods/embed.js comes from the same host. No Mailchimp page documents the URL, so the rule rests on the vendor-owned host; the S3 path form is added because the bucket carries the host's name and content",
+   "examples": [
+    {
+     "value": "https://downloads.mailchimp.com/js/mc-validate.js"
+    },
+    {
+     "value": "//s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js"
+    },
+    {
+     "value": "https://downloads.mailchimp.com/js/signup-forms/popup/unique-methods/embed.js"
+    }
+   ]
   }
  ]
 }

@@ -12,8 +12,13 @@
    "id": "hotjar:1",
    "field": "script",
    "match": "//static\\.hotjar\\.com/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "npm",
+   "evidence": "Hotjar's own package @hotjar/browser 1.0.9 (npm; repository github.com/hotjar/hotjar-js) loads \"https://static.hotjar.com/c/hotjar-\" + site id (checked 2026-12-12)",
+   "examples": [
+    {
+     "value": "https://static.hotjar.com/c/hotjar-1234567.js?sv=6"
+    }
+   ]
   }
  ]
 }

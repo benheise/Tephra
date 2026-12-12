@@ -13,7 +13,12 @@
    "field": "script",
    "match": "//static\\.ads-twitter\\.com/uwt\\.js",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "X Business help \"Conversion tracking for websites\" https://business.x.com/help/conversion-tracking-for-websites: base code sets u.src='https://static.ads-twitter.com/uwt.js' (the site refuses automated fetches; text read from the search index, 2026-12-12)",
+   "examples": [
+    {
+     "value": "https://static.ads-twitter.com/uwt.js"
+    }
+   ]
   }
  ]
 }

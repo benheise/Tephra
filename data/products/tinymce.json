@@ -9,6 +9,7 @@
  ],
  "website": "https://www.tiny.cloud/",
  "npm": "tinymce",
+ "cdnjs": "tinymce",
  "legacy": {
   "geophone": "tinymce",
   "hinterland": [
@@ -36,23 +37,6 @@
    "match": "/tinymce(?:\\.min)?\\.js",
    "basis": "npm",
    "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
-  },
-  {
-   "id": "tinymce:4",
-   "field": "script",
-   "match": "(?i)(?:^|//)(?:cdnjs\\.cloudflare\\.com/ajax/libs/tinymce/|cdn\\.jsdelivr\\.net/npm/tinymce@|unpkg\\.com/tinymce@)(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
-   "version_only": true,
-   "basis": "docs",
-   "evidence": "CDN path version (exact package release); the example version exists on that CDN (cdnjs: tinymce) (npm: tinymce) (Hinterland v:cdn-tinymce)",
-   "examples": [
-    {
-     "value": "https://cdnjs.cloudflare.com/ajax/libs/tinymce/5.10.9/tinymce.min.js",
-     "version": "5.10.9"
-    }
-   ],
-   "legacy": [
-    "hinterland:v:cdn-tinymce"
-   ]
   }
  ]
 }

@@ -13,7 +13,12 @@
    "field": "script",
    "match": "//static\\.cloudflareinsights\\.com/beacon\\.min\\.js",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "vendor installation snippet at https://developers.cloudflare.com/web-analytics/get-started/ (retrieved 2026-12-12)",
+   "examples": [
+    {
+     "value": "https://static.cloudflareinsights.com/beacon.min.js"
+    }
+   ]
   }
  ]
 }

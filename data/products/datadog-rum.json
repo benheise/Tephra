@@ -16,7 +16,12 @@
    "field": "script",
    "match": "//www\\.datadoghq-browser-agent\\.com/",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "vendor installation snippet at https://docs.datadoghq.com/real_user_monitoring/browser/setup/client/ (retrieved 2026-12-12)",
+   "examples": [
+    {
+     "value": "https://www.datadoghq-browser-agent.com/us1/v7/datadog-rum.js"
+    }
+   ]
   }
  ]
 }

@@ -16,7 +16,12 @@
    "field": "script",
    "match": "//www\\.google\\.com/recaptcha/enterprise\\.js",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "vendor installation snippet at https://cloud.google.com/recaptcha/docs/instrument-web-pages (retrieved 2026-12-12)",
+   "examples": [
+    {
+     "value": "https://www.google.com/recaptcha/enterprise.js?render=KEY"
+    }
+   ]
   }
  ]
 }

@@ -13,7 +13,12 @@
    "field": "script",
    "match": "//static\\.zdassets\\.com/ekr/snippet\\.js",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "Zendesk developer docs, Web Widget (Classic) quickstart https://developer.zendesk.com/documentation/classic-web-widget-sdks/web-widget/quickstart-tutorials/web-widget-javascript-apis/ (retrieved 2026-12-12): <script id=\"ze-snippet\" src=\"https://static.zdassets.com/ekr/snippet.js?key=YOUR_SNIPPET_KEY\">",
+   "examples": [
+    {
+     "value": "https://static.zdassets.com/ekr/snippet.js?key=YOUR_SNIPPET_KEY"
+    }
+   ]
   }
  ]
 }

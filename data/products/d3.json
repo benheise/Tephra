@@ -9,6 +9,7 @@
  ],
  "website": "https://d3js.org/",
  "npm": "d3",
+ "cdnjs": "d3",
  "legacy": {
   "geophone": "d3",
   "hinterland": [
@@ -22,23 +23,6 @@
    "match": "// https://d3js\\.org v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) Copyright",
    "basis": "npm",
    "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
-  },
-  {
-   "id": "d3:2",
-   "field": "script",
-   "match": "(?i)(?:^|//)(?:cdnjs\\.cloudflare\\.com/ajax/libs/d3/|cdn\\.jsdelivr\\.net/npm/d3@|unpkg\\.com/d3@)(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
-   "version_only": true,
-   "basis": "docs",
-   "evidence": "CDN path version (exact package release); the example version exists on that CDN (cdnjs: d3) (npm: d3) (Hinterland v:cdn-d3)",
-   "examples": [
-    {
-     "value": "https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js",
-     "version": "7.8.5"
-    }
-   ],
-   "legacy": [
-    "hinterland:v:cdn-d3"
-   ]
   }
  ]
 }

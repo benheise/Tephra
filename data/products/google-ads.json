@@ -13,7 +13,12 @@
    "field": "script",
    "match": "//www\\.googleadservices\\.com/pagead/conversion",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "vendor installation snippet at https://support.google.com/google-ads/answer/6331304 (retrieved 2026-12-12)",
+   "examples": [
+    {
+     "value": "//www.googleadservices.com/pagead/conversion_async.js"
+    }
+   ]
   }
  ]
 }

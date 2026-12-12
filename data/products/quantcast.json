@@ -13,7 +13,15 @@
    "field": "script",
    "match": "//(?:secure|edge)\\.quantserve\\.com/quant\\.js",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "Quantcast Help Center, 'Installing Live Tag' (help.quantcast.com/docs/installing-q-pixel): elem.src = (document.location.protocol == 'https:' ? 'https://secure' : 'http://edge') + '.quantserve.com/quant.js'",
+   "examples": [
+    {
+     "value": "https://secure.quantserve.com/quant.js"
+    },
+    {
+     "value": "http://edge.quantserve.com/quant.js"
+    }
+   ]
   }
  ]
 }

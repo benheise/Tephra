@@ -39,23 +39,6 @@
    "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
   },
   {
-   "id": "moment:4",
-   "field": "script",
-   "match": "(?i)(?:^|//)(?:cdnjs\\.cloudflare\\.com/ajax/libs/moment\\.js/|cdn\\.jsdelivr\\.net/npm/moment@|unpkg\\.com/moment@)(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
-   "version_only": true,
-   "basis": "docs",
-   "evidence": "CDN path version (exact package release); the example version exists on that CDN (cdnjs: moment.js) (npm: moment) (Hinterland v:cdn-moment)",
-   "examples": [
-    {
-     "value": "https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.4/moment.min.js",
-     "version": "2.29.4"
-    }
-   ],
-   "legacy": [
-    "hinterland:v:cdn-moment"
-   ]
-  },
-  {
    "id": "moment:5",
    "field": "script",
    "match": "(?i)(?:^|/)(?:moment)[.-](?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:[.-]min)?\\.js(?:[?#]|$)",

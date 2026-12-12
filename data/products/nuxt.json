@@ -34,8 +34,13 @@
    "id": "nuxt:2",
    "field": "script",
    "match": "/_nuxt/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "npm",
+   "evidence": "@nuxt/schema 4.7.1 (npm) dist/index.mjs line 132: buildAssetsDir defaults to \"/_nuxt/\" (checked 2026-12-12); nuxt.com itself serves /_nuxt/ assets",
+   "examples": [
+    {
+     "value": "/_nuxt/DgaDPVQX.js"
+    }
+   ]
   },
   {
    "id": "nuxt:3",

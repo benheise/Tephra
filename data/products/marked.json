@@ -9,6 +9,7 @@
  ],
  "website": "https://marked.js.org/",
  "npm": "marked",
+ "cdnjs": "marked",
  "legacy": {
   "geophone": "marked",
   "hinterland": [
@@ -22,23 +23,6 @@
    "match": "\\* marked v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) - a markdown parser",
    "basis": "npm",
    "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
-  },
-  {
-   "id": "marked:2",
-   "field": "script",
-   "match": "(?i)(?:^|//)(?:cdnjs\\.cloudflare\\.com/ajax/libs/marked/|cdn\\.jsdelivr\\.net/npm/marked@|unpkg\\.com/marked@)(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
-   "version_only": true,
-   "basis": "docs",
-   "evidence": "CDN path version (exact package release); the example version exists on that CDN (cdnjs: marked) (npm: marked) (Hinterland v:cdn-marked)",
-   "examples": [
-    {
-     "value": "https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js",
-     "version": "4.3.0"
-    }
-   ],
-   "legacy": [
-    "hinterland:v:cdn-marked"
-   ]
   }
  ]
 }

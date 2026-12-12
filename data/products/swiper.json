@@ -9,6 +9,7 @@
  ],
  "website": "https://swiperjs.com/",
  "npm": "swiper",
+ "cdnjs": "Swiper",
  "legacy": {
   "geophone": "swiper",
   "hinterland": [
@@ -29,23 +30,6 @@
    "match": "\\* Swiper (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)[\\t\\n\\f\\r ]+\\* Most modern mobile touch slider",
    "basis": "npm",
    "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
-  },
-  {
-   "id": "swiper:3",
-   "field": "script",
-   "match": "(?i)(?:^|//)(?:cdnjs\\.cloudflare\\.com/ajax/libs/Swiper/|cdn\\.jsdelivr\\.net/npm/swiper@|unpkg\\.com/swiper@)(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
-   "version_only": true,
-   "basis": "docs",
-   "evidence": "CDN path version (exact package release); the example version exists on that CDN (cdnjs: Swiper) (npm: swiper) (Hinterland v:cdn-swiper)",
-   "examples": [
-    {
-     "value": "https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.js",
-     "version": "8.4.7"
-    }
-   ],
-   "legacy": [
-    "hinterland:v:cdn-swiper"
-   ]
   }
  ]
 }

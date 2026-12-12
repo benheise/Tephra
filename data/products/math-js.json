@@ -7,28 +7,12 @@
  "cpe": [
   "cpe:2.3:a:mathjs:mathjs"
  ],
+ "npm": "mathjs",
+ "cdnjs": "mathjs",
  "legacy": {
   "hinterland": [
    "math.js"
   ]
  },
- "rules": [
-  {
-   "id": "math-js:1",
-   "field": "script",
-   "match": "(?i)(?:^|//)(?:cdnjs\\.cloudflare\\.com/ajax/libs/mathjs/|cdn\\.jsdelivr\\.net/npm/mathjs@|unpkg\\.com/mathjs@)(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
-   "version_only": true,
-   "basis": "docs",
-   "evidence": "CDN path version (exact package release); the example version exists on that CDN (cdnjs: mathjs) (npm: mathjs) (Hinterland v:cdn-mathjs)",
-   "examples": [
-    {
-     "value": "https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.11.0/math.min.js",
-     "version": "11.11.0"
-    }
-   ],
-   "legacy": [
-    "hinterland:v:cdn-mathjs"
-   ]
-  }
- ]
+ "rules": []
 }

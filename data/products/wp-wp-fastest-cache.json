@@ -1,0 +1,34 @@
+{
+ "id": "wp-wp-fastest-cache",
+ "name": "WP Fastest Cache",
+ "vendor": "Emre Vona",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:wpfastestcache:wp_fastest_cache"
+ ],
+ "website": "https://wordpress.org/plugins/wp-fastest-cache/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "hinterland": [
+   "WP Fastest Cache"
+  ]
+ },
+ "rules": [
+  {
+   "id": "wp-wp-fastest-cache:1",
+   "field": "body",
+   "match": "/wp\\-content/plugins/wp\\-fastest\\-cache/",
+   "confidence": 80,
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: wp-fastest-cache 1.5.7 (https://downloads.wordpress.org/plugin/wp-fastest-cache.1.5.7.zip) unpacks to the top-level folder wp-fastest-cache/, so WordPress serves its files from /wp-content/plugins/wp-fastest-cache/. In the lab (WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), the plugin alone active (theme Twenty Twenty-Five)) the front page, sample post and login page load nothing from it: its assets appear only where its blocks, shortcodes or widgets are used",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/wp-fastest-cache/readme.txt"
+    }
+   ]
+  }
+ ]
+}

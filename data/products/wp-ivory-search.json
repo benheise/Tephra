@@ -1,0 +1,50 @@
+{
+ "id": "wp-ivory-search",
+ "name": "Ivory Search",
+ "vendor": "Vinod Dalvi",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:ivorysearch:ivory_search"
+ ],
+ "website": "https://wordpress.org/plugins/add-search-to-menu/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Ivory Search"
+  ]
+ },
+ "rules": [
+  {
+   "id": "wp-ivory-search:1",
+   "field": "body",
+   "match": "/wp\\-content/plugins/add\\-search\\-to\\-menu/",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), the plugin alone active (theme Twenty Twenty-Five) from its WordPress.org zip; front page, sample post and wp-login.php captured; add-search-to-menu 5.5.20: the page references /wp-content/plugins/add-search-to-menu/ (e.g. /wp-content/plugins/add-search-to-menu/public/css/ivory-search.min.css?ver=5.5.20). WordPress.org plugin directory: add-search-to-menu 5.5.20 (https://downloads.wordpress.org/plugin/add-search-to-menu.5.5.20.zip) unpacks to the top-level folder add-search-to-menu/, so WordPress serves its files from /wp-content/plugins/add-search-to-menu/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/add-search-to-menu/public/css/ivory-search.min.css?ver=5.5.20"
+    }
+   ]
+  },
+  {
+   "id": "wp-ivory-search:2",
+   "field": "body",
+   "match": "/wp\\-content/plugins/add\\-search\\-to\\-menu/(?:public/css/ivory\\-search\\.min\\.css|public/js/ivory\\-search\\.min\\.js)\\?ver=(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), the plugin alone active (theme Twenty Twenty-Five) from its WordPress.org zip; front page, sample post and wp-login.php captured; add-search-to-menu 5.5.20 loads public/css/ivory-search.min.css, public/js/ivory-search.min.js with ?ver=5.5.20, the plugin's own version (every reference to these files carries it)",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/add-search-to-menu/public/css/ivory-search.min.css?ver=5.5.20",
+     "version": "5.5.20"
+    },
+    {
+     "value": "/wp-content/plugins/add-search-to-menu/public/js/ivory-search.min.js?ver=5.5.20",
+     "version": "5.5.20"
+    }
+   ]
+  }
+ ]
+}

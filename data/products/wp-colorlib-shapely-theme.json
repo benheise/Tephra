@@ -1,0 +1,50 @@
+{
+ "id": "wp-colorlib-shapely-theme",
+ "name": "Colorlib Shapely",
+ "vendor": "Silkalns",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:colorlib:shapely"
+ ],
+ "website": "https://wordpress.org/themes/shapely/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Colorlib Shapely"
+  ]
+ },
+ "rules": [
+  {
+   "id": "wp-colorlib-shapely-theme:1",
+   "field": "body",
+   "match": "/wp\\-content/themes/shapely/",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), the theme active, no plugins from its WordPress.org zip; front page, sample post and wp-login.php captured; shapely 1.3.7: the page references /wp-content/themes/shapely/ (e.g. /wp-content/themes/shapely/assets/css/bootstrap.min.css?ver=3.4.1-1). WordPress.org theme directory: shapely 1.3.7 (https://downloads.wordpress.org/theme/shapely.1.3.7.zip) unpacks to the top-level folder shapely/, so WordPress serves its files from /wp-content/themes/shapely/",
+   "examples": [
+    {
+     "value": "/wp-content/themes/shapely/assets/css/bootstrap.min.css?ver=3.4.1-1"
+    }
+   ]
+  },
+  {
+   "id": "wp-colorlib-shapely-theme:2",
+   "field": "body",
+   "match": "/wp\\-content/themes/shapely/(?:assets/css/custom\\.css|assets/css/flexslider\\.css|assets/css/fontawesome/subset/fontawesome\\-subset\\.min\\.css)\\?ver=(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), the theme active, no plugins from its WordPress.org zip; front page, sample post and wp-login.php captured; shapely 1.3.7 loads assets/css/custom.css, assets/css/flexslider.css, assets/css/fontawesome/subset/fontawesome-subset.min.css with ?ver=1.3.7, the theme's own version (every reference to these files carries it)",
+   "examples": [
+    {
+     "value": "/wp-content/themes/shapely/assets/css/custom.css?ver=1.3.7",
+     "version": "1.3.7"
+    },
+    {
+     "value": "/wp-content/themes/shapely/assets/css/flexslider.css?ver=1.3.7",
+     "version": "1.3.7"
+    }
+   ]
+  }
+ ]
+}

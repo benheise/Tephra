@@ -1,0 +1,46 @@
+{
+ "id": "wp-gdpr-cookie-consent-plugin-by-webtoffee",
+ "name": "GDPR Cookie Consent Plugin by Webtoffee",
+ "vendor": "CookieYes",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:webtoffee:gdpr_cookie_consent"
+ ],
+ "website": "https://wordpress.org/plugins/cookie-law-info/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "hinterland": [
+   "GDPR Cookie Consent Plugin by Webtoffee"
+  ]
+ },
+ "rules": [
+  {
+   "id": "wp-gdpr-cookie-consent-plugin-by-webtoffee:1",
+   "field": "body",
+   "match": "/wp\\-content/plugins/cookie\\-law\\-info/",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), the plugin alone active (theme Twenty Twenty-Five) from its WordPress.org zip; front page, sample post and wp-login.php captured; cookie-law-info 3.6.0: the page references /wp-content/plugins/cookie-law-info/ (e.g. /wp-content/plugins/cookie-law-info/lite/frontend/images/). WordPress.org plugin directory: cookie-law-info 3.6.0 (https://downloads.wordpress.org/plugin/cookie-law-info.3.6.0.zip) unpacks to the top-level folder cookie-law-info/, so WordPress serves its files from /wp-content/plugins/cookie-law-info/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/cookie-law-info/lite/frontend/images/"
+    }
+   ]
+  },
+  {
+   "id": "wp-gdpr-cookie-consent-plugin-by-webtoffee:2",
+   "field": "body",
+   "match": "/wp\\-content/plugins/cookie\\-law\\-info/(?:lite/frontend/js/script\\.min\\.js)\\?ver=(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), the plugin alone active (theme Twenty Twenty-Five) from its WordPress.org zip; front page, sample post and wp-login.php captured; cookie-law-info 3.6.0 loads lite/frontend/js/script.min.js with ?ver=3.6.0, the plugin's own version (every reference to these files carries it)",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/cookie-law-info/lite/frontend/js/script.min.js?ver=3.6.0",
+     "version": "3.6.0"
+    }
+   ]
+  }
+ ]
+}

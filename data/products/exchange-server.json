@@ -128,8 +128,9 @@
     "path": "/owa/auth/logon.aspx",
     "when": "identify"
    },
+   "unverified": true,
    "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded Opt-in (unverified) since 2026-12-12: its only pattern, /owa/auth/, is part of the probe path, so a page that names the requested path matches it (side-by-side run, catch-all applications); it needs a product-specific marker from primary evidence before it runs by default.",
    "legacy": [
     "hinterland:b:p-owa2"
    ]

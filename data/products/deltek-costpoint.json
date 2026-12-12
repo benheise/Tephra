@@ -117,7 +117,7 @@
    },
    "unverified": true,
    "basis": "docs",
-   "evidence": "https://help.deltek.com/product/Costpoint/Mobile/TimeandExpenseUserGuideiOS/Log_Into_Costpoint_Mobile_TE.html",
+   "evidence": "https://help.deltek.com/product/Costpoint/Mobile/TimeandExpenseUserGuideiOS/Log_Into_Costpoint_Mobile_TE.html Opt-in (unverified) since 2026-12-12: its pattern, Deltek, is part of the probe path, so a page that names the requested path matches it (side-by-side run, catch-all applications); it needs a product-specific marker from primary evidence before it runs by default.",
    "legacy": [
     "identify-paths:costpoint-mobile-te"
    ]

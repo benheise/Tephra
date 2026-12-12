@@ -93,14 +93,14 @@
   {
    "id": "ivanti-connect-secure:8",
    "field": "path:/dana-na/auth/url_default/welcome.cgi.body",
-   "match": "(?i)dana-na|Pulse Secure|Ivanti",
+   "match": "(?i)Pulse Secure|Ivanti",
    "confidence": 90,
    "probe": {
     "path": "/dana-na/auth/url_default/welcome.cgi",
     "when": "identify"
    },
    "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded Narrowed 2026-12-12 after the side-by-side run: on catch-all applications that answer every path with a page naming the requested path (DokuWiki's 'topic does not exist' page, netdata's and Homepage's single-page apps in the lab), the alternative 'dana-na' matched the probe path itself. Only that alternative was removed; the rest is the original rule.",
    "legacy": [
     "hinterland:b:p-ivanti"
    ]

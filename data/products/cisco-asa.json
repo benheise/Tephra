@@ -90,14 +90,14 @@
   {
    "id": "cisco-asa:9",
    "field": "path:/+CSCOE+/logon.html.body",
-   "match": "(?i)webvpn|CSCOE|SSL VPN Service",
+   "match": "(?i)webvpn|SSL VPN Service",
    "confidence": 90,
    "probe": {
     "path": "/+CSCOE+/logon.html",
     "when": "identify"
    },
    "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded Narrowed 2026-12-12 after the side-by-side run: on catch-all applications that answer every path with a page naming the requested path (DokuWiki's 'topic does not exist' page, netdata's and Homepage's single-page apps in the lab), the alternative 'CSCOE' matched the probe path itself. Only that alternative was removed; the rest is the original rule.",
    "legacy": [
     "hinterland:b:p-asa"
    ],

@@ -19,8 +19,13 @@
    "id": "superset:1",
    "field": "title",
    "match": "^Superset$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/apache/superset at 9275e26c793f, superset/config.py:526: APP_NAME = \"Superset\" (the page title is the Flask-AppBuilder app name)",
+   "examples": [
+    {
+     "value": "Superset"
+    }
+   ]
   }
  ]
 }

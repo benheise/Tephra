@@ -21,8 +21,14 @@
    "field": "header:server",
    "match": "^CherryPy/(?P<v>[0-9.]+)",
    "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/cherrypy/cherrypy at 265dad8723b9, cherrypy/_cprequest.py:935: 'Server': 'CherryPy/' + cherrypy.__version__,",
+   "examples": [
+    {
+     "value": "CherryPy/18.10.0",
+     "version": "18.10.0"
+    }
+   ],
    "legacy": [
     "hinterland:b:cherrypy"
    ]

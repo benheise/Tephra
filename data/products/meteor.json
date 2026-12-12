@@ -20,8 +20,13 @@
    "id": "meteor:1",
    "field": "body",
    "match": "__meteor_runtime_config__",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/meteor/meteor at c72d25b0f5ba, packages/meteor/debug.js:2: if (typeof __meteor_runtime_config__ === 'object') {",
+   "examples": [
+    {
+     "value": "<script type=\"text/javascript\">__meteor_runtime_config__ = JSON.parse(decodeURIComponent(\"%7B%7D\"))</script>"
+    }
+   ]
   }
  ]
 }

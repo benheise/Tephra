@@ -20,11 +20,11 @@
    "roles": [
     "honeypot"
    ],
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/DinoTools/dionaea at 4e459f1b672a, src/ssl.c:331,339: default certificate CN g_strdup(\"Nepenthes Development Team\"), O g_strdup(\"dionaea.carnivore.it\")",
    "examples": [
     {
-     "value": "CN=Nepenthes Development Team,OU=anv,O=dionaea.carnivore.it,C=DE"
+     "value": "C=DE,CN=Nepenthes Development Team,O=dionaea.carnivore.it"
     }
    ],
    "legacy": [

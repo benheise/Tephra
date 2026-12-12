@@ -58,8 +58,14 @@
    "field": "header:x-aspnet-version",
    "match": "(?P<v>[0-9.]+)",
    "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/microsoft/referencesource at ec9fa9ae770d, System.Web/Configuration/HttpRuntimeSection.cs:279: enableVersionHeader=\"[true|false]\" - outputs X-AspNet-Version header with each request (on by default; the value is the ASP.NET runtime version, e.g. 4.0.30319)",
+   "examples": [
+    {
+     "value": "4.0.30319",
+     "version": "4.0.30319"
+    }
+   ],
    "legacy": [
     "hinterland:b:aspnet-ver"
    ]
@@ -69,8 +75,13 @@
    "field": "cookie",
    "match": "^ASP\\.NET_SessionId$",
    "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/microsoft/referencesource at ec9fa9ae770d, System.Web/State/SessionIDManager.cs:80: internal const String               SESSION_COOKIE_DEFAULT = \"ASP.NET_SessionId\";",
+   "examples": [
+    {
+     "value": "ASP.NET_SessionId"
+    }
+   ],
    "legacy": [
     "hinterland:b:c-aspnet"
    ]

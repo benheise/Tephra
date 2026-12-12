@@ -23,15 +23,25 @@
    "id": "django:1",
    "field": "body",
    "match": "<input[^>]+name=\"csrfmiddlewaretoken\"",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/django/django at 56b3b1bf0209, django/template/defaulttags.py:83: '<input type=\"hidden\" name=\"csrfmiddlewaretoken\" value=\"{}\">',",
+   "examples": [
+    {
+     "value": "<input type=\"hidden\" name=\"csrfmiddlewaretoken\" value=\"abc\">"
+    }
+   ]
   },
   {
    "id": "django:2",
    "field": "cookie",
    "match": "^csrftoken$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "basis": "source",
+   "evidence": "github.com/django/django at 56b3b1bf0209, django/conf/global_settings.py:576: CSRF_COOKIE_NAME = \"csrftoken\"",
+   "examples": [
+    {
+     "value": "csrftoken"
+    }
+   ],
    "legacy": [
     "hinterland:b:c-django"
    ],
@@ -40,9 +50,14 @@
   {
    "id": "django:3",
    "field": "body",
-   "match": "You're seeing this error because you have <code>DEBUG = True</code>",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "match": "You.re seeing this error because you have <code>DEBUG = True</code>",
+   "basis": "source",
+   "evidence": "github.com/django/django at 56b3b1bf0209, django/views/templates/technical_404.html:81: You’re seeing this error because you have <code>DEBUG = True</code> in; technical_500.html:506 has the same sentence. Current Django writes a typographic apostrophe (You’re), so the rule matches any single character there",
+   "examples": [
+    {
+     "value": "You’re seeing this error because you have <code>DEBUG = True</code> in your"
+    }
+   ]
   },
   {
    "id": "django:4",

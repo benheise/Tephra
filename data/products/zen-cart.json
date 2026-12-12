@@ -26,8 +26,13 @@
    "id": "zen-cart:2",
    "field": "meta:generator",
    "match": "^shopping cart program by Zen Cart",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/zencart/zencart at bd5262a43e5f, includes/templates/template_default/common/html_header.php:47: <meta name=\"generator\" content=\"shopping cart program by Zen Cart&reg;, https://www.zen-cart.com eCommerce\"/>",
+   "examples": [
+    {
+     "value": "shopping cart program by Zen Cart&reg;, https://www.zen-cart.com eCommerce"
+    }
+   ]
   }
  ]
 }

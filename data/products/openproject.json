@@ -19,8 +19,13 @@
    "id": "openproject:1",
    "field": "cookie",
    "match": "^_open_project_session$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/opf/openproject at e8ea12895314, config/configuration.yml.example:227: # session_cookie_name: the name of the OpenProject cookie (default: _open_project_session) (the sample configuration documents the default session_cookie_name)",
+   "examples": [
+    {
+     "value": "_open_project_session"
+    }
+   ]
   },
   {
    "id": "openproject:2",

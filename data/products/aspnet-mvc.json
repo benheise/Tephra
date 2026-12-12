@@ -30,8 +30,14 @@
    "field": "header:x-aspnetmvc-version",
    "match": "(?P<v>[0-9.]+)",
    "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/aspnet/AspNetWebStack at 6ecc0c49f3aa, src/System.Web.Mvc/MvcHandler.cs:22: public static readonly string MvcVersionHeaderName = \"X-AspNetMvc-Version\"; (MvcHandler adds the header with the MVC assembly version, e.g. 5.2)",
+   "examples": [
+    {
+     "value": "5.2",
+     "version": "5.2"
+    }
+   ],
    "legacy": [
     "hinterland:b:aspnetmvc"
    ]
@@ -41,8 +47,13 @@
    "field": "body",
    "match": "name=\"__RequestVerificationToken\"",
    "confidence": 70,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/aspnet/AspNetWebStack at 6ecc0c49f3aa, src/System.Web.WebPages/Helpers/AntiForgeryConfig.cs:14: internal const string AntiForgeryTokenFieldName = \"__RequestVerificationToken\";",
+   "examples": [
+    {
+     "value": "<input name=\"__RequestVerificationToken\" type=\"hidden\" value=\"abc\" />"
+    }
+   ],
    "legacy": [
     "hinterland:b:body-reqtoken"
    ]

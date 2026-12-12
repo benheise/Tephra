@@ -34,8 +34,13 @@
    "id": "php:3",
    "field": "cookie",
    "match": "^PHPSESSID$",
-   "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone",
+   "basis": "source",
+   "evidence": "github.com/php/php-src at e7ddd3495c7b, ext/session/session.c:1017: STD_PHP_INI_ENTRY(\"session.name\",                 \"PHPSESSID\", PHP_INI_ALL,    OnUpdateName,                 session_name,       php_ps_globals, ps_globals)",
+   "examples": [
+    {
+     "value": "PHPSESSID"
+    }
+   ],
    "legacy": [
     "hinterland:b:c-php"
    ],
@@ -46,8 +51,14 @@
    "field": "header:server",
    "match": "PHP/(?P<v>[0-9.]+)",
    "confidence": 85,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/php/php-src at e7ddd3495c7b, sapi/apache2handler/sapi_apache2.c:444: ap_add_version_component(p, \"PHP/\" PHP_VERSION); (Apache appends the component to its Server header)",
+   "examples": [
+    {
+     "value": "Apache/2.4.71 (Debian) PHP/8.3.37",
+     "version": "8.3.37"
+    }
+   ],
    "legacy": [
     "hinterland:b:php-comp"
    ]

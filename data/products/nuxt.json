@@ -47,8 +47,13 @@
    "field": "body",
    "match": "window\\.__NUXT__",
    "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/nuxt/nuxt at 856d7349bf14, packages/nuxt/src/app/nuxt.ts:330: const __NUXT__ = multiApp ? window.__NUXT__?.[nuxtApp._id] : window.__NUXT__",
+   "examples": [
+    {
+     "value": "<script>window.__NUXT__={};window.__NUXT__.config={public:{}}</script>"
+    }
+   ],
    "legacy": [
     "hinterland:b:body-nuxt"
    ]

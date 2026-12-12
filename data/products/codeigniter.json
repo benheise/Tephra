@@ -22,8 +22,13 @@
    "id": "codeigniter:1",
    "field": "cookie",
    "match": "^ci_session$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "basis": "source",
+   "evidence": "github.com/codeigniter4/CodeIgniter4 at 5250f9e41f66, app/Config/Session.php:34: public string $cookieName = 'ci_session';",
+   "examples": [
+    {
+     "value": "ci_session"
+    }
+   ],
    "legacy": [
     "hinterland:b:c-codeigniter"
    ],

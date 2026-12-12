@@ -53,11 +53,11 @@
    "match": "class=\"header_addl_info\">version (?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)<",
    "version_only": true,
    "basis": "source",
-   "evidence": "bugzilla template/en/default/index.html.tmpl sets header_addl_info = \"version $constants.BUGZILLA_VERSION\"; global/header.html.tmpl prints it in <span class=\"header_addl_info\"> (5.0, 5.2) or <p class=\"header_addl_info\"> (4.4); development builds (\"5.2+\") are not matched (Hinterland v:bugzilla)",
+   "evidence": "github.com/bugzilla/bugzilla at 35b7162b64c2, template/en/default/global/header.html.tmpl:239: <span id=\"information\" class=\"header_addl_info\">[% header_addl_info %]</span>; template/en/default/index.html.tmpl:16 sets header_addl_info = \"version $constants.BUGZILLA_VERSION\" on the front page",
    "examples": [
     {
-     "value": "<span id=\"information\" class=\"header_addl_info\">version 5.0.4</span>",
-     "version": "5.0.4"
+     "value": "<span id=\"information\" class=\"header_addl_info\">version 5.2</span>",
+     "version": "5.2"
     }
    ],
    "legacy": [

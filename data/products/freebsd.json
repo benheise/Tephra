@@ -14,8 +14,13 @@
    "field": "header:server",
    "match": "\\(FreeBSD\\)",
    "confidence": 70,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/freebsd/freebsd-ports at ad05879e4c62, www/apache24/Makefile:215: ${REINPLACE_CMD} -e 's,\" PLATFORM \",FreeBSD,' ${WRKSRC}/server/core.c (Apache's version component \"(\" PLATFORM \")\" becomes (FreeBSD); port version 2.4.72)",
+   "examples": [
+    {
+     "value": "Apache/2.4.72 (FreeBSD)"
+    }
+   ],
    "legacy": [
     "hinterland:b:os-freebsd"
    ]

@@ -25,8 +25,13 @@
    "id": "activemq:1",
    "field": "title",
    "match": "^Apache ActiveMQ$",
-   "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "basis": "source",
+   "evidence": "github.com/apache/activemq at eb4a5d97af7f, assembly/src/release/webapps/index.html:29: <title>Apache ActiveMQ</title>",
+   "examples": [
+    {
+     "value": "Apache ActiveMQ"
+    }
+   ]
   },
   {
    "id": "activemq:2",

@@ -26,8 +26,13 @@
    "id": "mojolicious:2",
    "field": "cookie",
    "match": "^mojolicious$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/mojolicious/mojo at 89ca62a64af9, lib/Mojolicious/Sessions.pm:8: has cookie_name        => 'mojolicious';",
+   "examples": [
+    {
+     "value": "mojolicious"
+    }
+   ]
   }
  ]
 }

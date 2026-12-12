@@ -23,8 +23,13 @@
    "id": "opnsense:1",
    "field": "title",
    "match": "^Login \\| OPNsense$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/opnsense/core at 09a98cdfa400, src/www/authgui.inc:369: <title><?= gettext('Login') ?> | <?= $product->name() ?></title> (product name OPNsense)",
+   "examples": [
+    {
+     "value": "Login | OPNsense"
+    }
+   ]
   },
   {
    "id": "opnsense:2",

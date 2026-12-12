@@ -32,8 +32,13 @@
    "id": "webmin:2",
    "field": "title",
    "match": "^Login to Webmin$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/webmin/webmin at a763356c069b, lang/en:142: session_header=Login to Webmin (the login page heading and title)",
+   "examples": [
+    {
+     "value": "Login to Webmin"
+    }
+   ]
   },
   {
    "id": "webmin:3",

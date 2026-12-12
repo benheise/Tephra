@@ -16,8 +16,13 @@
    "id": "bitwarden:1",
    "field": "title",
    "match": "^Bitwarden Web vault$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/bitwarden/clients at 707d337e0ae7, apps/web/src/index.html:8: <title page-title>Bitwarden Web vault</title>",
+   "examples": [
+    {
+     "value": "Bitwarden Web vault"
+    }
+   ]
   }
  ]
 }

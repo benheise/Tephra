@@ -23,8 +23,13 @@
    "id": "typo3:1",
    "field": "meta:generator",
    "match": "^TYPO3 CMS",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/TYPO3/typo3 at 70c86d353a37, typo3/sysext/core/Classes/Page/PageRenderer.php:159: $this->setMetaTag('name', 'generator', 'TYPO3 CMS');",
+   "examples": [
+    {
+     "value": "TYPO3 CMS"
+    }
+   ]
   },
   {
    "id": "typo3:2",

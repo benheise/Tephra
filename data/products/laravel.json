@@ -23,9 +23,17 @@
   {
    "id": "laravel:1",
    "field": "cookie",
-   "match": "^laravel_session$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "match": "^laravel[_-]session$",
+   "basis": "source",
+   "evidence": "github.com/laravel/laravel at 10.x (7effeb99ec15), config/session.php:131: Str::slug(env('APP_NAME', 'laravel'), '_').'_session'; github.com/laravel/laravel at 9a374465724e, config/session.php:130-132: 'cookie' => env('SESSION_COOKIE', Str::slug((string) env('APP_NAME', 'laravel')).'-session'). The default cookie is laravel_session up to Laravel 10 and laravel-session in the current skeleton",
+   "examples": [
+    {
+     "value": "laravel_session"
+    },
+    {
+     "value": "laravel-session"
+    }
+   ],
    "legacy": [
     "hinterland:b:c-laravel"
    ],

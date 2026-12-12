@@ -33,8 +33,13 @@
    "id": "prestashop:3",
    "field": "meta:generator",
    "match": "^PrestaShop",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/PrestaShop/PrestaShop at 1.6.1.24 (70d12a5ffbd9), themes/default-bootstrap/header.tpl:40: <meta name=\"generator\" content=\"PrestaShop\" /> (PrestaShop 1.6's default theme)",
+   "examples": [
+    {
+     "value": "PrestaShop"
+    }
+   ]
   }
  ]
 }

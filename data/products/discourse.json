@@ -26,8 +26,13 @@
    "id": "discourse:2",
    "field": "meta:discourse_theme_id",
    "match": ".",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/discourse/discourse at 5c663932dbd3, app/views/layouts/application.html.erb:7: <meta name=\"discourse_theme_id\" content=\"<%= theme_id %>\">",
+   "examples": [
+    {
+     "value": "3"
+    }
+   ]
   }
  ]
 }

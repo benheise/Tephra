@@ -30,8 +30,13 @@
    "field": "title",
    "match": "^Nomad$",
    "confidence": 80,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/hashicorp/nomad at d7d6b9c28442, ui/app/index.html:10: <title>Nomad</title>",
+   "examples": [
+    {
+     "value": "Nomad"
+    }
+   ],
    "legacy": [
     "hinterland:b:t-nomad"
    ]

@@ -29,8 +29,14 @@
    "id": "netdata:2",
    "field": "header:server",
    "match": "^Netdata Embedded HTTP Server(?: v?(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/netdata/netdata at 29491c1c1870, src/web/server/web_client.c:995: \"Server: Netdata Embedded HTTP Server %s\\r\\n\"",
+   "examples": [
+    {
+     "value": "Netdata Embedded HTTP Server v2.7.1",
+     "version": "2.7.1"
+    }
+   ]
   },
   {
    "id": "netdata:3",

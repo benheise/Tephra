@@ -16,8 +16,13 @@
    "id": "redash:1",
    "field": "title",
    "match": "^Redash$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/getredash/redash at 4b6a2fad4c30, webpack.config.js:39,112: const htmlTitle = CONFIG.title || \"Redash\"; ... title: htmlTitle (client/app/index.html:7 renders it as <title>)",
+   "examples": [
+    {
+     "value": "Redash"
+    }
+   ]
   }
  ]
 }

@@ -22,8 +22,13 @@
    "id": "bludit:1",
    "field": "meta:generator",
    "match": "^Bludit",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/bludit/bludit at a1d21d2f8db5, bl-themes/blogx/php/head.php:3: <meta name=\"generator\" content=\"Bludit\">",
+   "examples": [
+    {
+     "value": "Bludit"
+    }
+   ]
   },
   {
    "id": "bludit:2",

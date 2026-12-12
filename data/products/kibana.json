@@ -77,11 +77,11 @@
    "match": "<kbn-injected-metadata data=\"\\{&quot;version&quot;:&quot;(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)&quot;",
    "version_only": true,
    "basis": "source",
-   "evidence": "kibana src/core/packages/rendering/server-internal: rendering_service.tsx injectedMetadata = {version: env.packageInfo.version, ...}, views/template.tsx renders it as <kbn-injected-metadata data=\"JSON\"> on every page, the login page included (Hinterland v:kibana)",
+   "evidence": "github.com/elastic/kibana at 33d87b20d26f, src/core/packages/rendering/server-internal/src/views/template.tsx:97: createElement('kbn-injected-metadata', { data: JSON.stringify(injectedMetadata) }); rendering_service.tsx:347-348 puts version: env.packageInfo.version first in injectedMetadata, and React escapes the attribute's quotes as &quot;",
    "examples": [
     {
-     "value": "<kbn-injected-metadata data=\"{&quot;version&quot;:&quot;8.19.6&quot;,&quot;buildNumber&quot;:86547,&quot;branch&quot;:&quot;8.19&quot;",
-     "version": "8.19.6"
+     "value": "<kbn-injected-metadata data=\"{&quot;version&quot;:&quot;9.2.1&quot;,&quot;buildNumber&quot;:1}\">",
+     "version": "9.2.1"
     }
    ],
    "legacy": [

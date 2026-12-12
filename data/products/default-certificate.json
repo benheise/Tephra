@@ -9,8 +9,13 @@
    "field": "cert.subject",
    "match": "O=Internet Widgits Pty Ltd",
    "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/openssl/openssl at 170c90a99158, apps/openssl.cnf:193: 0.organizationName_default\t= Internet Widgits Pty Ltd",
+   "examples": [
+    {
+     "value": "C=AU,ST=Some-State,O=Internet Widgits Pty Ltd"
+    }
+   ],
    "legacy": [
     "hinterland:b:x-opensslde"
    ]

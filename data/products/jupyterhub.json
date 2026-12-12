@@ -25,8 +25,13 @@
    "id": "jupyterhub:1",
    "field": "title",
    "match": "^JupyterHub$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/jupyterhub/jupyterhub at 13ccd64dc984, share/jupyterhub/templates/page.html:34: <title> {% block title %}JupyterHub{% endblock %} </title> (lines 34-36) (the title block on the next line defaults to JupyterHub)",
+   "examples": [
+    {
+     "value": "JupyterHub"
+    }
+   ]
   },
   {
    "id": "jupyterhub:2",
@@ -40,12 +45,12 @@
    "field": "header:x-jupyterhub-version",
    "match": "^(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)$",
    "version_only": true,
-   "basis": "lab",
-   "evidence": "quay.io/jupyterhub/jupyterhub 5.5.4, 6.1.1: X-JupyterHub-Version on every response (/, /hub/login, the 404) (Hinterland v:jupyterhub)",
+   "basis": "source",
+   "evidence": "github.com/jupyterhub/jupyterhub at 13ccd64dc984, jupyterhub/user.py:1140: server_version = resp.headers.get('X-JupyterHub-Version')",
    "examples": [
     {
-     "value": "5.5.4",
-     "version": "5.5.4"
+     "value": "5.3.0",
+     "version": "5.3.0"
     }
    ],
    "legacy": [

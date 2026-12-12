@@ -18,8 +18,13 @@
    "id": "kubernetes-dashboard:1",
    "field": "title",
    "match": "^Kubernetes Dashboard$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/kubernetes/dashboard at 0ba796d9b85f, modules/web/src/index.html:21: <title>Kubernetes Dashboard</title>",
+   "examples": [
+    {
+     "value": "Kubernetes Dashboard"
+    }
+   ]
   },
   {
    "id": "kubernetes-dashboard:2",

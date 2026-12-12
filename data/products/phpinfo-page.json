@@ -7,10 +7,18 @@
   {
    "id": "phpinfo-page:1",
    "field": "title",
-   "match": "^phpinfo\\(\\)",
+   "match": "phpinfo\\(\\)$",
    "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/php/php-src at e7ddd3495c7b, ext/standard/info.c:742: php_info_printf(\"<title>PHP %s - %s</title>\", PHP_VERSION, title); with title 'phpinfo()', so current PHP prints <title>PHP 8.x.y - phpinfo()</title>; the rule now anchors at the end of the title",
+   "examples": [
+    {
+     "value": "PHP 8.4.14 - phpinfo()"
+    },
+    {
+     "value": "phpinfo()"
+    }
+   ],
    "legacy": [
     "hinterland:b:t-phpinfo"
    ]

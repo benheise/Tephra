@@ -24,8 +24,13 @@
    "field": "header:server",
    "match": "^istio-envoy",
    "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/istio/istio at 709519dc793a, pilot/pkg/networking/core/accesslog.go:37: EnvoyServerName = \"istio-envoy\" (Istio sets this as the Envoy HTTP connection manager server_name)",
+   "examples": [
+    {
+     "value": "istio-envoy"
+    }
+   ],
    "legacy": [
     "hinterland:b:istio"
    ]

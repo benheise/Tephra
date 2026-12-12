@@ -1,6 +1,77 @@
 {
  "_note": "Rules the overlap check flagged whose pattern was confirmed or rewritten from primary evidence (CLEAN-ROOM.md, section 5; docs/reports/overlap-review-2026-12-12.md). Each entry: the kinds of overlap it covers, the basis and evidence, the review date and patterns_sha256, the hash of the rule's field and patterns as reviewed (tools/overlap/check.py pattern_hash). An allowance lapses when the pattern changes; check.py --verify-allow reports stale entries.",
  "rules": {
+  "activemq:1": {
+   "patterns_sha256": "f9021e104b3c63309139043419fe1ea24653c5bb5a0fddcf114a9883f2000e21",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/apache/activemq at eb4a5d97af7f, assembly/src/release/webapps/index.html:29: <title>Apache ActiveMQ</title>",
+   "reviewed": "2026-12-12"
+  },
+  "adminer:2": {
+   "patterns_sha256": "6e1191dde29c63832b27826ba95d4ab95ab8af7fad78c21da29de10f8bbbd400",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "source",
+   "evidence": "github.com/vrana/adminer at c8e16f294796, adminer/include/adminer.inc.php:14-15,1218: name() returns <a href='https://www.adminer.org/'...id='h1'><img ... id='logo'>Adminer</a>; navigation() echoes <h1>name() <span class='version'>VERSION; the attributes use single quotes, so the old pattern (class=\"version\") never matched current Adminer",
+   "reviewed": "2026-12-12"
+  },
+  "angular:2": {
+   "patterns_sha256": "44947ef16c20d055226f7bced77dc9712c7535e344a6ac81f6c6e18117953862",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/angular/angular at 5dd2c450a1ca, packages/core/src/render3/component_ref.ts:464: ? ['ng-version', '0.0.0-PLACEHOLDER'] (the placeholder is replaced by the release version at build time; the attribute lands on each bootstrapped root component)",
+   "reviewed": "2026-12-12"
+  },
+  "aspnet-mvc:2": {
+   "patterns_sha256": "8f3c7106e97f06c465b256548419a1a51c89ef5b303df41795df0ddf40da095e",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/aspnet/AspNetWebStack at 6ecc0c49f3aa, src/System.Web.Mvc/MvcHandler.cs:22: public static readonly string MvcVersionHeaderName = \"X-AspNetMvc-Version\"; (MvcHandler adds the header with the MVC assembly version, e.g. 5.2)",
+   "reviewed": "2026-12-12"
+  },
+  "aspnet-mvc:3": {
+   "patterns_sha256": "15fd5df44b39b033b6fdfdbd9d1982547fda0fea0f43b3fd81bb5ebfa9d1a4a1",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/aspnet/AspNetWebStack at 6ecc0c49f3aa, src/System.Web.WebPages/Helpers/AntiForgeryConfig.cs:14: internal const string AntiForgeryTokenFieldName = \"__RequestVerificationToken\";",
+   "reviewed": "2026-12-12"
+  },
+  "aspnet:6": {
+   "patterns_sha256": "1b53af91abc4f2bb321ba24bf968cfb4a13d196bb54fdd11f2189df39df65261",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/microsoft/referencesource at ec9fa9ae770d, System.Web/Configuration/HttpRuntimeSection.cs:279: enableVersionHeader=\"[true|false]\" - outputs X-AspNet-Version header with each request (on by default; the value is the ASP.NET runtime version, e.g. 4.0.30319)",
+   "reviewed": "2026-12-12"
+  },
+  "aspnet:7": {
+   "patterns_sha256": "88cc3c3b2df6c945e5e70d1ca915675c95924a8563c5131447f60df3ac7ef426",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/microsoft/referencesource at ec9fa9ae770d, System.Web/State/SessionIDManager.cs:80: internal const String               SESSION_COOKIE_DEFAULT = \"ASP.NET_SessionId\";",
+   "reviewed": "2026-12-12"
+  },
   "atlassian-crowd:1": {
    "patterns_sha256": "7f9ab81767405c408059d4d6f18f0d10505c00ae0bb8b1367c51d22509da1f9a",
    "kinds": [
@@ -41,6 +112,26 @@
    "evidence": "Lab, atlassian/bitbucket@sha256:53da10e52f46fd2ca4ca690b21b8c5a91461a9f70d1fa6e32286e08ca6d628f4 (Bitbucket 11.0.0): GET /rest/applinks/1.0/manifest answered <name>Bitbucket</name><typeId>stash</typeId><version>11.0.0</version>",
    "reviewed": "2026-12-12"
   },
+  "bitwarden:1": {
+   "patterns_sha256": "a159b0a8d8a763713e3378e252269ebc0072e1baf19ce2a8006d35c28991f012",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/bitwarden/clients at 707d337e0ae7, apps/web/src/index.html:8: <title page-title>Bitwarden Web vault</title>",
+   "reviewed": "2026-12-12"
+  },
+  "bludit:1": {
+   "patterns_sha256": "6194b2b461dc17f28cd1830ddf1fa9204feecf1c12eb69a3081b733c0b73fadb",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/bludit/bludit at a1d21d2f8db5, bl-themes/blogx/php/head.php:3: <meta name=\"generator\" content=\"Bludit\">",
+   "reviewed": "2026-12-12"
+  },
   "bold-page-builder:1": {
    "patterns_sha256": "4c7fe97096280500b5eb357fa46105bd37efde2c5aeeb6ec68404eba72ede011",
    "kinds": [
@@ -49,6 +140,26 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; bold-page-builder 5.9.13 loads css/front_end/content_elements.crush.css and content_elements_misc/js/content_elements.js with ?ver=5.9.13",
+   "reviewed": "2026-12-12"
+  },
+  "bugzilla:4": {
+   "patterns_sha256": "accb3a243806c388d58be1a8771181793917ed20baf1d9f1dc3bf6a7a3380892",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/bugzilla/bugzilla at 35b7162b64c2, template/en/default/global/header.html.tmpl:239: <span id=\"information\" class=\"header_addl_info\">[% header_addl_info %]</span>; template/en/default/index.html.tmpl:16 sets header_addl_info = \"version $constants.BUGZILLA_VERSION\" on the front page",
+   "reviewed": "2026-12-12"
+  },
+  "cacti:1": {
+   "patterns_sha256": "e20b00f8f5fbde2acdeacf21b39fd013289ecf41bca898761090848cfe6ff1be",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/Cacti/cacti at 53ff51624ccb, auth_login.php:296-298: html_auth_header('login', __('Login to Cacti'), ...) (the page title argument)",
    "reviewed": "2026-12-12"
   },
   "caddy:1": {
@@ -71,6 +182,16 @@
    "evidence": "lab capture of lab:mirror.gcr.io/library/caddy@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-caddy.json)",
    "reviewed": "2026-12-12"
   },
+  "cakephp:1": {
+   "patterns_sha256": "8ad1e59a528ccb1b22058b72e09b175c8517a2e89ee0930df3762f49eaa15143",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/cakephp/cakephp at 2.10.24 (4721e53754b6), lib/Cake/Model/Datasource/CakeSession.php:668,676,689,704: every built-in session default sets 'cookie' => 'CAKEPHP' (CakePHP 2.x; current CakePHP no longer sets the name, so the cookie identifies 2.x installs)",
+   "reviewed": "2026-12-12"
+  },
   "centos-linux:1": {
    "patterns_sha256": "bdd0c5e91b21920607169ebecef01db5458cd0b1a8b31998957400971489dd6f",
    "kinds": [
@@ -81,6 +202,16 @@
    "evidence": "Lab 2026-12-12: centos@sha256:be65f488b7764ad3638f236b7b515b3678369a5124c47b8d32916d6487418ea4 (centos:7, packages from vault.centos.org) with httpd-2.4.6-99.el7.centos.1: Server: Apache/2.4.6 (CentOS). CentOS Stream 9 (quay.io/centos/centos@sha256:712c1f756bf584e0cdb32c8455040904dee860b4b06167aa6c8bebabd34a7b39) sends Apache/2.4.62 (CentOS Stream), which this rule does not claim",
    "reviewed": "2026-12-12"
   },
+  "cherrypy:1": {
+   "patterns_sha256": "c92b905078084edcd32877cb380728e31635adbfe52ca9e680c6e54b2ec6fcd2",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/cherrypy/cherrypy at 265dad8723b9, cherrypy/_cprequest.py:935: 'Server': 'CherryPy/' + cherrypy.__version__,",
+   "reviewed": "2026-12-12"
+  },
   "cloudflare-insights:1": {
    "patterns_sha256": "063769e2f783e3fdf293b6a8cde2710e94e94a7fd8df7d3f5cf9bf2906e63454",
    "kinds": [
@@ -89,6 +220,36 @@
    "action": "confirmed",
    "basis": "docs",
    "evidence": "vendor installation snippet at https://developers.cloudflare.com/web-analytics/get-started/ (retrieved 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "cockpit:1": {
+   "patterns_sha256": "f5db87fb0969f561062c69f78c6c8cd721c8a361f74be7e9247d03c4ac26e687",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/cockpit-project/cockpit at 8278fa5194fc, src/ws/cockpitauth.c:1697: val = g_strdup (\"cockpit\"); (the application name, used as the session cookie name, when no host or path is given)",
+   "reviewed": "2026-12-12"
+  },
+  "cockpit:2": {
+   "patterns_sha256": "a2aa7fcaede17b5a32ce18043b170750b3da0199293b7d5ee86fcab39c5218f5",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/cockpit-project/cockpit at 8278fa5194fc, pkg/static/login.html:11-13: <script type=\"text/javascript\" src=\"cockpit/static/login.js\"></script> <link href=\"cockpit/static/login.css\" ...> (the login page served at /)",
+   "reviewed": "2026-12-12"
+  },
+  "codeigniter:1": {
+   "patterns_sha256": "d4de67a55a740b05bc6b31dccbb947db1cb03c077e53215da9b74bd5526998f9",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/codeigniter4/CodeIgniter4 at 5250f9e41f66, app/Config/Session.php:34: public string $cookieName = 'ci_session';",
    "reviewed": "2026-12-12"
   },
   "confluence:6": {
@@ -120,6 +281,16 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "lab capture of lab:mirror.gcr.io/hashicorp/consul@sha256:a88c5e1c766c8060c70310127b045ab9073b97e7bbeb81da63906c8e23738e04, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-consul.json)",
+   "reviewed": "2026-12-12"
+  },
+  "contao:1": {
+   "patterns_sha256": "089466767055393b79eacbdd5cb4029ca56bc05461e74d9e541c93d9b6ca7986",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/contao/contao at e80fd6bbd8bd, core-bundle/contao/templates/page/layout.html.twig:12: <meta name=\"generator\" content=\"Contao Open Source CMS\">",
    "reviewed": "2026-12-12"
   },
   "cookieyes:1": {
@@ -162,6 +333,26 @@
    "evidence": "lab capture of lab:mirror.gcr.io/library/rabbitmq@sha256:e9c134e8b52728c318298028ece105cee663df795de370155869843fcdd04a1a, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-rabbitmq.json)",
    "reviewed": "2026-12-12"
   },
+  "craft-cms:1": {
+   "patterns_sha256": "3252b88d93c93a58ddcc34d36f5abf5a7aa484cb74274032d6b2ec2f8059b714",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/craftcms/cms at 5463ea783a42, src/web/Application.php:215-218: if ($generalConfig->sendPoweredByHeader) { ... $headers->set('X-Powered-By', $original . ($original ? ',' : '') . $this->name); }; src/config/app.php:5 'name' => 'Craft CMS'",
+   "reviewed": "2026-12-12"
+  },
+  "craft-cms:2": {
+   "patterns_sha256": "e4ea4a36922a74def133fa67f9261805576da9d43b5e3f7a03d93475de760bdd",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/craftcms/cms at 5463ea783a42, src/config/GeneralConfig.php:2224: public string $phpSessionName = 'CraftSessionId';",
+   "reviewed": "2026-12-12"
+  },
   "datadog-rum:1": {
    "patterns_sha256": "7af1c035bb5f0ba5eaa71e49732fc2bea8974612ba63842c21d2f2c2f9296bad",
    "kinds": [
@@ -193,6 +384,16 @@
    "evidence": "Lab 2026-12-12: debian@sha256:a32b8984739287d78c4783b0825bdaaad187d157b16a98e0c0c5e5f2675d81fa (debian:stable) with the apache2 package (Apache/2.4.72 (Debian)): GET / has <title>Apache2 Debian Default Page: It works</title>",
    "reviewed": "2026-12-12"
   },
+  "default-certificate:1": {
+   "patterns_sha256": "7a6e61a5598b7b986ec86d9fc2fa5834f89b27455e34372dd139edb32cdef834",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/openssl/openssl at 170c90a99158, apps/openssl.cnf:193: 0.organizationName_default\t= Internet Widgits Pty Ltd",
+   "reviewed": "2026-12-12"
+  },
   "default-page:1": {
    "patterns_sha256": "cae66209dc6c725d8974f41b35e3326629720a1a5a05bf744c3c2363c6ead532",
    "kinds": [
@@ -202,6 +403,67 @@
    "action": "rewritten",
    "basis": "lab",
    "evidence": "Lab 2026-12-12: the stock test page served by httpd and by nginx (both packages install the same page) has <title>Test Page for the HTTP Server on Red Hat Enterprise Linux</title> on registry.access.redhat.com/ubi9/ubi@sha256:b53a088876cc7b894a4facb45f9e9833bd13f33c017208932ad24d263314c7b9 (redhat-logos-httpd-90.6), \"Test Page for the HTTP Server on AlmaLinux\" on almalinux@sha256:02df05719ef287ebd0df0a1eedb9172a00bd70703aed7b25660e426b8e0d6047, \"Test Page for the HTTP Server on Fedora\" on fedora@sha256:a7d72ba2745b100a3351087472e5ee7b2450af7cf331e7673007e3817612839c, \"HTTP Server Test Page powered by: Rocky Linux\" on rockylinux@sha256:03303863808e9cd79f0c58c833db3e5f9cde9f2abe16804a267b05dc54af86e4, \"HTTP Server Test Page\" on quay.io/centos/centos@sha256:712c1f756bf584e0cdb32c8455040904dee860b4b06167aa6c8bebabd34a7b39 and \"Apache HTTP Server Test Page powered by CentOS\" on centos@sha256:be65f488b7764ad3638f236b7b515b3678369a5124c47b8d32916d6487418ea4. No distribution in the lab titles its page \"Welcome to ...\", so the rule now names the observed titles",
+   "reviewed": "2026-12-12"
+  },
+  "dionaea:1": {
+   "patterns_sha256": "c9bd23be69c29115c8d6a47405070e18531bf343afe066f6744898ff6ad438ba",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/DinoTools/dionaea at 4e459f1b672a, src/ssl.c:331,339: default certificate CN g_strdup(\"Nepenthes Development Team\"), O g_strdup(\"dionaea.carnivore.it\")",
+   "reviewed": "2026-12-12"
+  },
+  "directus:1": {
+   "patterns_sha256": "3f11fb096a04961669afc6179ee15ff6e9edbfc230a40eaddea6858581835c34",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/directus/directus at d104ddba0400, api/src/app.ts:232: res.setHeader('X-Powered-By', 'Directus');",
+   "reviewed": "2026-12-12"
+  },
+  "discourse:2": {
+   "patterns_sha256": "f70333a66a397eebba0572f08aae11153d41fc0c3a4094cecc7aec327f0f05c7",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/discourse/discourse at 5c663932dbd3, app/views/layouts/application.html.erb:7: <meta name=\"discourse_theme_id\" content=\"<%= theme_id %>\">",
+   "reviewed": "2026-12-12"
+  },
+  "django:1": {
+   "patterns_sha256": "befeb89dc2f27d02e6bee3e6e7bbf38be4077ad22a464fd09c5c7151865bd296",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/django/django at 56b3b1bf0209, django/template/defaulttags.py:83: '<input type=\"hidden\" name=\"csrfmiddlewaretoken\" value=\"{}\">',",
+   "reviewed": "2026-12-12"
+  },
+  "django:2": {
+   "patterns_sha256": "3ca3373a6ca0a4a5fc62f2cf099b866c4a4f496165ceb62d030c7621f6df974d",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/django/django at 56b3b1bf0209, django/conf/global_settings.py:576: CSRF_COOKIE_NAME = \"csrftoken\"",
+   "reviewed": "2026-12-12"
+  },
+  "django:3": {
+   "patterns_sha256": "d31be92cde8b4de6be4ced8f3ad8d3eb93aed755d9bc20737100c562233094e3",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "source",
+   "evidence": "github.com/django/django at 56b3b1bf0209, django/views/templates/technical_404.html:81: You’re seeing this error because you have <code>DEBUG = True</code> in; technical_500.html:506 has the same sentence. Current Django writes a typographic apostrophe (You’re), so the rule matches any single character there",
    "reviewed": "2026-12-12"
   },
   "docker-engine-api:2": {
@@ -214,6 +476,17 @@
    "evidence": "Lab 2026-12-12: Docker Engine - Community 29.10.1 (the lab host daemon): GET /version answers {\"Platform\":{\"Name\":\"Docker Engine - Community\"},\"Version\":\"29.10.1\",\"ApiVersion\":\"1.57\",...}",
    "reviewed": "2026-12-12"
   },
+  "drone:1": {
+   "patterns_sha256": "eff98cc5e57e0fef3d1a9855a2947ffdba8f124833bc8933ffd77b3119877ddd",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "source",
+   "evidence": "github.com/drone/drone-ui at d71d0188d2bc, public/index.html:27: <title>Drone CI</title> (the UI Drone serves)",
+   "reviewed": "2026-12-12"
+  },
   "ecwid:1": {
    "patterns_sha256": "657883c9b5166b12581c58c0811b803ea8224e7973c766bc01e2eebc1790be83",
    "kinds": [
@@ -222,6 +495,36 @@
    "action": "confirmed",
    "basis": "docs",
    "evidence": "Ecwid developer docs, 'Dynamic loading for storefront widget' (docs.ecwid.com/api-reference/rest-api/storefront-widget-details/dynamic-loading-for-storefront-widget): script.src = 'https://app.ecwid.com/script.js?1003' (1003 is the demo store ID)",
+   "reviewed": "2026-12-12"
+  },
+  "elasticsearch:1": {
+   "patterns_sha256": "0644fd1b8497e98af8a81666747113a71d51369a08c781e7bd1d9101491f3995",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/elastic/elasticsearch at 06ed6bf48724, server/src/main/java/org/elasticsearch/rest/RestController.java:93: static final String ELASTIC_PRODUCT_HTTP_HEADER = \"X-elastic-product\";",
+   "reviewed": "2026-12-12"
+  },
+  "emby:1": {
+   "patterns_sha256": "1631ef2fe82e54607b79a74867678393c683e06673d3a4db14e7fbd9a3fa3ba9",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/MediaBrowser/Emby at 1d7c2ab4bfeb, MediaBrowser.WebDashboard/dashboard-ui/index.html:30: <title>Emby</title> (the open-source Emby server repository, MediaBrowser/Emby)",
+   "reviewed": "2026-12-12"
+  },
+  "envoy:3": {
+   "patterns_sha256": "4bcaae0f70330aaf549790e8bb2b87447c2b2a0b354238f11e4efc98c5b46fd5",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/envoyproxy/envoy at 77f9af5b8953, source/common/http/default_server_string.h:15: static const std::string& get() { CONSTRUCT_ON_FIRST_USE(std::string, \"envoy\"); }",
    "reviewed": "2026-12-12"
   },
   "express:1": {
@@ -255,6 +558,16 @@
    "evidence": "vendor installation snippet at https://firebase.google.com/docs/web/alt-setup (retrieved 2026-12-12)",
    "reviewed": "2026-12-12"
   },
+  "freebsd:1": {
+   "patterns_sha256": "5af84c8b38aaf2d2ac507c23cbd57f85bfd8acffe1fd9aae8ae1de4ebfd3ddbf",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/freebsd/freebsd-ports at ad05879e4c62, www/apache24/Makefile:215: ${REINPLACE_CMD} -e 's,\" PLATFORM \",FreeBSD,' ${WRKSRC}/server/core.c (Apache's version component \"(\" PLATFORM \")\" becomes (FreeBSD); port version 2.4.72)",
+   "reviewed": "2026-12-12"
+  },
   "freshchat:1": {
    "patterns_sha256": "55680935ba350f840418900f177ebb4491f37426f67a9215c9860bfc01c8ec9b",
    "kinds": [
@@ -273,6 +586,26 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "lab capture of lab:mirror.gcr.io/gitea/gitea@sha256:aa90e8f00b755b0d665214ab9c14447ea44d3190dbe6b6d0cb46cd9c4f55d309, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-gitea.json)",
+   "reviewed": "2026-12-12"
+  },
+  "gitlab:2": {
+   "patterns_sha256": "4e22cc5dcf382b99a06e6fd236439c29bc817ddf398151062cb0125d8e9deef1",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/gitlabhq/gitlabhq at d7b9a6176ab4, app/views/layouts/_head.html.haml:2: - site_name = _('GitLab'); :95: %meta{ property: 'og:site_name', content: site_name } (the same at tag v18.0.0)",
+   "reviewed": "2026-12-12"
+  },
+  "gitlab:8": {
+   "patterns_sha256": "1ff4e1ea38af5384b6f1e02f80bc5ac7b243c0db7f57a4db26b6b7eefc721a45",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/gitlabhq/gitlabhq at d7b9a6176ab4, config/routes/user.rb (devise sign-in route /users/sign_in); app/views/layouts/devise.html.haml renders layouts/head, whose _head.html.haml:2 sets site_name = _('GitLab') and :17 writes %title= page_title(site_name)",
    "reviewed": "2026-12-12"
   },
   "glassfish:1": {
@@ -295,6 +628,16 @@
    "action": "rewritten",
    "basis": "lab",
    "evidence": "Lab 2026-12-12: Eclipse GlassFish 5.1.0 (Maven Central org.glassfish.main.distributions:glassfish:5.1.0 zip, sha1 270c2b26daa3ccb6c3ea0c80579f7e9774c3763f, on eclipse-temurin:8-jdk@sha256:79858ffa9e993df822562517e2503ad03efd1743288ebdeeb2ac198e17a522bc) sends Server: GlassFish Server Open Source Edition  5.1.0 and X-Powered-By: Servlet/3.1 JSP/2.3 (GlassFish Server Open Source Edition  5.1.0  Java/Temurin/1.8); ghcr.io/eclipse-ee4j/glassfish (sha256:6639e57cd8700f780d11882577a62d0a79eeb77e34c838b7a2903f83d3a4fe70) sends Server: Eclipse GlassFish 8.0.5 and X-Powered-By: Servlet/6.1 JSP/4.0(Eclipse GlassFish 8.0.5 Java/Eclipse Adoptium/21). The rule takes both product names",
+   "reviewed": "2026-12-12"
+  },
+  "goahead:2": {
+   "patterns_sha256": "885f6877058f95dfaf6cc453074071cabe4ab5979a98f66e2a60709d254d510b",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/embedthis/goahead at 7f83c7855f74, src/http.c:3448: websWriteHeader(wp, \"Server\", \"GoAhead-http\");",
    "reviewed": "2026-12-12"
   },
   "godaddy-coblocks:1": {
@@ -368,6 +711,16 @@
    "evidence": "vendor installation snippet at https://cloud.google.com/recaptcha/docs/instrument-web-pages (retrieved 2026-12-12)",
    "reviewed": "2026-12-12"
   },
+  "grafana:1": {
+   "patterns_sha256": "ccabc62c8c08129cc062194e0422f2b8d60a6fd5b73ee4f356980b5ef3eff95a",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/grafana/grafana at d7c37f0bb063, conf/sample.ini:668: ;login_cookie_name = grafana_session",
+   "reviewed": "2026-12-12"
+  },
   "grafana:4": {
    "patterns_sha256": "c61b78f51c60fecdfb5c7aa4673329e09c4ac20c9ea5313303f20178fe035335",
    "kinds": [
@@ -376,6 +729,37 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "lab capture of lab:mirror.gcr.io/grafana/grafana-oss@sha256:5dad0df181cb644a14e13617b913b261a54f7d4fd4510721dba420929f35bea2, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-grafana.json)",
+   "reviewed": "2026-12-12"
+  },
+  "grafana:7": {
+   "patterns_sha256": "e745584412bec0ca2e1818006856a9a622508f45cea2b25267d2e525bfc18764",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/grafana/grafana at d7c37f0bb063, pkg/api/http_server.go:801-821: type healthResponse struct { Database string `json:\"database\"`; Version string `json:\"version,omitempty\"` ... }; apiHealthHandler serves it at /api/health",
+   "reviewed": "2026-12-12"
+  },
+  "graylog:4": {
+   "patterns_sha256": "a841fbeb65bd36cea32ce7cd5c9e9c742f0aa73d3ba42b46bf6557770f0ad4b3",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/Graylog2/graylog2-server at 8ded7e8ac9d0, graylog2-web-interface/webpack.config.js:57: title: 'Graylog', (rendered by templates/index.html.template:6)",
+   "reviewed": "2026-12-12"
+  },
+  "greenbone-openvas:1": {
+   "patterns_sha256": "4ac3e8c291e2ef194d51a7b1ddc84433a862d5ff8e632b87b4e7e5a6f4608c95",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "source",
+   "evidence": "github.com/greenbone/gsa at dbf36e93fc24, index.html:7: <title>OPENVAS</title> (the Vite page template); the old pattern's case-sensitive OpenVAS and 'Greenbone Security Assistant' do not match it",
    "reviewed": "2026-12-12"
   },
   "gtm:1": {
@@ -409,6 +793,28 @@
    "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; gutenberg 24.6.0 loads build/styles/block-library/navigation/style.min.css?ver=24.6.0 on the front end (its script modules carry content hashes); the old pattern named build/components/style.css, an editor-only stylesheet",
    "reviewed": "2026-12-12"
   },
+  "haproxy:1": {
+   "patterns_sha256": "e7cd9ec2bff081ec8fbd2612862a4ff9e4b81b322545da54618c622093fdc2d9",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "source",
+   "evidence": "github.com/haproxy/haproxy at 29047276728e, src/stats-html.c:64: \"<html lang=\\\"en\\\"><head><title>Statistics Report for \" PRODUCT_NAME \"%s%s</title>\\n\"; PRODUCT_NAME is HAProxy and the two %s add ' on <node>' when stats show-node is set, so the title is matched as a prefix",
+   "reviewed": "2026-12-12"
+  },
+  "haproxy:2": {
+   "patterns_sha256": "54ebe5011d13ed88e253f6ce7d26aa7f69924f24662b30876f2f60a84cd0e4ba",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "source",
+   "evidence": "github.com/haproxy/haproxy at 29047276728e, src/stats-html.c:275-276: \"<body><h1><a href=\\\"\" PRODUCT_URL \"\\\" style=\\\"text-decoration: none;\\\">\" PRODUCT_NAME \"%s</a></h1>\" (the %s is the version string, shown unless stats hide-version); include/haproxy/version.h:30,54 PRODUCT_NAME \"HAProxy\" and PRODUCT_URL \"http://www.haproxy.org/\" (build settings), include/haproxy/defaults.h:381 STATS_VERSION_STRING \" version \" HAPROXY_VERSION \", released \" HAPROXY_DATE. The URL is matched loosely because it is a build setting",
+   "reviewed": "2026-12-12"
+  },
   "hotjar:1": {
    "patterns_sha256": "3207380ed8d73b6669da5ba92c6833d0796699c338ac996fcd844342ffa73ee5",
    "kinds": [
@@ -438,6 +844,26 @@
    "action": "confirmed",
    "basis": "docs",
    "evidence": "vendor installation snippet at https://developers.intercom.com/installing-intercom/web/installation (retrieved 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "istio:1": {
+   "patterns_sha256": "f6e63d7cd5c7b08133e9ff50a15f217f640f4932c890d6f958b16064b5e071b8",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/istio/istio at 709519dc793a, pilot/pkg/networking/core/accesslog.go:37: EnvoyServerName = \"istio-envoy\" (Istio sets this as the Envoy HTTP connection manager server_name)",
+   "reviewed": "2026-12-12"
+  },
+  "java:1": {
+   "patterns_sha256": "dc5ab67f81ad04cf912266f02ffda6a19a719b4ca908aaf80e505c5d747c96bf",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/apache/tomcat at e32ac06851b9, java/org/apache/catalina/util/SessionConfig.java:28: private static final String DEFAULT_SESSION_COOKIE_NAME = \"JSESSIONID\";",
    "reviewed": "2026-12-12"
   },
   "jellyfin:1": {
@@ -470,6 +896,27 @@
    "evidence": "lab capture of lab:mirror.gcr.io/jenkins/jenkins@sha256:161ec15b027ea80911256552191034bf2aaede1aa39dd06ca1fef60d9b585be5, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-jenkins.json)",
    "reviewed": "2026-12-12"
   },
+  "jenkins:7": {
+   "patterns_sha256": "7698d6525371921be4331595d012689b868543f054bcb875a357354c0bd14fb9",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/jenkinsci/jenkins at b0ade03e0daf, core/src/main/java/hudson/Functions.java:2703: rsp.setHeader(\"X-Jenkins\", Jenkins.VERSION);",
+   "reviewed": "2026-12-12"
+  },
+  "jsf:2": {
+   "patterns_sha256": "6934d10aeaf6467592e206558520590f4ac52297a65c01bf8e5a6c9850a74c77",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "source",
+   "evidence": "github.com/eclipse-ee4j/mojarra at e30cb0a11ed1, impl/src/main/java/jakarta/faces/render/ResponseStateManager.java:60: VIEW_STATE_PARAM = \"jakarta.faces.ViewState\"; github.com/eclipse-ee4j/mojarra at 2.3 (adf0de352ad7), impl/src/main/java/javax/faces/render/ResponseStateManager.java:77: VIEW_STATE_PARAM = \"javax.faces.ViewState\". Jakarta Faces 3+ renamed the field, so the rule takes both prefixes",
+   "reviewed": "2026-12-12"
+  },
   "jupyter:2": {
    "patterns_sha256": "eff09bfc68d3ca5f8d0128570eb2d969dcdf1fba7b69ecc81ef937ab1091c4ca",
    "kinds": [
@@ -479,6 +926,26 @@
    "action": "rewritten",
    "basis": "lab",
    "evidence": "Lab 2026-12-12: JupyterLab 4.6.7 (PyPI) /lab has <title>JupyterLab</title>; a missing page has <title>Jupyter Server</title>. github.com/jupyter/notebook branch 6.5.x at 633c5be992a7: notebook/templates/page.html:7 <title>{% block title %}Jupyter Notebook{% endblock %}</title>, notebook/tree/handlers.py:35 'Home Page - Select or create a notebook'. JupyterHub is its own product (jupyterhub:1), so its title is dropped here; Notebook 7's home page title is the bare word Home and is not matched",
+   "reviewed": "2026-12-12"
+  },
+  "jupyterhub:1": {
+   "patterns_sha256": "5cdd3f8d4916110546878a77cff022a7a77de75086b4f65c052b90bb084705b3",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/jupyterhub/jupyterhub at 13ccd64dc984, share/jupyterhub/templates/page.html:34: <title> {% block title %}JupyterHub{% endblock %} </title> (lines 34-36) (the title block on the next line defaults to JupyterHub)",
+   "reviewed": "2026-12-12"
+  },
+  "jupyterhub:3": {
+   "patterns_sha256": "14f81e6b44fd8443d805c5b890cafe2d16039c82f387e6fad90034b9f5f06f60",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/jupyterhub/jupyterhub at 13ccd64dc984, jupyterhub/user.py:1140: server_version = resp.headers.get('X-JupyterHub-Version')",
    "reviewed": "2026-12-12"
   },
   "kestrel:1": {
@@ -501,6 +968,16 @@
    "evidence": "lab capture of lab:mirror.gcr.io/jellyfin/jellyfin@sha256:fea863d0cd9ec445985d9c75fc6ed64e38a1d2766cf0c250a33d553f4fc1b771, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-jellyfin.json)",
    "reviewed": "2026-12-12"
   },
+  "kibana:7": {
+   "patterns_sha256": "c570f8b8b0b223e8312f4e0df5239fb412c5934e7a643a6f06c59c4866ae7480",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/elastic/kibana at 33d87b20d26f, src/core/packages/rendering/server-internal/src/views/template.tsx:97: createElement('kbn-injected-metadata', { data: JSON.stringify(injectedMetadata) }); rendering_service.tsx:347-348 puts version: env.packageInfo.version first in injectedMetadata, and React escapes the attribute's quotes as &quot;",
+   "reviewed": "2026-12-12"
+  },
   "kong:5": {
    "patterns_sha256": "268036e992686c9556d81d6175a42fe40406886172b97536475a18f15554199b",
    "kinds": [
@@ -509,6 +986,27 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "lab capture of lab:mirror.gcr.io/library/kong@sha256:68befe568d7fa6b97106cce18c619659529a065c6ae9d7717b77e906bf216e9e, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-kong.json)",
+   "reviewed": "2026-12-12"
+  },
+  "kubernetes-dashboard:1": {
+   "patterns_sha256": "4531b44761b3ec8e985c7d81102b8a4deb19ad4906f314983fdfba3c15bfac6b",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/kubernetes/dashboard at 0ba796d9b85f, modules/web/src/index.html:21: <title>Kubernetes Dashboard</title>",
+   "reviewed": "2026-12-12"
+  },
+  "laravel:1": {
+   "patterns_sha256": "b58db2b7950ddfd756cb154e732ac262727545cb6f30c64803f83154a8672412",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "source",
+   "evidence": "github.com/laravel/laravel at 10.x (7effeb99ec15), config/session.php:131: Str::slug(env('APP_NAME', 'laravel'), '_').'_session'; github.com/laravel/laravel at 9a374465724e, config/session.php:130-132: 'cookie' => env('SESSION_COOKIE', Str::slug((string) env('APP_NAME', 'laravel')).'-session'). The default cookie is laravel_session up to Laravel 10 and laravel-session in the current skeleton",
    "reviewed": "2026-12-12"
   },
   "launchdarkly:1": {
@@ -573,6 +1071,16 @@
    "evidence": "lab capture of lab:mirror.gcr.io/library/matomo@sha256:c910520f0006f49d7e7679dfcd22f9e593b237c0a3761a7a6dbb20ed6b710e3b, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-matomo.json)",
    "reviewed": "2026-12-12"
   },
+  "mattermost:2": {
+   "patterns_sha256": "34373672c32ae32e654b5f6dc9ddeab96c1a4baf90f22059f7116919209a9f4a",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/mattermost/mattermost at 99a6ff71429c, webapp/channels/src/root.html:10: <title>Mattermost</title>",
+   "reviewed": "2026-12-12"
+  },
   "metabase:1": {
    "patterns_sha256": "7d93e2cfbd6517b022e3c703ac3e03dce020d89a1f5b52c4215ee0d6a08357ee",
    "kinds": [
@@ -581,6 +1089,16 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "lab capture of lab:mirror.gcr.io/metabase/metabase@sha256:01a2ae58116243d53aec7989cc51f8d650582ea4c8a9104320f9e3ad2201a031, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-metabase.json)",
+   "reviewed": "2026-12-12"
+  },
+  "meteor:1": {
+   "patterns_sha256": "5d4b6672156e0c502f37a07b5ac9f2c9eb01c2d8516f3340ae27aea6eccc693f",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/meteor/meteor at c72d25b0f5ba, packages/meteor/debug.js:2: if (typeof __meteor_runtime_config__ === 'object') {",
    "reviewed": "2026-12-12"
   },
   "mikrotik-routeros:1": {
@@ -604,6 +1122,36 @@
    "evidence": "Lab, debian@sha256:a32b8984739287d78c4783b0825bdaaad187d157b16a98e0c0c5e5f2675d81fa with Debian package mini-httpd 1.30-13: Server: mini_httpd/1.30 26Oct2018",
    "reviewed": "2026-12-12"
   },
+  "mkdocs:2": {
+   "patterns_sha256": "01e14b8f9b6d8e827f369ca0b3657fe8d16cf43efc35fb3feb0da85c1d94956d",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/squidfunk/mkdocs-material at 72dc8e97f18e, src/templates/base.html:95: name=\"generator\" content=\"mkdocs-{{ mkdocs_version }}, ...\" (Material for MkDocs, the theme that writes this tag; MkDocs' built-in themes write an HTML comment instead)",
+   "reviewed": "2026-12-12"
+  },
+  "mlflow:1": {
+   "patterns_sha256": "d8a05b5ad91e36b9c29ac23f9beaaaace5619485efe59d8a87790f5e3f0f49a3",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/mlflow/mlflow at 89fa726fbc9c, mlflow/server/js/public/index.html:13: <title>MLflow</title>",
+   "reviewed": "2026-12-12"
+  },
+  "mojolicious:2": {
+   "patterns_sha256": "a4cf7b30e3e50328ea64848d6982d4795d20775237c151856099976b18a89196",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/mojolicious/mojo at 89ca62a64af9, lib/Mojolicious/Sessions.pm:8: has cookie_name        => 'mojolicious';",
+   "reviewed": "2026-12-12"
+  },
   "mongodb:1": {
    "patterns_sha256": "1f41f3e3b6af8d1dc1a523ff8ee4e3caa06f033684da78a23194f9edf22394e9",
    "kinds": [
@@ -612,6 +1160,37 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "Lab 2026-12-12: an HTTP GET to the driver port 27017 answers \"It looks like you are trying to access MongoDB over HTTP on the native driver port.\" on mongo:7.0 (mongo@sha256:3210401160ca092340cc794e2c26a428032b9b7b17cefc96a7e347d894bb1e02), mongo:6.0 (mongo@sha256:8b6d8f5bbedb25cb73517b65cf99f13aeb75ad5b157a56c479287a840bbad3ac) and mongo:4.4 (mongo@sha256:4be76f674fc4b27859816811b8baa3c51830eb1dbf4ca81a51e26b79edd662ef); mongo:8 closes the connection without it",
+   "reviewed": "2026-12-12"
+  },
+  "moodle:1": {
+   "patterns_sha256": "054f3061a7988343496e8ace8bd478ebfe176bbb0fefba698b90638e2a4335da",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/moodle/moodle at f9d73c4aefc3, public/lib/classes/session/manager.php:453: $sessionname = 'MoodleSession'.$CFG->sessioncookie; (the cookie is MoodleSession followed by $CFG->sessioncookie, empty by default)",
+   "reviewed": "2026-12-12"
+  },
+  "moodle:3": {
+   "patterns_sha256": "db81393221f738fd88772368d46950274e96601899bb6cc10bcb2f7f7ad0147d",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/moodle/moodle at f9d73c4aefc3, public/lib/classes/output/core_renderer.php:205: $hook->add_html('<meta name=\"keywords\" content=\"moodle, ' . $this->page->title . '\" />' . \"\\n\");",
+   "reviewed": "2026-12-12"
+  },
+  "mybb:2": {
+   "patterns_sha256": "d3a5c38c9f3b167adda1aed29ee05657d30bfcec11ee386107e73c8906d5bed9",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "source",
+   "evidence": "github.com/mybb/mybb at master (883effc24774), install/resources/mybb_theme.xml:2699: {$lang->powered_by} <a href=\"http://mybb.com/\" target=\"_blank\">MyBB{$mybbversion}</a>; inc/languages/english/global.lang.php:289 $l['powered_by'] = \"Powered By\". The link has no www, so the old pattern did not match MyBB 1.8's footer",
    "reviewed": "2026-12-12"
   },
   "mysql:1": {
@@ -634,6 +1213,37 @@
    "evidence": "lab capture of lab:mirror.gcr.io/n8nio/n8n@sha256:9a233a6b05e1265c17b6969e4e8514529981cb2b9711c8b8e3d5be2b6b44eb03, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-n8n.json)",
    "reviewed": "2026-12-12"
   },
+  "netdata:2": {
+   "patterns_sha256": "bea7e29d4dce7c3d757278fa8dd1d4fcc86d110e5a2a319d0bc76f96aff42b2e",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/netdata/netdata at 29491c1c1870, src/web/server/web_client.c:995: \"Server: Netdata Embedded HTTP Server %s\\r\\n\"",
+   "reviewed": "2026-12-12"
+  },
+  "nextjs:2": {
+   "patterns_sha256": "67744ef82567c2a377466b7c38c157b349f8893ffeb3f4efbe426b67ea625959",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/vercel/next.js at 9ee3ef543344, packages/next/src/pages/_document.tsx:959: id=\"__NEXT_DATA__\"",
+   "reviewed": "2026-12-12"
+  },
+  "nextjs:4": {
+   "patterns_sha256": "e546b2cd08a557831dbacc8dba9d7ad1bc206666dd0da554d0ee365c1d762b88",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "source",
+   "evidence": "github.com/vercel/next.js at 9ee3ef543344, packages/next/src/server/send-payload.ts:55: res.setHeader('X-Powered-By', 'Next.js'); Next.js sends the bare product name, never a version, so the optional version group is dropped",
+   "reviewed": "2026-12-12"
+  },
   "nginx:2": {
    "patterns_sha256": "f2b56c5e15b58747ce7a2750434e9061abbbe6862e6d0c23ecd2498c6c71b63c",
    "kinds": [
@@ -642,6 +1252,16 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "lab capture of lab:mirror.gcr.io/library/nginx@sha256:15306c4d74667b1bc983f3683fd35331b2eceb1325c860df6905b568b3a0ebbb, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-nginx.json)",
+   "reviewed": "2026-12-12"
+  },
+  "nomad:2": {
+   "patterns_sha256": "713f2c8de6e025477643c17e2a23357fc3629315c3e7e93888bcd7621569b4d7",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/hashicorp/nomad at d7d6b9c28442, ui/app/index.html:10: <title>Nomad</title>",
    "reviewed": "2026-12-12"
   },
   "nuxt:2": {
@@ -654,6 +1274,56 @@
    "evidence": "@nuxt/schema 4.7.1 (npm) dist/index.mjs line 132: buildAssetsDir defaults to \"/_nuxt/\" (checked 2026-12-12); nuxt.com itself serves /_nuxt/ assets",
    "reviewed": "2026-12-12"
   },
+  "nuxt:3": {
+   "patterns_sha256": "cebcb29dbd49dd697bdf5473f57a0215e484fb618079dd9926ac28c9ecc40531",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/nuxt/nuxt at 856d7349bf14, packages/nuxt/src/app/nuxt.ts:330: const __NUXT__ = multiApp ? window.__NUXT__?.[nuxtApp._id] : window.__NUXT__",
+   "reviewed": "2026-12-12"
+  },
+  "october-cms:1": {
+   "patterns_sha256": "6e01a45c357f4f7b93bdb9f99cf16967ffaee880f7c3cae956ba9f4cf8b323e4",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/octobercms/october at 45ec398752bb, config/session.php:130: 'cookie' => env('SESSION_COOKIE', 'october_session'),",
+   "reviewed": "2026-12-12"
+  },
+  "odoo:1": {
+   "patterns_sha256": "e32c3e9c6955be4bec3834cc855f86406184bb29eecf267862decc9b06c54ab5",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/odoo/odoo at 05387dce4ce3, addons/website/views/website_templates.xml:125: <meta name=\"generator\" content=\"Odoo\"/>",
+   "reviewed": "2026-12-12"
+  },
+  "opencart:1": {
+   "patterns_sha256": "447d4584a9581ec4937700a3926270f4ba43128f796f4e887e8b4f229c5d0bf1",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/opencart/opencart at 68eab1933d31, upload/catalog/language/en-gb/common/footer.php:17: $_['text_powered']      = 'Powered By <a href=\"https://www.opencart.com\">OpenCart</a><br/> %s &copy; %s';",
+   "reviewed": "2026-12-12"
+  },
+  "openproject:1": {
+   "patterns_sha256": "08ed86f9139bf50c96956fa6e847ce028ddb6e8a996ef3d844b5cf4d25feeecf",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/opf/openproject at e8ea12895314, config/configuration.yml.example:227: # session_cookie_name: the name of the OpenProject cookie (default: _open_project_session) (the sample configuration documents the default session_cookie_name)",
+   "reviewed": "2026-12-12"
+  },
   "openresty:2": {
    "patterns_sha256": "5ecc279e051384a7030406f0e07c3c103e675e01002740f26e9f997b8916e5c9",
    "kinds": [
@@ -662,6 +1332,56 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "lab capture of lab:mirror.gcr.io/openresty/openresty@sha256:8994aa2aaab5f52fe4de69264af620b4b5da47dfd418e862bbcd931e11a60e83, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-openresty.json)",
+   "reviewed": "2026-12-12"
+  },
+  "opnsense:1": {
+   "patterns_sha256": "68cbcc0057f28f243ddbe500e879960b6c699b32ec87896a8a751490fe1cae22",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/opnsense/core at 09a98cdfa400, src/www/authgui.inc:369: <title><?= gettext('Login') ?> | <?= $product->name() ?></title> (product name OPNsense)",
+   "reviewed": "2026-12-12"
+  },
+  "pfsense:1": {
+   "patterns_sha256": "0faa0bd0c274ed1705182686c1747756fd84590cfd6396e2119161fc5aad0963",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/pfsense/pfsense at 9363ac5b8651, src/etc/inc/authgui.inc:273,292: login_title = sprintf(gettext(\"%s - Login\"), g_get('product_label')); ... <title><?=$login_title; ?></title> (line 270 uses the hostname instead when the login page is set to show it)",
+   "reviewed": "2026-12-12"
+  },
+  "pfsense:4": {
+   "patterns_sha256": "75e3bc79c55641672061049525420467773ec49e149ec81eae8f484568922a9c",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/pfsense/pfsense at 9363ac5b8651, src/etc/inc/certs.inc:3072: 'organizationName' => g_get('product_label') . \" {$descr} Self-Signed Certificate\"; system.inc:1922 creates the webConfigurator certificate with it, giving O=pfSense webConfigurator Self-Signed Certificate",
+   "reviewed": "2026-12-12"
+  },
+  "php:3": {
+   "patterns_sha256": "54a905e64a5bbf0808ec423baefd46167e6500538b9e057db710bd2ee1d280e0",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/php/php-src at e7ddd3495c7b, ext/session/session.c:1017: STD_PHP_INI_ENTRY(\"session.name\",                 \"PHPSESSID\", PHP_INI_ALL,    OnUpdateName,                 session_name,       php_ps_globals, ps_globals)",
+   "reviewed": "2026-12-12"
+  },
+  "php:4": {
+   "patterns_sha256": "f4bc9f9888f305ba4aa664a92b2ad0ed734023e435130fb41af6d2c016db6444",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/php/php-src at e7ddd3495c7b, sapi/apache2handler/sapi_apache2.c:444: ap_add_version_component(p, \"PHP/\" PHP_VERSION); (Apache appends the component to its Server header)",
    "reviewed": "2026-12-12"
   },
   "php:5": {
@@ -674,6 +1394,27 @@
    "evidence": "lab capture of lab:mirror.gcr.io/library/adminer@sha256:ca19a3992ca910769482874ddea3420da330232d29b36586ee3a78e0766dbfa5, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-adminer.json)",
    "reviewed": "2026-12-12"
   },
+  "phpbb:2": {
+   "patterns_sha256": "88335d3f662c48cce91cff153b6b05e1359356acaa4290d7d38c60384e1a381c",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/phpbb/phpbb at 2eda4fa0bc1c, phpBB/phpbb/controller/helper.php:308: 'CREDIT_LINE' => $this->language->lang('POWERED_BY', '<a href=\"https://www.phpbb.com/\">phpBB</a>&reg; Forum Software &copy; phpBB Limited'); phpBB/language/en/common.php:643 'POWERED_BY' => 'Powered by %s'",
+   "reviewed": "2026-12-12"
+  },
+  "phpinfo-page:1": {
+   "patterns_sha256": "74936eaf4f3b21b36ca2fc13996d858a02ea1cc5f182516c770a27466f5f510a",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "source",
+   "evidence": "github.com/php/php-src at e7ddd3495c7b, ext/standard/info.c:742: php_info_printf(\"<title>PHP %s - %s</title>\", PHP_VERSION, title); with title 'phpinfo()', so current PHP prints <title>PHP 8.x.y - phpinfo()</title>; the rule now anchors at the end of the title",
+   "reviewed": "2026-12-12"
+  },
   "pixelyoursite:1": {
    "patterns_sha256": "f6ec76d67c13b497fd2bdbc4571235267e092f27a80790d5cfe8c75575dbb657",
    "kinds": [
@@ -682,6 +1423,46 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; pixelyoursite 11.4.9 loads dist/scripts/public.js?ver=11.4.9 (its bundled libraries carry their own versions: js.cookie 2.1.3, bind-first 0.2.3, sha256 0.11.0)",
+   "reviewed": "2026-12-12"
+  },
+  "plone:3": {
+   "patterns_sha256": "d6c3294269ed26d55ff1d3eac39b0b32aff36a327a2680258359ca13a4cdec32",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/plone/Products.CMFPlone at d0ce1d6703ea, src/Products/CMFPlone/browser/templates/main_template.pt:41: <meta name=\"generator\" content=\"Plone - https://plone.org/\" />",
+   "reviewed": "2026-12-12"
+  },
+  "postgresql:1": {
+   "patterns_sha256": "3035474868fc2d791e9ef7f2415028493d3af71736ef9a8934a13532271efeea",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/postgres/postgres at 5338f870722f, src/backend/tcop/backend_startup.c:767-769: ereport(FATAL, (errcode(ERRCODE_FEATURE_NOT_SUPPORTED), errmsg(\"unsupported frontend protocol %u.%u: server supports %u.0 to %u.%u\", ... (ERRCODE_FEATURE_NOT_SUPPORTED is SQLSTATE 0A000, so the error response carries S FATAL and C 0A000)",
+   "reviewed": "2026-12-12"
+  },
+  "prestashop:3": {
+   "patterns_sha256": "838bcc0c24d944e8928fdb3794c4c97d517a58e7ac42dc10f72829d455118cba",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/PrestaShop/PrestaShop at 1.6.1.24 (70d12a5ffbd9), themes/default-bootstrap/header.tpl:40: <meta name=\"generator\" content=\"PrestaShop\" /> (PrestaShop 1.6's default theme)",
+   "reviewed": "2026-12-12"
+  },
+  "processwire:1": {
+   "patterns_sha256": "09aac6e6668e329481f4e52fb86056f5fd919cc6ff630786c7b99d23af27767b",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/processwire/processwire at 95f47665dfb0, wire/modules/Process/ProcessPageView.module:105: header('X-Powered-By:' . ($config->usePoweredBy ? ' ProcessWire CMS' : ''));",
    "reviewed": "2026-12-12"
   },
   "prometheus:1": {
@@ -702,6 +1483,36 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "lab capture of lab:mirror.gcr.io/prom/prometheus@sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-prometheus.json)",
+   "reviewed": "2026-12-12"
+  },
+  "proxmox:1": {
+   "patterns_sha256": "0a9c4ba3cab63454f7d0a237cd4a91aec6bdc46ead02c4277e19829bc284195e",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/proxmox/pve-manager at 354dda55e7dd, www/index.html.tpl:7: <title>[% nodename %] - Proxmox Virtual Environment</title>",
+   "reviewed": "2026-12-12"
+  },
+  "proxmox:5": {
+   "patterns_sha256": "911d4fb325079af92af3e65fdfb7623aa4b786bf51aa610c3511de7a21a7dfa2",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/proxmox/pve-manager at 354dda55e7dd, www/index.html.tpl:7: <title>[% nodename %] - Proxmox Virtual Environment</title> (the page served at /)",
+   "reviewed": "2026-12-12"
+  },
+  "proxmox:6": {
+   "patterns_sha256": "ef0333b72c911db603ffc5f797395739afa272379ab70ecf5ca9309f338137b5",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/proxmox/pve-cluster at c19303618e70, src/PVE/Cluster/Setup.pm:462: \"/CN=Proxmox Virtual Environment/OU=$uuid_str/O=PVE Cluster Manager CA/\",",
    "reviewed": "2026-12-12"
   },
   "quantcast:1": {
@@ -744,6 +1555,16 @@
    "evidence": "lab capture of lab:mirror.gcr.io/library/redmine@sha256:fe0cf9a87d286d1a213298e2e592903b20724dd573b39622570b315853b0fd4a, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-redmine.json)",
    "reviewed": "2026-12-12"
   },
+  "rails:2": {
+   "patterns_sha256": "407b9fa76541f1b068b28d8bac8f991e3ba6cf9ebc24a7cea84d0543834cf870",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/rails/rails at 1bb275c5ef08, actionpack/lib/action_dispatch/middleware/templates/rescues/layout.erb:8: <title>Action Controller: Exception caught</title>",
+   "reviewed": "2026-12-12"
+  },
   "red-hat-enterprise-linux:1": {
    "patterns_sha256": "f88ff6c1f365bc15e5a5138f65e9d6f5896e2302a9b1657c51da77a5d7402aa2",
    "kinds": [
@@ -753,6 +1574,26 @@
    "action": "rewritten",
    "basis": "lab",
    "evidence": "Lab 2026-12-12: registry.access.redhat.com/ubi9/ubi@sha256:b53a088876cc7b894a4facb45f9e9833bd13f33c017208932ad24d263314c7b9 (ubi9) with httpd-2.4.62-13.el9_9.10: Server: Apache/2.4.62 (Red Hat Enterprise Linux). The bare (Red Hat) form is dropped for want of evidence",
+   "reviewed": "2026-12-12"
+  },
+  "red-hat-openshift:1": {
+   "patterns_sha256": "a6f68764ebd0358e46a02c46cdf35a2f6635d584f63a5e2a6a2c49948f5699fc",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "OpenShift 4 login page: github.com/openshift/oauth-templates at 538e49d0443c, _includes/head.html:2-10: <title>{{ .Locale.LogIn }} · {{ collection.name }}</title>, eleventy.config.js:8-11: names Red Hat OpenShift Container Platform, Red Hat OpenShift, Red Hat OpenShift Dedicated, Red Hat OpenShift Service on AWS (OKD's does not match); OpenShift 3 console: github.com/openshift/origin-web-console at c37982397087, app/index.html:7: <title>OpenShift Web Console</title>",
+   "reviewed": "2026-12-12"
+  },
+  "redash:1": {
+   "patterns_sha256": "9689650d7989c5595b4b228dbb3519534dce2ee293d483c272fdf56fb1e40eca",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/getredash/redash at 4b6a2fad4c30, webpack.config.js:39,112: const htmlTitle = CONFIG.title || \"Redash\"; ... title: htmlTitle (client/app/index.html:7 renders it as <title>)",
    "reviewed": "2026-12-12"
   },
   "redmine:2": {
@@ -774,6 +1615,16 @@
    "action": "rewritten",
    "basis": "lab",
    "evidence": "Conformance corpus case geophone-lab-redmine (lab: mirror.gcr.io/library/redmine@sha256:fe0cf9a87d286d1a213298e2e592903b20724dd573b39622570b315853b0fd4a, captured 2026-12-11): the footer reads Powered by <a target=\"_blank\" rel=\"noopener\" href=\"https://www.redmine.org/\">Redmine</a>; github.com/redmine/redmine at f04b986033d5, app/views/layouts/base.html.erb:157: Powered by <%= link_to Redmine::Info.app_name, Redmine::Info.url, :target => '_blank', :rel => 'noopener' %>. Rails writes href after the other attributes, so the old pattern (href first) never matched",
+   "reviewed": "2026-12-12"
+  },
+  "rstudio-server:1": {
+   "patterns_sha256": "25ee3030f6c5c88fef49f53a8dae05ccb7a2d5e9104a9dbe13a169fc2fa6c252",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/rstudio/rstudio at e07bc05196c8, src/gwt/www/templates/encrypted-sign-in.htm:22: <title>RStudio Sign In</title> (src/gwt/www/404.htm:7: <title>RStudio Server</title>)",
    "reviewed": "2026-12-12"
   },
   "segment:1": {
@@ -827,6 +1678,56 @@
    "evidence": "lab capture of lab:mirror.gcr.io/library/solr@sha256:fe67954f49b5441ad006d802bb96eef212ac4c0f7772efe2551d1c05947b0b38, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-solr.json)",
    "reviewed": "2026-12-12"
   },
+  "sonarqube:1": {
+   "patterns_sha256": "502a7427ff6d190caeb551eeda32d9afe16bfa6afa63b86d802f845d0f109000",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/SonarSource/sonarqube-webapp at 21c37021655c, apps/sq-server/index.html:11: <title>%INSTANCE%</title>; github.com/SonarSource/sonarqube at 3ebf986349e2, server/sonar-webserver/src/main/java/org/sonar/server/platform/web/WebPagesCache.java:40: SONARQUBE_INSTANCE_VALUE = \"SonarQube\", :94 replaces %INSTANCE% with it",
+   "reviewed": "2026-12-12"
+  },
+  "sonarqube:4": {
+   "patterns_sha256": "50fef1743d11203e893cfdbfb4936248700ad4bd45fab81630cf7e572009437e",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/SonarSource/sonarqube at 3ebf986349e2, server/sonar-webserver-webapi/src/main/java/org/sonar/server/platform/ws/ServerWs.java:45-57: action \"version\" (\"Version of SonarQube in plain text\") sets MediaTypes.TXT and writes server.getVersion(); response example example-server-version.txt: 6.3.0.1234",
+   "reviewed": "2026-12-12"
+  },
+  "sphinx:1": {
+   "patterns_sha256": "00019d95805a54b1cf07c355958403746d28d16a91c6cd7950b2ad21581713b0",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/sphinx-doc/sphinx at 456bf308c6fd, sphinx/themes/basic/layout.html:204: {% trans sphinx_version=sphinx_version|e %}Created using <a href=\"https://www.sphinx-doc.org/\">Sphinx</a> {{ sphinx_version }}.{% endtrans %}",
+   "reviewed": "2026-12-12"
+  },
+  "spring-boot:1": {
+   "patterns_sha256": "a1e1016ee2baca62b901605b11b94a6f57f9d84f331c91649f5a451a9cd98bba",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/spring-projects/spring-boot at 1e2393bdd5d1, module/spring-boot-webmvc/src/main/java/org/springframework/boot/webmvc/autoconfigure/error/ErrorMvcAutoConfiguration.java:205: builder.append(\"<html><body><h1>Whitelabel Error Page</h1>\")",
+   "reviewed": "2026-12-12"
+  },
+  "statamic:1": {
+   "patterns_sha256": "de0710773c934dc57f093bfd902291fb7485a3eb2d71992f8a6249102a3829e4",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/statamic/cms at 871c5f7fce06, src/Http/Middleware/PoweredByHeader.php:21: $response->header('X-Powered-By', 'Statamic'); (when statamic.system.send_powered_by_header, on by default in config/system.php)",
+   "reviewed": "2026-12-12"
+  },
   "statcounter:1": {
    "patterns_sha256": "6bed5b12148ac6e52ca579202a7aeda5aa628d5dff2347e1d0f9ec6a1ca83c3f",
    "kinds": [
@@ -837,6 +1738,46 @@
    "evidence": "StatCounter's official WordPress plugin (official-statcounter-plugin-for-wordpress, author StatCounter), tag 2.0.5 StatCounter-Wordpress-Plugin.php lines 253 and 257: src=http://www.statcounter.com/counter/counter.js and src=https://secure.statcounter.com/counter/counter.js; 2.2.0 uses https://www.statcounter.com/counter/counter.js",
    "reviewed": "2026-12-12"
   },
+  "strapi:1": {
+   "patterns_sha256": "cc255a5d9b34ff6b53df30d835e722a47574583d97f9ffb2ee023503d03cfcfe",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/strapi/strapi at de396317f65d, packages/core/core/src/middlewares/powered-by.ts:8: poweredBy: 'Strapi <strapi.io>' (default X-Powered-By value)",
+   "reviewed": "2026-12-12"
+  },
+  "superset:1": {
+   "patterns_sha256": "1c6a9802f76a4336647980592b4a82f088d62a2aa14368516be0508b7e8ef9f2",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/apache/superset at 9275e26c793f, superset/config.py:526: APP_NAME = \"Superset\" (the page title is the Flask-AppBuilder app name)",
+   "reviewed": "2026-12-12"
+  },
+  "tailwindcss:1": {
+   "patterns_sha256": "c6c44f5533e918c81c1a2ce905a932b4bccfc91d1e0ff995363ba29516249271",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/tailwindlabs/tailwindcss at 4a74dde2ee97, packages/tailwindcss/src/index.ts:728: ast.unshift(comment(`! tailwindcss v${version} | MIT License | https://tailwindcss.com `))",
+   "reviewed": "2026-12-12"
+  },
+  "tiddlywiki:1": {
+   "patterns_sha256": "ce738760473c7c7404019278381011dcbe531e41ff0742729317415ef5d05524",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/TiddlyWiki/TiddlyWiki5 at 5d90309f4ec7, core/templates/tiddlywiki5.html.tid:11: <meta name=\"application-name\" content=\"TiddlyWiki\" />",
+   "reviewed": "2026-12-12"
+  },
   "tomcat:1": {
    "patterns_sha256": "f9f2040678097fa745d63ceab87941a9e021aeb3db22f7e2c3d5a9537fb8701d",
    "kinds": [
@@ -845,6 +1786,26 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "Lab 2026-12-12: tomcat:7 (tomcat@sha256:f7d37d248d0eacec1e5995736234c9c22155626fcb27ea3ead13b9db24e698f7): Server: Apache-Coyote/1.1 (Tomcat 8.5 and later send no Server header by default)",
+   "reviewed": "2026-12-12"
+  },
+  "tomcat:6": {
+   "patterns_sha256": "02cd234e224debf70cbecf4f4c6966fab101b6f680c64e2372b77b28b5cf6d4a",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/apache/tomcat at e32ac06851b9, webapps/ROOT/index.jsp:51: <h2>If you're seeing this, you've successfully installed Tomcat. Congratulations!</h2>",
+   "reviewed": "2026-12-12"
+  },
+  "typo3:1": {
+   "patterns_sha256": "052f9a652dd67595d034f8a437a1f579dd75b8dba34316d90ea8390fcb6be468",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/TYPO3/typo3 at 70c86d353a37, typo3/sysext/core/Classes/Page/PageRenderer.php:159: $this->setMetaTag('name', 'generator', 'TYPO3 CMS');",
    "reviewed": "2026-12-12"
   },
   "ubuntu-linux:1": {
@@ -947,6 +1908,36 @@
    "evidence": "VWO's official WordPress plugin (visual-web-optimizer 4.17, author Wingify), visual-website-optimizer.php line 220: the async SmartCode loads https://dev.visualwebsiteoptimizer.com/j.php (and /lib/, /ee.gif on the same host); help.vwo.com 'What is VWO SmartCode?' describes the snippet",
    "reviewed": "2026-12-12"
   },
+  "web2py:1": {
+   "patterns_sha256": "b904bc300e8196c004de6994e989bf0fbce67b3a803085e5671c116fa9fc7133",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/web2py/web2py at b8f905daa7ac, gluon/globals.py:659: self.headers[\"X-Powered-By\"] = \"web2py\"",
+   "reviewed": "2026-12-12"
+  },
+  "weblate:1": {
+   "patterns_sha256": "01775dbc38fa4b0c24e5d06785bb97a234a01511e3a3e8c6c6b40b318716cdab",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/WeblateOrg/weblate at 563426c9864d, weblate/trans/context_processors.py:159-178: weblate_label = \"Weblate\" if hide_prominent_version(...) else f\"Weblate {VERSION}\"; weblate_version_link = format_html('<a href=\"{}\">{}</a>', WEBLATE_URL, weblate_label); weblate/templates/footer.html:6 prints \"Powered by {{ weblate_version_link }}\"",
+   "reviewed": "2026-12-12"
+  },
+  "webmin:2": {
+   "patterns_sha256": "923debbde6bb9f004604f67a65b5f2ca39528d24cae24bab01800bb405c5f5b3",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/webmin/webmin at a763356c069b, lang/en:142: session_header=Login to Webmin (the login page heading and title)",
+   "reviewed": "2026-12-12"
+  },
   "wildfly:2": {
    "patterns_sha256": "a14ada39686c13c48982c1430b64a3f2e6ad7aa7fc0dcdc1a82e89ed42f3a262",
    "kinds": [
@@ -955,6 +1946,16 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "lab capture of lab:quay.io/wildfly/wildfly@sha256:45c931977da6caa8737508b2dbd83df2c6011a08b0e3b9ae43b1e9b7e70d9ae7, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-wildfly.json)",
+   "reviewed": "2026-12-12"
+  },
+  "wildfly:4": {
+   "patterns_sha256": "f0b8908e71dbf50855bd3c4d5491fb72ef669f83b747237214de5a1be99aa903",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/wildfly/wildfly at 32e2f32ca1c8, ee-feature-pack/galleon-shared/src/main/resources/content/welcome-content/index.html:14: <title>Welcome to WildFly</title> (the welcome page served at /)",
    "reviewed": "2026-12-12"
   },
   "wildfly:5": {
@@ -1636,6 +2637,16 @@
    "evidence": "YUI 3 source github.com/yui/yui3 at 9a8fe96 loads http://yui.yahooapis.com/3.7.3/build/yui/yui.js (src/graphics/tests/manual/performance/rect.html); cdnjs, jsDelivr and unpkg URLs are read by the generated yui:cdn rule (package names checked 2026-12-12: npm registry yui (latest 3.18.1, repository http://github.com/yui/yui3.git); cdnjs registry yui (latest 3.18.1, repository https://github.com/yui/yui3.git))",
    "reviewed": "2026-12-12"
   },
+  "zen-cart:2": {
+   "patterns_sha256": "486a93410962f2a3209dfd76c455ffb2ee18bc063b2255a6103b292dfca0be67",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/zencart/zencart at bd5262a43e5f, includes/templates/template_default/common/html_header.php:47: <meta name=\"generator\" content=\"shopping cart program by Zen Cart&reg;, https://www.zen-cart.com eCommerce\"/>",
+   "reviewed": "2026-12-12"
+  },
   "zendesk:1": {
    "patterns_sha256": "2865287876d229264048dd3b837369f999ce04ea99f12310324a98f38ec799d3",
    "kinds": [
@@ -1644,6 +2655,16 @@
    "action": "confirmed",
    "basis": "docs",
    "evidence": "Zendesk developer docs, Web Widget (Classic) quickstart https://developer.zendesk.com/documentation/classic-web-widget-sdks/web-widget/quickstart-tutorials/web-widget-javascript-apis/ (retrieved 2026-12-12): <script id=\"ze-snippet\" src=\"https://static.zdassets.com/ekr/snippet.js?key=YOUR_SNIPPET_KEY\">",
+   "reviewed": "2026-12-12"
+  },
+  "zimbra:2": {
+   "patterns_sha256": "cd3c83f823d16a2da2f369bf2fa68d24e282bd0f20367547e0be83fbb73d16b0",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/Zimbra/zm-web-client at 14f74c77223f, WebRoot/public/login.jsp:508: <title><fmt:message key=\"zimbraLoginTitle\"/></title>; WebRoot/messages/ZmMsg.properties:3711: zimbraLoginTitle = Zimbra Web Client Sign In",
    "reviewed": "2026-12-12"
   }
  }

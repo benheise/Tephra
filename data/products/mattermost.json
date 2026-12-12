@@ -26,8 +26,13 @@
    "id": "mattermost:2",
    "field": "title",
    "match": "^Mattermost$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/mattermost/mattermost at 99a6ff71429c, webapp/channels/src/root.html:10: <title>Mattermost</title>",
+   "examples": [
+    {
+     "value": "Mattermost"
+    }
+   ]
   },
   {
    "id": "mattermost:3",

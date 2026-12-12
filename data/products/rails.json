@@ -35,8 +35,13 @@
    "id": "rails:2",
    "field": "body",
    "match": "Action Controller: Exception caught",
-   "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "basis": "source",
+   "evidence": "github.com/rails/rails at 1bb275c5ef08, actionpack/lib/action_dispatch/middleware/templates/rescues/layout.erb:8: <title>Action Controller: Exception caught</title>",
+   "examples": [
+    {
+     "value": "<title>Action Controller: Exception caught</title>"
+    }
+   ]
   },
   {
    "id": "rails:3",

@@ -15,8 +15,13 @@
    "id": "java:1",
    "field": "cookie",
    "match": "^JSESSIONID$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "basis": "source",
+   "evidence": "github.com/apache/tomcat at e32ac06851b9, java/org/apache/catalina/util/SessionConfig.java:28: private static final String DEFAULT_SESSION_COOKIE_NAME = \"JSESSIONID\";",
+   "examples": [
+    {
+     "value": "JSESSIONID"
+    }
+   ],
    "legacy": [
     "hinterland:b:c-java"
    ],

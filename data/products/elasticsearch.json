@@ -26,8 +26,13 @@
    "id": "elasticsearch:1",
    "field": "header:x-elastic-product",
    "match": "^Elasticsearch$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/elastic/elasticsearch at 06ed6bf48724, server/src/main/java/org/elasticsearch/rest/RestController.java:93: static final String ELASTIC_PRODUCT_HTTP_HEADER = \"X-elastic-product\";",
+   "examples": [
+    {
+     "value": "Elasticsearch"
+    }
+   ]
   },
   {
    "id": "elasticsearch:2",

@@ -32,8 +32,13 @@
    "id": "zimbra:2",
    "field": "title",
    "match": "^Zimbra Web Client Sign In$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/Zimbra/zm-web-client at 14f74c77223f, WebRoot/public/login.jsp:508: <title><fmt:message key=\"zimbraLoginTitle\"/></title>; WebRoot/messages/ZmMsg.properties:3711: zimbraLoginTitle = Zimbra Web Client Sign In",
+   "examples": [
+    {
+     "value": "Zimbra Web Client Sign In"
+    }
+   ]
   },
   {
    "id": "zimbra:3",

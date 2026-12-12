@@ -12,10 +12,15 @@
   {
    "id": "greenbone-openvas:1",
    "field": "title",
-   "match": "Greenbone Security Assistant|\\bOpenVAS\\b",
+   "match": "(?i)^openvas$",
    "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/greenbone/gsa at dbf36e93fc24, index.html:7: <title>OPENVAS</title> (the Vite page template); the old pattern's case-sensitive OpenVAS and 'Greenbone Security Assistant' do not match it",
+   "examples": [
+    {
+     "value": "OPENVAS"
+    }
+   ],
    "legacy": [
     "hinterland:b:t-gsa"
    ]

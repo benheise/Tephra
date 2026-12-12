@@ -21,8 +21,13 @@
    "field": "title",
    "match": "^Login to Cacti",
    "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/Cacti/cacti at 53ff51624ccb, auth_login.php:296-298: html_auth_header('login', __('Login to Cacti'), ...) (the page title argument)",
+   "examples": [
+    {
+     "value": "Login to Cacti"
+    }
+   ],
    "legacy": [
     "hinterland:b:t-cacti"
    ]

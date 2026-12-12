@@ -37,8 +37,13 @@
    "field": "header:server",
    "match": "^envoy$",
    "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/envoyproxy/envoy at 77f9af5b8953, source/common/http/default_server_string.h:15: static const std::string& get() { CONSTRUCT_ON_FIRST_USE(std::string, \"envoy\"); }",
+   "examples": [
+    {
+     "value": "envoy"
+    }
+   ],
    "legacy": [
     "hinterland:b:envoy"
    ]

@@ -40,8 +40,13 @@
    "field": "title",
    "match": "^Graylog",
    "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/Graylog2/graylog2-server at 8ded7e8ac9d0, graylog2-web-interface/webpack.config.js:57: title: 'Graylog', (rendered by templates/index.html.template:6)",
+   "examples": [
+    {
+     "value": "Graylog"
+    }
+   ],
    "legacy": [
     "hinterland:b:t-graylog"
    ]

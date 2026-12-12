@@ -87,8 +87,13 @@
      8080
     ]
    },
-   "basis": "lab",
-   "evidence": "docker jenkins/jenkins:lts -> /login header \"X-Jenkins: 2.580.2\" (version = header value) (2026-11-08); signal from https://www.jenkins.io/doc/book/using/remote-access-api/",
+   "basis": "source",
+   "evidence": "github.com/jenkinsci/jenkins at b0ade03e0daf, core/src/main/java/hudson/Functions.java:2703: rsp.setHeader(\"X-Jenkins\", Jenkins.VERSION);",
+   "examples": [
+    {
+     "value": "2.528"
+    }
+   ],
    "legacy": [
     "identify-paths:jenkins"
    ]

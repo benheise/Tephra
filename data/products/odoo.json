@@ -22,8 +22,13 @@
    "id": "odoo:1",
    "field": "meta:generator",
    "match": "^Odoo",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/odoo/odoo at 05387dce4ce3, addons/website/views/website_templates.xml:125: <meta name=\"generator\" content=\"Odoo\"/>",
+   "examples": [
+    {
+     "value": "Odoo"
+    }
+   ]
   },
   {
    "id": "odoo:2",

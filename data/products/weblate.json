@@ -19,11 +19,11 @@
    "match": "Powered by <a href=\"https://weblate\\.org/[^\"]*\">Weblate (?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)</a>",
    "version_only": true,
    "basis": "source",
-   "evidence": "weblate templates/footer.html \"Powered by {{ weblate_version_link }}\"; trans/context_processors.py builds it as <a href=\"WEBLATE_URL\">Weblate VERSION</a> unless the version is hidden (Hinterland v:weblate)",
+   "evidence": "github.com/WeblateOrg/weblate at 563426c9864d, weblate/trans/context_processors.py:159-178: weblate_label = \"Weblate\" if hide_prominent_version(...) else f\"Weblate {VERSION}\"; weblate_version_link = format_html('<a href=\"{}\">{}</a>', WEBLATE_URL, weblate_label); weblate/templates/footer.html:6 prints \"Powered by {{ weblate_version_link }}\"",
    "examples": [
     {
-     "value": "Powered by <a href=\"https://weblate.org/\">Weblate 5.8.4</a>",
-     "version": "5.8.4"
+     "value": "Powered by <a href=\"https://weblate.org/\">Weblate 5.14</a>",
+     "version": "5.14"
     }
    ],
    "legacy": [

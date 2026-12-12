@@ -19,8 +19,13 @@
    "id": "processwire:1",
    "field": "header:x-powered-by",
    "match": "^ProcessWire CMS",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/processwire/processwire at 95f47665dfb0, wire/modules/Process/ProcessPageView.module:105: header('X-Powered-By:' . ($config->usePoweredBy ? ' ProcessWire CMS' : ''));",
+   "examples": [
+    {
+     "value": "ProcessWire CMS"
+    }
+   ]
   },
   {
    "id": "processwire:2",

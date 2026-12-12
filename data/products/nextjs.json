@@ -32,8 +32,13 @@
    "id": "nextjs:2",
    "field": "body",
    "match": "<script id=\"__NEXT_DATA__\"",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/vercel/next.js at 9ee3ef543344, packages/next/src/pages/_document.tsx:959: id=\"__NEXT_DATA__\"",
+   "examples": [
+    {
+     "value": "<script id=\"__NEXT_DATA__\" type=\"application/json\">{}</script>"
+    }
+   ]
   },
   {
    "id": "nextjs:3",
@@ -45,10 +50,15 @@
   {
    "id": "nextjs:4",
    "field": "header:x-powered-by",
-   "match": "^Next\\.js ?(?P<v>[0-9.]+)?",
+   "match": "^Next\\.js$",
    "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/vercel/next.js at 9ee3ef543344, packages/next/src/server/send-payload.ts:55: res.setHeader('X-Powered-By', 'Next.js'); Next.js sends the bare product name, never a version, so the optional version group is dropped",
+   "examples": [
+    {
+     "value": "Next.js"
+    }
+   ],
    "legacy": [
     "hinterland:b:nextjs-xpb"
    ]

@@ -112,8 +112,13 @@
    "tags": [
     "default-page"
    ],
-   "basis": "lab",
-   "evidence": "docker tomcat:9.0 -> 200, \"successfully installed Tomcat. Congratulations!\", Apache Tomcat/9.0.123 (2026-11-08); signal from https://www.dell.com/support/kbdoc/en-us/000206114/",
+   "basis": "source",
+   "evidence": "github.com/apache/tomcat at e32ac06851b9, webapps/ROOT/index.jsp:51: <h2>If you're seeing this, you've successfully installed Tomcat. Congratulations!</h2>",
+   "examples": [
+    {
+     "value": "<h2>If you're seeing this, you've successfully installed Tomcat. Congratulations!</h2>"
+    }
+   ],
    "legacy": [
     "identify-paths:tomcat-default-page"
    ]

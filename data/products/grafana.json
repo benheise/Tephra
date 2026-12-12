@@ -23,8 +23,13 @@
    "id": "grafana:1",
    "field": "cookie",
    "match": "^grafana_session$",
-   "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone",
+   "basis": "source",
+   "evidence": "github.com/grafana/grafana at d7c37f0bb063, conf/sample.ini:668: ;login_cookie_name = grafana_session",
+   "examples": [
+    {
+     "value": "grafana_session"
+    }
+   ],
    "legacy": [
     "hinterland:b:c-grafana"
    ],
@@ -93,8 +98,14 @@
     "path": "/api/health",
     "when": "identify"
    },
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/grafana/grafana at d7c37f0bb063, pkg/api/http_server.go:801-821: type healthResponse struct { Database string `json:\"database\"`; Version string `json:\"version,omitempty\"` ... }; apiHealthHandler serves it at /api/health",
+   "examples": [
+    {
+     "value": "{\"database\":\"ok\",\"version\":\"12.3.0\",\"commit\":\"abc\"}",
+     "version": "12.3.0"
+    }
+   ],
    "legacy": [
     "hinterland:b:p-grafana"
    ]

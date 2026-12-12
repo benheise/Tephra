@@ -22,8 +22,13 @@
    "id": "cockpit:1",
    "field": "cookie",
    "match": "^cockpit$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/cockpit-project/cockpit at 8278fa5194fc, src/ws/cockpitauth.c:1697: val = g_strdup (\"cockpit\"); (the application name, used as the session cookie name, when no host or path is given)",
+   "examples": [
+    {
+     "value": "cockpit"
+    }
+   ]
   },
   {
    "id": "cockpit:2",
@@ -43,8 +48,13 @@
     ]
    },
    "unverified": true,
-   "basis": "docs",
-   "evidence": "https://docs.cockpit-project.org/cockpit-guide/latest/guide/cockpit-manual.html",
+   "basis": "source",
+   "evidence": "github.com/cockpit-project/cockpit at 8278fa5194fc, pkg/static/login.html:11-13: <script type=\"text/javascript\" src=\"cockpit/static/login.js\"></script> <link href=\"cockpit/static/login.css\" ...> (the login page served at /)",
+   "examples": [
+    {
+     "value": "<script type=\"text/javascript\" src=\"cockpit/static/login.js\"></script>"
+    }
+   ],
    "legacy": [
     "identify-paths:cockpit"
    ]

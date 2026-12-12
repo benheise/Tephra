@@ -75,8 +75,13 @@
     "default-page"
    ],
    "unverified": true,
-   "basis": "docs",
-   "evidence": "https://docs.wildfly.org/29/Getting_Started_Guide.html",
+   "basis": "source",
+   "evidence": "github.com/wildfly/wildfly at 32e2f32ca1c8, ee-feature-pack/galleon-shared/src/main/resources/content/welcome-content/index.html:14: <title>Welcome to WildFly</title> (the welcome page served at /)",
+   "examples": [
+    {
+     "value": "<title>Welcome to WildFly</title>"
+    }
+   ],
    "legacy": [
     "identify-paths:wildfly-welcome"
    ]

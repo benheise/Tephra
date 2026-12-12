@@ -19,8 +19,13 @@
    "id": "statamic:1",
    "field": "header:x-powered-by",
    "match": "^Statamic",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/statamic/cms at 871c5f7fce06, src/Http/Middleware/PoweredByHeader.php:21: $response->header('X-Powered-By', 'Statamic'); (when statamic.system.send_powered_by_header, on by default in config/system.php)",
+   "examples": [
+    {
+     "value": "Statamic"
+    }
+   ]
   },
   {
    "id": "statamic:2",

@@ -23,8 +23,13 @@
    "id": "spring-boot:1",
    "field": "body",
    "match": "<h1>Whitelabel Error Page</h1>",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/spring-projects/spring-boot at 1e2393bdd5d1, module/spring-boot-webmvc/src/main/java/org/springframework/boot/webmvc/autoconfigure/error/ErrorMvcAutoConfiguration.java:205: builder.append(\"<html><body><h1>Whitelabel Error Page</h1>\")",
+   "examples": [
+    {
+     "value": "<html><body><h1>Whitelabel Error Page</h1>"
+    }
+   ]
   },
   {
    "id": "spring-boot:2",

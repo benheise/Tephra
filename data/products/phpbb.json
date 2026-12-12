@@ -26,8 +26,13 @@
    "id": "phpbb:2",
    "field": "body",
    "match": "Powered by <a href=\"https://www\\.phpbb\\.com/\">phpBB</a>",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/phpbb/phpbb at 2eda4fa0bc1c, phpBB/phpbb/controller/helper.php:308: 'CREDIT_LINE' => $this->language->lang('POWERED_BY', '<a href=\"https://www.phpbb.com/\">phpBB</a>&reg; Forum Software &copy; phpBB Limited'); phpBB/language/en/common.php:643 'POWERED_BY' => 'Powered by %s'",
+   "examples": [
+    {
+     "value": "Powered by <a href=\"https://www.phpbb.com/\">phpBB</a>&reg; Forum Software &copy; phpBB Limited"
+    }
+   ]
   }
  ]
 }

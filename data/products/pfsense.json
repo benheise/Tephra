@@ -26,8 +26,13 @@
    "id": "pfsense:1",
    "field": "title",
    "match": "^pfSense - Login$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/pfsense/pfsense at 9363ac5b8651, src/etc/inc/authgui.inc:273,292: login_title = sprintf(gettext(\"%s - Login\"), g_get('product_label')); ... <title><?=$login_title; ?></title> (line 270 uses the hostname instead when the login page is set to show it)",
+   "examples": [
+    {
+     "value": "pfSense - Login"
+    }
+   ]
   },
   {
    "id": "pfsense:2",
@@ -58,8 +63,13 @@
    "tags": [
     "default-cert"
    ],
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/pfsense/pfsense at 9363ac5b8651, src/etc/inc/certs.inc:3072: 'organizationName' => g_get('product_label') . \" {$descr} Self-Signed Certificate\"; system.inc:1922 creates the webConfigurator certificate with it, giving O=pfSense webConfigurator Self-Signed Certificate",
+   "examples": [
+    {
+     "value": "O=pfSense webConfigurator Self-Signed Certificate,CN=pfSense-0123"
+    }
+   ],
    "legacy": [
     "hinterland:b:x-pfsense"
    ]

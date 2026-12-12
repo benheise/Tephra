@@ -22,8 +22,13 @@
    "id": "cakephp:1",
    "field": "cookie",
    "match": "^CAKEPHP$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/cakephp/cakephp at 2.10.24 (4721e53754b6), lib/Cake/Model/Datasource/CakeSession.php:668,676,689,704: every built-in session default sets 'cookie' => 'CAKEPHP' (CakePHP 2.x; current CakePHP no longer sets the name, so the cookie identifies 2.x installs)",
+   "examples": [
+    {
+     "value": "CAKEPHP"
+    }
+   ]
   },
   {
    "id": "cakephp:2",

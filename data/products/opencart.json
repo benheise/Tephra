@@ -19,8 +19,13 @@
    "id": "opencart:1",
    "field": "body",
    "match": "Powered By <a href=\"https?://www\\.opencart\\.com\">OpenCart</a>",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/opencart/opencart at 68eab1933d31, upload/catalog/language/en-gb/common/footer.php:17: $_['text_powered']      = 'Powered By <a href=\"https://www.opencart.com\">OpenCart</a><br/> %s &copy; %s';",
+   "examples": [
+    {
+     "value": "Powered By <a href=\"https://www.opencart.com\">OpenCart</a><br/> Your Store &copy; 2026"
+    }
+   ]
   },
   {
    "id": "opencart:2",

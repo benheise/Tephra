@@ -14,9 +14,14 @@
   {
    "id": "drone:1",
    "field": "title",
-   "match": "^Drone \\| Continuous Integration$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "match": "^Drone CI$",
+   "basis": "source",
+   "evidence": "github.com/drone/drone-ui at d71d0188d2bc, public/index.html:27: <title>Drone CI</title> (the UI Drone serves)",
+   "examples": [
+    {
+     "value": "Drone CI"
+    }
+   ]
   }
  ]
 }

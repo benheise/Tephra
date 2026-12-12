@@ -20,15 +20,25 @@
    "id": "craft-cms:1",
    "field": "header:x-powered-by",
    "match": "^Craft CMS",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/craftcms/cms at 5463ea783a42, src/web/Application.php:215-218: if ($generalConfig->sendPoweredByHeader) { ... $headers->set('X-Powered-By', $original . ($original ? ',' : '') . $this->name); }; src/config/app.php:5 'name' => 'Craft CMS'",
+   "examples": [
+    {
+     "value": "Craft CMS"
+    }
+   ]
   },
   {
    "id": "craft-cms:2",
    "field": "cookie",
    "match": "^CraftSessionId$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/craftcms/cms at 5463ea783a42, src/config/GeneralConfig.php:2224: public string $phpSessionName = 'CraftSessionId';",
+   "examples": [
+    {
+     "value": "CraftSessionId"
+    }
+   ]
   }
  ]
 }

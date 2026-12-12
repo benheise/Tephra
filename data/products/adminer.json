@@ -31,9 +31,15 @@
   {
    "id": "adminer:2",
    "field": "body",
-   "match": "<a href=[\\'\"]https://www\\.adminer\\.org/[^\\'\"]*[\\'\"][^>]*>Adminer</a> <span class=\"version\">(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
-   "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "match": "id='h1'>(?:<img[^>]*>)?Adminer</a> <span class='version'>(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "source",
+   "evidence": "github.com/vrana/adminer at c8e16f294796, adminer/include/adminer.inc.php:14-15,1218: name() returns <a href='https://www.adminer.org/'...id='h1'><img ... id='logo'>Adminer</a>; navigation() echoes <h1>name() <span class='version'>VERSION; the attributes use single quotes, so the old pattern (class=\"version\") never matched current Adminer",
+   "examples": [
+    {
+     "value": "<h1><a href='https://www.adminer.org/' target=\"_blank\" rel=\"noreferrer noopener\" id='h1'><img src='static/logo.svg' width='24' height='24' alt='' id='logo'>Adminer</a> <span class='version'>5.4.1",
+     "version": "5.4.1"
+    }
+   ]
   },
   {
    "id": "adminer:3",

@@ -27,8 +27,14 @@
    "field": "meta:generator",
    "match": "(?i)^mkdocs-(?P<v>[0-9.]+)",
    "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/squidfunk/mkdocs-material at 72dc8e97f18e, src/templates/base.html:95: name=\"generator\" content=\"mkdocs-{{ mkdocs_version }}, ...\" (Material for MkDocs, the theme that writes this tag; MkDocs' built-in themes write an HTML comment instead)",
+   "examples": [
+    {
+     "value": "mkdocs-1.6.1, mkdocs-material-9.6.22",
+     "version": "1.6.1"
+    }
+   ],
    "legacy": [
     "hinterland:b:meta-mkdocs"
    ]

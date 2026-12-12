@@ -25,8 +25,13 @@
    "id": "sonarqube:1",
    "field": "title",
    "match": "^SonarQube$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/SonarSource/sonarqube-webapp at 21c37021655c, apps/sq-server/index.html:11: <title>%INSTANCE%</title>; github.com/SonarSource/sonarqube at 3ebf986349e2, server/sonar-webserver/src/main/java/org/sonar/server/platform/web/WebPagesCache.java:40: SONARQUBE_INSTANCE_VALUE = \"SonarQube\", :94 replaces %INSTANCE% with it",
+   "examples": [
+    {
+     "value": "SonarQube"
+    }
+   ]
   },
   {
    "id": "sonarqube:2",
@@ -68,8 +73,13 @@
     ]
    },
    "unverified": true,
-   "basis": "docs",
-   "evidence": "https://sonarqube.inria.fr/sonarqube/web_api/api/server",
+   "basis": "source",
+   "evidence": "github.com/SonarSource/sonarqube at 3ebf986349e2, server/sonar-webserver-webapi/src/main/java/org/sonar/server/platform/ws/ServerWs.java:45-57: action \"version\" (\"Version of SonarQube in plain text\") sets MediaTypes.TXT and writes server.getVersion(); response example example-server-version.txt: 6.3.0.1234",
+   "examples": [
+    {
+     "value": "6.3.0.1234\n"
+    }
+   ],
    "legacy": [
     "identify-paths:sonarqube-version"
    ]

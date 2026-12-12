@@ -30,8 +30,14 @@
    "field": "body",
    "match": "ng-version=\"(?P<v>[0-9.]+)\"",
    "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/angular/angular at 5dd2c450a1ca, packages/core/src/render3/component_ref.ts:464: ? ['ng-version', '0.0.0-PLACEHOLDER'] (the placeholder is replaced by the release version at build time; the attribute lands on each bootstrapped root component)",
+   "examples": [
+    {
+     "value": "<app-root ng-version=\"20.3.1\">",
+     "version": "20.3.1"
+    }
+   ],
    "legacy": [
     "hinterland:b:body-angular"
    ]

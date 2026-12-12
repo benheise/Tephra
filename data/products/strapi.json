@@ -20,8 +20,13 @@
    "id": "strapi:1",
    "field": "header:x-powered-by",
    "match": "^Strapi",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/strapi/strapi at de396317f65d, packages/core/core/src/middlewares/powered-by.ts:8: poweredBy: 'Strapi <strapi.io>' (default X-Powered-By value)",
+   "examples": [
+    {
+     "value": "Strapi <strapi.io>"
+    }
+   ]
   }
  ]
 }

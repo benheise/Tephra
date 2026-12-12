@@ -22,8 +22,13 @@
    "id": "mlflow:1",
    "field": "title",
    "match": "^MLflow$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/mlflow/mlflow at 89fa726fbc9c, mlflow/server/js/public/index.html:13: <title>MLflow</title>",
+   "examples": [
+    {
+     "value": "MLflow"
+    }
+   ]
   },
   {
    "id": "mlflow:2",

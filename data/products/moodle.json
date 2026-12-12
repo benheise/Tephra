@@ -23,8 +23,13 @@
    "id": "moodle:1",
    "field": "cookie",
    "match": "^MoodleSession",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "basis": "source",
+   "evidence": "github.com/moodle/moodle at f9d73c4aefc3, public/lib/classes/session/manager.php:453: $sessionname = 'MoodleSession'.$CFG->sessioncookie; (the cookie is MoodleSession followed by $CFG->sessioncookie, empty by default)",
+   "examples": [
+    {
+     "value": "MoodleSessionabc"
+    }
+   ],
    "legacy": [
     "hinterland:b:c-moodle"
    ],
@@ -41,8 +46,13 @@
    "id": "moodle:3",
    "field": "meta:keywords",
    "match": "(?i)^moodle",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/moodle/moodle at f9d73c4aefc3, public/lib/classes/output/core_renderer.php:205: $hook->add_html('<meta name=\"keywords\" content=\"moodle, ' . $this->page->title . '\" />' . \"\\n\");",
+   "examples": [
+    {
+     "value": "moodle, Home"
+    }
+   ]
   },
   {
    "id": "moodle:4",

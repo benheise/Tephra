@@ -37,8 +37,13 @@
    "field": "meta:generator",
    "match": "^Plone",
    "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/plone/Products.CMFPlone at d0ce1d6703ea, src/Products/CMFPlone/browser/templates/main_template.pt:41: <meta name=\"generator\" content=\"Plone - https://plone.org/\" />",
+   "examples": [
+    {
+     "value": "Plone - https://plone.org/"
+    }
+   ],
    "legacy": [
     "hinterland:b:meta-plone"
    ]

@@ -19,8 +19,13 @@
    "id": "web2py:1",
    "field": "header:x-powered-by",
    "match": "^web2py",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/web2py/web2py at b8f905daa7ac, gluon/globals.py:659: self.headers[\"X-Powered-By\"] = \"web2py\"",
+   "examples": [
+    {
+     "value": "web2py"
+    }
+   ]
   },
   {
    "id": "web2py:2",

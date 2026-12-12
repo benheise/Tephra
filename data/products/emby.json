@@ -16,8 +16,13 @@
    "id": "emby:1",
    "field": "title",
    "match": "^Emby$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/MediaBrowser/Emby at 1d7c2ab4bfeb, MediaBrowser.WebDashboard/dashboard-ui/index.html:30: <title>Emby</title> (the open-source Emby server repository, MediaBrowser/Emby)",
+   "examples": [
+    {
+     "value": "Emby"
+    }
+   ]
   }
  ]
 }

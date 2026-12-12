@@ -19,8 +19,13 @@
    "id": "contao:1",
    "field": "meta:generator",
    "match": "^Contao Open Source CMS",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/contao/contao at e80fd6bbd8bd, core-bundle/contao/templates/page/layout.html.twig:12: <meta name=\"generator\" content=\"Contao Open Source CMS\">",
+   "examples": [
+    {
+     "value": "Contao Open Source CMS"
+    }
+   ]
   }
  ]
 }

@@ -30,8 +30,13 @@
    "id": "proxmox:1",
    "field": "title",
    "match": "^.*Proxmox Virtual Environment$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/proxmox/pve-manager at 354dda55e7dd, www/index.html.tpl:7: <title>[% nodename %] - Proxmox Virtual Environment</title>",
+   "examples": [
+    {
+     "value": "pve1 - Proxmox Virtual Environment"
+    }
+   ]
   },
   {
    "id": "proxmox:2",
@@ -90,8 +95,13 @@
     ]
    },
    "unverified": true,
-   "basis": "docs",
-   "evidence": "https://pve.proxmox.com/pve-docs/pve-admin-guide.html",
+   "basis": "source",
+   "evidence": "github.com/proxmox/pve-manager at 354dda55e7dd, www/index.html.tpl:7: <title>[% nodename %] - Proxmox Virtual Environment</title> (the page served at /)",
+   "examples": [
+    {
+     "value": "pve1 - Proxmox Virtual Environment"
+    }
+   ],
    "legacy": [
     "identify-paths:proxmox-ve"
    ]
@@ -101,8 +111,13 @@
    "field": "cert.issuer",
    "match": "CN=Proxmox Virtual Environment|O=PVE Cluster Manager CA",
    "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/proxmox/pve-cluster at c19303618e70, src/PVE/Cluster/Setup.pm:462: \"/CN=Proxmox Virtual Environment/OU=$uuid_str/O=PVE Cluster Manager CA/\",",
+   "examples": [
+    {
+     "value": "CN=Proxmox Virtual Environment,OU=0123,O=PVE Cluster Manager CA"
+    }
+   ],
    "legacy": [
     "hinterland:b:x-proxmox"
    ]

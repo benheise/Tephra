@@ -19,8 +19,13 @@
    "id": "october-cms:1",
    "field": "cookie",
    "match": "^october_session$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/octobercms/october at 45ec398752bb, config/session.php:130: 'cookie' => env('SESSION_COOKIE', 'october_session'),",
+   "examples": [
+    {
+     "value": "october_session"
+    }
+   ]
   }
  ]
 }

@@ -20,8 +20,13 @@
    "id": "directus:1",
    "field": "header:x-powered-by",
    "match": "^Directus",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "source",
+   "evidence": "github.com/directus/directus at d104ddba0400, api/src/app.ts:232: res.setHeader('X-Powered-By', 'Directus');",
+   "examples": [
+    {
+     "value": "Directus"
+    }
+   ]
   }
  ]
 }

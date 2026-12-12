@@ -27,8 +27,13 @@
    "field": "header:server",
    "match": "^GoAhead",
    "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/embedthis/goahead at 7f83c7855f74, src/http.c:3448: websWriteHeader(wp, \"Server\", \"GoAhead-http\");",
+   "examples": [
+    {
+     "value": "GoAhead-http"
+    }
+   ],
    "legacy": [
     "hinterland:b:goahead"
    ]

@@ -53,8 +53,13 @@
    "roles": [
     "mgmt"
    ],
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "source",
+   "evidence": "github.com/proxmox/pve-manager at 354dda55e7dd, www/index.html.tpl:7: <title>[% nodename %] - Proxmox Virtual Environment</title> (the page at /, port 8006)",
+   "examples": [
+    {
+     "value": "pve1 - Proxmox Virtual Environment"
+    }
+   ],
    "legacy": [
     "hinterland:b:t-proxmox"
    ]

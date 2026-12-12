@@ -1999,6 +1999,16 @@
    "evidence": "github.com/proxmox/pve-manager at 354dda55e7dd, www/index.html.tpl:7: <title>[% nodename %] - Proxmox Virtual Environment</title>",
    "reviewed": "2026-12-12"
   },
+  "proxmox:3": {
+   "patterns_sha256": "c3dfe043d5e15e0a6c61ab6929f76acc6d44490eaf67168a1aaa7c0034e6be3e",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "github.com/proxmox/pve-manager at 354dda55e7dd, www/index.html.tpl:7: <title>[% nodename %] - Proxmox Virtual Environment</title> (the page at /, port 8006)",
+   "reviewed": "2026-12-12"
+  },
   "proxmox:5": {
    "patterns_sha256": "911d4fb325079af92af3e65fdfb7623aa4b786bf51aa610c3511de7a21a7dfa2",
    "kinds": [

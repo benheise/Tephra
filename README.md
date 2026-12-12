@@ -59,8 +59,8 @@ and a vendoring path with a checksum check. What the seed is and is not:
 - **Seed:** Geophone's 656 technologies, Hinterland's built-in rules and its version rules (container, source,
   WordPress-lab and CDN-path evidence), and the 27 identify-paths entries, merged by CPE and name. 472 CPEs, all found
   in the NVD CPE dictionary (13 are deprecated there; their successors were added beside them).
-- **Basis:** 198 rules `lab`, 145 `source`, 127 `npm`, 706 `docs`, 40 `observed` (a production service the vendor
-  runs, fetched with a plain request), and 382 `unrecorded` (Hinterland's built-ins, whose kind of evidence the pack
+- **Basis:** 198 rules `lab`, 146 `source`, 127 `npm`, 706 `docs`, 40 `observed` (a production service the vendor
+  runs, fetched with a plain request), and 381 `unrecorded` (Hinterland's built-ins, whose kind of evidence the pack
   did not record). The overlap check is the control for those.
 - **Overlap check, first run** (`docs/reports/overlap-2026-12-12.md`): 227 rules were identical to an upstream
   pattern after normalisation and 195 shared a literal run of 24+ characters (422 findings, 416 rules after the

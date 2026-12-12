@@ -18,6 +18,15 @@ duplicate, or replaced by a generated CDN rule; the ID goes to `data/retired.jso
 Basis of the 329 confirmed and rewritten rules now: 132 `source`, 95 `lab`, 57 `docs`, 40 `observed`, 5 `npm`. Before
 the review the same 416 rules were 256 `docs`, 121 `unrecorded`, 35 `lab`, 3 `source`, 1 `npm`.
 
+## Second run
+
+The Overlap workflow ran again on the reviewed library (commit 985256b, the same pinned upstream commits): 105,424
+upstream patterns, 319 findings, none failing. 318 were covered by the allowances above; the 11 allowances that
+matched nothing belong to rewritten rules that no longer overlap. One finding was new: `proxmox:3` (title, shared
+literal), a Hinterland rule that became its own ID when the seed split Proxmox VE from Proxmox Backup Server. It was
+confirmed from Proxmox's source (`pve-manager` `www/index.html.tpl`, line 7) and allowed like the others, which
+makes 330 allowances.
+
 ## How each kind of evidence was gathered
 
 - **Lab** (`lab`): the product's own image or package, run or unpacked here, never a third-party build. Each
@@ -44,10 +53,10 @@ against the generated rule.
 
 ## Allowances are tied to the reviewed pattern
 
-`tools/overlap/allow.json` holds one entry for each confirmed or rewritten rule (329): the kinds of overlap it
-covers, the basis, the evidence, the review date and `patterns_sha256`, a hash of the rule's field and patterns as
-reviewed. `check.py` honours an entry only while the hash matches, so editing a rule's pattern lapses its
-allowance and the next overlap run flags it again. `check.py --verify-allow` checks the entries against the
+`tools/overlap/allow.json` holds one entry for each confirmed or rewritten rule (329, plus `proxmox:3` from the
+second run): the kinds of overlap it covers, the basis, the evidence, the review date and `patterns_sha256`, a hash
+of the rule's field and patterns as reviewed. `check.py` honours an entry only while the hash matches, so editing a
+rule's pattern lapses its allowance and the next overlap run flags it again. `check.py --verify-allow` checks the entries against the
 library without any upstream data (every allowed rule exists, every hash is current), and CI runs it.
 
 ## Limits and things not done
@@ -330,6 +339,7 @@ now; a retired rule has none. The evidence for each confirmed or rewritten rule 
 | `prometheus:1` | `title` | identical | confirmed | `lab` |  |
 | `prometheus:3` | `title` | shared-literal | confirmed | `lab` |  |
 | `proxmox:1` | `title` | shared-literal | confirmed | `source` |  |
+| `proxmox:3` | `title` | shared-literal | confirmed | `source` | found in the second run |
 | `proxmox:5` | `path:/.title` | shared-literal | confirmed | `source` |  |
 | `proxmox:6` | `cert.issuer` | shared-literal | confirmed | `source` |  |
 | `quantcast:1` | `script` | shared-literal | confirmed | `docs` |  |

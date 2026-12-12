@@ -34,7 +34,12 @@
    "field": "cookie",
    "match": "^MATOMO_SESSID$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "lab capture of lab:mirror.gcr.io/library/matomo@sha256:c910520f0006f49d7e7679dfcd22f9e593b237c0a3761a7a6dbb20ed6b710e3b, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-matomo.json)",
+   "examples": [
+    {
+     "value": "MATOMO_SESSID"
+    }
+   ]
   },
   {
    "id": "matomo:4",

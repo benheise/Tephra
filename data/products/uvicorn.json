@@ -22,8 +22,13 @@
    "id": "uvicorn:1",
    "field": "header:server",
    "match": "(?i)^uvicorn$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: uvicorn 0.56.0 (PyPI) serving a minimal ASGI app answers with server: uvicorn; uvicorn/config.py:499 adds (b\"server\", b\"uvicorn\") to the default headers",
+   "examples": [
+    {
+     "value": "uvicorn"
+    }
+   ]
   },
   {
    "id": "uvicorn:2",

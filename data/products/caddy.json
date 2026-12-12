@@ -20,15 +20,25 @@
    "field": "header:server",
    "match": "(?i)^caddy$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "lab capture of lab:mirror.gcr.io/library/caddy@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-caddy.json)",
+   "examples": [
+    {
+     "value": "Caddy"
+    }
+   ]
   },
   {
    "id": "caddy:2",
    "field": "header:server",
    "match": "^Caddy",
    "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/caddy@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-caddy.json)",
+   "examples": [
+    {
+     "value": "Caddy"
+    }
+   ],
    "legacy": [
     "hinterland:b:caddy"
    ]

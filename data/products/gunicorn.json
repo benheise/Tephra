@@ -30,8 +30,13 @@
    "field": "header:server",
    "match": "^gunicorn(?:/(?P<v>[0-9.]+))?",
    "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/dpage/pgadmin4@sha256:be5b963a2c81bef2aef121e88d0258842b9594f096d83eb95ab6b11f071e1077, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-pgadmin.json)",
+   "examples": [
+    {
+     "value": "gunicorn"
+    }
+   ],
    "legacy": [
     "hinterland:b:gunicorn"
    ]

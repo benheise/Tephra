@@ -1,6 +1,86 @@
 {
  "_note": "Rules the overlap check flagged whose pattern was confirmed or rewritten from primary evidence (CLEAN-ROOM.md, section 5; docs/reports/overlap-review-2026-12-12.md). Each entry: the kinds of overlap it covers, the basis and evidence, the review date and patterns_sha256, the hash of the rule's field and patterns as reviewed (tools/overlap/check.py pattern_hash). An allowance lapses when the pattern changes; check.py --verify-allow reports stale entries.",
  "rules": {
+  "atlassian-crowd:1": {
+   "patterns_sha256": "7f9ab81767405c408059d4d6f18f0d10505c00ae0bb8b1367c51d22509da1f9a",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab, atlassian/crowd@sha256:8929c91d3c1253e46ada31b84b0f21bfec651c30dea002c263dad795399fa320 (Crowd 8.0.0), product files (the endpoint answers 503 until a licensed setup, which the lab did not complete): crowd-server-8.0.0.jar (sha256 32d21b23…) CrowdHostApplication.getType() returns CrowdApplicationType, and applinks-plugin 12.0.6 defines CrowdApplicationTypeImpl TYPE_ID = new TypeId(\"crowd\"). The manifest format (<typeId>, then <version>) is the bundled applinks plugin's, seen live on Bitbucket 11.0.0 in the lab and on Atlassian's own Jira and Confluence",
+   "reviewed": "2026-12-12"
+  },
+  "bamboo:4": {
+   "patterns_sha256": "89e210f6dbeea63abeee1b9afd1f821f2b8df394636aafb818ec46602dc99aaf",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab, atlassian/bamboo@sha256:65f368fb89fc5b5b28fbde261c8e64a0c35bbb4d8929855cbf0fd2edb0c8ddab (Bamboo 13.0.3), product files (the manifest needs a licensed setup, which the lab did not complete): atlassian-bamboo-core-13.0.3.jar (sha256 55698c7a…) BambooHostApplication.getType() returns BambooApplicationType, and the bundled applinks-plugin-12.0.6.jar (sha256 17c68195…) defines BambooApplicationTypeImpl TYPE_ID = new TypeId(\"bamboo\"). The manifest format (<typeId>, then <version>) is the bundled applinks plugin's, seen live on Bitbucket 11.0.0 in the lab and on Atlassian's own Jira and Confluence",
+   "reviewed": "2026-12-12"
+  },
+  "bitbucket-server:1": {
+   "patterns_sha256": "54f33dda095df687112a509a25458a5ac34b268fea22b66fccbac5dd129377f1",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab, atlassian/bitbucket@sha256:53da10e52f46fd2ca4ca690b21b8c5a91461a9f70d1fa6e32286e08ca6d628f4 (Bitbucket 11.0.0), setup and /login pages (setup wizard not completed): <meta name=\"application-name\" content=\"Bitbucket\">",
+   "reviewed": "2026-12-12"
+  },
+  "bitbucket-server:4": {
+   "patterns_sha256": "67bebc588f2ec80076ca792fbeb63f50f9f35f1b5e594fe6cf6f9739ebae1ea7",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab, atlassian/bitbucket@sha256:53da10e52f46fd2ca4ca690b21b8c5a91461a9f70d1fa6e32286e08ca6d628f4 (Bitbucket 11.0.0): GET /rest/applinks/1.0/manifest answered <name>Bitbucket</name><typeId>stash</typeId><version>11.0.0</version>",
+   "reviewed": "2026-12-12"
+  },
+  "bold-page-builder:1": {
+   "patterns_sha256": "4c7fe97096280500b5eb357fa46105bd37efde2c5aeeb6ec68404eba72ede011",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; bold-page-builder 5.9.13 loads css/front_end/content_elements.crush.css and content_elements_misc/js/content_elements.js with ?ver=5.9.13",
+   "reviewed": "2026-12-12"
+  },
+  "caddy:1": {
+   "patterns_sha256": "4986188d884281e9321f1f0d73360bf7ce9bf848eb4fbbb04b8497827227efd8",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/caddy@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-caddy.json)",
+   "reviewed": "2026-12-12"
+  },
+  "caddy:2": {
+   "patterns_sha256": "f902fde2257663a5fbc3eb2e624644025eec58bf77afaac851bba22c19d48213",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/caddy@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-caddy.json)",
+   "reviewed": "2026-12-12"
+  },
+  "centos-linux:1": {
+   "patterns_sha256": "bdd0c5e91b21920607169ebecef01db5458cd0b1a8b31998957400971489dd6f",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: centos@sha256:be65f488b7764ad3638f236b7b515b3678369a5124c47b8d32916d6487418ea4 (centos:7, packages from vault.centos.org) with httpd-2.4.6-99.el7.centos.1: Server: Apache/2.4.6 (CentOS). CentOS Stream 9 (quay.io/centos/centos@sha256:712c1f756bf584e0cdb32c8455040904dee860b4b06167aa6c8bebabd34a7b39) sends Apache/2.4.62 (CentOS Stream), which this rule does not claim",
+   "reviewed": "2026-12-12"
+  },
   "cloudflare-insights:1": {
    "patterns_sha256": "063769e2f783e3fdf293b6a8cde2710e94e94a7fd8df7d3f5cf9bf2906e63454",
    "kinds": [
@@ -11,6 +91,37 @@
    "evidence": "vendor installation snippet at https://developers.cloudflare.com/web-analytics/get-started/ (retrieved 2026-12-12)",
    "reviewed": "2026-12-12"
   },
+  "confluence:6": {
+   "patterns_sha256": "318bb549177cb10335c23d41f8ce63a39ae520d57411e83c6b778aba2a99a039",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab, atlassian/confluence@sha256:49e44bd9e26493e45c2582d8746a0b2ca3cb8b74c9ad045a477a1b2f651991e4 (Confluence 11.1.0), setup page: <meta name=\"ajs-version-number\" content=\"11.1.0\">; observed on https://confluence.atlassian.com/dashboard.action: <meta name=\"ajs-version-number\" content=\"9.2.28\">",
+   "reviewed": "2026-12-12"
+  },
+  "consul:1": {
+   "patterns_sha256": "d0293adfa3cdb6bbd04815e604c176f462a40609673e74750b0da63473942f92",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/hashicorp/consul@sha256:a88c5e1c766c8060c70310127b045ab9073b97e7bbeb81da63906c8e23738e04, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-consul.json)",
+   "reviewed": "2026-12-12"
+  },
+  "consul:2": {
+   "patterns_sha256": "4b393319afd35bf392bcbba9457f92eb9717b4030c8e5662ec61a1dfac356066",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/hashicorp/consul@sha256:a88c5e1c766c8060c70310127b045ab9073b97e7bbeb81da63906c8e23738e04, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-consul.json)",
+   "reviewed": "2026-12-12"
+  },
   "cookieyes:1": {
    "patterns_sha256": "b16573ea7ca58b4352a1c0684d5e3b26bc9016206f75f739c087f69b6254b588",
    "kinds": [
@@ -19,6 +130,36 @@
    "action": "confirmed",
    "basis": "docs",
    "evidence": "CookieYes documentation, 'How to Add Cookie Banner on Gatsby Website' (cookieyes.com/documentation/cookie-banner-on-gatsby/): the installation script tag is src='https://cdn-cookieyes.com/client_data/XXXXXXXX/script.js', XXXXXXXX being the website key",
+   "reviewed": "2026-12-12"
+  },
+  "couchdb:2": {
+   "patterns_sha256": "776cdef61a52c5882414c4bc89834c80bd414edbee8e2305f72961d7c63e6c0c",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/couchdb@sha256:0ba6b4b8dd823232185fa2c7de04634b925be62f97c9b7cbece7dd9119470e17, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-couchdb.json)",
+   "reviewed": "2026-12-12"
+  },
+  "cowboy:1": {
+   "patterns_sha256": "75f9935812c12643911ca7b2137621e1d4bc0a67f78c27ebf3ef00b1b7680949",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/rabbitmq@sha256:e9c134e8b52728c318298028ece105cee663df795de370155869843fcdd04a1a, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-rabbitmq.json)",
+   "reviewed": "2026-12-12"
+  },
+  "cowboy:2": {
+   "patterns_sha256": "18606cc419a43f24a1218fe29eefe73342201a9f8e8bdf8582e320ac96f07d76",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/rabbitmq@sha256:e9c134e8b52728c318298028ece105cee663df795de370155869843fcdd04a1a, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-rabbitmq.json)",
    "reviewed": "2026-12-12"
   },
   "datadog-rum:1": {
@@ -42,6 +183,37 @@
    "evidence": "DataTables CDN index https://cdn.datatables.net/ (retrieved 2026-12-12) lists cdn.datatables.net/3.1.8/js/dataTables.min.js; cdnjs, jsDelivr and unpkg URLs are read by the generated datatables:cdn rule (package names checked 2026-12-12: npm registry datatables.net (latest 3.1.8, repository git+https://github.com/DataTables/DataTablesSrc.git); cdnjs registry datatables (latest 2.3.7, repository https://github.com/DataTables/DataTables.git))",
    "reviewed": "2026-12-12"
   },
+  "debian-linux:2": {
+   "patterns_sha256": "207db0b0792cffa6770473506be28e6e5680a437e599554d1fd603d69961fc84",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: debian@sha256:a32b8984739287d78c4783b0825bdaaad187d157b16a98e0c0c5e5f2675d81fa (debian:stable) with the apache2 package (Apache/2.4.72 (Debian)): GET / has <title>Apache2 Debian Default Page: It works</title>",
+   "reviewed": "2026-12-12"
+  },
+  "default-page:1": {
+   "patterns_sha256": "cae66209dc6c725d8974f41b35e3326629720a1a5a05bf744c3c2363c6ead532",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: the stock test page served by httpd and by nginx (both packages install the same page) has <title>Test Page for the HTTP Server on Red Hat Enterprise Linux</title> on registry.access.redhat.com/ubi9/ubi@sha256:b53a088876cc7b894a4facb45f9e9833bd13f33c017208932ad24d263314c7b9 (redhat-logos-httpd-90.6), \"Test Page for the HTTP Server on AlmaLinux\" on almalinux@sha256:02df05719ef287ebd0df0a1eedb9172a00bd70703aed7b25660e426b8e0d6047, \"Test Page for the HTTP Server on Fedora\" on fedora@sha256:a7d72ba2745b100a3351087472e5ee7b2450af7cf331e7673007e3817612839c, \"HTTP Server Test Page powered by: Rocky Linux\" on rockylinux@sha256:03303863808e9cd79f0c58c833db3e5f9cde9f2abe16804a267b05dc54af86e4, \"HTTP Server Test Page\" on quay.io/centos/centos@sha256:712c1f756bf584e0cdb32c8455040904dee860b4b06167aa6c8bebabd34a7b39 and \"Apache HTTP Server Test Page powered by CentOS\" on centos@sha256:be65f488b7764ad3638f236b7b515b3678369a5124c47b8d32916d6487418ea4. No distribution in the lab titles its page \"Welcome to ...\", so the rule now names the observed titles",
+   "reviewed": "2026-12-12"
+  },
+  "docker-engine-api:2": {
+   "patterns_sha256": "9a17b606f40b14522f6feca43f160c965faeaf4f6b82b162ee0fe644a12e581a",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: Docker Engine - Community 29.10.1 (the lab host daemon): GET /version answers {\"Platform\":{\"Name\":\"Docker Engine - Community\"},\"Version\":\"29.10.1\",\"ApiVersion\":\"1.57\",...}",
+   "reviewed": "2026-12-12"
+  },
   "ecwid:1": {
    "patterns_sha256": "657883c9b5166b12581c58c0811b803ea8224e7973c766bc01e2eebc1790be83",
    "kinds": [
@@ -50,6 +222,27 @@
    "action": "confirmed",
    "basis": "docs",
    "evidence": "Ecwid developer docs, 'Dynamic loading for storefront widget' (docs.ecwid.com/api-reference/rest-api/storefront-widget-details/dynamic-loading-for-storefront-widget): script.src = 'https://app.ecwid.com/script.js?1003' (1003 is the demo store ID)",
+   "reviewed": "2026-12-12"
+  },
+  "express:1": {
+   "patterns_sha256": "3643f7e60c8d9e78341265de2c4cfdfb34127ccad490cfb1e83a159aecc3f236",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/ghost@sha256:a0506f3f05f5bdc6c950c5113cdcdb1e1f96fbf15f6dc0a39fc093c25348bdb5, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-ghost.json)",
+   "reviewed": "2026-12-12"
+  },
+  "fedora:1": {
+   "patterns_sha256": "7fb56b942f65e6910c2b884be948086a224f9d599f690c9ec5ecc32da66c89ce",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: fedora@sha256:a7d72ba2745b100a3351087472e5ee7b2450af7cf331e7673007e3817612839c (fedora:latest, Fedora 45) with httpd-2.4.71-1.fc45: Server: Apache/2.4.71 (Fedora Linux). Fedora builds the platform string from os-release NAME, now \"Fedora Linux\", so the old \\(Fedora\\) no longer matches",
    "reviewed": "2026-12-12"
   },
   "firebase:1": {
@@ -70,6 +263,48 @@
    "action": "confirmed",
    "basis": "docs",
    "evidence": "vendor installation snippet at https://developers.freshchat.com/web-sdk/ (retrieved 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "gitea:3": {
+   "patterns_sha256": "fdd86e722daf8f035442960fd86b8a7a40b6d3e4de4dc1f2cc7ee8ad9a6ef2bb",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/gitea/gitea@sha256:aa90e8f00b755b0d665214ab9c14447ea44d3190dbe6b6d0cb46cd9c4f55d309, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-gitea.json)",
+   "reviewed": "2026-12-12"
+  },
+  "glassfish:1": {
+   "patterns_sha256": "4de85410b50d78e5736f5efd338e571b2db8c86a8de970ada452e154a1836662",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: Eclipse GlassFish 5.1.0 (Maven Central org.glassfish.main.distributions:glassfish:5.1.0 zip, sha1 270c2b26daa3ccb6c3ea0c80579f7e9774c3763f, on eclipse-temurin:8-jdk@sha256:79858ffa9e993df822562517e2503ad03efd1743288ebdeeb2ac198e17a522bc) sends Server: GlassFish Server Open Source Edition  5.1.0 and X-Powered-By: Servlet/3.1 JSP/2.3 (GlassFish Server Open Source Edition  5.1.0  Java/Temurin/1.8); ghcr.io/eclipse-ee4j/glassfish (sha256:6639e57cd8700f780d11882577a62d0a79eeb77e34c838b7a2903f83d3a4fe70) sends Server: Eclipse GlassFish 8.0.5 and X-Powered-By: Servlet/6.1 JSP/4.0(Eclipse GlassFish 8.0.5 Java/Eclipse Adoptium/21). The rule takes both product names",
+   "reviewed": "2026-12-12"
+  },
+  "glassfish:2": {
+   "patterns_sha256": "33c2b2f476552af3c2567295ffe695575358187314882760daabb577bf47cca6",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: Eclipse GlassFish 5.1.0 (Maven Central org.glassfish.main.distributions:glassfish:5.1.0 zip, sha1 270c2b26daa3ccb6c3ea0c80579f7e9774c3763f, on eclipse-temurin:8-jdk@sha256:79858ffa9e993df822562517e2503ad03efd1743288ebdeeb2ac198e17a522bc) sends Server: GlassFish Server Open Source Edition  5.1.0 and X-Powered-By: Servlet/3.1 JSP/2.3 (GlassFish Server Open Source Edition  5.1.0  Java/Temurin/1.8); ghcr.io/eclipse-ee4j/glassfish (sha256:6639e57cd8700f780d11882577a62d0a79eeb77e34c838b7a2903f83d3a4fe70) sends Server: Eclipse GlassFish 8.0.5 and X-Powered-By: Servlet/6.1 JSP/4.0(Eclipse GlassFish 8.0.5 Java/Eclipse Adoptium/21). The rule takes both product names",
+   "reviewed": "2026-12-12"
+  },
+  "godaddy-coblocks:1": {
+   "patterns_sha256": "a8841afc7f1fb3b89aaf5a56257d89985dd052c52f8b3a06b4f1f955eb0258c4",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; coblocks 3.1.17 loads dist/js/coblocks-animation.js?ver=3.1.17 (other coblocks files carry a content hash or the GoDaddy styles library's 2.0.2)",
    "reviewed": "2026-12-12"
   },
   "google-ad-manager:1": {
@@ -133,6 +368,16 @@
    "evidence": "vendor installation snippet at https://cloud.google.com/recaptcha/docs/instrument-web-pages (retrieved 2026-12-12)",
    "reviewed": "2026-12-12"
   },
+  "grafana:4": {
+   "patterns_sha256": "c61b78f51c60fecdfb5c7aa4673329e09c4ac20c9ea5313303f20178fe035335",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/grafana/grafana-oss@sha256:5dad0df181cb644a14e13617b913b261a54f7d4fd4510721dba420929f35bea2, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-grafana.json)",
+   "reviewed": "2026-12-12"
+  },
   "gtm:1": {
    "patterns_sha256": "1537badf6eeacce3a35ad81756e02b345a9df5720b8d8f30734de4af49d2ff75",
    "kinds": [
@@ -141,6 +386,27 @@
    "action": "confirmed",
    "basis": "docs",
    "evidence": "Google Tag Manager help \"Get started with Tag Manager\" https://support.google.com/tagmanager/answer/14847097 (retrieved 2026-12-12): <script async src=\"https://www.googletagmanager.com/gtm.js?id=GTM-AB12CDE3\">",
+   "reviewed": "2026-12-12"
+  },
+  "gunicorn:2": {
+   "patterns_sha256": "4cb0c5ac3c632b8e6cf1bb186a55161231abc8f7f36917a3e09f44df2be0ba4b",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/dpage/pgadmin4@sha256:be5b963a2c81bef2aef121e88d0258842b9594f096d83eb95ab6b11f071e1077, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-pgadmin.json)",
+   "reviewed": "2026-12-12"
+  },
+  "gutenberg:1": {
+   "patterns_sha256": "d45461e0a016e19ed859030532aed49215721fe307b5ce940ea49f6e744ec3b7",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; gutenberg 24.6.0 loads build/styles/block-library/navigation/style.min.css?ver=24.6.0 on the front end (its script modules carry content hashes); the old pattern named build/components/style.css, an editor-only stylesheet",
    "reviewed": "2026-12-12"
   },
   "hotjar:1": {
@@ -153,6 +419,17 @@
    "evidence": "Hotjar's own package @hotjar/browser 1.0.9 (npm; repository github.com/hotjar/hotjar-js) loads \"https://static.hotjar.com/c/hotjar-\" + site id (checked 2026-12-12)",
    "reviewed": "2026-12-12"
   },
+  "iis:3": {
+   "patterns_sha256": "e9ac33fa2070e2595cb97304f8b8174f01574c9fd107f98663901d112721fc25",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Lab, product files: mcr.microsoft.com/windows/servercore/iis:windowsservercore-ltsc2022 (manifest sha256:aaecd2cb1009530e029b3edcc4bc1a39108c717603c289bfccb2f621bc5661e6), IIS layer sha256:dea84bb8…, Files/inetpub/wwwroot/iisstart.htm (sha256 557b5e90…): <title>IIS Windows Server</title>. The other titles in the old pattern (IIS Windows, IIS7, IIS8, Microsoft Internet Information Services N) have no primary source and are dropped",
+   "reviewed": "2026-12-12"
+  },
   "intercom:1": {
    "patterns_sha256": "13cdadd535c15ab21b0b7c49f346721a7eadaba0eabdb6195af6f73546e35177",
    "kinds": [
@@ -161,6 +438,77 @@
    "action": "confirmed",
    "basis": "docs",
    "evidence": "vendor installation snippet at https://developers.intercom.com/installing-intercom/web/installation (retrieved 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "jellyfin:1": {
+   "patterns_sha256": "7510492255e45037c4a98d049a8f9c46a73f9b77577e664b1dfe55eee1b485ff",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/jellyfin/jellyfin@sha256:fea863d0cd9ec445985d9c75fc6ed64e38a1d2766cf0c250a33d553f4fc1b771, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-jellyfin.json)",
+   "reviewed": "2026-12-12"
+  },
+  "jellyfin:2": {
+   "patterns_sha256": "0d678b3b6411f81a93ed7f2098634c786c46c74399804bf6dc049dc845c5d75a",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/jellyfin/jellyfin@sha256:fea863d0cd9ec445985d9c75fc6ed64e38a1d2766cf0c250a33d553f4fc1b771, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-jellyfin.json)",
+   "reviewed": "2026-12-12"
+  },
+  "jenkins:4": {
+   "patterns_sha256": "ee0f06e7b11e5609a6696cd4b8db9224321791cdb0ea62941ccbaf9d91abd6b7",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/jenkins/jenkins@sha256:161ec15b027ea80911256552191034bf2aaede1aa39dd06ca1fef60d9b585be5, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-jenkins.json)",
+   "reviewed": "2026-12-12"
+  },
+  "jupyter:2": {
+   "patterns_sha256": "eff09bfc68d3ca5f8d0128570eb2d969dcdf1fba7b69ecc81ef937ab1091c4ca",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: JupyterLab 4.6.7 (PyPI) /lab has <title>JupyterLab</title>; a missing page has <title>Jupyter Server</title>. github.com/jupyter/notebook branch 6.5.x at 633c5be992a7: notebook/templates/page.html:7 <title>{% block title %}Jupyter Notebook{% endblock %}</title>, notebook/tree/handlers.py:35 'Home Page - Select or create a notebook'. JupyterHub is its own product (jupyterhub:1), so its title is dropped here; Notebook 7's home page title is the bare word Home and is not matched",
+   "reviewed": "2026-12-12"
+  },
+  "kestrel:1": {
+   "patterns_sha256": "779a1597f307a12a7e102bacc7e6eac7d5d563a2fa23f70029aec053433c3569",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/jellyfin/jellyfin@sha256:fea863d0cd9ec445985d9c75fc6ed64e38a1d2766cf0c250a33d553f4fc1b771, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-jellyfin.json)",
+   "reviewed": "2026-12-12"
+  },
+  "kestrel:2": {
+   "patterns_sha256": "3af740b10881a12bf0074b4006f00110241a0c82c0ca32c51584bceb3b4a6fd0",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/jellyfin/jellyfin@sha256:fea863d0cd9ec445985d9c75fc6ed64e38a1d2766cf0c250a33d553f4fc1b771, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-jellyfin.json)",
+   "reviewed": "2026-12-12"
+  },
+  "kong:5": {
+   "patterns_sha256": "268036e992686c9556d81d6175a42fe40406886172b97536475a18f15554199b",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/kong@sha256:68befe568d7fa6b97106cce18c619659529a065c6ae9d7717b77e906bf216e9e, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-kong.json)",
    "reviewed": "2026-12-12"
   },
   "launchdarkly:1": {
@@ -184,6 +532,16 @@
    "evidence": "LinkedIn Help https://www.linkedin.com/help/lms/answer/a425696 (retrieved 2026-12-12) names snap.licdn.com as the Insight Tag's domain; LinkedIn Business https://business.linkedin.com/advertise/ads/insight-tag says the tag downloads insight.min.js. No LinkedIn page shows the full path, so the rule now asks for only those two facts",
    "reviewed": "2026-12-12"
   },
+  "litespeed:1": {
+   "patterns_sha256": "8e42152b77cd71726fd64abb5d6d10595deffc6feb3fe8897b51968a6a22f994",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: litespeedtech/openlitespeed (sha256:63d86d6d43ce7d05adb49d23c662636a0dc02b30e89fa55a6e761775e4ccb9bf): GET / on port 8088 answers server: LiteSpeed",
+   "reviewed": "2026-12-12"
+  },
   "mailchimp:1": {
    "patterns_sha256": "ff43fa7d2bdb82cbe4f3b369df6cd214ff312962af6a77b21564da64cb3b3f66",
    "kinds": [
@@ -205,6 +563,87 @@
    "evidence": "downloads.mailchimp.com (Mailchimp's host, CloudFront in front of S3) and the S3 path s3.amazonaws.com/downloads.mailchimp.com serve the same /js/mc-validate.js, byte for byte (143,249 bytes, sha256 b15aceb04dbf5604...; Server: AmazonS3; observed 2026-12-12), and /js/signup-forms/popup/unique-methods/embed.js comes from the same host. No Mailchimp page documents the URL, so the rule rests on the vendor-owned host; the S3 path form is added because the bucket carries the host's name and content",
    "reviewed": "2026-12-12"
   },
+  "matomo:3": {
+   "patterns_sha256": "090b5fb67b91f2f3a1ec0ce76d6da7c74acac31e2e31796ae090f6c4b9f09dee",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/matomo@sha256:c910520f0006f49d7e7679dfcd22f9e593b237c0a3761a7a6dbb20ed6b710e3b, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-matomo.json)",
+   "reviewed": "2026-12-12"
+  },
+  "metabase:1": {
+   "patterns_sha256": "7d93e2cfbd6517b022e3c703ac3e03dce020d89a1f5b52c4215ee0d6a08357ee",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/metabase/metabase@sha256:01a2ae58116243d53aec7989cc51f8d650582ea4c8a9104320f9e3ad2201a031, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-metabase.json)",
+   "reviewed": "2026-12-12"
+  },
+  "mikrotik-routeros:1": {
+   "patterns_sha256": "c1defc66eda0b60d9000f3145445917a0df0356b2f9acf31b193af77fa7f52f5",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Lab, MikroTik's chr-6.49.18.img.zip (download.mikrotik.com, sha256 35564cf6…) booted under QEMU: WebFig answers <title>RouterOS router configuration page</title>; observed 2026-12-12 on MikroTik's demo routers https://demo.mt.lv/ and https://demo2.mt.lv/ (RouterOS 7 WebFig): <title>RouterOS</title>",
+   "reviewed": "2026-12-12"
+  },
+  "mini-httpd:2": {
+   "patterns_sha256": "779b8b6408e62092398c159a3b5d0fea720a978b3b304f270ac3288baf56a912",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab, debian@sha256:a32b8984739287d78c4783b0825bdaaad187d157b16a98e0c0c5e5f2675d81fa with Debian package mini-httpd 1.30-13: Server: mini_httpd/1.30 26Oct2018",
+   "reviewed": "2026-12-12"
+  },
+  "mongodb:1": {
+   "patterns_sha256": "1f41f3e3b6af8d1dc1a523ff8ee4e3caa06f033684da78a23194f9edf22394e9",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: an HTTP GET to the driver port 27017 answers \"It looks like you are trying to access MongoDB over HTTP on the native driver port.\" on mongo:7.0 (mongo@sha256:3210401160ca092340cc794e2c26a428032b9b7b17cefc96a7e347d894bb1e02), mongo:6.0 (mongo@sha256:8b6d8f5bbedb25cb73517b65cf99f13aeb75ad5b157a56c479287a840bbad3ac) and mongo:4.4 (mongo@sha256:4be76f674fc4b27859816811b8baa3c51830eb1dbf4ca81a51e26b79edd662ef); mongo:8 closes the connection without it",
+   "reviewed": "2026-12-12"
+  },
+  "mysql:1": {
+   "patterns_sha256": "eb09bb0997403742f38afdef903cfbc0e0b7d4b096bc1df406ed1a8ab07e25ee",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: mysql:8.4 (mysql@sha256:32e5836cf9530d670b55a27114f647c7d6bca27efacb87b47f83b41e7362c378): the protocol-10 handshake on port 3306 carries the server version string 8.4.13",
+   "reviewed": "2026-12-12"
+  },
+  "n8n:2": {
+   "patterns_sha256": "dba51038f0e6f0a2b3468966bb280efa72afc734d36fe361336a6e5ec3500bb9",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/n8nio/n8n@sha256:9a233a6b05e1265c17b6969e4e8514529981cb2b9711c8b8e3d5be2b6b44eb03, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-n8n.json)",
+   "reviewed": "2026-12-12"
+  },
+  "nginx:2": {
+   "patterns_sha256": "f2b56c5e15b58747ce7a2750434e9061abbbe6862e6d0c23ecd2498c6c71b63c",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/nginx@sha256:15306c4d74667b1bc983f3683fd35331b2eceb1325c860df6905b568b3a0ebbb, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-nginx.json)",
+   "reviewed": "2026-12-12"
+  },
   "nuxt:2": {
    "patterns_sha256": "d46c3664a00268761db7299bc2649dda707ea22e23f6d6838648b78b59700026",
    "kinds": [
@@ -215,6 +654,56 @@
    "evidence": "@nuxt/schema 4.7.1 (npm) dist/index.mjs line 132: buildAssetsDir defaults to \"/_nuxt/\" (checked 2026-12-12); nuxt.com itself serves /_nuxt/ assets",
    "reviewed": "2026-12-12"
   },
+  "openresty:2": {
+   "patterns_sha256": "5ecc279e051384a7030406f0e07c3c103e675e01002740f26e9f997b8916e5c9",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/openresty/openresty@sha256:8994aa2aaab5f52fe4de69264af620b4b5da47dfd418e862bbcd931e11a60e83, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-openresty.json)",
+   "reviewed": "2026-12-12"
+  },
+  "php:5": {
+   "patterns_sha256": "0e7cab6453b26fcd9e0bf321426d38c0e7cbd0ff20b4308b1807d0e81f769281",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/adminer@sha256:ca19a3992ca910769482874ddea3420da330232d29b36586ee3a78e0766dbfa5, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-adminer.json)",
+   "reviewed": "2026-12-12"
+  },
+  "pixelyoursite:1": {
+   "patterns_sha256": "f6ec76d67c13b497fd2bdbc4571235267e092f27a80790d5cfe8c75575dbb657",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; pixelyoursite 11.4.9 loads dist/scripts/public.js?ver=11.4.9 (its bundled libraries carry their own versions: js.cookie 2.1.3, bind-first 0.2.3, sha256 0.11.0)",
+   "reviewed": "2026-12-12"
+  },
+  "prometheus:1": {
+   "patterns_sha256": "02ca26acba9dbe6e311ca8a733749c1dbe764f1d6628c4e8538a4703df30eddc",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/prom/prometheus@sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-prometheus.json)",
+   "reviewed": "2026-12-12"
+  },
+  "prometheus:3": {
+   "patterns_sha256": "5ed42e30ede0f464bfb5fe175a4056fb924975a2108378685f5a712065fff224",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/prom/prometheus@sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-prometheus.json)",
+   "reviewed": "2026-12-12"
+  },
   "quantcast:1": {
    "patterns_sha256": "6a17be31292f1e64d467345df74c05b3bcccd4de2ee1f83ea423316633160c72",
    "kinds": [
@@ -223,6 +712,68 @@
    "action": "confirmed",
    "basis": "docs",
    "evidence": "Quantcast Help Center, 'Installing Live Tag' (help.quantcast.com/docs/installing-q-pixel): elem.src = (document.location.protocol == 'https:' ? 'https://secure' : 'http://edge') + '.quantserve.com/quant.js'",
+   "reviewed": "2026-12-12"
+  },
+  "rabbitmq:1": {
+   "patterns_sha256": "797beaed9a3449dab9d52b5a9728d5d432cec25be782b3eda57be5364f786715",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/rabbitmq@sha256:e9c134e8b52728c318298028ece105cee663df795de370155869843fcdd04a1a, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-rabbitmq.json)",
+   "reviewed": "2026-12-12"
+  },
+  "rabbitmq:2": {
+   "patterns_sha256": "7de4c77a40b75e1bb1bbe54d735ffdabfa12a95d30f902b102758099583d35c8",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/rabbitmq@sha256:e9c134e8b52728c318298028ece105cee663df795de370155869843fcdd04a1a, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-rabbitmq.json)",
+   "reviewed": "2026-12-12"
+  },
+  "rails:1": {
+   "patterns_sha256": "1b6138bf4cecda6487d9ad6f1104fba6999340ea0594d139912cc8730cf6e0a2",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/redmine@sha256:fe0cf9a87d286d1a213298e2e592903b20724dd573b39622570b315853b0fd4a, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-redmine.json)",
+   "reviewed": "2026-12-12"
+  },
+  "red-hat-enterprise-linux:1": {
+   "patterns_sha256": "f88ff6c1f365bc15e5a5138f65e9d6f5896e2302a9b1657c51da77a5d7402aa2",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: registry.access.redhat.com/ubi9/ubi@sha256:b53a088876cc7b894a4facb45f9e9833bd13f33c017208932ad24d263314c7b9 (ubi9) with httpd-2.4.62-13.el9_9.10: Server: Apache/2.4.62 (Red Hat Enterprise Linux). The bare (Red Hat) form is dropped for want of evidence",
+   "reviewed": "2026-12-12"
+  },
+  "redmine:2": {
+   "patterns_sha256": "72e7ae7405f800b54ce54d7ebefee2324119236d27236a80b562ce5e2e1062e8",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/redmine@sha256:fe0cf9a87d286d1a213298e2e592903b20724dd573b39622570b315853b0fd4a, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-redmine.json)",
+   "reviewed": "2026-12-12"
+  },
+  "redmine:3": {
+   "patterns_sha256": "c0deb6e45596f6466dd21b13d9c45d6126f431adc1046cc91e2160199c7b4609",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "lab",
+   "evidence": "Conformance corpus case geophone-lab-redmine (lab: mirror.gcr.io/library/redmine@sha256:fe0cf9a87d286d1a213298e2e592903b20724dd573b39622570b315853b0fd4a, captured 2026-12-11): the footer reads Powered by <a target=\"_blank\" rel=\"noopener\" href=\"https://www.redmine.org/\">Redmine</a>; github.com/redmine/redmine at f04b986033d5, app/views/layouts/base.html.erb:157: Powered by <%= link_to Redmine::Info.app_name, Redmine::Info.url, :target => '_blank', :rel => 'noopener' %>. Rails writes href after the other attributes, so the old pattern (href first) never matched",
    "reviewed": "2026-12-12"
   },
   "segment:1": {
@@ -256,6 +807,26 @@
    "evidence": "Snowplow's wiki (github.com/snowplow/snowplow.wiki), setup-guide/common/Hosted-assets.md before commit 8fe271b3 (2020-09-30, 'Remove all references to Snowplow CDN'): the tracker is hosted at http(s)://d1fc8wv8zag5ca.cloudfront.net/2.10.2/sp.js against its full version; the host still answers (2026-12-12: /2.8.2/sp.js 301 to cdn.jsdelivr.net/gh/snowplow/sp-js-assets@2.8.2/sp.js). Version read from the path",
    "reviewed": "2026-12-12"
   },
+  "solr:1": {
+   "patterns_sha256": "fe6c49ee3b8da3977ca3a800a0888c1d74f078345aa2b0416372a8000484dd0d",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/solr@sha256:fe67954f49b5441ad006d802bb96eef212ac4c0f7772efe2551d1c05947b0b38, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-solr.json)",
+   "reviewed": "2026-12-12"
+  },
+  "solr:2": {
+   "patterns_sha256": "42c56b5737e540694fb30307778550ea2a3e69956023a6e2f8526c1dba277f91",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/solr@sha256:fe67954f49b5441ad006d802bb96eef212ac4c0f7772efe2551d1c05947b0b38, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-solr.json)",
+   "reviewed": "2026-12-12"
+  },
   "statcounter:1": {
    "patterns_sha256": "6bed5b12148ac6e52ca579202a7aeda5aa628d5dff2347e1d0f9ec6a1ca83c3f",
    "kinds": [
@@ -264,6 +835,86 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "StatCounter's official WordPress plugin (official-statcounter-plugin-for-wordpress, author StatCounter), tag 2.0.5 StatCounter-Wordpress-Plugin.php lines 253 and 257: src=http://www.statcounter.com/counter/counter.js and src=https://secure.statcounter.com/counter/counter.js; 2.2.0 uses https://www.statcounter.com/counter/counter.js",
+   "reviewed": "2026-12-12"
+  },
+  "tomcat:1": {
+   "patterns_sha256": "f9f2040678097fa745d63ceab87941a9e021aeb3db22f7e2c3d5a9537fb8701d",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: tomcat:7 (tomcat@sha256:f7d37d248d0eacec1e5995736234c9c22155626fcb27ea3ead13b9db24e698f7): Server: Apache-Coyote/1.1 (Tomcat 8.5 and later send no Server header by default)",
+   "reviewed": "2026-12-12"
+  },
+  "ubuntu-linux:1": {
+   "patterns_sha256": "eb3a462e7d1df2e576e7574a5b80445bb0aae4f431b4f10ae8061fb63f485b11",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: ubuntu@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391 (ubuntu:24.04) with the apache2 package: Server: Apache/2.4.58 (Ubuntu)",
+   "reviewed": "2026-12-12"
+  },
+  "ubuntu-linux:2": {
+   "patterns_sha256": "5815fea72c584f24c6f23f180f755592ae0bf32363ad0471992aa2e8508e0de7",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: ubuntu@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391 (ubuntu:24.04) with the apache2 package: GET / has <title>Apache2 Ubuntu Default Page: It works</title>",
+   "reviewed": "2026-12-12"
+  },
+  "unifi:1": {
+   "patterns_sha256": "b208620382d255d3855e78f8a820014e82836713caec10bedb8799991184fcf4",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab, product files from Ubiquiti's own downloads (fw-update.ubnt.com): UniFi Network Application 10.6.109 unix zip (sha256 6771ed35…), webapps/ROOT/app-unifi/index.html (served for /manage/*): <title>UniFi Network</title>; UniFi OS Server 6.0.24 linux-x64 (sha256 521b5ba4…), image layer 2f6e459a…, usr/share/unifi-core/app/node_modules/@ubnt/unifi-portal/dist/local/index.html (sha256 8945a9b4…): <title>UniFi OS</title>",
+   "reviewed": "2026-12-12"
+  },
+  "uvicorn:1": {
+   "patterns_sha256": "246d87fce292c1bb7eaca7a3cea3c335a1eec9e826b11a466eb89dd2db6071cc",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: uvicorn 0.56.0 (PyPI) serving a minimal ASGI app answers with server: uvicorn; uvicorn/config.py:499 adds (b\"server\", b\"uvicorn\") to the default headers",
+   "reviewed": "2026-12-12"
+  },
+  "varnish:3": {
+   "patterns_sha256": "f9bc646660b87f5dfe075d2c5fa3ece98bac94617d1856de673208e8adea1fee",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: varnish:7.7 (varnish@sha256:3f3df388d03695f4ff1efe75cc69a4311d8c5d44411cd99d2f0707056b056f29) with an unreachable backend: HTTP/1.1 503 Backend fetch failed with Server: Varnish and Via: 1.1 ... (Varnish/7.7)",
+   "reviewed": "2026-12-12"
+  },
+  "varnish:5": {
+   "patterns_sha256": "24c9b639c67f04b113ed2f5ecc0bf6b97898886384d7d8b338e4beba3e63790e",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:varnish@sha256:a1bcb3c09d4f7e8496ee42c342b8bbe8395c3631256c41e5856676a9e7f3bdff, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-varnish.json)",
+   "reviewed": "2026-12-12"
+  },
+  "vault:1": {
+   "patterns_sha256": "3a599de59673ccca13f2266e5868e2a5edbf9241329f5e42ce5ea1b37dd45c40",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/hashicorp/vault@sha256:dfa48c2fa2b0099ccb47681ec5c4804bf5aec9d6879ecfee07ad4b92a5427ad6, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-vault.json)",
    "reviewed": "2026-12-12"
   },
   "vercel-analytics:1": {
@@ -294,6 +945,26 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "VWO's official WordPress plugin (visual-web-optimizer 4.17, author Wingify), visual-website-optimizer.php line 220: the async SmartCode loads https://dev.visualwebsiteoptimizer.com/j.php (and /lib/, /ee.gif on the same host); help.vwo.com 'What is VWO SmartCode?' describes the snippet",
+   "reviewed": "2026-12-12"
+  },
+  "wildfly:2": {
+   "patterns_sha256": "a14ada39686c13c48982c1430b64a3f2e6ad7aa7fc0dcdc1a82e89ed42f3a262",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "lab capture of lab:quay.io/wildfly/wildfly@sha256:45c931977da6caa8737508b2dbd83df2c6011a08b0e3b9ae43b1e9b7e70d9ae7, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-wildfly.json)",
+   "reviewed": "2026-12-12"
+  },
+  "wildfly:5": {
+   "patterns_sha256": "eeefa2c43a39c87f11d5b3dfa7c4026f2b0497be9cf71cc83be70bda75521c93",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: quay.io/wildfly/wildfly (sha256:45c931977da6caa8737508b2dbd83df2c6011a08b0e3b9ae43b1e9b7e70d9ae7): GET /management on port 9990 answers 401 with WWW-Authenticate: Digest realm=\"ManagementRealm\", ... algorithm=MD5, qop=auth",
    "reviewed": "2026-12-12"
   },
   "woocommerce:1": {

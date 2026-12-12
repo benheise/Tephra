@@ -20,7 +20,12 @@
    "field": "title",
    "match": "^Metabase$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "lab capture of lab:mirror.gcr.io/metabase/metabase@sha256:01a2ae58116243d53aec7989cc51f8d650582ea4c8a9104320f9e3ad2201a031, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-metabase.json)",
+   "examples": [
+    {
+     "value": "Metabase"
+    }
+   ]
   },
   {
    "id": "metabase:2",

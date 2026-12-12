@@ -31,8 +31,14 @@
     "path": "/rest/applinks/1.0/manifest",
     "when": "identify"
    },
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "Lab, atlassian/crowd@sha256:8929c91d3c1253e46ada31b84b0f21bfec651c30dea002c263dad795399fa320 (Crowd 8.0.0), product files (the endpoint answers 503 until a licensed setup, which the lab did not complete): crowd-server-8.0.0.jar (sha256 32d21b23…) CrowdHostApplication.getType() returns CrowdApplicationType, and applinks-plugin 12.0.6 defines CrowdApplicationTypeImpl TYPE_ID = new TypeId(\"crowd\"). The manifest format (<typeId>, then <version>) is the bundled applinks plugin's, seen live on Bitbucket 11.0.0 in the lab and on Atlassian's own Jira and Confluence",
+   "examples": [
+    {
+     "value": "<manifest><typeId>crowd</typeId><version>8.0.0</version></manifest>",
+     "version": "8.0.0"
+    }
+   ],
    "legacy": [
     "hinterland:b:p-atl-crowd"
    ]

@@ -38,8 +38,13 @@
    "field": "header:server",
    "match": "^Varnish",
    "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: varnish:7.7 (varnish@sha256:3f3df388d03695f4ff1efe75cc69a4311d8c5d44411cd99d2f0707056b056f29) with an unreachable backend: HTTP/1.1 503 Backend fetch failed with Server: Varnish and Via: 1.1 ... (Varnish/7.7)",
+   "examples": [
+    {
+     "value": "Varnish"
+    }
+   ],
    "legacy": [
     "hinterland:b:varnish-srv"
    ]
@@ -49,8 +54,13 @@
    "field": "header:via",
    "match": "(?i)varnish",
    "confidence": 85,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "lab capture of lab:varnish@sha256:a1bcb3c09d4f7e8496ee42c342b8bbe8395c3631256c41e5856676a9e7f3bdff, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-varnish.json)",
+   "examples": [
+    {
+     "value": "1.1 19f68eb44e65 (Varnish/9.1)"
+    }
+   ],
    "legacy": [
     "hinterland:b:varnish-via"
    ]

@@ -41,7 +41,12 @@
    "field": "meta:author",
    "match": "^Gitea - Git with a cup of tea$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "lab capture of lab:mirror.gcr.io/gitea/gitea@sha256:aa90e8f00b755b0d665214ab9c14447ea44d3190dbe6b6d0cb46cd9c4f55d309, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-gitea.json)",
+   "examples": [
+    {
+     "value": "Gitea - Git with a cup of tea"
+    }
+   ]
   },
   {
    "id": "gitea:4",

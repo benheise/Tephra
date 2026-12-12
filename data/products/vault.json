@@ -24,7 +24,12 @@
    "field": "body",
    "match": "<meta name=\"vault/config/environment\"",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "lab capture of lab:mirror.gcr.io/hashicorp/vault@sha256:dfa48c2fa2b0099ccb47681ec5c4804bf5aec9d6879ecfee07ad4b92a5427ad6, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-vault.json)",
+   "examples": [
+    {
+     "value": "    <meta name=\"vault/config/environment\" content=\"%7B%22modulePrefix%22%3A%22vault%22%2C%22environment%22%3A%22productio"
+    }
+   ]
   },
   {
    "id": "vault:2",

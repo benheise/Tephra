@@ -21,15 +21,25 @@
    "field": "body",
    "match": "<meta name=\"consul-ui/config/environment\"",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "lab capture of lab:mirror.gcr.io/hashicorp/consul@sha256:a88c5e1c766c8060c70310127b045ab9073b97e7bbeb81da63906c8e23738e04, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-consul.json)",
+   "examples": [
+    {
+     "value": "    <meta name=\"consul-ui/config/environment\" content=\"%7B%22modulePrefix%22%3A%22consul-ui%22%2C%22environment%22%3A%22produ"
+    }
+   ]
   },
   {
    "id": "consul:2",
    "field": "title",
    "match": "Consul by HashiCorp",
    "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/hashicorp/consul@sha256:a88c5e1c766c8060c70310127b045ab9073b97e7bbeb81da63906c8e23738e04, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-consul.json)",
+   "examples": [
+    {
+     "value": "Consul by HashiCorp"
+    }
+   ],
    "legacy": [
     "hinterland:b:t-consul"
    ]

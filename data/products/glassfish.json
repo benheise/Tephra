@@ -21,16 +21,36 @@
   {
    "id": "glassfish:1",
    "field": "header:server",
-   "match": "(?i)GlassFish Server Open Source Edition[\\t\\n\\f\\r ]*(?P<v>[0-9]+(?:\\.[0-9]+)+)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "match": "(?i)(?:GlassFish Server Open Source Edition|Eclipse GlassFish)[\\t\\n\\f\\r ]*(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: Eclipse GlassFish 5.1.0 (Maven Central org.glassfish.main.distributions:glassfish:5.1.0 zip, sha1 270c2b26daa3ccb6c3ea0c80579f7e9774c3763f, on eclipse-temurin:8-jdk@sha256:79858ffa9e993df822562517e2503ad03efd1743288ebdeeb2ac198e17a522bc) sends Server: GlassFish Server Open Source Edition  5.1.0 and X-Powered-By: Servlet/3.1 JSP/2.3 (GlassFish Server Open Source Edition  5.1.0  Java/Temurin/1.8); ghcr.io/eclipse-ee4j/glassfish (sha256:6639e57cd8700f780d11882577a62d0a79eeb77e34c838b7a2903f83d3a4fe70) sends Server: Eclipse GlassFish 8.0.5 and X-Powered-By: Servlet/6.1 JSP/4.0(Eclipse GlassFish 8.0.5 Java/Eclipse Adoptium/21). The rule takes both product names",
+   "examples": [
+    {
+     "value": "GlassFish Server Open Source Edition  5.1.0 ",
+     "version": "5.1.0"
+    },
+    {
+     "value": "Eclipse GlassFish 8.0.5",
+     "version": "8.0.5"
+    }
+   ]
   },
   {
    "id": "glassfish:2",
    "field": "header:x-powered-by",
-   "match": "(?i)GlassFish Server Open Source Edition[\\t\\n\\f\\r ]*(?P<v>[0-9]+(?:\\.[0-9]+)+)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "match": "(?i)(?:GlassFish Server Open Source Edition|Eclipse GlassFish)[\\t\\n\\f\\r ]*(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: Eclipse GlassFish 5.1.0 (Maven Central org.glassfish.main.distributions:glassfish:5.1.0 zip, sha1 270c2b26daa3ccb6c3ea0c80579f7e9774c3763f, on eclipse-temurin:8-jdk@sha256:79858ffa9e993df822562517e2503ad03efd1743288ebdeeb2ac198e17a522bc) sends Server: GlassFish Server Open Source Edition  5.1.0 and X-Powered-By: Servlet/3.1 JSP/2.3 (GlassFish Server Open Source Edition  5.1.0  Java/Temurin/1.8); ghcr.io/eclipse-ee4j/glassfish (sha256:6639e57cd8700f780d11882577a62d0a79eeb77e34c838b7a2903f83d3a4fe70) sends Server: Eclipse GlassFish 8.0.5 and X-Powered-By: Servlet/6.1 JSP/4.0(Eclipse GlassFish 8.0.5 Java/Eclipse Adoptium/21). The rule takes both product names",
+   "examples": [
+    {
+     "value": "Servlet/3.1 JSP/2.3 (GlassFish Server Open Source Edition  5.1.0  Java/Temurin/1.8)",
+     "version": "5.1.0"
+    },
+    {
+     "value": "Servlet/6.1 JSP/4.0(Eclipse GlassFish 8.0.5 Java/Eclipse Adoptium/21)",
+     "version": "8.0.5"
+    }
+   ]
   },
   {
    "id": "glassfish:3",

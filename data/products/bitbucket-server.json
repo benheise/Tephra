@@ -28,8 +28,13 @@
    "id": "bitbucket-server:1",
    "field": "meta:application-name",
    "match": "^Bitbucket$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "lab",
+   "evidence": "Lab, atlassian/bitbucket@sha256:53da10e52f46fd2ca4ca690b21b8c5a91461a9f70d1fa6e32286e08ca6d628f4 (Bitbucket 11.0.0), setup and /login pages (setup wizard not completed): <meta name=\"application-name\" content=\"Bitbucket\">",
+   "examples": [
+    {
+     "value": "Bitbucket"
+    }
+   ]
   },
   {
    "id": "bitbucket-server:2",
@@ -64,8 +69,14 @@
     "path": "/rest/applinks/1.0/manifest",
     "when": "identify"
    },
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "Lab, atlassian/bitbucket@sha256:53da10e52f46fd2ca4ca690b21b8c5a91461a9f70d1fa6e32286e08ca6d628f4 (Bitbucket 11.0.0): GET /rest/applinks/1.0/manifest answered <name>Bitbucket</name><typeId>stash</typeId><version>11.0.0</version>",
+   "examples": [
+    {
+     "value": "<manifest><name>Bitbucket</name><typeId>stash</typeId><version>11.0.0</version><buildNumber>11000000</buildNumber></manifest>",
+     "version": "11.0.0"
+    }
+   ],
    "legacy": [
     "hinterland:b:p-atl-bb"
    ]

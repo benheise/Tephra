@@ -27,8 +27,14 @@
    "field": "header:server",
    "match": "^mini_httpd(?:/(?P<v>[0-9.]+))?",
    "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "Lab, debian@sha256:a32b8984739287d78c4783b0825bdaaad187d157b16a98e0c0c5e5f2675d81fa with Debian package mini-httpd 1.30-13: Server: mini_httpd/1.30 26Oct2018",
+   "examples": [
+    {
+     "value": "mini_httpd/1.30 26Oct2018",
+     "version": "1.30"
+    }
+   ],
    "legacy": [
     "hinterland:b:minihttpd"
    ]

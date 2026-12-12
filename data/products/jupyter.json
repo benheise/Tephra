@@ -31,13 +31,27 @@
   {
    "id": "jupyter:2",
    "field": "title",
-   "match": "^(?:Jupyter(?:Lab| Notebook|Hub)?|Home Page - Select or create a notebook)",
+   "match": "^(?:JupyterLab|Jupyter Notebook|Jupyter Server|Home Page - Select or create a notebook)$",
    "confidence": 90,
    "roles": [
     "shadow-it"
    ],
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: JupyterLab 4.6.7 (PyPI) /lab has <title>JupyterLab</title>; a missing page has <title>Jupyter Server</title>. github.com/jupyter/notebook branch 6.5.x at 633c5be992a7: notebook/templates/page.html:7 <title>{% block title %}Jupyter Notebook{% endblock %}</title>, notebook/tree/handlers.py:35 'Home Page - Select or create a notebook'. JupyterHub is its own product (jupyterhub:1), so its title is dropped here; Notebook 7's home page title is the bare word Home and is not matched",
+   "examples": [
+    {
+     "value": "JupyterLab"
+    },
+    {
+     "value": "Jupyter Notebook"
+    },
+    {
+     "value": "Home Page - Select or create a notebook"
+    },
+    {
+     "value": "Jupyter Server"
+    }
+   ],
    "legacy": [
     "hinterland:b:t-jupyter"
    ]

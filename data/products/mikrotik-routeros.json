@@ -22,9 +22,17 @@
   {
    "id": "mikrotik-routeros:1",
    "field": "title",
-   "match": "^RouterOS router configuration page$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "match": "^RouterOS(?: router configuration page)?$",
+   "basis": "lab",
+   "evidence": "Lab, MikroTik's chr-6.49.18.img.zip (download.mikrotik.com, sha256 35564cf6…) booted under QEMU: WebFig answers <title>RouterOS router configuration page</title>; observed 2026-12-12 on MikroTik's demo routers https://demo.mt.lv/ and https://demo2.mt.lv/ (RouterOS 7 WebFig): <title>RouterOS</title>",
+   "examples": [
+    {
+     "value": "RouterOS router configuration page"
+    },
+    {
+     "value": "RouterOS"
+    }
+   ]
   },
   {
    "id": "mikrotik-routeros:2",

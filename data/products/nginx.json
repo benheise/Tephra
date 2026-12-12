@@ -29,12 +29,12 @@
    "field": "header:server",
    "match": "^nginx(?:/(?P<v>[0-9.]+))?",
    "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/nginx@sha256:15306c4d74667b1bc983f3683fd35331b2eceb1325c860df6905b568b3a0ebbb, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-nginx.json)",
    "examples": [
     {
-     "value": "nginx/1.18.0 (Ubuntu)",
-     "version": "1.18.0"
+     "value": "nginx/1.31.11",
+     "version": "1.31.11"
     }
    ],
    "legacy": [

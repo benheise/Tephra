@@ -19,8 +19,13 @@
    "id": "litespeed:1",
    "field": "header:server",
    "match": "(?i)^litespeed",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: litespeedtech/openlitespeed (sha256:63d86d6d43ce7d05adb49d23c662636a0dc02b30e89fa55a6e761775e4ccb9bf): GET / on port 8088 answers server: LiteSpeed",
+   "examples": [
+    {
+     "value": "LiteSpeed"
+    }
+   ]
   },
   {
    "id": "litespeed:2",

@@ -14,8 +14,13 @@
    "field": "header:server",
    "match": "\\(CentOS\\)",
    "confidence": 70,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: centos@sha256:be65f488b7764ad3638f236b7b515b3678369a5124c47b8d32916d6487418ea4 (centos:7, packages from vault.centos.org) with httpd-2.4.6-99.el7.centos.1: Server: Apache/2.4.6 (CentOS). CentOS Stream 9 (quay.io/centos/centos@sha256:712c1f756bf584e0cdb32c8455040904dee860b4b06167aa6c8bebabd34a7b39) sends Apache/2.4.62 (CentOS Stream), which this rule does not claim",
+   "examples": [
+    {
+     "value": "Apache/2.4.6 (CentOS)"
+    }
+   ],
    "legacy": [
     "hinterland:b:os-centos"
    ]

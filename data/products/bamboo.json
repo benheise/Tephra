@@ -64,8 +64,14 @@
     "path": "/rest/applinks/1.0/manifest",
     "when": "identify"
    },
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "Lab, atlassian/bamboo@sha256:65f368fb89fc5b5b28fbde261c8e64a0c35bbb4d8929855cbf0fd2edb0c8ddab (Bamboo 13.0.3), product files (the manifest needs a licensed setup, which the lab did not complete): atlassian-bamboo-core-13.0.3.jar (sha256 55698c7a…) BambooHostApplication.getType() returns BambooApplicationType, and the bundled applinks-plugin-12.0.6.jar (sha256 17c68195…) defines BambooApplicationTypeImpl TYPE_ID = new TypeId(\"bamboo\"). The manifest format (<typeId>, then <version>) is the bundled applinks plugin's, seen live on Bitbucket 11.0.0 in the lab and on Atlassian's own Jira and Confluence",
+   "examples": [
+    {
+     "value": "<manifest><typeId>bamboo</typeId><version>13.0.3</version></manifest>",
+     "version": "13.0.3"
+    }
+   ],
    "legacy": [
     "hinterland:b:p-atl-bamboo"
    ]

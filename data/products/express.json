@@ -25,7 +25,12 @@
    "field": "header:x-powered-by",
    "match": "^Express$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/ghost@sha256:a0506f3f05f5bdc6c950c5113cdcdb1e1f96fbf15f6dc0a39fc093c25348bdb5, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-ghost.json)",
+   "examples": [
+    {
+     "value": "Express"
+    }
+   ],
    "legacy": [
     "hinterland:b:express"
    ],

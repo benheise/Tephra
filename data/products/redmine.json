@@ -35,14 +35,24 @@
    "field": "meta:description",
    "match": "^Redmine$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "lab capture of lab:mirror.gcr.io/library/redmine@sha256:fe0cf9a87d286d1a213298e2e592903b20724dd573b39622570b315853b0fd4a, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-redmine.json)",
+   "examples": [
+    {
+     "value": "Redmine"
+    }
+   ]
   },
   {
    "id": "redmine:3",
    "field": "body",
-   "match": "Powered by <a href=\"https://www\\.redmine\\.org/\">Redmine</a>",
+   "match": "Powered by <a [^>]*href=\"https://www\\.redmine\\.org/\"[^>]*>Redmine</a>",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance corpus case geophone-lab-redmine (lab: mirror.gcr.io/library/redmine@sha256:fe0cf9a87d286d1a213298e2e592903b20724dd573b39622570b315853b0fd4a, captured 2026-12-11): the footer reads Powered by <a target=\"_blank\" rel=\"noopener\" href=\"https://www.redmine.org/\">Redmine</a>; github.com/redmine/redmine at f04b986033d5, app/views/layouts/base.html.erb:157: Powered by <%= link_to Redmine::Info.app_name, Redmine::Info.url, :target => '_blank', :rel => 'noopener' %>. Rails writes href after the other attributes, so the old pattern (href first) never matched",
+   "examples": [
+    {
+     "value": "Powered by <a target=\"_blank\" rel=\"noopener\" href=\"https://www.redmine.org/\">Redmine</a> &copy; 2006-2026 Jean-Philippe Lang"
+    }
+   ]
   },
   {
    "id": "redmine:4",

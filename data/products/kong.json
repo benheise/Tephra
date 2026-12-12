@@ -53,8 +53,14 @@
    "field": "header:server",
    "match": "^kong/(?P<v>[0-9.]+)",
    "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/kong@sha256:68befe568d7fa6b97106cce18c619659529a065c6ae9d7717b77e906bf216e9e, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-kong.json)",
+   "examples": [
+    {
+     "value": "kong/3.9.5",
+     "version": "3.9.5"
+    }
+   ],
    "legacy": [
     "hinterland:b:kong-srv"
    ]

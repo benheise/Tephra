@@ -50,8 +50,13 @@
    "field": "title",
    "match": "^Grafana$",
    "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/grafana/grafana-oss@sha256:5dad0df181cb644a14e13617b913b261a54f7d4fd4510721dba420929f35bea2, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-grafana.json)",
+   "examples": [
+    {
+     "value": "Grafana"
+    }
+   ],
    "legacy": [
     "hinterland:b:t-grafana"
    ]

@@ -20,8 +20,16 @@
    "id": "unifi:1",
    "field": "body",
    "match": "<title>UniFi Network</title>|<title>UniFi OS</title>",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "lab",
+   "evidence": "Lab, product files from Ubiquiti's own downloads (fw-update.ubnt.com): UniFi Network Application 10.6.109 unix zip (sha256 6771ed35…), webapps/ROOT/app-unifi/index.html (served for /manage/*): <title>UniFi Network</title>; UniFi OS Server 6.0.24 linux-x64 (sha256 521b5ba4…), image layer 2f6e459a…, usr/share/unifi-core/app/node_modules/@ubnt/unifi-portal/dist/local/index.html (sha256 8945a9b4…): <title>UniFi OS</title>",
+   "examples": [
+    {
+     "value": "<title>UniFi Network</title>"
+    },
+    {
+     "value": "<title>UniFi OS</title>"
+    }
+   ]
   }
  ]
 }

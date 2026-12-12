@@ -53,12 +53,12 @@
    "field": "header:x-jenkins",
    "match": "(?P<v>[0-9.]+)",
    "confidence": 100,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/jenkins/jenkins@sha256:161ec15b027ea80911256552191034bf2aaede1aa39dd06ca1fef60d9b585be5, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-jenkins.json)",
    "examples": [
     {
-     "value": "2.401.3",
-     "version": "2.401.3"
+     "value": "2.580.3",
+     "version": "2.580.3"
     }
    ],
    "legacy": [

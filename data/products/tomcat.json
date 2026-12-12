@@ -29,7 +29,12 @@
    "field": "header:server",
    "match": "(?i)^apache-coyote",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Lab 2026-12-12: tomcat:7 (tomcat@sha256:f7d37d248d0eacec1e5995736234c9c22155626fcb27ea3ead13b9db24e698f7): Server: Apache-Coyote/1.1 (Tomcat 8.5 and later send no Server header by default)",
+   "examples": [
+    {
+     "value": "Apache-Coyote/1.1"
+    }
+   ]
   },
   {
    "id": "tomcat:2",

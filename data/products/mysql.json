@@ -28,8 +28,14 @@
     }
    ],
    "confidence": 85,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: mysql:8.4 (mysql@sha256:32e5836cf9530d670b55a27114f647c7d6bca27efacb87b47f83b41e7362c378): the protocol-10 handshake on port 3306 carries the server version string 8.4.13",
+   "examples": [
+    {
+     "value": "8.4.13",
+     "version": "8.4.13"
+    }
+   ],
    "legacy": [
     "hinterland:b:bn-mysql"
    ]

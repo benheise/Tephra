@@ -12,10 +12,15 @@
   {
    "id": "fedora:1",
    "field": "header:server",
-   "match": "\\(Fedora\\)",
+   "match": "\\(Fedora Linux\\)",
    "confidence": 70,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: fedora@sha256:a7d72ba2745b100a3351087472e5ee7b2450af7cf331e7673007e3817612839c (fedora:latest, Fedora 45) with httpd-2.4.71-1.fc45: Server: Apache/2.4.71 (Fedora Linux). Fedora builds the platform string from os-release NAME, now \"Fedora Linux\", so the old \\(Fedora\\) no longer matches",
+   "examples": [
+    {
+     "value": "Apache/2.4.71 (Fedora Linux)"
+    }
+   ],
    "legacy": [
     "hinterland:b:os-rocky"
    ]

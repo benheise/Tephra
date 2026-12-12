@@ -57,12 +57,12 @@
    "field": "header:x-powered-by",
    "match": "PHP/(?P<v>[0-9.]+)",
    "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/adminer@sha256:ca19a3992ca910769482874ddea3420da330232d29b36586ee3a78e0766dbfa5, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-adminer.json)",
    "examples": [
     {
-     "value": "PHP/7.4.3",
-     "version": "7.4.3"
+     "value": "PHP/8.6.0",
+     "version": "8.6.0"
     }
    ],
    "legacy": [

@@ -28,7 +28,12 @@
    "field": "title",
    "match": "^RabbitMQ Management$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "lab capture of lab:mirror.gcr.io/library/rabbitmq@sha256:e9c134e8b52728c318298028ece105cee663df795de370155869843fcdd04a1a, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-rabbitmq.json)",
+   "examples": [
+    {
+     "value": "RabbitMQ Management"
+    }
+   ]
   },
   {
    "id": "rabbitmq:2",
@@ -38,8 +43,13 @@
    "roles": [
     "mgmt"
    ],
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/rabbitmq@sha256:e9c134e8b52728c318298028ece105cee663df795de370155869843fcdd04a1a, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-rabbitmq.json)",
+   "examples": [
+    {
+     "value": "RabbitMQ Management"
+    }
+   ],
    "legacy": [
     "hinterland:b:t-rabbitmq"
    ]

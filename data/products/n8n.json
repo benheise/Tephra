@@ -30,7 +30,12 @@
    "field": "meta:n8n:config:rest-endpoint",
    "match": ".",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "lab capture of lab:mirror.gcr.io/n8nio/n8n@sha256:9a233a6b05e1265c17b6969e4e8514529981cb2b9711c8b8e3d5be2b6b44eb03, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-n8n.json)",
+   "examples": [
+    {
+     "value": "cmVzdA=="
+    }
+   ]
   },
   {
    "id": "n8n:3",

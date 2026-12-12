@@ -24,7 +24,12 @@
    "field": "title",
    "match": "^Prometheus Time Series Collection and Processing Server$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "lab capture of lab:mirror.gcr.io/prom/prometheus@sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-prometheus.json)",
+   "examples": [
+    {
+     "value": "Prometheus Time Series Collection and Processing Server"
+    }
+   ]
   },
   {
    "id": "prometheus:2",
@@ -38,8 +43,13 @@
    "field": "title",
    "match": "^Prometheus(?: Time Series Collection and Processing Server)?$",
    "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/prom/prometheus@sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-prometheus.json)",
+   "examples": [
+    {
+     "value": "Prometheus Time Series Collection and Processing Server"
+    }
+   ],
    "legacy": [
     "hinterland:b:t-prometheus"
    ]

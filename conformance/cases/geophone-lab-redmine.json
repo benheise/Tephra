@@ -198,6 +198,7 @@
    "rules": [
     "redmine:1",
     "redmine:2",
+    "redmine:3",
     "redmine:4"
    ]
   },

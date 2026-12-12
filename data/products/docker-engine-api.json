@@ -48,8 +48,14 @@
     "path": "/version",
     "when": "identify"
    },
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: Docker Engine - Community 29.10.1 (the lab host daemon): GET /version answers {\"Platform\":{\"Name\":\"Docker Engine - Community\"},\"Version\":\"29.10.1\",\"ApiVersion\":\"1.57\",...}",
+   "examples": [
+    {
+     "value": "{\"Platform\":{\"Name\":\"Docker Engine - Community\"},\"Version\":\"29.10.1\",\"ApiVersion\":\"1.57\",\"MinAPIVersion\":\"1.40\"}",
+     "version": "29.10.1"
+    }
+   ],
    "legacy": [
     "hinterland:b:p-docker"
    ]

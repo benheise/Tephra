@@ -70,8 +70,18 @@
     }
    ],
    "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "Lab, atlassian/confluence@sha256:49e44bd9e26493e45c2582d8746a0b2ca3cb8b74c9ad045a477a1b2f651991e4 (Confluence 11.1.0), setup page: <meta name=\"ajs-version-number\" content=\"11.1.0\">; observed on https://confluence.atlassian.com/dashboard.action: <meta name=\"ajs-version-number\" content=\"9.2.28\">",
+   "examples": [
+    {
+     "value": "<meta name=\"ajs-version-number\" content=\"11.1.0\">",
+     "version": "11.1.0"
+    },
+    {
+     "value": "<meta name=\"ajs-version-number\" content=\"9.2.28\">",
+     "version": "9.2.28"
+    }
+   ],
    "legacy": [
     "hinterland:b:body-confluence-ver"
    ]

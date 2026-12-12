@@ -1,0 +1,4 @@
+{
+ "_note": "Rules the overlap check flags whose overlap is an unavoidable fact (CLEAN-ROOM.md, section 5). Each entry: rule id -> the primary evidence that the pattern is ours (lab capture, vendor doc) and the date reviewed.",
+ "rules": {}
+}

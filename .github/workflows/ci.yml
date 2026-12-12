@@ -1,0 +1,99 @@
+# Authoring checks. Nothing here reads upstream fingerprint data (that is overlap.yml, kept apart on purpose:
+# CLEAN-ROOM.md, section 5).
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  go:
+    name: Go engine, lint, build, conformance
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        with:
+          go-version: '1.26'
+      - name: gofmt, vet, staticcheck, govulncheck
+        run: |
+          test -z "$(gofmt -l .)" || { gofmt -l .; exit 1; }
+          go vet ./...
+          go run honnef.co/go/tools/cmd/staticcheck@2026.2.2 ./...
+          go run golang.org/x/vuln/cmd/govulncheck@latest ./...
+      - name: Tests (the conformance suites run here too)
+        run: go test -race ./...
+      - name: Lint the data (vocabularies, regex dialect, CPEs verified, links, examples, probes)
+        run: go run ./cmd/tephra lint
+      - name: dist/tephra.json and SHA256SUMS are built from data/
+        run: |
+          go run ./cmd/tephra build
+          go run ./cmd/tephra build -src conformance/engine/products.json -out conformance/engine/library.json
+          git diff --exit-code -- dist SHA256SUMS conformance/engine/library.json
+          sha256sum -c SHA256SUMS
+      - name: Conformance (reference engine)
+        run: |
+          go run ./cmd/tephra conformance
+          go run ./cmd/tephra conformance -lib conformance/engine/library.json -cases conformance/engine/cases
+      - name: Release contents, vendoring
+        run: |
+          python3 tools/release/check.py
+          d=$(mktemp -d)
+          tools/vendor.sh "$PWD" HEAD "$d/tephra" go python dotnet
+          python3 "$d/tephra/check_vendored.py" "$d/tephra" --tephra "$PWD"
+
+  python:
+    name: Python engine (Outcrop)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        python: ['3.9', '3.13']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Conformance and units
+        run: |
+          python3 -I -m py_compile python/tephra.py tools/import/seed.py tools/import/corpus.py tools/overlap/check.py tools/targets/kev_targets.py tools/check_vendored.py tools/release/check.py
+          python3 -m unittest discover -s python -v
+          python3 -m unittest discover -s tools/overlap -v
+      - name: shellcheck
+        run: shellcheck tools/vendor.sh
+
+  powershell7:
+    name: .NET engine on PowerShell 7, and C# 5 against .NET Framework 4.7.2
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Conformance
+        shell: pwsh
+        run: ./dotnet/Test-Tephra.ps1
+      - name: C# 5 / .NET Framework 4.7.2 compile (what Windows PowerShell 5.1's Add-Type accepts)
+        shell: pwsh
+        run: |
+          $d = Join-Path $env:RUNNER_TEMP net472
+          Invoke-WebRequest https://api.nuget.org/v3-flatcontainer/microsoft.netframework.referenceassemblies.net472/1.0.3/microsoft.netframework.referenceassemblies.net472.1.0.3.nupkg -OutFile "$d.zip"
+          Expand-Archive "$d.zip" -DestinationPath $d
+          ./dotnet/Test-CSharp5.ps1 -RefDir (Join-Path $d 'build/.NETFramework/v4.7.2')
+
+  windows:
+    name: .NET engine on Windows PowerShell 5.1 (Hinterland)
+    runs-on: windows-2022
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Conformance
+        shell: powershell
+        run: |
+          "Windows PowerShell $($PSVersionTable.PSVersion)"
+          .\dotnet\Test-Tephra.ps1
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }

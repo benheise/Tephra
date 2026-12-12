@@ -16,7 +16,12 @@
    "field": "url",
    "match": "^https://login\\.microsoftonline\\.com/",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "Microsoft Learn, OpenID Connect on the Microsoft identity platform: all endpoints except UserInfo are under https://login.microsoftonline.com/{tenant}/v2.0, Authorize at /oauth2/v2.0/authorize; the sign-in flow sends the browser there",
+   "examples": [
+    {
+     "value": "https://login.microsoftonline.com/{tenant}/oauth2/v2.0/authorize"
+    }
+   ]
   }
  ]
 }

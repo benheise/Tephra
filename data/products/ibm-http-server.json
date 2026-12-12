@@ -27,8 +27,17 @@
    "field": "header:server",
    "match": "^IBM_HTTP_Server(?:/(?P<v>[0-9.]+))?",
    "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "docs",
+   "evidence": "IBM APAR PM77980 (ibm.com/support/pages/apar/PM77980): IHS adds the Server header with a value of IBM_HTTP_Server to all responses by default; IBM docs (Checking your IBM HTTP Server version) show Server version: IBM_HTTP_Server/7.0.0.0 (Unix)",
+   "examples": [
+    {
+     "value": "IBM_HTTP_Server"
+    },
+    {
+     "value": "IBM_HTTP_Server/7.0.0.0 (Unix)",
+     "version": "7.0.0.0"
+    }
+   ],
    "legacy": [
     "hinterland:b:ibmhttp"
    ]

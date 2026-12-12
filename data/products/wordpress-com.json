@@ -15,8 +15,13 @@
    "id": "wordpress-com:1",
    "field": "header:host-header",
    "match": "^WordPress\\.com$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://wordpress.com/ answers host-header: WordPress.com",
+   "examples": [
+    {
+     "value": "WordPress.com"
+    }
+   ]
   }
  ]
 }

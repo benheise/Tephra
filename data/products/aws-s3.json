@@ -18,8 +18,13 @@
    "id": "aws-s3:1",
    "field": "header:server",
    "match": "^AmazonS3$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://s3.amazonaws.com/ answers Server: AmazonS3 (as do downloads.mailchimp.com objects served from S3)",
+   "examples": [
+    {
+     "value": "AmazonS3"
+    }
+   ]
   },
   {
    "id": "aws-s3:2",

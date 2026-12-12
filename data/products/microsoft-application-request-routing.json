@@ -18,8 +18,13 @@
    "field": "cookie",
    "match": "^ARRAffinity",
    "confidence": 85,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "docs",
+   "evidence": "Microsoft Tech Community, Apps on Azure Blog (Microsoft staff, 2021 and 2023): the ARRAffinity cookie is a built-in feature of Azure App Service (ARR) that keeps a client on one worker instance; Microsoft Q&A threads show Set-Cookie: ARRAffinity=...;Path=/;HttpOnly;Secure",
+   "examples": [
+    {
+     "value": "ARRAffinity"
+    }
+   ],
    "legacy": [
     "hinterland:b:c-arr"
    ]

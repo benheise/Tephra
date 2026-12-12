@@ -30,7 +30,12 @@
    "field": "cookie",
    "match": "^NSC_",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "NetScaler (Citrix ADC) documentation, \"HTTP cookie persistence\" and \"Configure persistence settings\" (docs.netscaler.com / docs.citrix.com): with COOKIEINSERT persistence the appliance inserts the cookie <NSC_XXXX>= <ServiceIP> <ServicePort> <expires>, NSC_XXXX being derived from the virtual server name",
+   "examples": [
+    {
+     "value": "NSC_tqgjosjhjo"
+    }
+   ]
   },
   {
    "id": "citrix-adc:2",
@@ -63,9 +68,17 @@
   {
    "id": "citrix-adc:6",
    "field": "body",
-   "match": "/vpn/js/gateway_login_view\\.js|/logon/LogonPoint/",
+   "match": "/vpn/js/gateway_login_form_view\\.js|/logon/LogonPoint/",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "Citrix support CTX204095 (Manually customizing Gateway login page in 11.0): the login form script is /netscaler/ns_gui/vpn/js/gateway_login_form_view.js, served from the gateway web root as /vpn/js/gateway_login_form_view.js; CTX258331 and the NetScaler Gateway portal customization docs place the RfWebUI login page in /var/netscaler/logon/LogonPoint, served as /logon/LogonPoint/. No Citrix source names gateway_login_view.js",
+   "examples": [
+    {
+     "value": "<script type=\"text/javascript\" src=\"/vpn/js/gateway_login_form_view.js\"></script>"
+    },
+    {
+     "value": "/logon/LogonPoint/tmindex.html"
+    }
+   ]
   },
   {
    "id": "citrix-adc:7",

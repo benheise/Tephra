@@ -20,14 +20,24 @@
    "field": "body",
    "match": "/etc\\.clientlibs/",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "Adobe Experience League, Using Client-Side Libraries (AEM 6.5 and AEM as a Cloud Service): client libraries under /apps are served through the proxy path /etc.clientlibs when allowProxy is true",
+   "examples": [
+    {
+     "value": "<link rel=\"stylesheet\" href=\"/etc.clientlibs/wknd/clientlibs/clientlib-site.css\">"
+    }
+   ]
   },
   {
    "id": "adobe-experience-manager:2",
    "field": "body",
    "match": "/content/dam/",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "Adobe Experience League, Manage Licensed Assets on Content Hub and Assets HTTP API docs: /content/dam/ is the fixed root prefix for all assets stored in the AEM DAM repository",
+   "examples": [
+    {
+     "value": "/content/dam/wknd/en/adventures/cycling-tuscany"
+    }
+   ]
   }
  ]
 }

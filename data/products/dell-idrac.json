@@ -39,8 +39,13 @@
    "roles": [
     "mgmt"
    ],
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "docs",
+   "evidence": "Dell, iDRAC9 RACADM CLI Guide, sslcertview (dell.com/support/manuals): the default certificate's subject and issuer are C=US, S=Texas, L=Round Rock, O=Dell Inc., OU=Remote Access Group, CN=iDRAC Default certificate (iDRAC6 and iDRAC7/8 guides show the same O and OU)",
+   "examples": [
+    {
+     "value": "CN=iDRAC Default certificate,OU=Remote Access Group,O=Dell Inc.,L=Round Rock,ST=Texas,C=US"
+    }
+   ],
    "legacy": [
     "hinterland:b:x-idrac"
    ]

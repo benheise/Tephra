@@ -32,7 +32,12 @@
    "field": "body",
    "match": "/dana-na/auth/",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "Ivanti knowledge base, User Access Log: What do \"Unauthenticated request\" logs mean (hub.ivanti.com): the server answers with the landing page https://<VPN>/dana-na/auth/url_default/welcome.cgi; KB45091 shows https://172.16.17.7/dana-na/auth/url_default/welcome.cgi?p=failed",
+   "examples": [
+    {
+     "value": "https://172.16.17.7/dana-na/auth/url_default/welcome.cgi?p=failed"
+    }
+   ]
   },
   {
    "id": "ivanti-connect-secure:3",

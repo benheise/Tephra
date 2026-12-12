@@ -26,7 +26,12 @@
    "field": "header:server",
    "match": "^SAP NetWeaver Application Server",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "SAP Help, profile parameter is/server_name (help.sap.com, NW 7.3 and 7.1): standard value SAP NetWeaver Application Server; the HTTP server header is this string plus is/server_version, sent when is/HTTP/show_server_header is TRUE",
+   "examples": [
+    {
+     "value": "SAP NetWeaver Application Server / ABAP 750"
+    }
+   ]
   },
   {
    "id": "sap-netweaver:2",
@@ -102,7 +107,12 @@
    },
    "unverified": true,
    "basis": "docs",
-   "evidence": "https://help.sap.com/docs/SUPPORT_CONTENT/si/3362958904.html",
+   "evidence": "SAP Help, profile parameter is/server_name: standard value SAP NetWeaver Application Server, used as the HTTP Server header (with is/server_version) when is/HTTP/show_server_header is TRUE",
+   "examples": [
+    {
+     "value": "SAP NetWeaver Application Server / ABAP 750"
+    }
+   ],
    "legacy": [
     "identify-paths:sap-server-header"
    ]

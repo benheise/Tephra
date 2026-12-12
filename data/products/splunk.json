@@ -23,7 +23,12 @@
    "field": "header:server",
    "match": "^Splunkd$",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "Splunk docs, REST API Reference 10.4, Input endpoint descriptions (help.splunk.com): example responses carry Server: Splunkd; the Splunk SDK for Python reference (docs.splunk.com) shows ('server', 'Splunkd') in splunkd responses",
+   "examples": [
+    {
+     "value": "Splunkd"
+    }
+   ]
   },
   {
    "id": "splunk:2",

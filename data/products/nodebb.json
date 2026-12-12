@@ -19,8 +19,13 @@
    "id": "nodebb:1",
    "field": "header:x-powered-by",
    "match": "^NodeBB",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://community.nodebb.org/ (NodeBB's own forum) answers x-powered-by: NodeBB",
+   "examples": [
+    {
+     "value": "NodeBB"
+    }
+   ]
   },
   {
    "id": "nodebb:2",

@@ -20,7 +20,12 @@
    "field": "header:server",
    "match": "^awselb",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "AWS docs, \"HTTP header modification for your Application Load Balancer\" (docs.aws.amazon.com/elasticloadbalancing/latest/application/header-modification.html): the load balancer adds server:awselb/2.0 to responses unless routing.http.response.server.enabled is false",
+   "examples": [
+    {
+     "value": "awselb/2.0"
+    }
+   ]
   },
   {
    "id": "aws-elb:2",

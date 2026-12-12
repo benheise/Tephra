@@ -19,8 +19,13 @@
    "id": "bitrix:1",
    "field": "header:x-powered-cms",
    "match": "^Bitrix Site Manager",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://www.1c-bitrix.ru/download/ (1C-Bitrix's own site) answers X-Powered-CMS: Bitrix Site Manager (582fd04dac6869e159ea80524ec43d0d)",
+   "examples": [
+    {
+     "value": "Bitrix Site Manager (582fd04dac6869e159ea80524ec43d0d)"
+    }
+   ]
   },
   {
    "id": "bitrix:2",

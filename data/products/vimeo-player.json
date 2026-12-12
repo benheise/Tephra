@@ -20,7 +20,12 @@
    "field": "body",
    "match": "<iframe[^>]+src=\"https://player\\.vimeo\\.com/video/",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "Vimeo Help Center, About Player Parameters (help.vimeo.com/hc/en-us/articles/12426260232977): embed code example iframe src=\"https://player.vimeo.com/video/76979871?embedparameter=value\"",
+   "examples": [
+    {
+     "value": "<iframe src=\"https://player.vimeo.com/video/76979871?embedparameter=value\" width=\"640\" height=\"360\" frameborder=\"0\" allowfullscreen></iframe>"
+    }
+   ]
   }
  ]
 }

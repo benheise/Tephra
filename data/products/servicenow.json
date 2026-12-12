@@ -22,8 +22,13 @@
    "id": "servicenow:2",
    "field": "title",
    "match": "^ServiceNow$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://support.servicenow.com/login.do (ServiceNow's own instance) has <title>ServiceNow</title>",
+   "examples": [
+    {
+     "value": "ServiceNow"
+    }
+   ]
   }
  ]
 }

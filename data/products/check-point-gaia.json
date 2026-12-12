@@ -20,10 +20,15 @@
   {
    "id": "check-point-gaia:1",
    "field": "header:server",
-   "match": "^Check Point SVN foundation",
+   "match": "(?i)^Check Point SVN foundation",
    "confidence": 85,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "docs",
+   "evidence": "Check Point sk99076 (support.checkpoint.com/results/sk/sk99076): a security scan against port 18264 reveals \"Check Point SVN Foundation\"; a Check Point CheckMates thread shows the header Server: Check Point SVN Foundation on port 443. The vendor capitalises Foundation, so the rule ignores case",
+   "examples": [
+    {
+     "value": "Check Point SVN Foundation"
+    }
+   ],
    "legacy": [
     "hinterland:b:checkpoint-srv"
    ]

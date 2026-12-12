@@ -28,8 +28,13 @@
    "id": "jira:1",
    "field": "meta:application-name",
    "match": "^JIRA$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://jira.atlassian.com/secure/Dashboard.jspa (Atlassian's public Jira 10.3.29) has <meta name=\"application-name\" content=\"JIRA\">",
+   "examples": [
+    {
+     "value": "JIRA"
+    }
+   ],
    "legacy": [
     "hinterland:b:meta-appname-jira"
    ],
@@ -70,8 +75,13 @@
    "field": "cookie",
    "match": "^atlassian\\.xsrf\\.token$",
    "confidence": 80,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://jira.atlassian.com/ sets the cookie atlassian.xsrf.token=AKVY-YUFR-9LM7-97AB_...",
+   "examples": [
+    {
+     "value": "atlassian.xsrf.token"
+    }
+   ],
    "legacy": [
     "hinterland:b:c-jira"
    ]
@@ -91,8 +101,14 @@
     "path": "/rest/applinks/1.0/manifest",
     "when": "identify"
    },
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://jira.atlassian.com/rest/applinks/1.0/manifest answers <typeId>jira</typeId> <version>10.3.29</version>",
+   "examples": [
+    {
+     "value": "<manifest><typeId>jira</typeId><version>10.3.29</version></manifest>",
+     "version": "10.3.29"
+    }
+   ],
    "legacy": [
     "hinterland:b:p-atl-jira"
    ]

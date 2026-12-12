@@ -25,7 +25,12 @@
    "field": "body",
    "match": "//www\\.googletagmanager\\.com/ns\\.html",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "Google Tag Manager Help, 2. Install a web container (support.google.com/tagmanager/answer/14847097), \"Previous code snippet\": the second part is a noscript <iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-ABCDEFGH\"> placed high in <body>",
+   "examples": [
+    {
+     "value": "<iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-ABCDEFGH\""
+    }
+   ]
   }
  ]
 }

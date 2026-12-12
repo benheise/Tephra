@@ -36,8 +36,13 @@
    "field": "header:via",
    "match": "(?i)CloudFront",
    "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://aws.amazon.com/ answers via: 1.1 46aa4050c20cbff002bd79bde024b1a2.cloudfront.net (CloudFront)",
+   "examples": [
+    {
+     "value": "1.1 46aa4050c20cbff002bd79bde024b1a2.cloudfront.net (CloudFront)"
+    }
+   ],
    "legacy": [
     "hinterland:b:cloudfront-via"
    ]

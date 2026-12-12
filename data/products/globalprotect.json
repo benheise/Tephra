@@ -43,8 +43,13 @@
    "field": "title",
    "match": "GlobalProtect",
    "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "docs",
+   "evidence": "Palo Alto Networks knowledge base kA10g000000ClErCAK (How to add a company logo on the GlobalProtect Portal login page): the exported predefined login page has <TITLE>Palo Alto Networks - GlobalProtect Portal</TITLE>",
+   "examples": [
+    {
+     "value": "Palo Alto Networks - GlobalProtect Portal"
+    }
+   ],
    "legacy": [
     "hinterland:b:t-globalprotect"
    ]
@@ -54,8 +59,13 @@
    "field": "body",
    "match": "global-protect/login\\.esp|GlobalProtect Portal",
    "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "docs",
+   "evidence": "Palo Alto Networks knowledge base kA10g000000ClErCAK: the predefined portal login page carries <h1>Palo Alto Networks - GlobalProtect Portal</h1>; kA14u0000010zEJCAY names the portal login endpoint /global-protect/login.esp",
+   "examples": [
+    {
+     "value": "<h1>Palo Alto Networks - GlobalProtect Portal</h1>"
+    }
+   ],
    "legacy": [
     "hinterland:b:body-gp"
    ]
@@ -91,8 +101,13 @@
     "path": "/global-protect/login.esp",
     "when": "identify"
    },
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "docs",
+   "evidence": "Palo Alto Networks knowledge base kA14u0000010zEJCAY (brute-force signatures on POST /global-protect/login.esp, the portal login) and kA10g000000ClErCAK (the predefined login page's title and heading: Palo Alto Networks - GlobalProtect Portal)",
+   "examples": [
+    {
+     "value": "<h1>Palo Alto Networks - GlobalProtect Portal</h1>"
+    }
+   ],
    "legacy": [
     "hinterland:b:p-gp"
    ]

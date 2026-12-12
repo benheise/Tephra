@@ -19,8 +19,13 @@
    "id": "webflow:2",
    "field": "meta:generator",
    "match": "^Webflow",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://webflow.com/ (built with Webflow) has <meta content=\"Webflow\" name=\"generator\"/>",
+   "examples": [
+    {
+     "value": "Webflow"
+    }
+   ]
   }
  ]
 }

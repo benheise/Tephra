@@ -19,8 +19,13 @@
    "id": "squarespace:2",
    "field": "header:server",
    "match": "^Squarespace$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://www.squarespace.com/ answers server: Squarespace",
+   "examples": [
+    {
+     "value": "Squarespace"
+    }
+   ]
   }
  ]
 }

@@ -43,8 +43,13 @@
    "field": "title",
    "match": "GoAnywhere",
    "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://www.myfiles.goanywhere.cloud/webclient/Login.xhtml and https://www.servicesandsupport.goanywhere.cloud/webclient/Login.xhtml (Fortra-run) have <title>GoAnywhere Web Client - Login</title>",
+   "examples": [
+    {
+     "value": "GoAnywhere Web Client - Login"
+    }
+   ],
    "legacy": [
     "hinterland:b:t-goanywhere"
    ]

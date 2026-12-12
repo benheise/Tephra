@@ -45,8 +45,13 @@
    "id": "teamcity:3",
    "field": "body",
    "match": "<title>Log in to TeamCity",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://teamcity.jetbrains.com/login.html (JetBrains' public TeamCity) has <title>Log in to TeamCity &mdash; TeamCity</title>",
+   "examples": [
+    {
+     "value": "<title>Log in to TeamCity &mdash; TeamCity</title>"
+    }
+   ]
   },
   {
    "id": "teamcity:5",

@@ -17,7 +17,13 @@
    "field": "header:server",
    "match": "^Oracle-iPlanet-Web-Server(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "My Oracle Support note 1395722.1 (public summary, support.oracle.com/knowledge/Middleware/1395722_1.html): by default the server name is returned as Oracle-iPlanet-Web-Server/7.0",
+   "examples": [
+    {
+     "value": "Oracle-iPlanet-Web-Server/7.0",
+     "version": "7.0"
+    }
+   ]
   }
  ]
 }

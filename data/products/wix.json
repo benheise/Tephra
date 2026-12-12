@@ -18,8 +18,13 @@
    "id": "wix:2",
    "field": "meta:generator",
    "match": "^Wix\\.com Website Builder",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://www.wix.com/ has <meta name=\"generator\" content=\"Wix.com Website Builder\">",
+   "examples": [
+    {
+     "value": "Wix.com Website Builder"
+    }
+   ]
   }
  ]
 }

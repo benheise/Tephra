@@ -19,8 +19,13 @@
    "id": "datadome:2",
    "field": "cookie",
    "match": "^datadome$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://datadome.co/ sets the cookie datadome=... (set-cookie: datadome=0zoDeC0M...)",
+   "examples": [
+    {
+     "value": "datadome"
+    }
+   ]
   },
   {
    "id": "datadome:3",

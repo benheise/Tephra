@@ -37,8 +37,13 @@
    "id": "confluence:2",
    "field": "meta:confluence-base-url",
    "match": ".",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://confluence.atlassian.com/dashboard.action (Atlassian's Confluence 9.2.28) has <meta id=\"confluence-base-url\" name=\"confluence-base-url\" content=\"https://confluence.atlassian.com\">",
+   "examples": [
+    {
+     "value": "https://confluence.atlassian.com"
+    }
+   ]
   },
   {
    "id": "confluence:3",
@@ -112,8 +117,14 @@
     "path": "/rest/applinks/1.0/manifest",
     "when": "identify"
    },
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://confluence.atlassian.com/rest/applinks/1.0/manifest (Atlassian Documentation, Confluence) answers <typeId>confluence</typeId> <version>9.2.28</version>",
+   "examples": [
+    {
+     "value": "<manifest><typeId>confluence</typeId><version>9.2.28</version></manifest>",
+     "version": "9.2.28"
+    }
+   ],
    "legacy": [
     "hinterland:b:p-atl-conf"
    ]

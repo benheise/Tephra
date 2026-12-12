@@ -22,6 +22,36 @@
    "evidence": "github.com/vrana/adminer at c8e16f294796, adminer/include/adminer.inc.php:14-15,1218: name() returns <a href='https://www.adminer.org/'...id='h1'><img ... id='logo'>Adminer</a>; navigation() echoes <h1>name() <span class='version'>VERSION; the attributes use single quotes, so the old pattern (class=\"version\") never matched current Adminer",
    "reviewed": "2026-12-12"
   },
+  "adobe-experience-manager:1": {
+   "patterns_sha256": "67693ea0823dfbb8909c99c887b3f5daef7199be335e81ad1834cfbdd1036b5b",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Adobe Experience League, Using Client-Side Libraries (AEM 6.5 and AEM as a Cloud Service): client libraries under /apps are served through the proxy path /etc.clientlibs when allowProxy is true",
+   "reviewed": "2026-12-12"
+  },
+  "adobe-experience-manager:2": {
+   "patterns_sha256": "b8095e8b92959f442aa23c4d707214fcde015cb965d4136b537808948409fc36",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Adobe Experience League, Manage Licensed Assets on Content Hub and Assets HTTP API docs: /content/dam/ is the fixed root prefix for all assets stored in the AEM DAM repository",
+   "reviewed": "2026-12-12"
+  },
+  "akamai:4": {
+   "patterns_sha256": "ca61d534be27ee7a3b8699dd3780f18e5b883162e463a495a374df0120e0a79a",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of https://www.adobe.com/ through Akamai's edge: a 403 generated at the edge with server: AkamaiGHost and Akamai server-timing headers (cdn-cache, ak_p). Akamai's own akamai.com sends no Server header",
+   "reviewed": "2026-12-12"
+  },
   "angular:2": {
    "patterns_sha256": "44947ef16c20d055226f7bced77dc9712c7535e344a6ac81f6c6e18117953862",
    "kinds": [
@@ -30,6 +60,16 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "github.com/angular/angular at 5dd2c450a1ca, packages/core/src/render3/component_ref.ts:464: ? ['ng-version', '0.0.0-PLACEHOLDER'] (the placeholder is replaced by the release version at build time; the attribute lands on each bootstrapped root component)",
+   "reviewed": "2026-12-12"
+  },
+  "artifactory:4": {
+   "patterns_sha256": "84ed21b5d651be88ee96e034aab54a9c77a14fe1c9b2a8b88bac51ae3f21b4ee",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://releases.jfrog.io/artifactory/api/system/ping (JFrog's own Artifactory) answers X-JFrog-Version: Artifactory/7.181.2 718102900",
    "reviewed": "2026-12-12"
   },
   "aspnet-mvc:2": {
@@ -50,6 +90,16 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "github.com/aspnet/AspNetWebStack at 6ecc0c49f3aa, src/System.Web.WebPages/Helpers/AntiForgeryConfig.cs:14: internal const string AntiForgeryTokenFieldName = \"__RequestVerificationToken\";",
+   "reviewed": "2026-12-12"
+  },
+  "aspnet:5": {
+   "patterns_sha256": "077ebc0aab615bf492d28d0fd1e257033d69a6f69d254c0b6e1f8e3d39aabafa",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Microsoft Learn, IIS configuration reference, <redirectHeaders> (learn.microsoft.com/en-us/iis/configuration/system.webServer/httpProtocol/redirectHeaders/): the default <httpProtocol> in ApplicationHost.config (IIS 7) has <customHeaders><clear /><add name=\"X-Powered-By\" value=\"ASP.NET\" />",
    "reviewed": "2026-12-12"
   },
   "aspnet:6": {
@@ -82,6 +132,46 @@
    "evidence": "Lab, atlassian/crowd@sha256:8929c91d3c1253e46ada31b84b0f21bfec651c30dea002c263dad795399fa320 (Crowd 8.0.0), product files (the endpoint answers 503 until a licensed setup, which the lab did not complete): crowd-server-8.0.0.jar (sha256 32d21b23…) CrowdHostApplication.getType() returns CrowdApplicationType, and applinks-plugin 12.0.6 defines CrowdApplicationTypeImpl TYPE_ID = new TypeId(\"crowd\"). The manifest format (<typeId>, then <version>) is the bundled applinks plugin's, seen live on Bitbucket 11.0.0 in the lab and on Atlassian's own Jira and Confluence",
    "reviewed": "2026-12-12"
   },
+  "aws-elb:1": {
+   "patterns_sha256": "a35311454d914e754cb2fd4a6e7143927fc671a26320eb4f385e76f903d9185d",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "AWS docs, \"HTTP header modification for your Application Load Balancer\" (docs.aws.amazon.com/elasticloadbalancing/latest/application/header-modification.html): the load balancer adds server:awselb/2.0 to responses unless routing.http.response.server.enabled is false",
+   "reviewed": "2026-12-12"
+  },
+  "aws-s3:1": {
+   "patterns_sha256": "7f32a68249c724066af33cb9adf45854f0c7db6c240d3896935eccd9626e94ad",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://s3.amazonaws.com/ answers Server: AmazonS3 (as do downloads.mailchimp.com objects served from S3)",
+   "reviewed": "2026-12-12"
+  },
+  "azure-waf:1": {
+   "patterns_sha256": "4da81823d6b970af8c82ced5bd24e1a4964404493736d0b702095635ff1b677f",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Microsoft Q&A (learn.microsoft.com/en-us/answers/a/2293713): Azure Application Gateway returns a default placeholder page and response header with the string Microsoft-Azure-Application-Gateway/v2 when the backend is down or no custom error page is set",
+   "reviewed": "2026-12-12"
+  },
+  "azure-waf:3": {
+   "patterns_sha256": "f053f705c0e11b954e21a93fd3242777ac74b952836cffb127f2da09b4546a01",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Microsoft Q&A (learn.microsoft.com/en-us/answers/questions/1166561 and /answers/a/2293713): the gateway's default error page reads 502 Bad Gateway followed by Microsoft-Azure-Application-Gateway/v2",
+   "reviewed": "2026-12-12"
+  },
   "bamboo:4": {
    "patterns_sha256": "89e210f6dbeea63abeee1b9afd1f821f2b8df394636aafb818ec46602dc99aaf",
    "kinds": [
@@ -110,6 +200,16 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "Lab, atlassian/bitbucket@sha256:53da10e52f46fd2ca4ca690b21b8c5a91461a9f70d1fa6e32286e08ca6d628f4 (Bitbucket 11.0.0): GET /rest/applinks/1.0/manifest answered <name>Bitbucket</name><typeId>stash</typeId><version>11.0.0</version>",
+   "reviewed": "2026-12-12"
+  },
+  "bitrix:1": {
+   "patterns_sha256": "e949efeba1c1b0245b9600d0d62c49c7cacf5566e1b29972e3828ecb24b1b52e",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://www.1c-bitrix.ru/download/ (1C-Bitrix's own site) answers X-Powered-CMS: Bitrix Site Manager (582fd04dac6869e159ea80524ec43d0d)",
    "reviewed": "2026-12-12"
   },
   "bitwarden:1": {
@@ -152,6 +252,16 @@
    "evidence": "github.com/bugzilla/bugzilla at 35b7162b64c2, template/en/default/global/header.html.tmpl:239: <span id=\"information\" class=\"header_addl_info\">[% header_addl_info %]</span>; template/en/default/index.html.tmpl:16 sets header_addl_info = \"version $constants.BUGZILLA_VERSION\" on the front page",
    "reviewed": "2026-12-12"
   },
+  "bunnycdn:1": {
+   "patterns_sha256": "cb65be5812b8f6eef93a929c3545136c762d94256cf22b347215c219d152f82d",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://bunny.net/ answers server: BunnyCDN-IL1-940",
+   "reviewed": "2026-12-12"
+  },
   "cacti:1": {
    "patterns_sha256": "e20b00f8f5fbde2acdeacf21b39fd013289ecf41bca898761090848cfe6ff1be",
    "kinds": [
@@ -192,6 +302,16 @@
    "evidence": "github.com/cakephp/cakephp at 2.10.24 (4721e53754b6), lib/Cake/Model/Datasource/CakeSession.php:668,676,689,704: every built-in session default sets 'cookie' => 'CAKEPHP' (CakePHP 2.x; current CakePHP no longer sets the name, so the cookie identifies 2.x installs)",
    "reviewed": "2026-12-12"
   },
+  "cdn77:1": {
+   "patterns_sha256": "6e1ec6be931fb42314253e70058d50088fc8af459128136bc04aebafb6c16558",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://www.cdn77.com/ answers server: CDN77-Turbo",
+   "reviewed": "2026-12-12"
+  },
   "centos-linux:1": {
    "patterns_sha256": "bdd0c5e91b21920607169ebecef01db5458cd0b1a8b31998957400971489dd6f",
    "kinds": [
@@ -200,6 +320,17 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "Lab 2026-12-12: centos@sha256:be65f488b7764ad3638f236b7b515b3678369a5124c47b8d32916d6487418ea4 (centos:7, packages from vault.centos.org) with httpd-2.4.6-99.el7.centos.1: Server: Apache/2.4.6 (CentOS). CentOS Stream 9 (quay.io/centos/centos@sha256:712c1f756bf584e0cdb32c8455040904dee860b4b06167aa6c8bebabd34a7b39) sends Apache/2.4.62 (CentOS Stream), which this rule does not claim",
+   "reviewed": "2026-12-12"
+  },
+  "check-point-gaia:1": {
+   "patterns_sha256": "078e80e5a1c6221233dec45645c772e82d211923f732ea1af1269b4c4c34b928",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "docs",
+   "evidence": "Check Point sk99076 (support.checkpoint.com/results/sk/sk99076): a security scan against port 18264 reveals \"Check Point SVN Foundation\"; a Check Point CheckMates thread shows the header Server: Check Point SVN Foundation on port 443. The vendor capitalises Foundation, so the rule ignores case",
    "reviewed": "2026-12-12"
   },
   "cherrypy:1": {
@@ -212,6 +343,48 @@
    "evidence": "github.com/cherrypy/cherrypy at 265dad8723b9, cherrypy/_cprequest.py:935: 'Server': 'CherryPy/' + cherrypy.__version__,",
    "reviewed": "2026-12-12"
   },
+  "cisco-ios:1": {
+   "patterns_sha256": "06c9cb59c20c2df95d1e1c30fe9fde0e3989cb49759580bce26c59f551430d82",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Cisco IOS XE REST API Management Reference Guide, Cloud Services Router 1000V (cisco.com/c/en/us/td/docs/routers/csr1000/software/restapi/restapi.pdf): the cURL examples' responses carry Server: cisco-IOSd (IOSd is the IOS daemon on IOS XE)",
+   "reviewed": "2026-12-12"
+  },
+  "citrix-adc:1": {
+   "patterns_sha256": "fdfedf42ab317c9022b76a8945c7b71a949fef8fb4acfd5ae8296bba6d6a8bf8",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "NetScaler (Citrix ADC) documentation, \"HTTP cookie persistence\" and \"Configure persistence settings\" (docs.netscaler.com / docs.citrix.com): with COOKIEINSERT persistence the appliance inserts the cookie <NSC_XXXX>= <ServiceIP> <ServicePort> <expires>, NSC_XXXX being derived from the virtual server name",
+   "reviewed": "2026-12-12"
+  },
+  "citrix-adc:6": {
+   "patterns_sha256": "455a9321a2451ffe616aac35757decd52a02d064abac12b309a0a2c7462449d6",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "docs",
+   "evidence": "Citrix support CTX204095 (Manually customizing Gateway login page in 11.0): the login form script is /netscaler/ns_gui/vpn/js/gateway_login_form_view.js, served from the gateway web root as /vpn/js/gateway_login_form_view.js; CTX258331 and the NetScaler Gateway portal customization docs place the RfWebUI login page in /var/netscaler/logon/LogonPoint, served as /logon/LogonPoint/. No Citrix source names gateway_login_view.js",
+   "reviewed": "2026-12-12"
+  },
+  "classic-asp:1": {
+   "patterns_sha256": "e519d934d7680888246f7966c7c1147490157800148d9a8bf190eb5f00452355",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "docs",
+   "evidence": "Microsoft Learn, IIS 6.0 SDK, AspAllowSessionState: when session state is on, \"the ASPSessionID cookie is sent to the client\"; Maintaining Session State with Cookies: IIS uses a cookie that stores the ASP Session ID. Microsoft writes the name ASPSessionID, so the rule ignores case",
+   "reviewed": "2026-12-12"
+  },
   "cloudflare-insights:1": {
    "patterns_sha256": "063769e2f783e3fdf293b6a8cde2710e94e94a7fd8df7d3f5cf9bf2906e63454",
    "kinds": [
@@ -220,6 +393,26 @@
    "action": "confirmed",
    "basis": "docs",
    "evidence": "vendor installation snippet at https://developers.cloudflare.com/web-analytics/get-started/ (retrieved 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "cloudflare:2": {
+   "patterns_sha256": "ea3ebdeb9ab2099590af5eaf4502a198ecc2da6f51786e3d9e59c9e04f4a921d",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://www.cloudflare.com/ answers server: cloudflare",
+   "reviewed": "2026-12-12"
+  },
+  "cloudfront:4": {
+   "patterns_sha256": "08035bd0c456d8712f5010cc60ad62b29a09ed540a60baa5318fde5e1a9b7ce0",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://aws.amazon.com/ answers via: 1.1 46aa4050c20cbff002bd79bde024b1a2.cloudfront.net (CloudFront)",
    "reviewed": "2026-12-12"
   },
   "cockpit:1": {
@@ -252,6 +445,16 @@
    "evidence": "github.com/codeigniter4/CodeIgniter4 at 5250f9e41f66, app/Config/Session.php:34: public string $cookieName = 'ci_session';",
    "reviewed": "2026-12-12"
   },
+  "confluence:2": {
+   "patterns_sha256": "f73304760c3704b812993aab471ac540e82712febe94e5a1d768c1b3b4403751",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://confluence.atlassian.com/dashboard.action (Atlassian's Confluence 9.2.28) has <meta id=\"confluence-base-url\" name=\"confluence-base-url\" content=\"https://confluence.atlassian.com\">",
+   "reviewed": "2026-12-12"
+  },
   "confluence:6": {
    "patterns_sha256": "318bb549177cb10335c23d41f8ce63a39ae520d57411e83c6b778aba2a99a039",
    "kinds": [
@@ -261,6 +464,16 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "Lab, atlassian/confluence@sha256:49e44bd9e26493e45c2582d8746a0b2ca3cb8b74c9ad045a477a1b2f651991e4 (Confluence 11.1.0), setup page: <meta name=\"ajs-version-number\" content=\"11.1.0\">; observed on https://confluence.atlassian.com/dashboard.action: <meta name=\"ajs-version-number\" content=\"9.2.28\">",
+   "reviewed": "2026-12-12"
+  },
+  "confluence:8": {
+   "patterns_sha256": "9361874cccc3c556923f4907ae6a71c9bc437229eacb7a1de690d1bcc4c025b7",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://confluence.atlassian.com/rest/applinks/1.0/manifest (Atlassian Documentation, Confluence) answers <typeId>confluence</typeId> <version>9.2.28</version>",
    "reviewed": "2026-12-12"
   },
   "consul:1": {
@@ -363,6 +576,16 @@
    "evidence": "vendor installation snippet at https://docs.datadoghq.com/real_user_monitoring/browser/setup/client/ (retrieved 2026-12-12)",
    "reviewed": "2026-12-12"
   },
+  "datadome:2": {
+   "patterns_sha256": "0795143bf4485db0b9c08c3e78313dfe8884ff4e735d890a0cfe71cbe42a1391",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://datadome.co/ sets the cookie datadome=... (set-cookie: datadome=0zoDeC0M...)",
+   "reviewed": "2026-12-12"
+  },
   "datatables:2": {
    "patterns_sha256": "8178703de80bab1f9fe238425359fb279efbfb9b7911c4e8462fb514f9f6c846",
    "kinds": [
@@ -372,6 +595,16 @@
    "action": "rewritten",
    "basis": "docs",
    "evidence": "DataTables CDN index https://cdn.datatables.net/ (retrieved 2026-12-12) lists cdn.datatables.net/3.1.8/js/dataTables.min.js; cdnjs, jsDelivr and unpkg URLs are read by the generated datatables:cdn rule (package names checked 2026-12-12: npm registry datatables.net (latest 3.1.8, repository git+https://github.com/DataTables/DataTablesSrc.git); cdnjs registry datatables (latest 2.3.7, repository https://github.com/DataTables/DataTables.git))",
+   "reviewed": "2026-12-12"
+  },
+  "ddos-guard:1": {
+   "patterns_sha256": "08fe1ec53343303242a6cf015847634873f54cd2f198da3c0ccb1f4a2e44e6fa",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://ddos-guard.net/ answers server: ddos-guard",
    "reviewed": "2026-12-12"
   },
   "debian-linux:2": {
@@ -403,6 +636,16 @@
    "action": "rewritten",
    "basis": "lab",
    "evidence": "Lab 2026-12-12: the stock test page served by httpd and by nginx (both packages install the same page) has <title>Test Page for the HTTP Server on Red Hat Enterprise Linux</title> on registry.access.redhat.com/ubi9/ubi@sha256:b53a088876cc7b894a4facb45f9e9833bd13f33c017208932ad24d263314c7b9 (redhat-logos-httpd-90.6), \"Test Page for the HTTP Server on AlmaLinux\" on almalinux@sha256:02df05719ef287ebd0df0a1eedb9172a00bd70703aed7b25660e426b8e0d6047, \"Test Page for the HTTP Server on Fedora\" on fedora@sha256:a7d72ba2745b100a3351087472e5ee7b2450af7cf331e7673007e3817612839c, \"HTTP Server Test Page powered by: Rocky Linux\" on rockylinux@sha256:03303863808e9cd79f0c58c833db3e5f9cde9f2abe16804a267b05dc54af86e4, \"HTTP Server Test Page\" on quay.io/centos/centos@sha256:712c1f756bf584e0cdb32c8455040904dee860b4b06167aa6c8bebabd34a7b39 and \"Apache HTTP Server Test Page powered by CentOS\" on centos@sha256:be65f488b7764ad3638f236b7b515b3678369a5124c47b8d32916d6487418ea4. No distribution in the lab titles its page \"Welcome to ...\", so the rule now names the observed titles",
+   "reviewed": "2026-12-12"
+  },
+  "dell-idrac:2": {
+   "patterns_sha256": "4667b8a7e4d6410259900da847b13e9fcf6cdd79b928f086c93b06b975d9f529",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Dell, iDRAC9 RACADM CLI Guide, sslcertview (dell.com/support/manuals): the default certificate's subject and issuer are C=US, S=Texas, L=Round Rock, O=Dell Inc., OU=Remote Access Group, CN=iDRAC Default certificate (iDRAC6 and iDRAC7/8 guides show the same O and OU)",
    "reviewed": "2026-12-12"
   },
   "dionaea:1": {
@@ -517,6 +760,16 @@
    "evidence": "github.com/MediaBrowser/Emby at 1d7c2ab4bfeb, MediaBrowser.WebDashboard/dashboard-ui/index.html:30: <title>Emby</title> (the open-source Emby server repository, MediaBrowser/Emby)",
    "reviewed": "2026-12-12"
   },
+  "entra-id:1": {
+   "patterns_sha256": "6c04028366fbccffd88e5233ba33b38587988ff17a85466e93bbc59421b69441",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Microsoft Learn, OpenID Connect on the Microsoft identity platform: all endpoints except UserInfo are under https://login.microsoftonline.com/{tenant}/v2.0, Authorize at /oauth2/v2.0/authorize; the sign-in flow sends the browser there",
+   "reviewed": "2026-12-12"
+  },
   "envoy:3": {
    "patterns_sha256": "4bcaae0f70330aaf549790e8bb2b87447c2b2a0b354238f11e4efc98c5b46fd5",
    "kinds": [
@@ -535,6 +788,26 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "lab capture of lab:mirror.gcr.io/library/ghost@sha256:a0506f3f05f5bdc6c950c5113cdcdb1e1f96fbf15f6dc0a39fc093c25348bdb5, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-ghost.json)",
+   "reviewed": "2026-12-12"
+  },
+  "f5-bigip:1": {
+   "patterns_sha256": "3ba76ef03bbd45c268b7274bdd531bdfd5f5023d3a8582990483bd86ce50f0f2",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "F5 DevCentral (F5's own community), Persistence Cookie Logger and persistence-cookie iRule code shares referencing K6917 (Overview of BIG-IP persistence cookie encoding): the cookie insert profile's default cookie name is BIGipServer followed by the pool name (\"BIGipServer[getfield [LB::server pool] \\\"/\\\" 3]\")",
+   "reviewed": "2026-12-12"
+  },
+  "f5-bigip:6": {
+   "patterns_sha256": "49cf8a8d0373ab658385472b62dd780641f61cd55a0073a7a1f393137971eb83",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "F5 DevCentral posts by F5 staff (\"Historic F5 Account\", 2006-2015): responses that BIG-IP itself generates with HTTP::redirect or HTTP::respond carry Server: BigIP (earlier releases: Server: BIG-IP); from 9.4.2 the noserver keyword suppresses it",
    "reviewed": "2026-12-12"
   },
   "fedora:1": {
@@ -556,6 +829,16 @@
    "action": "confirmed",
    "basis": "docs",
    "evidence": "vendor installation snippet at https://firebase.google.com/docs/web/alt-setup (retrieved 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "fortigate:8": {
+   "patterns_sha256": "cab896a08d8dbdd081eb01aadc4596680e09dd361e001c0c21b29ba935b7d122",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Fortinet docs, FortiOS 6.0 Handbook SSL VPN (docs.fortinet.com/document/fortigate/6.0.0/handbook/493780 and /890621): the web portal is at https://<FortiGate_IP_address>:443/remote/login, and HTTP is redirected to it when the redirect option is on",
    "reviewed": "2026-12-12"
   },
   "freebsd:1": {
@@ -586,6 +869,16 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "lab capture of lab:mirror.gcr.io/gitea/gitea@sha256:aa90e8f00b755b0d665214ab9c14447ea44d3190dbe6b6d0cb46cd9c4f55d309, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-gitea.json)",
+   "reviewed": "2026-12-12"
+  },
+  "github-pages:1": {
+   "patterns_sha256": "9a8c03eb3205ab670db309182b33bb7c3c47dbb721f51fde56bfb3c4b289f2e5",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://pages.github.com/ answers server: GitHub.com",
    "reviewed": "2026-12-12"
   },
   "gitlab:2": {
@@ -630,6 +923,36 @@
    "evidence": "Lab 2026-12-12: Eclipse GlassFish 5.1.0 (Maven Central org.glassfish.main.distributions:glassfish:5.1.0 zip, sha1 270c2b26daa3ccb6c3ea0c80579f7e9774c3763f, on eclipse-temurin:8-jdk@sha256:79858ffa9e993df822562517e2503ad03efd1743288ebdeeb2ac198e17a522bc) sends Server: GlassFish Server Open Source Edition  5.1.0 and X-Powered-By: Servlet/3.1 JSP/2.3 (GlassFish Server Open Source Edition  5.1.0  Java/Temurin/1.8); ghcr.io/eclipse-ee4j/glassfish (sha256:6639e57cd8700f780d11882577a62d0a79eeb77e34c838b7a2903f83d3a4fe70) sends Server: Eclipse GlassFish 8.0.5 and X-Powered-By: Servlet/6.1 JSP/4.0(Eclipse GlassFish 8.0.5 Java/Eclipse Adoptium/21). The rule takes both product names",
    "reviewed": "2026-12-12"
   },
+  "globalprotect:3": {
+   "patterns_sha256": "94086ca8ea46d173896b2d72c269c6c1933abcbf7e616c17d6193dce94a6269c",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Palo Alto Networks knowledge base kA10g000000ClErCAK (How to add a company logo on the GlobalProtect Portal login page): the exported predefined login page has <TITLE>Palo Alto Networks - GlobalProtect Portal</TITLE>",
+   "reviewed": "2026-12-12"
+  },
+  "globalprotect:4": {
+   "patterns_sha256": "ad9fba8a6e7a29ae0a536443bfadeb0801a7389b21792c01d37ba8550e6beebe",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Palo Alto Networks knowledge base kA10g000000ClErCAK: the predefined portal login page carries <h1>Palo Alto Networks - GlobalProtect Portal</h1>; kA14u0000010zEJCAY names the portal login endpoint /global-protect/login.esp",
+   "reviewed": "2026-12-12"
+  },
+  "globalprotect:7": {
+   "patterns_sha256": "eaba84c53554deb7f4992ffafbfe0011b4cb09479d6a7ad1389102e1f6fd79b8",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Palo Alto Networks knowledge base kA14u0000010zEJCAY (brute-force signatures on POST /global-protect/login.esp, the portal login) and kA10g000000ClErCAK (the predefined login page's title and heading: Palo Alto Networks - GlobalProtect Portal)",
+   "reviewed": "2026-12-12"
+  },
   "goahead:2": {
    "patterns_sha256": "885f6877058f95dfaf6cc453074071cabe4ab5979a98f66e2a60709d254d510b",
    "kinds": [
@@ -638,6 +961,26 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "github.com/embedthis/goahead at 7f83c7855f74, src/http.c:3448: websWriteHeader(wp, \"Server\", \"GoAhead-http\");",
+   "reviewed": "2026-12-12"
+  },
+  "goanywhere-mft:3": {
+   "patterns_sha256": "537fb83b542487e9c687ea2641d6f8c37cccf3d3f5def096f2c1fdd74126a852",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://www.myfiles.goanywhere.cloud/webclient/Login.xhtml and https://www.servicesandsupport.goanywhere.cloud/webclient/Login.xhtml (Fortra-run) have <title>GoAnywhere Web Client - Login</title>",
+   "reviewed": "2026-12-12"
+  },
+  "godaddy-builder:2": {
+   "patterns_sha256": "1dc8e4783d48d23ba5577a53d337e922a6c40d14eb7a542b284898fda94acf34",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a public small-business site that GoDaddy's builder hosts and serves (assets from GoDaddy's img1.wsimg.com): <meta name=\"generator\" content=\"Starfield Technologies; Go Daddy Website Builder 8.0.0000\"/>",
    "reviewed": "2026-12-12"
   },
   "godaddy-coblocks:1": {
@@ -699,6 +1042,26 @@
    "action": "rewritten",
    "basis": "docs",
    "evidence": "Google Tag Platform docs https://developers.google.com/tag-platform/devguides/existing (retrieved 2026-12-12): https://www.googletagmanager.com/gtag/js?id=TAG_ID; Google's googleanalytics/autotrack README (github.com/googleanalytics/autotrack): https://www.google-analytics.com/analytics.js. The legacy ga.js branch was dropped: no Google source documents it any more",
+   "reviewed": "2026-12-12"
+  },
+  "google-cloud:1": {
+   "patterns_sha256": "cd2e1f1cce89715ef14abc0e6f11251dec388f60e8b8719fe69f70439d1529b0",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Google Cloud docs, App Engine \"Request headers and responses\" (docs.cloud.google.com/appengine/docs/standard/reference/request-headers): response header Server is \"Set to Google Frontend\"",
+   "reviewed": "2026-12-12"
+  },
+  "google-cloud:2": {
+   "patterns_sha256": "0cc17ee565022cebeb72a541146e888baef1f7b1b21880ba00911e665716a8e5",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Google Cloud docs, \"External Application Load Balancer overview\" (docs.cloud.google.com/load-balancing/docs/https): the global external and classic Application Load Balancer proxies set Via: 1.1 google on requests and responses",
    "reviewed": "2026-12-12"
   },
   "google-recaptcha-enterprise:1": {
@@ -772,6 +1135,16 @@
    "evidence": "Google Tag Manager help \"Get started with Tag Manager\" https://support.google.com/tagmanager/answer/14847097 (retrieved 2026-12-12): <script async src=\"https://www.googletagmanager.com/gtm.js?id=GTM-AB12CDE3\">",
    "reviewed": "2026-12-12"
   },
+  "gtm:2": {
+   "patterns_sha256": "79c49581c31b0a4ca8c2572579c94b522c795b36abc59c51406f66dce462f7de",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Google Tag Manager Help, 2. Install a web container (support.google.com/tagmanager/answer/14847097), \"Previous code snippet\": the second part is a noscript <iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-ABCDEFGH\"> placed high in <body>",
+   "reviewed": "2026-12-12"
+  },
   "gunicorn:2": {
    "patterns_sha256": "4cb0c5ac3c632b8e6cf1bb186a55161231abc8f7f36917a3e09f44df2be0ba4b",
    "kinds": [
@@ -825,6 +1198,26 @@
    "evidence": "Hotjar's own package @hotjar/browser 1.0.9 (npm; repository github.com/hotjar/hotjar-js) loads \"https://static.hotjar.com/c/hotjar-\" + site id (checked 2026-12-12)",
    "reviewed": "2026-12-12"
   },
+  "hubspot-cms:2": {
+   "patterns_sha256": "90e0fc4a6fe5cc2eae55cc3bb46b3fcfddedeca73976698f8863a600c4470bd6",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://www.hubspot.com/ has <meta name=\"generator\" content=\"HubSpot\">",
+   "reviewed": "2026-12-12"
+  },
+  "ibm-http-server:2": {
+   "patterns_sha256": "70089ce9c6c71f269363e5f190d7def9328e0e72d626c7e144a8db1d25229d0c",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "IBM APAR PM77980 (ibm.com/support/pages/apar/PM77980): IHS adds the Server header with a value of IBM_HTTP_Server to all responses by default; IBM docs (Checking your IBM HTTP Server version) show Server version: IBM_HTTP_Server/7.0.0.0 (Unix)",
+   "reviewed": "2026-12-12"
+  },
   "iis:3": {
    "patterns_sha256": "e9ac33fa2070e2595cb97304f8b8174f01574c9fd107f98663901d112721fc25",
    "kinds": [
@@ -856,6 +1249,16 @@
    "evidence": "github.com/istio/istio at 709519dc793a, pilot/pkg/networking/core/accesslog.go:37: EnvoyServerName = \"istio-envoy\" (Istio sets this as the Envoy HTTP connection manager server_name)",
    "reviewed": "2026-12-12"
   },
+  "ivanti-connect-secure:2": {
+   "patterns_sha256": "eea58f2bc322c85702dfc4c77c25864acc5c74a5bb6e29e5cbe978538aacdf38",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Ivanti knowledge base, User Access Log: What do \"Unauthenticated request\" logs mean (hub.ivanti.com): the server answers with the landing page https://<VPN>/dana-na/auth/url_default/welcome.cgi; KB45091 shows https://172.16.17.7/dana-na/auth/url_default/welcome.cgi?p=failed",
+   "reviewed": "2026-12-12"
+  },
   "java:1": {
    "patterns_sha256": "dc5ab67f81ad04cf912266f02ffda6a19a719b4ca908aaf80e505c5d747c96bf",
    "kinds": [
@@ -864,6 +1267,16 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "github.com/apache/tomcat at e32ac06851b9, java/org/apache/catalina/util/SessionConfig.java:28: private static final String DEFAULT_SESSION_COOKIE_NAME = \"JSESSIONID\";",
+   "reviewed": "2026-12-12"
+  },
+  "jboss:2": {
+   "patterns_sha256": "cb893826e236e736dedcbb9c2d99d1530e49474ac4cc3156e04ee72a29310f10",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Red Hat docs, JBoss EAP 7.0 How to Configure Server Security 2.2.14 and JBoss EAP 7.3/8.0 Migration Guides: before EAP 7.2 the default undertow subsystem appended Server: JBoss-EAP/7 to each response",
    "reviewed": "2026-12-12"
   },
   "jellyfin:1": {
@@ -904,6 +1317,46 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "github.com/jenkinsci/jenkins at b0ade03e0daf, core/src/main/java/hudson/Functions.java:2703: rsp.setHeader(\"X-Jenkins\", Jenkins.VERSION);",
+   "reviewed": "2026-12-12"
+  },
+  "jira:1": {
+   "patterns_sha256": "0946fcf9862fd220780ad08db6006f78d7f75102d942d0614afc1b13d9cbb77c",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://jira.atlassian.com/secure/Dashboard.jspa (Atlassian's public Jira 10.3.29) has <meta name=\"application-name\" content=\"JIRA\">",
+   "reviewed": "2026-12-12"
+  },
+  "jira:6": {
+   "patterns_sha256": "0516c26cbc9320688d014549cefd2f06f4680fc97a758e5ed7e3e3710cd313cb",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://jira.atlassian.com/ sets the cookie atlassian.xsrf.token=AKVY-YUFR-9LM7-97AB_...",
+   "reviewed": "2026-12-12"
+  },
+  "jira:7": {
+   "patterns_sha256": "4f156e47fec3522fa54b983e634bb9930f1f192f6b587718281f8f4f99316d4d",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://jira.atlassian.com/rest/applinks/1.0/manifest answers <typeId>jira</typeId> <version>10.3.29</version>",
+   "reviewed": "2026-12-12"
+  },
+  "jquery:2": {
+   "patterns_sha256": "13607d2a9f1b20bcce8f3fae05e533073af528ae0b71dd561a1fec30e5bb42f6",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "npm",
+   "evidence": "published npm package file npm:jquery@1.12.4 dist/jquery.js, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-npm-jquery-1.12.4-jquery_js.json)",
    "reviewed": "2026-12-12"
   },
   "jsf:2": {
@@ -966,6 +1419,17 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "lab capture of lab:mirror.gcr.io/jellyfin/jellyfin@sha256:fea863d0cd9ec445985d9c75fc6ed64e38a1d2766cf0c250a33d553f4fc1b771, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-jellyfin.json)",
+   "reviewed": "2026-12-12"
+  },
+  "keycdn:1": {
+   "patterns_sha256": "23cabbf814212ccc16c29e69f3bd3c24c66bc926d62774797fe1725c8f7abadc",
+   "kinds": [
+    "identical",
+    "shared-literal"
+   ],
+   "action": "rewritten",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://www.keycdn.com/ answers server: keycdn (not keycdn-engine)",
    "reviewed": "2026-12-12"
   },
   "kibana:7": {
@@ -1101,6 +1565,16 @@
    "evidence": "github.com/meteor/meteor at c72d25b0f5ba, packages/meteor/debug.js:2: if (typeof __meteor_runtime_config__ === 'object') {",
    "reviewed": "2026-12-12"
   },
+  "microsoft-application-request-routing:1": {
+   "patterns_sha256": "9a6364f4bd74af8855794241504d3b67d6a99e542661c9f5e6872b76ac395140",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Microsoft Tech Community, Apps on Azure Blog (Microsoft staff, 2021 and 2023): the ARRAffinity cookie is a built-in feature of Azure App Service (ARR) that keeps a client on one worker instance; Microsoft Q&A threads show Set-Cookie: ARRAffinity=...;Path=/;HttpOnly;Secure",
+   "reviewed": "2026-12-12"
+  },
   "mikrotik-routeros:1": {
    "patterns_sha256": "c1defc66eda0b60d9000f3145445917a0df0356b2f9acf31b193af77fa7f52f5",
    "kinds": [
@@ -1223,6 +1697,16 @@
    "evidence": "github.com/netdata/netdata at 29491c1c1870, src/web/server/web_client.c:995: \"Server: Netdata Embedded HTTP Server %s\\r\\n\"",
    "reviewed": "2026-12-12"
   },
+  "netlify:1": {
+   "patterns_sha256": "24b3d9524eaffb7a0f38abb9f44f1588a6760592590c1345c3ec74d843a92462",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://www.netlify.com/ answers server: Netlify",
+   "reviewed": "2026-12-12"
+  },
   "nextjs:2": {
    "patterns_sha256": "67744ef82567c2a377466b7c38c157b349f8893ffeb3f4efbe426b67ea625959",
    "kinds": [
@@ -1252,6 +1736,16 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "lab capture of lab:mirror.gcr.io/library/nginx@sha256:15306c4d74667b1bc983f3683fd35331b2eceb1325c860df6905b568b3a0ebbb, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-nginx.json)",
+   "reviewed": "2026-12-12"
+  },
+  "nodebb:1": {
+   "patterns_sha256": "0924343db603950bf6c77c3c69aac5bcd7301ce659ab5d8fc6c66f49ab58c79b",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://community.nodebb.org/ (NodeBB's own forum) answers x-powered-by: NodeBB",
    "reviewed": "2026-12-12"
   },
   "nomad:2": {
@@ -1342,6 +1836,16 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "github.com/opnsense/core at 09a98cdfa400, src/www/authgui.inc:369: <title><?= gettext('Login') ?> | <?= $product->name() ?></title> (product name OPNsense)",
+   "reviewed": "2026-12-12"
+  },
+  "oracle-iplanet:1": {
+   "patterns_sha256": "54734ab94e6c18fde31761e2788b0d5068e6511bed05c7134625e666578eee59",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "My Oracle Support note 1395722.1 (public summary, support.oracle.com/knowledge/Middleware/1395722_1.html): by default the server name is returned as Oracle-iPlanet-Web-Server/7.0",
    "reviewed": "2026-12-12"
   },
   "pfsense:1": {
@@ -1627,6 +2131,26 @@
    "evidence": "github.com/rstudio/rstudio at e07bc05196c8, src/gwt/www/templates/encrypted-sign-in.htm:22: <title>RStudio Sign In</title> (src/gwt/www/404.htm:7: <title>RStudio Server</title>)",
    "reviewed": "2026-12-12"
   },
+  "sap-netweaver:1": {
+   "patterns_sha256": "149eec5170fd0df7968f7a24a08d383eef6543dd058194bee602ac4fdf12d5e2",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "SAP Help, profile parameter is/server_name (help.sap.com, NW 7.3 and 7.1): standard value SAP NetWeaver Application Server; the HTTP server header is this string plus is/server_version, sent when is/HTTP/show_server_header is TRUE",
+   "reviewed": "2026-12-12"
+  },
+  "sap-netweaver:6": {
+   "patterns_sha256": "8d6e0bf4ff41ef19533fc9da85cfc163c70ae5c552cf2bac1a84e533e3925cfe",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "SAP Help, profile parameter is/server_name: standard value SAP NetWeaver Application Server, used as the HTTP Server header (with is/server_version) when is/HTTP/show_server_header is TRUE",
+   "reviewed": "2026-12-12"
+  },
   "segment:1": {
    "patterns_sha256": "849df689e3e357b5af9e8e00f7d9d0e1cbf1202d65bda4a8c07e5c4bfac64436",
    "kinds": [
@@ -1635,6 +2159,46 @@
    "action": "confirmed",
    "basis": "docs",
    "evidence": "vendor installation snippet at https://segment.com/docs/connections/sources/catalog/libraries/website/javascript/quickstart/ (retrieved 2026-12-12)",
+   "reviewed": "2026-12-12"
+  },
+  "servicenow:2": {
+   "patterns_sha256": "e29892f3232da2a8b0f2d9ea7ad351dcf2c9b28f95951500032e637692b681ed",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://support.servicenow.com/login.do (ServiceNow's own instance) has <title>ServiceNow</title>",
+   "reviewed": "2026-12-12"
+  },
+  "sharepoint:3": {
+   "patterns_sha256": "ec805363a42490f44123f5ee0c6413b4ff9346de47b0d29ba3a2f977830bfc63",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://microsoft.sharepoint.com/ (Microsoft's SharePoint Online) answers microsoftsharepointteamservices: 16.0.0.28002",
+   "reviewed": "2026-12-12"
+  },
+  "shopify:3": {
+   "patterns_sha256": "148eef9fe5fb1feb8ad8734f8216cebae79bfa21c7607c345863562681ffdaa6",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://shopify.supply/ (Shopify's own store) answers powered-by: Shopify, Oxygen, Hydrogen",
+   "reviewed": "2026-12-12"
+  },
+  "sitecore:1": {
+   "patterns_sha256": "30cc9ea120ab305af17854e20cf0592e4ac3cb1523e992ff9285c33d5623c96b",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Sitecore documentation, \"Cookies used by Sitecore\" (doc.sitecore.com/xp/en/developers/latest/platform-administration-and-architecture/cookies-used-by-sitecore.html): SC_ANALYTICS_GLOBAL_COOKIE is Sitecore's analytics cookie (sample value 26c532a61c5247719cc8b68b0c41f7e4|False)",
    "reviewed": "2026-12-12"
   },
   "snowplow:1": {
@@ -1708,6 +2272,16 @@
    "evidence": "github.com/sphinx-doc/sphinx at 456bf308c6fd, sphinx/themes/basic/layout.html:204: {% trans sphinx_version=sphinx_version|e %}Created using <a href=\"https://www.sphinx-doc.org/\">Sphinx</a> {{ sphinx_version }}.{% endtrans %}",
    "reviewed": "2026-12-12"
   },
+  "splunk:1": {
+   "patterns_sha256": "6a8e0de8b5286352847e80a1d2af2831c306ed9fbc3283685eb6fbabecf483c2",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Splunk docs, REST API Reference 10.4, Input endpoint descriptions (help.splunk.com): example responses carry Server: Splunkd; the Splunk SDK for Python reference (docs.splunk.com) shows ('server', 'Splunkd') in splunkd responses",
+   "reviewed": "2026-12-12"
+  },
   "spring-boot:1": {
    "patterns_sha256": "a1e1016ee2baca62b901605b11b94a6f57f9d84f331c91649f5a451a9cd98bba",
    "kinds": [
@@ -1716,6 +2290,16 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "github.com/spring-projects/spring-boot at 1e2393bdd5d1, module/spring-boot-webmvc/src/main/java/org/springframework/boot/webmvc/autoconfigure/error/ErrorMvcAutoConfiguration.java:205: builder.append(\"<html><body><h1>Whitelabel Error Page</h1>\")",
+   "reviewed": "2026-12-12"
+  },
+  "squarespace:2": {
+   "patterns_sha256": "933b93dda16986065ca510e841539d045614247e2f343fd546cfc06d95c026be",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://www.squarespace.com/ answers server: Squarespace",
    "reviewed": "2026-12-12"
   },
   "statamic:1": {
@@ -1748,6 +2332,16 @@
    "evidence": "github.com/strapi/strapi at de396317f65d, packages/core/core/src/middlewares/powered-by.ts:8: poweredBy: 'Strapi <strapi.io>' (default X-Powered-By value)",
    "reviewed": "2026-12-12"
   },
+  "sucuri:3": {
+   "patterns_sha256": "c27026559c00c01eceaecc70e3d597414a0cad7c51de768565387d2fb3febd9a",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://sucuri.net/ answers server: Sucuri/Cloudproxy",
+   "reviewed": "2026-12-12"
+  },
   "superset:1": {
    "patterns_sha256": "1c6a9802f76a4336647980592b4a82f088d62a2aa14368516be0508b7e8ef9f2",
    "kinds": [
@@ -1766,6 +2360,26 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "github.com/tailwindlabs/tailwindcss at 4a74dde2ee97, packages/tailwindcss/src/index.ts:728: ast.unshift(comment(`! tailwindcss v${version} | MIT License | https://tailwindcss.com `))",
+   "reviewed": "2026-12-12"
+  },
+  "teamcity:3": {
+   "patterns_sha256": "a4be9d4d91ab19d3fc07d80a2c1c5ae3e4d33b45bd55aabcdfedd4d9118e5ab1",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://teamcity.jetbrains.com/login.html (JetBrains' public TeamCity) has <title>Log in to TeamCity &mdash; TeamCity</title>",
+   "reviewed": "2026-12-12"
+  },
+  "tenable-nessus:1": {
+   "patterns_sha256": "fd7fc5beef2b374093e268746b6152b9648cbb6881aee35e4eb0fdd85b07f2ed",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Tenable, Nessus XML-RPC Protocol Specification rev. 2, 2010 (static.tenable.com/documentation/nessus_XMLRPC_protocol_guide.pdf): example responses carry Server: NessusWWW",
    "reviewed": "2026-12-12"
   },
   "tiddlywiki:1": {
@@ -1898,6 +2512,26 @@
    "evidence": "@vercel/speed-insights 2.1.1 (npm) dist/index.mjs loads \"/_vercel/speed-insights/script.js\" (checked 2026-12-12)",
    "reviewed": "2026-12-12"
   },
+  "vercel:1": {
+   "patterns_sha256": "2182173d3a52cbaba5c724c291f9ddebaab8abca59115efa2b344ad37717b7f0",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://vercel.com/ answers server: Vercel",
+   "reviewed": "2026-12-12"
+  },
+  "vimeo-player:2": {
+   "patterns_sha256": "817a8f0ad280c518fabd823f75506447c9cceb7297c42a52cc85955f37b3cc8a",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "Vimeo Help Center, About Player Parameters (help.vimeo.com/hc/en-us/articles/12426260232977): embed code example iframe src=\"https://player.vimeo.com/video/76979871?embedparameter=value\"",
+   "reviewed": "2026-12-12"
+  },
   "vwo:1": {
    "patterns_sha256": "7a4424d494c9c6b293ca62f318fc9b6fb06831b0f9d94bcd8efb135255bed6dd",
    "kinds": [
@@ -1916,6 +2550,16 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "github.com/web2py/web2py at b8f905daa7ac, gluon/globals.py:659: self.headers[\"X-Powered-By\"] = \"web2py\"",
+   "reviewed": "2026-12-12"
+  },
+  "webflow:2": {
+   "patterns_sha256": "a3d537e72d1bd6c100020f8d7549afc7b10d1eb4858bd7c8e0ae487cd3ca9785",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://webflow.com/ (built with Webflow) has <meta content=\"Webflow\" name=\"generator\"/>",
    "reviewed": "2026-12-12"
   },
   "weblate:1": {
@@ -1968,6 +2612,16 @@
    "evidence": "Lab 2026-12-12: quay.io/wildfly/wildfly (sha256:45c931977da6caa8737508b2dbd83df2c6011a08b0e3b9ae43b1e9b7e70d9ae7): GET /management on port 9990 answers 401 with WWW-Authenticate: Digest realm=\"ManagementRealm\", ... algorithm=MD5, qop=auth",
    "reviewed": "2026-12-12"
   },
+  "wix:2": {
+   "patterns_sha256": "682fa327d717d77301ce20c3fa268e45298ea4155ff41f637b2beba6414efdc7",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://www.wix.com/ has <meta name=\"generator\" content=\"Wix.com Website Builder\">",
+   "reviewed": "2026-12-12"
+  },
   "woocommerce:1": {
    "patterns_sha256": "5c8c3006aa60c04cabae4fb96adfa1388198d101ea0aea9b4f35dc5a5d1e0bf8",
    "kinds": [
@@ -1987,6 +2641,16 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/woocommerce/ (e.g. /wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks.css?ver=wc-11.3.2). WordPress.org plugin directory: woocommerce 11.3.2 (https://downloads.wordpress.org/plugin/woocommerce.11.3.2.zip) unpacks to the top-level folder woocommerce/, so WordPress serves its files from /wp-content/plugins/woocommerce/",
+   "reviewed": "2026-12-12"
+  },
+  "wordpress-com:1": {
+   "patterns_sha256": "4cd0e220448729f2c3866ae072e71ef95295a66b6af4048001c9a83c2a2f4be0",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://wordpress.com/ answers host-header: WordPress.com",
    "reviewed": "2026-12-12"
   },
   "wordpress:3": {
@@ -2193,6 +2857,16 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/elementor/ (e.g. /wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.3). WordPress.org plugin directory: elementor 4.4.3 (https://downloads.wordpress.org/plugin/elementor.4.4.3.zip) unpacks to the top-level folder elementor/, so WordPress serves its files from /wp-content/plugins/elementor/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-engine:1": {
+   "patterns_sha256": "6085bedf891c714fa1f74ba74b86b81b160caf1479945b82646e79fd29ad36f8",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://wpengine.com/ answers x-powered-by: WP Engine Headless Platform",
    "reviewed": "2026-12-12"
   },
   "wp-essential-addons:2": {

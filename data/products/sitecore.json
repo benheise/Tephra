@@ -20,7 +20,12 @@
    "field": "cookie",
    "match": "^SC_ANALYTICS_GLOBAL_COOKIE$",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "Sitecore documentation, \"Cookies used by Sitecore\" (doc.sitecore.com/xp/en/developers/latest/platform-administration-and-architecture/cookies-used-by-sitecore.html): SC_ANALYTICS_GLOBAL_COOKIE is Sitecore's analytics cookie (sample value 26c532a61c5247719cc8b68b0c41f7e4|False)",
+   "examples": [
+    {
+     "value": "SC_ANALYTICS_GLOBAL_COOKIE"
+    }
+   ]
   }
  ]
 }

@@ -34,8 +34,13 @@
    "field": "header:server",
    "match": "^JBoss",
    "confidence": 85,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "docs",
+   "evidence": "Red Hat docs, JBoss EAP 7.0 How to Configure Server Security 2.2.14 and JBoss EAP 7.3/8.0 Migration Guides: before EAP 7.2 the default undertow subsystem appended Server: JBoss-EAP/7 to each response",
+   "examples": [
+    {
+     "value": "JBoss-EAP/7"
+    }
+   ],
    "legacy": [
     "hinterland:b:jboss-srv"
    ]

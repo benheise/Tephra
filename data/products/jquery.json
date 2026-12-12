@@ -29,7 +29,13 @@
    "field": "js",
    "match": "jQuery JavaScript Library v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.]+)?)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "published npm package file npm:jquery@1.12.4 dist/jquery.js, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-npm-jquery-1.12.4-jquery_js.json)",
+   "examples": [
+    {
+     "value": " * jQuery JavaScript Library v1.12.4",
+     "version": "1.12.4"
+    }
+   ]
   },
   {
    "id": "jquery:3",

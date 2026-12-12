@@ -43,8 +43,14 @@
    "field": "header:x-jfrog-version",
    "match": "Artifactory/(?P<v>[0-9.]+)",
    "confidence": 100,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://releases.jfrog.io/artifactory/api/system/ping (JFrog's own Artifactory) answers X-JFrog-Version: Artifactory/7.181.2 718102900",
+   "examples": [
+    {
+     "value": "Artifactory/7.181.2 718102900",
+     "version": "7.181.2"
+    }
+   ],
    "legacy": [
     "hinterland:b:jfrog-ver"
    ]

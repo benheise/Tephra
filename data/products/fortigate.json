@@ -115,8 +115,13 @@
    "field": "location",
    "match": "/remote/login",
    "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "docs",
+   "evidence": "Fortinet docs, FortiOS 6.0 Handbook SSL VPN (docs.fortinet.com/document/fortigate/6.0.0/handbook/493780 and /890621): the web portal is at https://<FortiGate_IP_address>:443/remote/login, and HTTP is redirected to it when the redirect option is on",
+   "examples": [
+    {
+     "value": "https://203.0.113.10:443/remote/login"
+    }
+   ],
    "legacy": [
     "hinterland:b:l-fortivpn"
    ],

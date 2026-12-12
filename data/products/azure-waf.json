@@ -19,7 +19,12 @@
    "field": "header:server",
    "match": "^Microsoft-Azure-Application-Gateway/v[0-9]",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "Microsoft Q&A (learn.microsoft.com/en-us/answers/a/2293713): Azure Application Gateway returns a default placeholder page and response header with the string Microsoft-Azure-Application-Gateway/v2 when the backend is down or no custom error page is set",
+   "examples": [
+    {
+     "value": "Microsoft-Azure-Application-Gateway/v2"
+    }
+   ]
   },
   {
    "id": "azure-waf:2",
@@ -37,8 +42,13 @@
    "field": "body",
    "match": "Microsoft-Azure-Application-Gateway",
    "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "docs",
+   "evidence": "Microsoft Q&A (learn.microsoft.com/en-us/answers/questions/1166561 and /answers/a/2293713): the gateway's default error page reads 502 Bad Gateway followed by Microsoft-Azure-Application-Gateway/v2",
+   "examples": [
+    {
+     "value": "<center><h1>502 Bad Gateway</h1></center><hr><center>Microsoft-Azure-Application-Gateway/v2</center>"
+    }
+   ],
    "legacy": [
     "hinterland:b:body-azappgw"
    ]

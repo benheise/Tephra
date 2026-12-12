@@ -47,8 +47,13 @@
    "field": "header:x-powered-by",
    "match": "^ASP\\.NET",
    "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "docs",
+   "evidence": "Microsoft Learn, IIS configuration reference, <redirectHeaders> (learn.microsoft.com/en-us/iis/configuration/system.webServer/httpProtocol/redirectHeaders/): the default <httpProtocol> in ApplicationHost.config (IIS 7) has <customHeaders><clear /><add name=\"X-Powered-By\" value=\"ASP.NET\" />",
+   "examples": [
+    {
+     "value": "ASP.NET"
+    }
+   ],
    "legacy": [
     "hinterland:b:aspnet-xpb"
    ]

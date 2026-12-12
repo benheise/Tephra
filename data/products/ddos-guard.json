@@ -15,8 +15,13 @@
    "id": "ddos-guard:1",
    "field": "header:server",
    "match": "(?i)^ddos-guard$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://ddos-guard.net/ answers server: ddos-guard",
+   "examples": [
+    {
+     "value": "ddos-guard"
+    }
+   ]
   }
  ]
 }

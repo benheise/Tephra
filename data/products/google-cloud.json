@@ -13,14 +13,24 @@
    "field": "header:server",
    "match": "^Google Frontend$",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "Google Cloud docs, App Engine \"Request headers and responses\" (docs.cloud.google.com/appengine/docs/standard/reference/request-headers): response header Server is \"Set to Google Frontend\"",
+   "examples": [
+    {
+     "value": "Google Frontend"
+    }
+   ]
   },
   {
    "id": "google-cloud:2",
    "field": "header:via",
    "match": "^1\\.1 google$",
    "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "evidence": "Google Cloud docs, \"External Application Load Balancer overview\" (docs.cloud.google.com/load-balancing/docs/https): the global external and classic Application Load Balancer proxies set Via: 1.1 google on requests and responses",
+   "examples": [
+    {
+     "value": "1.1 google"
+    }
+   ]
   }
  ]
 }

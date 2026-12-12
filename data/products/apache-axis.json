@@ -1,0 +1,29 @@
+{
+ "id": "apache-axis",
+ "name": "Apache Axis",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "Application server",
+ "cpe": [
+  "cpe:2.3:a:apache:axis"
+ ],
+ "website": "https://axis.apache.org/axis/",
+ "implies": [
+  "java"
+ ],
+ "rules": [
+  {
+   "id": "apache-axis:1",
+   "field": "title",
+   "match": "^Apache-Axis$",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "apache/axis-axis1-java axis-war/src/main/webapp/index.html:6 (commit 41f3b4e, 2026-07-12): the Axis web application's start page has <title>Apache-Axis</title>",
+   "examples": [
+    {
+     "value": "Apache-Axis"
+    }
+   ]
+  }
+ ]
+}

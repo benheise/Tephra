@@ -1,0 +1,51 @@
+{
+ "id": "litellm",
+ "name": "LiteLLM",
+ "vendor": "BerriAI",
+ "kind": "app",
+ "category": "API gateway",
+ "cpe": [
+  "cpe:2.3:a:litellm:litellm"
+ ],
+ "website": "https://www.litellm.ai/",
+ "implies": [
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "litellm:1",
+   "field": "path:/openapi.json.body",
+   "match": "\\\"title\\\":\\\"LiteLLM API\\\"",
+   "confidence": 95,
+   "probe": {
+    "path": "/openapi.json",
+    "when": "identify"
+   },
+   "basis": "source",
+   "evidence": "BerriAI/litellm litellm/proxy/proxy_server.py:1421 (title \"LiteLLM API\" unless a premium user sets DOCS_TITLE) and 2447-2459 (FastAPI(openapi_url=get_openapi_url(), title=title, version=version)); litellm/proxy/utils.py:11310-11324: the OpenAPI URL defaults to /openapi.json unless NO_OPENAPI or OPENAPI_URL is set (commit acb0bc2, 2026-12-12)",
+   "examples": [
+    {
+     "value": "{\"openapi\":\"3.1.0\",\"info\":{\"title\":\"LiteLLM API\",\"description\":\"Proxy Server to call 100+ LLMs in the OpenAI format.\",\"version\":\"1.80.0\"}}"
+    }
+   ]
+  },
+  {
+   "id": "litellm:2",
+   "field": "path:/openapi.json.body",
+   "match": "(?s)\\\"title\\\":\\\"LiteLLM API\\\".{0,1000}?\\\"version\\\":\\\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "version_only": true,
+   "probe": {
+    "path": "/openapi.json",
+    "when": "version"
+   },
+   "basis": "source",
+   "evidence": "BerriAI/litellm litellm/proxy/proxy_server.py:1261-1264 and 2454: the FastAPI app's version is litellm._version.version, which FastAPI writes as info.version after info.title and info.description in /openapi.json",
+   "examples": [
+    {
+     "value": "{\"openapi\":\"3.1.0\",\"info\":{\"title\":\"LiteLLM API\",\"description\":\"Proxy Server to call 100+ LLMs in the OpenAI format.\",\"version\":\"1.80.0\"}}",
+     "version": "1.80.0"
+    }
+   ]
+  }
+ ]
+}

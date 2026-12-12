@@ -94,6 +94,10 @@
    "checked": "2026-12-12",
    "names": 75
   },
+  "cpe:2.3:a:apache:axis": {
+   "checked": "2026-12-12",
+   "names": 26
+  },
   "cpe:2.3:a:apache:couchdb": {
    "checked": "2026-12-12",
    "names": 106
@@ -1168,6 +1172,10 @@
    "checked": "2026-12-12",
    "names": 34
   },
+  "cpe:2.3:a:litellm:litellm": {
+   "checked": "2026-12-12",
+   "names": 1531
+  },
   "cpe:2.3:a:litespeedtech:litespeed_cache": {
    "checked": "2026-12-12",
    "names": 209
@@ -1516,6 +1524,10 @@
    "checked": "2026-12-12",
    "names": 60
   },
+  "cpe:2.3:a:osgeo:geoserver": {
+   "checked": "2026-12-12",
+   "names": 239
+  },
   "cpe:2.3:a:owasp:modsecurity": {
    "checked": "2026-12-12",
    "names": 118
@@ -1850,6 +1862,10 @@
   "cpe:2.3:a:sailsjs:sails": {
    "checked": "2026-12-12",
    "names": 251
+  },
+  "cpe:2.3:a:samba:samba": {
+   "checked": "2026-12-12",
+   "names": 720
   },
   "cpe:2.3:a:sap:netweaver": {
    "checked": "2026-12-12",

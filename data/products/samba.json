@@ -1,0 +1,33 @@
+{
+ "id": "samba",
+ "name": "Samba",
+ "vendor": "Samba",
+ "kind": "app",
+ "category": "File sharing",
+ "roles": [
+  "file-sharing"
+ ],
+ "cpe": [
+  "cpe:2.3:a:samba:samba"
+ ],
+ "website": "https://www.samba.org/",
+ "rules": [
+  {
+   "id": "samba:1",
+   "field": "smb.nativelm",
+   "match": "^Samba(?: (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+))?",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "samba-team/samba source3/smbd/smb1_sesssetup.c:52-66 (commit 9f7a7b8, 2026-12-12): the SMB1 session setup reply carries NativeOS \"Windows <announce major>.<minor>\" and NativeLanMan \"Samba <samba_version_string()>\" (\"Samba\" alone if formatting fails)",
+   "examples": [
+    {
+     "value": "Samba 4.22.6-Debian",
+     "version": "4.22.6"
+    },
+    {
+     "value": "Samba"
+    }
+   ]
+  }
+ ]
+}

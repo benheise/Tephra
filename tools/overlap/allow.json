@@ -415,6 +415,26 @@
    "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://aws.amazon.com/ answers via: 1.1 46aa4050c20cbff002bd79bde024b1a2.cloudfront.net (CloudFront)",
    "reviewed": "2026-12-12"
   },
+  "cloudfront:6": {
+   "patterns_sha256": "8d9e63875b911b929455a288eb6ebadea1f9b4b30eb479c6cfd006556dbd3a45",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "AWS Knowledge Center (CloudFront 403 troubleshooting): the Server response header of a CloudFront-generated error contains CloudFront. The header value is the product's own name, so an identical pattern elsewhere is the same product fact.",
+   "reviewed": "2026-12-12"
+  },
+  "cloudfront:7": {
+   "patterns_sha256": "39c3fc59791df4486ee8d7a5b39f4a23195b9f618ffbb5fa8164f79cbc2eab47",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "AWS Knowledge Center: CloudFront's error reads '403 Error - The request could not be satisfied. Request Blocked.'; the shared run is that documented message.",
+   "reviewed": "2026-12-12"
+  },
   "cockpit:1": {
    "patterns_sha256": "f5db87fb0969f561062c69f78c6c8cd721c8a361f74be7e9247d03c4ac26e687",
    "kinds": [
@@ -788,6 +808,16 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "lab capture of lab:mirror.gcr.io/library/ghost@sha256:a0506f3f05f5bdc6c950c5113cdcdb1e1f96fbf15f6dc0a39fc093c25348bdb5, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-ghost.json)",
+   "reviewed": "2026-12-12"
+  },
+  "f5-advanced-waf-asm:2": {
+   "patterns_sha256": "17d5e56594e9ac08fe059602f1602cb5b6083b3a138489899ae51ca29a23e1ff",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "F5 clouddocs 'Blocking Response Pages': the default blocking page body is 'The requested URL was rejected. Please consult with your administrator.'; the shared run is that documented default text.",
    "reviewed": "2026-12-12"
   },
   "f5-bigip:1": {
@@ -1227,6 +1257,26 @@
    "action": "rewritten",
    "basis": "lab",
    "evidence": "Lab, product files: mcr.microsoft.com/windows/servercore/iis:windowsservercore-ltsc2022 (manifest sha256:aaecd2cb1009530e029b3edcc4bc1a39108c717603c289bfccb2f621bc5661e6), IIS layer sha256:dea84bb8…, Files/inetpub/wwwroot/iisstart.htm (sha256 557b5e90…): <title>IIS Windows Server</title>. The other titles in the old pattern (IIS Windows, IIS7, IIS8, Microsoft Internet Information Services N) have no primary source and are dropped",
+   "reviewed": "2026-12-12"
+  },
+  "imperva:5": {
+   "patterns_sha256": "4c96df0b69110cd68702a718e9353a6f75bd66972e868b43da0d3228af5f8322",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on www.imperva.com (plain GET): x-cdn: Imperva. The header value is the vendor's own name.",
+   "reviewed": "2026-12-12"
+  },
+  "ingress-nginx:1": {
+   "patterns_sha256": "84cfc7cff1101f34c2a86e6abb94ee37d75444f636fdd2e526f3068b01d85dc4",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "kubernetes/ingress-nginx internal/net/ssl/ssl.go:421 (dbb11b9): CommonName 'Kubernetes Ingress Controller Fake Certificate'; the shared run is that certificate name.",
    "reviewed": "2026-12-12"
   },
   "intercom:1": {
@@ -2422,6 +2472,16 @@
    "evidence": "github.com/apache/tomcat at e32ac06851b9, webapps/ROOT/index.jsp:51: <h2>If you're seeing this, you've successfully installed Tomcat. Congratulations!</h2>",
    "reviewed": "2026-12-12"
   },
+  "traefik:3": {
+   "patterns_sha256": "015945c5104fdbd18540d22d0e35ec6751c0a75565b93570ec60cfbc230e7fab",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "traefik/traefik pkg/tls/generate/generate.go:18 (6b49c6c): const DefaultDomain = \"TRAEFIK DEFAULT CERT\", the default certificate's CommonName; the identical pattern is that name.",
+   "reviewed": "2026-12-12"
+  },
   "typo3:1": {
    "patterns_sha256": "052f9a652dd67595d034f8a437a1f579dd75b8dba34316d90ea8390fcb6be468",
    "kinds": [
@@ -2703,6 +2763,26 @@
    "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b): GET /wp-admin/ while logged out answers 302 with X-Redirect-By: WordPress (wp_redirect, wp-includes/pluggable.php:1533-1545)",
    "reviewed": "2026-12-12"
   },
+  "wp-addtoany-share-buttons:1": {
+   "patterns_sha256": "d270e51b9198d8b0d26f7e35d6e82673f7f7f246d18c7fb3eca6f79dea3ced32",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/add-to-any/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: add-to-any 1.8.18 (https://downloads.wordpress.org/plugin/add-to-any.1.8.18.zip) unpacks to the top-level folder add-to-any/, so WordPress serves its files from /wp-content/plugins/add-to-)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-advanced-custom-fields:1": {
+   "patterns_sha256": "7f85ad71ce74227f647abd2a095615d6c9ac0ee90097423e82a8d7599d97f4d1",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/advanced-custom-fields/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: advanced-custom-fields 6.8.13 (https://downloads.wordpress.org/plugin/advanced-custom-fields.6.8.13.zip) unpacks to the top-level folder advanced-custom-fields/, so WordPress serves its fi)",
+   "reviewed": "2026-12-12"
+  },
   "wp-akismet:2": {
    "patterns_sha256": "c09da418b9bc8c711dc3400df85f35670d9edadcbe9d157328fcb800a881a1c1",
    "kinds": [
@@ -2711,6 +2791,36 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "WordPress.org plugin directory: akismet 5.7.2 (https://downloads.wordpress.org/plugin/akismet.5.7.2.zip) unpacks to the top-level folder akismet/, so WordPress serves its files from /wp-content/plugins/akismet/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-asgaros-forum:1": {
+   "patterns_sha256": "b375b7ef037414e0d094e7811461ba81e432f8da223735381d98e40ff68a415e",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/asgaros-forum/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: asgaros-forum 3.5.0 (https://downloads.wordpress.org/plugin/asgaros-forum.3.5.0.zip) unpacks to the top-level folder asgaros-forum/, so WordPress serves its files from /wp-content/plugins/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-asgaros-forum:2": {
+   "patterns_sha256": "b416562be45629e843206e238c5a602356afc110c246efbdd03a2364e214e7d9",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/plugins/asgaros-forum/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/plugins/asgaros-forum/libs/fontawesome/css/all.min.css?ver=3.5.0",
+   "reviewed": "2026-12-12"
+  },
+  "wp-auberge-theme:1": {
+   "patterns_sha256": "12396b48c1514dc57bd6d22a9812e60c149c476351409a501e664f97823e3708",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/themes/auberge/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org theme directory: auberge 3.0.2 (https://downloads.wordpress.org/theme/auberge.3.0.2.zip) unpacks to the top-level folder auberge/, so WordPress serves its files from /wp-content/themes/auberge/. In the lab )",
    "reviewed": "2026-12-12"
   },
   "wp-autoptimize:2": {
@@ -2744,6 +2854,66 @@
    "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/bbpress/ (e.g. /wp-content/plugins/bbpress/templates/default/css/bbpress.min.css?ver=2.6.23). WordPress.org plugin directory: bbpress 2.6.23 (https://downloads.wordpress.org/plugin/bbpress.2.6.23.zip) unpacks to the top-level folder bbpress/, so WordPress serves its files from /wp-content/plugins/bbpress/",
    "reviewed": "2026-12-12"
   },
+  "wp-blocksy-companion:1": {
+   "patterns_sha256": "17072e32c207f6d81d631574b75f89116f10ca34fbc3e6912782329470dbd8d8",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/blocksy-companion/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: blocksy-companion 2.1.65 (https://downloads.wordpress.org/plugin/blocksy-companion.2.1.65.zip) unpacks to the top-level folder blocksy-companion/, so WordPress serves its files from /wp-co)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-blocksy-companion:2": {
+   "patterns_sha256": "91cb1855dbce4b65184f5205cb1f29ae7ea984f605a17f8912999d97fa5d6643",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/plugins/blocksy-companion/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/plugins/blocksy-companion/static/bundle/header-account-dropdown-lazy.min.css?ver=2.1.65",
+   "reviewed": "2026-12-12"
+  },
+  "wp-blocksy-theme:1": {
+   "patterns_sha256": "671ea2bd924cfc683763757e3e7a6988c852fb28b6e63334594ab95c735758db",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/themes/blocksy/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org theme directory: blocksy 2.1.65 (https://downloads.wordpress.org/theme/blocksy.2.1.65.zip) unpacks to the top-level folder blocksy/, so WordPress serves its files from /wp-content/themes/blocksy/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-blocksy-theme:2": {
+   "patterns_sha256": "299276ff2beaa7ee8709371027aed3d16a5031885b1c1cfcb6a517d372eaea45",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/themes/blocksy/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/themes/blocksy/static/bundle/back-to-top.min.css?ver=2.1.65",
+   "reviewed": "2026-12-12"
+  },
+  "wp-bookly:1": {
+   "patterns_sha256": "2ae290875b412ef296663fd575d3c0dc1faa0dc68719b4bf2868d6c23914f052",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/bookly-responsive-appointment-booking-tool/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: bookly-responsive-appointment-booking-tool 29.1 (https://downloads.wordpress.org/plugin/bookly-responsive-appointment-booking-tool.29.1.zip) unpacks to the top-level folder bookly-responsi)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-bookly:2": {
+   "patterns_sha256": "8a0f84f961d33e7aa9e91d532f4cacc03401a4bd845f49813062fe31d5b238a3",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/plugins/bookly-responsive-appointment-booking-tool/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/plugins/bookly-responsive-appointment-booking-tool/backend/resources/js/bookly-core.js?ver=29.1",
+   "reviewed": "2026-12-12"
+  },
   "wp-buddypress:1": {
    "patterns_sha256": "e03164f9b8bce113abd1569ae4ca300e00b7258606d799066cfbf5d8f7bcb3e6",
    "kinds": [
@@ -2763,6 +2933,86 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/buddypress/ (e.g. /wp-content/plugins/buddypress/bp-core/css/admin-bar.min.css?ver=14.5.7). WordPress.org plugin directory: buddypress 14.5.7 (https://downloads.wordpress.org/plugin/buddypress.14.5.7.zip) unpacks to the top-level folder buddypress/, so WordPress serves its files from /wp-content/plugins/buddypress/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-colorlib-activello-theme:1": {
+   "patterns_sha256": "c0d29b691be9f875ed4a64e903430c275e8a355a7c950d76de9dcd928a3a7ff8",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/themes/activello/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org theme directory: activello 1.7.0 (https://downloads.wordpress.org/theme/activello.1.7.0.zip) unpacks to the top-level folder activello/, so WordPress serves its files from /wp-content/themes/activello/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-colorlib-activello-theme:2": {
+   "patterns_sha256": "672252ec26e41ec441f83d7049068a687d330631daec5d7bfba7383bf2b25319",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/themes/activello/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/themes/activello/assets/css/google-fonts.css?ver=1.7.0",
+   "reviewed": "2026-12-12"
+  },
+  "wp-colorlib-illdy-theme:1": {
+   "patterns_sha256": "725d921276e93384c053cc6a03a921548c5b135241bf3aaf1f1bf1db58355f3c",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/themes/illdy/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org theme directory: illdy 2.4.0 (https://downloads.wordpress.org/theme/illdy.2.4.0.zip) unpacks to the top-level folder illdy/, so WordPress serves its files from /wp-content/themes/illdy/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-colorlib-illdy-theme:2": {
+   "patterns_sha256": "7a4702aff801ffb7b4ecc5e2e1e62c60ae70b8cb9e8bdd37c447b806552f7713",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/themes/illdy/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/themes/illdy/assets/css/google-fonts.css?ver=2.4.0",
+   "reviewed": "2026-12-12"
+  },
+  "wp-colorlib-shapely-theme:1": {
+   "patterns_sha256": "a5ac8d10697c77b149223e20326ba7f329c95fbccc4c15deee22b8e1e08f5081",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/themes/shapely/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org theme directory: shapely 1.3.7 (https://downloads.wordpress.org/theme/shapely.1.3.7.zip) unpacks to the top-level folder shapely/, so WordPress serves its files from /wp-content/themes/shapely/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-colorlib-shapely-theme:2": {
+   "patterns_sha256": "83720b89a644c936f0bf8bfd639f4e53cd64a57721f124737a75f32b2339e529",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/themes/shapely/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/themes/shapely/assets/css/custom.css?ver=1.3.7",
+   "reviewed": "2026-12-12"
+  },
+  "wp-colormag-theme:1": {
+   "patterns_sha256": "c8dfa72ad7c813daeb5e1077b39b08e5d83d9276fc23d42b4030e6f898a81090",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/themes/colormag/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org theme directory: colormag 4.2.11 (https://downloads.wordpress.org/theme/colormag.4.2.11.zip) unpacks to the top-level folder colormag/, so WordPress serves its files from /wp-content/themes/colormag/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-colormag-theme:2": {
+   "patterns_sha256": "65054c8d359bef1ebb46731dd5c4742841522de86997f52f2f5b91ad3005a1a2",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/themes/colormag/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/themes/colormag/assets/js/colormag-custom.min.js?ver=4.2.11",
    "reviewed": "2026-12-12"
   },
   "wp-complianz:2": {
@@ -2796,6 +3046,26 @@
    "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/contact-form-7/ (e.g. /wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.2.6). WordPress.org plugin directory: contact-form-7 6.2.6 (https://downloads.wordpress.org/plugin/contact-form-7.6.2.6.zip) unpacks to the top-level folder contact-form-7/, so WordPress serves its files from /wp-content/plugins/contact-form-7/",
    "reviewed": "2026-12-12"
   },
+  "wp-contentviews:1": {
+   "patterns_sha256": "7262ef0ce3178616cf4e44b8347cda1a895313ecf877f64e7a4bc9f4a0d03f5f",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/content-views-query-and-display-post-page/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: content-views-query-and-display-post-page 4.6.1 (https://downloads.wordpress.org/plugin/content-views-query-and-display-post-page.4.6.1.zip) unpacks to the top-level folder content-views-q)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-contentviews:2": {
+   "patterns_sha256": "71a8e46e4160bc265922b9f2f9b546ae047bfcb6b06fdd25c8d47b5e39230a1d",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/plugins/content-views-query-and-display-post-page/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/plugins/content-views-query-and-display-post-page/public/assets/css/cv.css?ver=4.6.1",
+   "reviewed": "2026-12-12"
+  },
   "wp-cookie-notice:1": {
    "patterns_sha256": "3e5c665973a251a483a6501b66e42dbc2ceea6a69225a81275e35f2be437773e",
    "kinds": [
@@ -2817,6 +3087,116 @@
    "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/cookie-notice/ (e.g. /wp-content/plugins/cookie-notice/css/front.min.css?ver=3.1.24). WordPress.org plugin directory: cookie-notice 3.1.24 (https://downloads.wordpress.org/plugin/cookie-notice.3.1.24.zip) unpacks to the top-level folder cookie-notice/, so WordPress serves its files from /wp-content/plugins/cookie-notice/",
    "reviewed": "2026-12-12"
   },
+  "wp-cryout-creations-fluida-theme:1": {
+   "patterns_sha256": "a8cff8980e0dfc16430147e3b3c0d81385358f6b02760eba253d59af44c0cb08",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/themes/fluida/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org theme directory: fluida 1.9.0 (https://downloads.wordpress.org/theme/fluida.1.9.0.zip) unpacks to the top-level folder fluida/, so WordPress serves its files from /wp-content/themes/fluida/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-cryout-creations-fluida-theme:2": {
+   "patterns_sha256": "1636f8fca8441860f94a7fca57d89b249a7228a3181131d182e6c3485b324498",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/themes/fluida/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/themes/fluida/resources/fonts/fontfaces.css?ver=1.9.0",
+   "reviewed": "2026-12-12"
+  },
+  "wp-cryout-creations-mantra-theme:1": {
+   "patterns_sha256": "ffb58ad50f5937d6686d14873e5088f87b3fdb2d1b1a483b2b9f06c05caa722f",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/themes/mantra/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org theme directory: mantra 3.3.4 (https://downloads.wordpress.org/theme/mantra.3.3.4.zip) unpacks to the top-level folder mantra/, so WordPress serves its files from /wp-content/themes/mantra/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-cryout-creations-mantra-theme:2": {
+   "patterns_sha256": "4344719ae0af6580e9e23618ae8443f1934f8a183a09f6780cea7b604ea5badb",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/themes/mantra/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/themes/mantra/resources/css/style-mobile.css?ver=3.3.4",
+   "reviewed": "2026-12-12"
+  },
+  "wp-cryout-creations-parabola-theme:1": {
+   "patterns_sha256": "4cadc4ab48fdf52f8aecc210b4a84f87492ac48c181573ce72586b3f9fbff54f",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/themes/parabola/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org theme directory: parabola 2.4.3 (https://downloads.wordpress.org/theme/parabola.2.4.3.zip) unpacks to the top-level folder parabola/, so WordPress serves its files from /wp-content/themes/parabola/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-cryout-creations-parabola-theme:2": {
+   "patterns_sha256": "bd530d7dfa8afe990e29e424ebd7a89194b307ead6490a6d7e12bb4e26653d24",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/themes/parabola/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/themes/parabola/fonts/fontfaces.css?ver=2.4.3",
+   "reviewed": "2026-12-12"
+  },
+  "wp-custom-fonts:1": {
+   "patterns_sha256": "e86220c12b03d19e758db3af2579f03621f56235ac7d9d341412725c9f12559f",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/custom-fonts/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: custom-fonts 2.1.19 (https://downloads.wordpress.org/plugin/custom-fonts.2.1.19.zip) unpacks to the top-level folder custom-fonts/, so WordPress serves its files from /wp-content/plugins/c)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-custom-twitter-feeds:1": {
+   "patterns_sha256": "93d07f525f8d4a0cbf4e4ba354046b2289bf5a8beee0d9923cdf448487c3fea8",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/custom-twitter-feeds/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: custom-twitter-feeds 2.12.0 (https://downloads.wordpress.org/plugin/custom-twitter-feeds.2.12.0.zip) unpacks to the top-level folder custom-twitter-feeds/, so WordPress serves its files fr)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-custom-twitter-feeds:2": {
+   "patterns_sha256": "3214731206ec2ae5d97332910ac04a69abbee6adbee3e834490cab8a9bd63c92",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/plugins/custom-twitter-feeds/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/plugins/custom-twitter-feeds/css/ctf-styles.min.css?ver=2.12.0",
+   "reviewed": "2026-12-12"
+  },
+  "wp-cyberchimps-responsive-theme:1": {
+   "patterns_sha256": "1ef42c4c58598471312b156c57d997647a07507ce81a9cd0362da9aa2d111117",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/themes/responsive/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org theme directory: responsive 6.5.4 (https://downloads.wordpress.org/theme/responsive.6.5.4.zip) unpacks to the top-level folder responsive/, so WordPress serves its files from /wp-content/themes/responsive/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-cyberchimps-responsive-theme:2": {
+   "patterns_sha256": "76813496e8d31653c0ee529f9a013ce249cfc1dece5209c860fab293673ef8f6",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/themes/responsive/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/themes/responsive/core/css/icomoon/style.min.css?ver=6.5.4",
+   "reviewed": "2026-12-12"
+  },
   "wp-duplicator:2": {
    "patterns_sha256": "99ea43e6e3220a74d40626939cbd10237048fe30c3be98e0a435dab48fa88fe3",
    "kinds": [
@@ -2825,6 +3205,66 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "WordPress.org plugin directory: duplicator 5.3.0 (https://downloads.wordpress.org/plugin/duplicator.5.3.0.zip) unpacks to the top-level folder duplicator/, so WordPress serves its files from /wp-content/plugins/duplicator/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-easy-accordion:1": {
+   "patterns_sha256": "fa3e296475d1c66ce2e7b9ba0465a459db0cfcfc68a83236f3d432752e421bf2",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/easy-accordion-free/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: easy-accordion-free 3.2.3 (https://downloads.wordpress.org/plugin/easy-accordion-free.3.2.3.zip) unpacks to the top-level folder easy-accordion-free/, so WordPress serves its files from /w)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-easydigitaldownloads:1": {
+   "patterns_sha256": "aaefb9ebde2592791b2f061fe479f46349864c9fde7fe35b36430261a8d10a83",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/easy-digital-downloads/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: easy-digital-downloads 3.7.3 (https://downloads.wordpress.org/plugin/easy-digital-downloads.3.7.3.zip) unpacks to the top-level folder easy-digital-downloads/, so WordPress serves its file)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-easydigitaldownloads:2": {
+   "patterns_sha256": "fbcb5adab3d16cfdb3b117740268dfada97c322048f34406301e9a195f2c6a14",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/plugins/easy-digital-downloads/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/plugins/easy-digital-downloads/assets/build/css/frontend/edd.min.css?ver=3.7.3",
+   "reviewed": "2026-12-12"
+  },
+  "wp-edwiser-bridge:1": {
+   "patterns_sha256": "b80643305b678fc76c4a7fc1f25c401fc964094057397677a3d97551578908c8",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/edwiser-bridge/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: edwiser-bridge 4.3.5 (https://downloads.wordpress.org/plugin/edwiser-bridge.4.3.5.zip) unpacks to the top-level folder edwiser-bridge/, so WordPress serves its files from /wp-content/plugi)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-edwiser-bridge:2": {
+   "patterns_sha256": "adf972875324f7991a0f3d3fb27e5c49d42281eebe006c290949cf370cbebb2b",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/plugins/edwiser-bridge/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/plugins/edwiser-bridge/admin/assets/css/jquery-ui.css?ver=4.3.5",
+   "reviewed": "2026-12-12"
+  },
+  "wp-elementor-addon-elements:1": {
+   "patterns_sha256": "724d2fbb658392ec87a7ff8187302d7be4099a25aebe3855e1e406f2f4e1145b",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/addon-elements-for-elementor-page-builder/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: addon-elements-for-elementor-page-builder 1.15.2 (https://downloads.wordpress.org/plugin/addon-elements-for-elementor-page-builder.1.15.2.zip) unpacks to the top-level folder addon-element)",
    "reviewed": "2026-12-12"
   },
   "wp-elementor-pro:1": {
@@ -2869,6 +3309,36 @@
    "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/elementor/ (e.g. /wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.3). WordPress.org plugin directory: elementor 4.4.3 (https://downloads.wordpress.org/plugin/elementor.4.4.3.zip) unpacks to the top-level folder elementor/, so WordPress serves its files from /wp-content/plugins/elementor/",
    "reviewed": "2026-12-12"
   },
+  "wp-email-encoder-for-wordpress:1": {
+   "patterns_sha256": "dbc6e416c6c21b0345a30013a3e9f19f48dff3f1ed5a6e805d6507be2ec97d1a",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/email-encoder-bundle/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: email-encoder-bundle 2.5.7 (https://downloads.wordpress.org/plugin/email-encoder-bundle.2.5.7.zip) unpacks to the top-level folder email-encoder-bundle/, so WordPress serves its files from)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-embed-any-document:1": {
+   "patterns_sha256": "89e6077ed71ae845ef489e5316d32367baad493377625e722f1136dbdebf2b12",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/embed-any-document/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: embed-any-document 2.7.14 (https://downloads.wordpress.org/plugin/embed-any-document.zip) unpacks to the top-level folder embed-any-document/, so WordPress serves its files from /wp-conten)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-embed-any-document:2": {
+   "patterns_sha256": "6ae5b4646d1ee6aa3d5ee7700f462021fcebb51efb93eb9866f3830e6f497142",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/plugins/embed-any-document/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/plugins/embed-any-document/css/embed-public.min.css?ver=2.7.14",
+   "reviewed": "2026-12-12"
+  },
   "wp-engine:1": {
    "patterns_sha256": "6085bedf891c714fa1f74ba74b86b81b160caf1479945b82646e79fd29ad36f8",
    "kinds": [
@@ -2899,6 +3369,86 @@
    "evidence": "essential-addons-for-elementor-lite 6.8.12 from WordPress.org, includes/Classes/Asset_Builder.php:382-383: wp_register_script/style eael-general for assets/front-end/js/view/general.min.js and assets/front-end/css/view/general.min.css with EAEL_PLUGIN_VERSION",
    "reviewed": "2026-12-12"
   },
+  "wp-ewww-image-optimizer:1": {
+   "patterns_sha256": "a1160aa8329f6de7a58e592711df46c3e21143245bde44bcfad06af3357788ef",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/ewww-image-optimizer/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: ewww-image-optimizer 8.9.4 (https://downloads.wordpress.org/plugin/ewww-image-optimizer.8.9.4.zip) unpacks to the top-level folder ewww-image-optimizer/, so WordPress serves its files from)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-exactmetrics:1": {
+   "patterns_sha256": "50a7f235399a4fb5261d1df05290f06a5208e5680064cae846498e05494b9d21",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/google-analytics-dashboard-for-wp/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: google-analytics-dashboard-for-wp 10.3.1 (https://downloads.wordpress.org/plugin/google-analytics-dashboard-for-wp.10.3.1.zip) unpacks to the top-level folder google-analytics-dashboard-fo)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-extendthemes-calliope-theme:1": {
+   "patterns_sha256": "30baf08409560c3c062832656235e9bbdf3608487ab7064fbad185f0ea438e42",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/themes/calliope/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org theme directory: calliope 1.0.72 (https://downloads.wordpress.org/theme/calliope.1.0.72.zip) unpacks to the top-level folder calliope/, so WordPress serves its files from /wp-content/themes/calliope/. In th)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-extendthemes-empowerwp-theme:1": {
+   "patterns_sha256": "99886f45e5557ad32b9f213f550895cb4439b12433ea3d54b626a5aeb0777115",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/themes/empowerwp/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org theme directory: empowerwp 1.0.69 (https://downloads.wordpress.org/theme/empowerwp.1.0.69.zip) unpacks to the top-level folder empowerwp/, so WordPress serves its files from /wp-content/themes/empowerwp/. I)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-extendthemes-materialis-theme:1": {
+   "patterns_sha256": "5fbd1394396360ece00209dbd2c8ac666f338947adeb8ca16ce2275ab5f910f7",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/themes/materialis/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org theme directory: materialis 1.1.75 (https://downloads.wordpress.org/theme/materialis.1.1.75.zip) unpacks to the top-level folder materialis/, so WordPress serves its files from /wp-content/themes/materialis)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-extendthemes-materialis-theme:2": {
+   "patterns_sha256": "ce4aed8737b1fcf88e07519982625cc5a3a928a1776f95342716d637a780943a",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/themes/materialis/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/themes/materialis/assets/css/material-icons.min.css?ver=1.1.75",
+   "reviewed": "2026-12-12"
+  },
+  "wp-extendthemes-mesmerize-theme:1": {
+   "patterns_sha256": "670401934f2835bb06e828f8e5667514b929b0a35fc0b57b7e75dbe6eff3b472",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/themes/mesmerize/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org theme directory: mesmerize 1.6.195 (https://downloads.wordpress.org/theme/mesmerize.1.6.195.zip) unpacks to the top-level folder mesmerize/, so WordPress serves its files from /wp-content/themes/mesmerize/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-extendthemes-mesmerize-theme:2": {
+   "patterns_sha256": "9f899b5b0ea368e19d10c60e37d0e69ef7a4db6dd030e38ed1e3f460a1bad8e2",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/themes/mesmerize/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/themes/mesmerize/assets/css/theme.bundle.min.css?ver=1.6.195",
+   "reviewed": "2026-12-12"
+  },
   "wp-forminator:1": {
    "patterns_sha256": "7ee28ff3bbadb91a74a9a10052e7a88b832800f5200b16974239874184770071",
    "kinds": [
@@ -2918,6 +3468,66 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "WordPress.org plugin directory: forminator 1.58.6 (https://downloads.wordpress.org/plugin/forminator.1.58.6.zip) unpacks to the top-level folder forminator/, so WordPress serves its files from /wp-content/plugins/forminator/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-gdpr-cookie-consent-plugin-by-webtoffee:1": {
+   "patterns_sha256": "055270c18204632941bfabf2cd2bc8faa3d2748db5f5b532942a09ea109ba873",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/cookie-law-info/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: cookie-law-info 3.6.0 (https://downloads.wordpress.org/plugin/cookie-law-info.3.6.0.zip) unpacks to the top-level folder cookie-law-info/, so WordPress serves its files from /wp-content/pl)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-gdpr-cookie-consent-plugin-by-webtoffee:2": {
+   "patterns_sha256": "c92723d3cc9d659c05c295cb59a874dae481de70ab81622fc9e09abb0a3d1566",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/plugins/cookie-law-info/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/plugins/cookie-law-info/lite/frontend/js/script.min.js?ver=3.6.0",
+   "reviewed": "2026-12-12"
+  },
+  "wp-givewp:1": {
+   "patterns_sha256": "167e8c5b55eebf1f154615fea9f26d87f1f33a656bcd879f41e8a3c4271ceee7",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/give/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: give 4.21.0.1 (https://downloads.wordpress.org/plugin/give.4.21.0.1.zip) unpacks to the top-level folder give/, so WordPress serves its files from /wp-content/plugins/give/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-givewp:2": {
+   "patterns_sha256": "7ec7a8253bbdde5131f4e614ceb7b8929fe7779bb6ea12b05eaa7e13e4526c7c",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/plugins/give/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/plugins/give/build/assets/dist/css/give.css?ver=4.21.0.1",
+   "reviewed": "2026-12-12"
+  },
+  "wp-google-tag-manager-for-wordpress:1": {
+   "patterns_sha256": "89a02ee241e84997046d7d54ef00b7d90bf958454c7bfa07d11863cf764cd4a4",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/duracelltomi-google-tag-manager/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: duracelltomi-google-tag-manager 2.1.2 (https://downloads.wordpress.org/plugin/duracelltomi-google-tag-manager.2.1.2.zip) unpacks to the top-level folder duracelltomi-google-tag-manager/, s)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-gpt-ai-power:1": {
+   "patterns_sha256": "bd680bb63eb88684e8c705f1405cecd2f560adcef6daa64c85aa20d5d41e71aa",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/gpt3-ai-content-generator/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: gpt3-ai-content-generator 2.5.39 (https://downloads.wordpress.org/plugin/gpt3-ai-content-generator.2.5.39.zip) unpacks to the top-level folder gpt3-ai-content-generator/, so WordPress serv)",
    "reviewed": "2026-12-12"
   },
   "wp-gravity-forms:1": {
@@ -2941,6 +3551,76 @@
    "evidence": "www.gravityforms.com (Rocketgenius's own site, observed 2026-12-12) loads /wp-content/plugins/gravityforms/js/gravityforms.min.js?ver=3.2.1 and theme CSS from /wp-content/plugins/gravityforms/assets/css/dist/",
    "reviewed": "2026-12-12"
   },
+  "wp-ht-mega:1": {
+   "patterns_sha256": "e9888a09745080e62e4c4b0f5111c0905e913487cf75c52a7de53de814df7897",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/ht-mega-for-elementor/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: ht-mega-for-elementor 3.2.10 (https://downloads.wordpress.org/plugin/ht-mega-for-elementor.3.2.10.zip) unpacks to the top-level folder ht-mega-for-elementor/, so WordPress serves its files)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-icegram:1": {
+   "patterns_sha256": "aa7fc7d01bb49803a9085ec8999a2616d9070d59a838e6942aaddadf5cc8295a",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/icegram/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: icegram 3.1.52 (https://downloads.wordpress.org/plugin/icegram.3.1.52.zip) unpacks to the top-level folder icegram/, so WordPress serves its files from /wp-content/plugins/icegram/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-imagely-nextgen-gallery:1": {
+   "patterns_sha256": "bbbaac97f8fa064470c0b6b601c8835a704272e1ab3ade159fd4a45048cd660d",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/nextgen-gallery/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: nextgen-gallery 4.7.0 (https://downloads.wordpress.org/plugin/nextgen-gallery.4.7.0.zip) unpacks to the top-level folder nextgen-gallery/, so WordPress serves its files from /wp-content/pl)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-ithemes-security:1": {
+   "patterns_sha256": "727aa4772268c2f122b5f7e3107623bf0844ce11c35439cf6258b09200294907",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/better-wp-security/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: better-wp-security 10.0.8 (https://downloads.wordpress.org/plugin/better-wp-security.10.0.8.zip) unpacks to the top-level folder better-wp-security/, so WordPress serves its files from /wp)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-ivory-search:1": {
+   "patterns_sha256": "06b6231cdcd4db79e2c4e8317540543d9a3deb2951115a2cd2374bb343f6be6e",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/add-search-to-menu/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: add-search-to-menu 5.5.20 (https://downloads.wordpress.org/plugin/add-search-to-menu.5.5.20.zip) unpacks to the top-level folder add-search-to-menu/, so WordPress serves its files from /wp)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-ivory-search:2": {
+   "patterns_sha256": "f09148aedd5020615aceb03e96ed96ff841bf09f7082b2c76faba4b8f5c8c98f",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/plugins/add-search-to-menu/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/plugins/add-search-to-menu/public/css/ivory-search.min.css?ver=5.5.20",
+   "reviewed": "2026-12-12"
+  },
+  "wp-jetpack-boost:1": {
+   "patterns_sha256": "8ae18e5b3663ed8502027deb42ca9788194f3776677fba4d9754a46b402325fb",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/jetpack-boost/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: jetpack-boost 4.10.0 (https://downloads.wordpress.org/plugin/jetpack-boost.4.10.0.zip) unpacks to the top-level folder jetpack-boost/, so WordPress serves its files from /wp-content/plugin)",
+   "reviewed": "2026-12-12"
+  },
   "wp-jetpack:1": {
    "patterns_sha256": "b0aa8c9871b53aa4c740949f1501ede64aff7eaf47fb3995293ab7f87aabbe8e",
    "kinds": [
@@ -2960,6 +3640,16 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "WordPress.org plugin directory: jetpack 16.5 (https://downloads.wordpress.org/plugin/jetpack.16.5.zip) unpacks to the top-level folder jetpack/, so WordPress serves its files from /wp-content/plugins/jetpack/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-kadence-wp-blocks:1": {
+   "patterns_sha256": "f31709aba2a6ee919c5ed8a71912241f546d4f6e4ade460cd672fe7c9d1b7e02",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/kadence-blocks/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: kadence-blocks 3.9.3 (https://downloads.wordpress.org/plugin/kadence-blocks.3.9.3.zip) unpacks to the top-level folder kadence-blocks/, so WordPress serves its files from /wp-content/plugi)",
    "reviewed": "2026-12-12"
   },
   "wp-learnpress:1": {
@@ -2983,6 +3673,26 @@
    "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/learnpress/ (e.g. /wp-content/plugins/learnpress/assets/css/learnpress-block.min.css?ver=4.5.1). WordPress.org plugin directory: learnpress 4.5.1 (https://downloads.wordpress.org/plugin/learnpress.4.5.1.zip) unpacks to the top-level folder learnpress/, so WordPress serves its files from /wp-content/plugins/learnpress/",
    "reviewed": "2026-12-12"
   },
+  "wp-lifterlms:1": {
+   "patterns_sha256": "ba139f0809c7187e1034d308a6ac6f6ebe28a0b13cd792dd1c874ebaefa4fbe9",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/lifterlms/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: lifterlms 11.1.4 (https://downloads.wordpress.org/plugin/lifterlms.11.1.4.zip) unpacks to the top-level folder lifterlms/, so WordPress serves its files from /wp-content/plugins/lifterlms/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-lifterlms:2": {
+   "patterns_sha256": "a6ac6df02dfc509decd7632fd805ff39a8cab7c600ebd4b78f3f9e921f98b5f3",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/plugins/lifterlms/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/plugins/lifterlms/assets/css/lifterlms.min.css?ver=11.1.4",
+   "reviewed": "2026-12-12"
+  },
   "wp-litespeed-cache:2": {
    "patterns_sha256": "b8ae6d3a6cc191f31d040661f819e4a83039f5cb00a9e0841b5453f22fcf113b",
    "kinds": [
@@ -2991,6 +3701,36 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "WordPress.org plugin directory: litespeed-cache 7.9.5 (https://downloads.wordpress.org/plugin/litespeed-cache.7.9.5.zip) unpacks to the top-level folder litespeed-cache/, so WordPress serves its files from /wp-content/plugins/litespeed-cache/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-machothemes-newsmag-theme:1": {
+   "patterns_sha256": "1707f59b662ecf3308b33810dcadf8d56d2722af074409ebafdaefd5012b1fa9",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/themes/newsmag/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org theme directory: newsmag 2.4.4 (https://downloads.wordpress.org/theme/newsmag.2.4.4.zip) unpacks to the top-level folder newsmag/, so WordPress serves its files from /wp-content/themes/newsmag/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-machothemes-newsmag-theme:2": {
+   "patterns_sha256": "a5f606d3077b709ecc4941a6785cfd9e2d549f05c3690e7335ae37a038418a91",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/themes/newsmag/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/themes/newsmag/assets/css/style.css?ver=2.4.4",
+   "reviewed": "2026-12-12"
+  },
+  "wp-mailchimp-for-woocommerce:1": {
+   "patterns_sha256": "c1ef30735aba806a56f09f7431027aabb351ff06d7a716f4301cb2a034c3b605",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/mailchimp-for-woocommerce/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: mailchimp-for-woocommerce 6.4 (https://downloads.wordpress.org/plugin/mailchimp-for-woocommerce.6.4.zip) unpacks to the top-level folder mailchimp-for-woocommerce/, so WordPress serves its)",
    "reviewed": "2026-12-12"
   },
   "wp-mailchimp-for-wp:1": {
@@ -3014,6 +3754,46 @@
    "evidence": "WordPress.org plugin directory: mailchimp-for-wp 4.15.0 (https://downloads.wordpress.org/plugin/mailchimp-for-wp.4.15.0.zip) unpacks to the top-level folder mailchimp-for-wp/, so WordPress serves its files from /wp-content/plugins/mailchimp-for-wp/",
    "reviewed": "2026-12-12"
   },
+  "wp-mailoptin:1": {
+   "patterns_sha256": "3ae3e857e93b9f382c6ca30547e17606313df07d11f983a35d39c2e556926866",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/mailoptin/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: mailoptin 1.2.78.8 (https://downloads.wordpress.org/plugin/mailoptin.1.2.78.8.zip) unpacks to the top-level folder mailoptin/, so WordPress serves its files from /wp-content/plugins/mailop)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-mailoptin:2": {
+   "patterns_sha256": "63dba4f2b8ad505f9f57ea43716c1bbb1de715d078900402969a636636dbf6f1",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/plugins/mailoptin/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/plugins/mailoptin/src/core/src/assets/js/mailoptin.min.js?ver=1.2.78.8",
+   "reviewed": "2026-12-12"
+  },
+  "wp-metaslider:1": {
+   "patterns_sha256": "2acfc6992923f6d9e53922753211673a19699cb6d975b0d93fc6daf1480ecb3d",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/ml-slider/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: ml-slider 3.115.0 (https://downloads.wordpress.org/plugin/ml-slider.3.115.0.zip) unpacks to the top-level folder ml-slider/, so WordPress serves its files from /wp-content/plugins/ml-slide)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-metaslider:2": {
+   "patterns_sha256": "dd6656012d18b2a3d4d08996fdbd6c5ee401a0fc7683bdd22de309e485314ad6",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/plugins/ml-slider/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/plugins/ml-slider/admin/assets/dist/css/editor-block.css?ver=3.115.0",
+   "reviewed": "2026-12-12"
+  },
   "wp-monsterinsights:2": {
    "patterns_sha256": "eafa8b9eb4fd23f3eccaf54ffa2449f0abe2e9dc361ba001b66961985b4328ca",
    "kinds": [
@@ -3024,6 +3804,26 @@
    "evidence": "WordPress.org plugin directory: google-analytics-for-wordpress 11.3.1 (https://downloads.wordpress.org/plugin/google-analytics-for-wordpress.11.3.1.zip) unpacks to the top-level folder google-analytics-for-wordpress/, so WordPress serves its files from /wp-content/plugins/google-analytics-for-wordpress/",
    "reviewed": "2026-12-12"
   },
+  "wp-mycred:1": {
+   "patterns_sha256": "05288bda52531963e64f8dc81026a37628cd77dee0b0e9e92cc9b1b30da1f645",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/mycred/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: mycred 4.0.5 (https://downloads.wordpress.org/plugin/mycred.4.0.5.zip) unpacks to the top-level folder mycred/, so WordPress serves its files from /wp-content/plugins/mycred/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-mycred:2": {
+   "patterns_sha256": "2f63caadd55a44bcc561cd85748aa8e678e1001f0b447276c0b187edfa7ef09a",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/plugins/mycred/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/plugins/mycred/assets/css/mycred-front.css?ver=4.0.5",
+   "reviewed": "2026-12-12"
+  },
   "wp-ninja-forms:2": {
    "patterns_sha256": "3070325971ed39463b5fc866f70021a5ac22d01a748c07d506eb66bee3e8eb64",
    "kinds": [
@@ -3032,6 +3832,116 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "WordPress.org plugin directory: ninja-forms 3.16.2 (https://downloads.wordpress.org/plugin/ninja-forms.3.16.2.zip) unpacks to the top-level folder ninja-forms/, so WordPress serves its files from /wp-content/plugins/ninja-forms/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-optinmonster-plugin:1": {
+   "patterns_sha256": "82c83d0b96cdeaba5e4a90d85d5fd49f03647d28f3953313f31476f12e1d1ed7",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/optinmonster/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: optinmonster 2.18.0 (https://downloads.wordpress.org/plugin/optinmonster.2.18.0.zip) unpacks to the top-level folder optinmonster/, so WordPress serves its files from /wp-content/plugins/o)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-phlox-theme:1": {
+   "patterns_sha256": "c515d8ad935000a656d0da1d7f657f7efbc2bb72503eff8f77c1c23c5c835caf",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/themes/phlox/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org theme directory: phlox 2.17.23 (https://downloads.wordpress.org/theme/phlox.2.17.23.zip) unpacks to the top-level folder phlox/, so WordPress serves its files from /wp-content/themes/phlox/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-phlox-theme:2": {
+   "patterns_sha256": "37bf720413720ee4a53b2cdabdd1ac90b0d526f892c1cf3f90df271bfc8df595",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/themes/phlox/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/themes/phlox/auxin/css/login.css?ver=2.17.23",
+   "reviewed": "2026-12-12"
+  },
+  "wp-photo-gallery:1": {
+   "patterns_sha256": "1cea01d41367d5355a22de35d28bc6dd1b15bbb5631a819493ea039a0f5b1a12",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/photo-gallery/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: photo-gallery 1.8.51 (https://downloads.wordpress.org/plugin/photo-gallery.1.8.51.zip) unpacks to the top-level folder photo-gallery/, so WordPress serves its files from /wp-content/plugin)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-photo-gallery:2": {
+   "patterns_sha256": "a086137fe3fee3769f5ec2ef8922e6c2b2f6de436bd31d8650a3a9649a42c14b",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/plugins/photo-gallery/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/plugins/photo-gallery/css/styles.min.css?ver=1.8.51",
+   "reviewed": "2026-12-12"
+  },
+  "wp-popup-maker:1": {
+   "patterns_sha256": "a655034478b28f6e7ae2c980daeda6c0e0f469ad9015811efd63767853968930",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/popup-maker/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: popup-maker 1.25.0 (https://downloads.wordpress.org/plugin/popup-maker.1.25.0.zip) unpacks to the top-level folder popup-maker/, so WordPress serves its files from /wp-content/plugins/popu)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-premio-chaty:1": {
+   "patterns_sha256": "bd2fae4de8a4ed1a701e6b61b5a2d41ec7e53fadd566a8ec2c3973ca30351be8",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/chaty/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: chaty 3.6.5 (https://downloads.wordpress.org/plugin/chaty.3.6.5.zip) unpacks to the top-level folder chaty/, so WordPress serves its files from /wp-content/plugins/chaty/. In the lab (Word)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-press-customizr-theme:1": {
+   "patterns_sha256": "fc07875ffca75b1ba0185be7979bd342a80d9d3f1bd8f314e0f62563a4561787",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/themes/customizr/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org theme directory: customizr 4.4.24 (https://downloads.wordpress.org/theme/customizr.4.4.24.zip) unpacks to the top-level folder customizr/, so WordPress serves its files from /wp-content/themes/customizr/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-press-customizr-theme:2": {
+   "patterns_sha256": "c885b7ca652a3d28a483e8fcae4f048e7d81274b899b3899311480945b9b81af",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/themes/customizr/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/themes/customizr/assets/front/css/style.min.css?ver=4.4.24",
+   "reviewed": "2026-12-12"
+  },
+  "wp-press-hueman-theme:1": {
+   "patterns_sha256": "c48b8b69042210b20eb00875e8382fb0fcddf812ea53fdecd36ea204e9c963fc",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/themes/hueman/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org theme directory: hueman 3.7.27 (https://downloads.wordpress.org/theme/hueman.3.7.27.zip) unpacks to the top-level folder hueman/, so WordPress serves its files from /wp-content/themes/hueman/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-press-hueman-theme:2": {
+   "patterns_sha256": "9e86d2722b31417c434fedc782c555a0997f3e5f8d2c191e78cda36077509f64",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/themes/hueman/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/themes/hueman/assets/front/css/main.min.css?ver=3.7.27",
    "reviewed": "2026-12-12"
   },
   "wp-rank-math:2": {
@@ -3064,6 +3974,26 @@
    "evidence": "WordPress.org plugin directory: redirection 5.10.1 (https://downloads.wordpress.org/plugin/redirection.5.10.1.zip) unpacks to the top-level folder redirection/, so WordPress serves its files from /wp-content/plugins/redirection/",
    "reviewed": "2026-12-12"
   },
+  "wp-responsive-lightbox-and-gallery:1": {
+   "patterns_sha256": "f7889c864378224db7ef4078b37fd285244c82187360282c4a415119416c0cf5",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/responsive-lightbox/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: responsive-lightbox 2.7.13 (https://downloads.wordpress.org/plugin/responsive-lightbox.2.7.13.zip) unpacks to the top-level folder responsive-lightbox/, so WordPress serves its files from )",
+   "reviewed": "2026-12-12"
+  },
+  "wp-responsive-lightbox-and-gallery:2": {
+   "patterns_sha256": "8dcff14b47f5cbe7dcb6c268da1e47cb63b7d69e1e030e8c6efe7a37708a1c37",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/plugins/responsive-lightbox/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/plugins/responsive-lightbox/js/front.js?ver=2.7.13",
+   "reviewed": "2026-12-12"
+  },
   "wp-revslider:2": {
    "patterns_sha256": "023270de1dadac799aa081116db3de0b0ec8a743ccb9da8acd5a7af0b51eb51c",
    "kinds": [
@@ -3084,6 +4014,26 @@
    "evidence": "wp-rocket.me (WP Media's own site, observed 2026-12-12) loads /wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js; WP Media publishes the plugin source as github.com/wp-media/wp-rocket",
    "reviewed": "2026-12-12"
   },
+  "wp-seopress:1": {
+   "patterns_sha256": "9d2306a94c9917f6ad86f9f6c97c2ca6812c1039fc58fb1e15339b49992a840a",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/wp-seopress/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: wp-seopress 10.4 (https://downloads.wordpress.org/plugin/wp-seopress.10.4.zip) unpacks to the top-level folder wp-seopress/, so WordPress serves its files from /wp-content/plugins/wp-seopr)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-shortcodes-ultimate:1": {
+   "patterns_sha256": "db0980845503ce4b875e4d1e79af9dab55d00914d381467f2c467c675823f92a",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/shortcodes-ultimate/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: shortcodes-ultimate 7.9.3 (https://downloads.wordpress.org/plugin/shortcodes-ultimate.7.9.3.zip) unpacks to the top-level folder shortcodes-ultimate/, so WordPress serves its files from /w)",
+   "reviewed": "2026-12-12"
+  },
   "wp-site-kit:2": {
    "patterns_sha256": "743dcf80dda62f3a29a2dba0f7b0af9036c856e4be6b156ba9589f24aba42579",
    "kinds": [
@@ -3092,6 +4042,36 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "WordPress.org plugin directory: google-site-kit 1.193.0 (https://downloads.wordpress.org/plugin/google-site-kit.1.193.0.zip) unpacks to the top-level folder google-site-kit/, so WordPress serves its files from /wp-content/plugins/google-site-kit/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-siteorigin-page-builder:1": {
+   "patterns_sha256": "05082717284280499c1fee033d664cc499dc7e60a25c924044409047e56cc292",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/siteorigin-panels/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: siteorigin-panels 2.39.0 (https://downloads.wordpress.org/plugin/siteorigin-panels.2.39.0.zip) unpacks to the top-level folder siteorigin-panels/, so WordPress serves its files from /wp-co)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-siteorigin-widgets-bundle:1": {
+   "patterns_sha256": "495c778733aa850f3d9ba65f3f56ca5013884b96b5e42761e9aa01eea0372b49",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/so-widgets-bundle/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: so-widgets-bundle 1.77.1 (https://downloads.wordpress.org/plugin/so-widgets-bundle.1.77.1.zip) unpacks to the top-level folder so-widgets-bundle/, so WordPress serves its files from /wp-co)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-smart-slider-3:1": {
+   "patterns_sha256": "3a499c19f27cb3ce9ba1992dbeacff80857adefa7badd8cc9db859ffcc8755f7",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/smart-slider-3/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: smart-slider-3 3.5.1.43 (https://downloads.wordpress.org/plugin/smart-slider-3.3.5.1.43.zip) unpacks to the top-level folder smart-slider-3/, so WordPress serves its files from /wp-content)",
    "reviewed": "2026-12-12"
   },
   "wp-smush:1": {
@@ -3115,6 +4095,16 @@
    "evidence": "WordPress.org plugin directory: wp-smushit 4.4.1 (https://downloads.wordpress.org/plugin/wp-smushit.4.4.1.zip) unpacks to the top-level folder wp-smushit/, so WordPress serves its files from /wp-content/plugins/wp-smushit/",
    "reviewed": "2026-12-12"
   },
+  "wp-spectra:1": {
+   "patterns_sha256": "5c5413551fe4cfb4905543772ab9892e3ae17061d29258bfca80770b2d224259",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/ultimate-addons-for-gutenberg/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: ultimate-addons-for-gutenberg 2.20.9 (https://downloads.wordpress.org/plugin/ultimate-addons-for-gutenberg.2.20.9.zip) unpacks to the top-level folder ultimate-addons-for-gutenberg/, so Wo)",
+   "reviewed": "2026-12-12"
+  },
   "wp-super-cache:2": {
    "patterns_sha256": "512634d659c2a9a9bf7e979e0d8973de75a0c67d82cc28fc89dedf6a4966225c",
    "kinds": [
@@ -3123,6 +4113,16 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "WordPress.org plugin directory: wp-super-cache 3.1.7 (https://downloads.wordpress.org/plugin/wp-super-cache.3.1.7.zip) unpacks to the top-level folder wp-super-cache/, so WordPress serves its files from /wp-content/plugins/wp-super-cache/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-svg-support:1": {
+   "patterns_sha256": "d0f0ce1ec4cb754d192f1dede2f4a05c491feeace3e74121560625b6873b09c8",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/svg-support/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: svg-support 2.6.5 (https://downloads.wordpress.org/plugin/svg-support.2.6.5.zip) unpacks to the top-level folder svg-support/, so WordPress serves its files from /wp-content/plugins/svg-su)",
    "reviewed": "2026-12-12"
   },
   "wp-the-events-calendar:1": {
@@ -3154,6 +4154,46 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; a single event page loads build/css/tribe-events-single-skeleton.css and tribe-events-single-full.css with ?ver=6.18.6",
+   "reviewed": "2026-12-12"
+  },
+  "wp-theme-horse-newscard-theme:1": {
+   "patterns_sha256": "4bc459cc4ef214f39aad49f5265a1d4c13d6e2c8838b9db7eebf3b051173dc33",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/themes/newscard/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org theme directory: newscard 1.5 (https://downloads.wordpress.org/theme/newscard.1.5.zip) unpacks to the top-level folder newscard/, so WordPress serves its files from /wp-content/themes/newscard/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-tickera:1": {
+   "patterns_sha256": "520ebbe867751be32deab1111d05f2d855440b3c107b7ba3d1823258a921b62d",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/plugins/tickera-event-ticketing-system/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: tickera-event-ticketing-system 3.6.0.9 (https://downloads.wordpress.org/plugin/tickera-event-ticketing-system.3.6.0.9.zip) unpacks to the top-level folder tickera-event-ticketing-system/, )",
+   "reviewed": "2026-12-12"
+  },
+  "wp-tickera:2": {
+   "patterns_sha256": "d53047843e1769fad9d4c2aed1dedeed5b90dd294186151311476362d5dd97e5",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/plugins/tickera-event-ticketing-system/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/plugins/tickera-event-ticketing-system/css/builders/elementor-sc-popup.css?ver=3.6.0.9",
+   "reviewed": "2026-12-12"
+  },
+  "wp-translate-wordpress:1": {
+   "patterns_sha256": "cbb539515ce7220a7972804a9c72f501ac966b24798e2c805ba8e1c62afbd964",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/gtranslate/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: gtranslate 5.0.2 (https://downloads.wordpress.org/plugin/gtranslate.5.0.2.zip) unpacks to the top-level folder gtranslate/, so WordPress serves its files from /wp-content/plugins/gtranslat)",
    "reviewed": "2026-12-12"
   },
   "wp-twentytwentyfour-theme:1": {
@@ -3207,6 +4247,26 @@
    "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; w3-total-cache 2.11.1 ends the page with <!--\\r\\nPerformance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/... (Generic_Plugin.php:1036-1052)",
    "reviewed": "2026-12-12"
   },
+  "wp-weaver-xtreme-theme:1": {
+   "patterns_sha256": "1458fc0de67e24175e2e0d9a59f77fc7688b451bc78840b4bcfd87ea0c1e7e55",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the install folder /wp-content/themes/weaver-xtreme/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org theme directory: weaver-xtreme 6.7 (https://downloads.wordpress.org/theme/weaver-xtreme.6.7.zip) unpacks to the top-level folder weaver-xtreme/, so WordPress serves its files from /wp-content/themes/weaver-)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-weaver-xtreme-theme:2": {
+   "patterns_sha256": "2ffa6e55b75ae1e97c19a22da40c1ff75b8859d24a2a34d7c95a22ce22152808",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The shared run is the folder or file path /wp-content/themes/weaver-xtreme/..., which the WordPress 7.2 lab capture (2026-12-12) shows the page loading with ?ver=<version>: /wp-content/themes/weaver-xtreme/assets/css/fonts.min.css?ver=6.7",
+   "reviewed": "2026-12-12"
+  },
   "wp-woo-payments:2": {
    "patterns_sha256": "acda7b1134b9a5d98544e072c52d8e6fde239a4b6ce9d09b8dd13a5ce0ccfa9a",
    "kinds": [
@@ -3217,6 +4277,16 @@
    "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/woocommerce-payments/ (e.g. /wp-content/plugins/woocommerce-payments/dist/). WordPress.org plugin directory: woocommerce-payments 11.3.1 (https://downloads.wordpress.org/plugin/woocommerce-payments.11.3.1.zip) unpacks to the top-level folder woocommerce-payments/, so WordPress serves its files from /wp-content/plugins/woocommerce-payments/",
    "reviewed": "2026-12-12"
   },
+  "wp-woocommerce-stripe-payment-gateway:1": {
+   "patterns_sha256": "0b26751d8f5aef796e663586e419e4dcf25392122f30507b7a72fc860c7c0b18",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/woocommerce-gateway-stripe/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: woocommerce-gateway-stripe 11.3.0 (https://downloads.wordpress.org/plugin/woocommerce-gateway-stripe.11.3.0.zip) unpacks to the top-level folder woocommerce-gateway-stripe/, so WordPress s)",
+   "reviewed": "2026-12-12"
+  },
   "wp-wordfence:2": {
    "patterns_sha256": "637fac0bcf6c4d2b59cca6a7bdd998155cb4b549372c3ae2290ac74f538140da",
    "kinds": [
@@ -3225,6 +4295,36 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "WordPress.org plugin directory: wordfence 9.2.1 (https://downloads.wordpress.org/plugin/wordfence.9.2.1.zip) unpacks to the top-level folder wordfence/, so WordPress serves its files from /wp-content/plugins/wordfence/",
+   "reviewed": "2026-12-12"
+  },
+  "wp-wp-job-openings:1": {
+   "patterns_sha256": "1ce5f4647a3c027ab1f9dac29de2e89ecf123b37020a68c7db104fc18bb61fd2",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/wp-job-openings/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: wp-job-openings 4.3.2 (https://downloads.wordpress.org/plugin/wp-job-openings.zip) unpacks to the top-level folder wp-job-openings/, so WordPress serves its files from /wp-content/plugins/)",
+   "reviewed": "2026-12-12"
+  },
+  "wp-wp-maintenance-mode:1": {
+   "patterns_sha256": "5cf15ccebe85105d2cb71d7a6cadc81372830e575c812eb1fbe914d373eb084b",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/wp-maintenance-mode/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: wp-maintenance-mode 2.6.27 (https://downloads.wordpress.org/plugin/wp-maintenance-mode.2.6.27.zip) unpacks to the top-level folder wp-maintenance-mode/, so WordPress serves its files from )",
+   "reviewed": "2026-12-12"
+  },
+  "wp-wp-optimize:1": {
+   "patterns_sha256": "0a5e922b0491cee14a4f2231b2c5ee061a660ff7671bbac0ac651b6863fd5b73",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The shared run is the install folder /wp-content/plugins/wp-optimize/: the top-level folder of the WordPress.org zip, from which WordPress serves the files (WordPress.org plugin directory: wp-optimize 4.7.2 (https://downloads.wordpress.org/plugin/wp-optimize.4.7.2.zip) unpacks to the top-level folder wp-optimize/, so WordPress serves its files from /wp-content/plugins/wp-opt)",
    "reviewed": "2026-12-12"
   },
   "wp-wp-statistics:1": {

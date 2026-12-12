@@ -57,9 +57,11 @@ def tephra_index(library, data_dir):
     for f in sorted(glob.glob(os.path.join(data_dir, "*.json"))):
         p = json.load(open(f, encoding="utf-8"))
         names = list(p.get("aliases", [])) + list(p.get("legacy", {}).get("hinterland", []))
-        g = p.get("legacy", {}).get("geophone")
-        if g:
-            names.append(g.replace("-", " "))
+        g = p.get("legacy", {}).get("geophone") or []
+        for x in ([g] if isinstance(g, str) else g):
+            names.append(x.replace("-", " "))
+        for x in p.get("legacy", {}).get("identify_paths", []) or []:
+            names.append(x.replace("-", " "))
         for c in p.get("cpe", []):
             parts = c.split(":")
             names.append(parts[4].replace("_", " "))

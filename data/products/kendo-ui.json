@@ -1,0 +1,17 @@
+{
+ "id": "kendo-ui",
+ "name": "Kendo UI",
+ "vendor": "Progress",
+ "kind": "app",
+ "category": "UI framework",
+ "cpe": [
+  "cpe:2.3:a:progress:kendo_ui"
+ ],
+ "npm": "@progress/kendo-ui",
+ "legacy": {
+  "hinterland": [
+   "Kendo UI"
+  ]
+ },
+ "rules": []
+}

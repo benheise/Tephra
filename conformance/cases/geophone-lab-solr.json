@@ -172,6 +172,21 @@
    ]
   },
   {
+   "product": "chosen",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:getharvest:chosen:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "chosen:1"
+   ]
+  },
+  {
    "product": "java",
    "version": "",
    "version_conflict": false,

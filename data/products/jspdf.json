@@ -14,5 +14,32 @@
    "jsPDF"
   ]
  },
- "rules": []
+ "rules": [
+  {
+   "id": "jspdf:2",
+   "field": "script",
+   "match": "/jspdf(?:\\.umd|\\.es)?(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm jspdf 4.2.1 (registry tarball https://registry.npmjs.org/jspdf/-/jspdf-4.2.1.tgz, pulled 2026-12-12): package/dist/jspdf.umd.min.js is the distributed file; pages load it under that name",
+   "examples": [
+    {
+     "value": "/assets/jspdf.umd.min.js"
+    }
+   ]
+  },
+  {
+   "id": "jspdf:3",
+   "field": "js",
+   "match": "jsPDF - PDF Document creation from JavaScript[\\t\\n\\f\\r *]+Version (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "confidence": 95,
+   "basis": "npm",
+   "evidence": "npm jspdf 4.2.1 (registry tarball https://registry.npmjs.org/jspdf/-/jspdf-4.2.1.tgz, pulled 2026-12-12): package/dist/jspdf.umd.min.js carries the header ' * jsPDF - PDF Document creation from JavaScript\\n * Version 4.2.1 Built on 2026-03-17T11:11:27.056Z'",
+   "examples": [
+    {
+     "value": "/** @license\n *\n * jsPDF - PDF Document creation from JavaScript\n * Version 4.2.1 Built on 2026-03-17T11:11:27.056Z",
+     "version": "4.2.1"
+    }
+   ]
+  }
+ ]
 }

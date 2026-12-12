@@ -1,0 +1,17 @@
+{
+ "id": "aurelia",
+ "name": "Aurelia",
+ "vendor": "Bluespire",
+ "kind": "app",
+ "category": "JavaScript framework",
+ "cpe": [
+  "cpe:2.3:a:bluespire:aurelia_framework"
+ ],
+ "npm": "aurelia-framework",
+ "legacy": {
+  "hinterland": [
+   "Aurelia"
+  ]
+ },
+ "rules": []
+}

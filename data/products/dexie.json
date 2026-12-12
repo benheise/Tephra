@@ -1,0 +1,45 @@
+{
+ "id": "dexie",
+ "name": "Dexie.js",
+ "vendor": "Dexie",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:dexie:dexie"
+ ],
+ "npm": "dexie",
+ "cdnjs": "dexie",
+ "legacy": {
+  "hinterland": [
+   "Dexie.js"
+  ]
+ },
+ "rules": [
+  {
+   "id": "dexie:1",
+   "field": "script",
+   "match": "/dexie(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm dexie 4.4.7 (registry tarball https://registry.npmjs.org/dexie/-/dexie-4.4.7.tgz, pulled 2026-12-12): package/dist/dexie.min.js is the distributed file; pages load it under that name",
+   "examples": [
+    {
+     "value": "/assets/dexie.min.js"
+    }
+   ]
+  },
+  {
+   "id": "dexie:2",
+   "field": "js",
+   "match": "semVer:\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\",version:\"",
+   "confidence": 95,
+   "basis": "npm",
+   "evidence": "npm dexie 4.4.7 (registry tarball https://registry.npmjs.org/dexie/-/dexie-4.4.7.tgz, pulled 2026-12-12): package/dist/dexie.min.js carries the export semVer:\"4.4.7\",version:\"4.4.7\".split(\".\")",
+   "examples": [
+    {
+     "value": "cache:Tn,semVer:\"4.4.7\",version:\"4.4.7\".split(\".\")",
+     "version": "4.4.7"
+    }
+   ]
+  }
+ ]
+}

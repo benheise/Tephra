@@ -1,0 +1,45 @@
+{
+ "id": "pdfmake",
+ "name": "pdfmake",
+ "vendor": "pdfmake",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:pdfmake:pdfmake"
+ ],
+ "npm": "pdfmake",
+ "cdnjs": "pdfmake",
+ "legacy": {
+  "hinterland": [
+   "pdfmake"
+  ]
+ },
+ "rules": [
+  {
+   "id": "pdfmake:1",
+   "field": "script",
+   "match": "/pdfmake(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm pdfmake 0.3.16 (registry tarball https://registry.npmjs.org/pdfmake/-/pdfmake-0.3.16.tgz, pulled 2026-12-12): package/build/pdfmake.min.js is the distributed file; pages load it under that name",
+   "examples": [
+    {
+     "value": "/assets/pdfmake.min.js"
+    }
+   ]
+  },
+  {
+   "id": "pdfmake:2",
+   "field": "js",
+   "match": "pdfmake v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+), @license",
+   "confidence": 95,
+   "basis": "npm",
+   "evidence": "npm pdfmake 0.3.16 (registry tarball https://registry.npmjs.org/pdfmake/-/pdfmake-0.3.16.tgz, pulled 2026-12-12): package/build/pdfmake.min.js carries the banner '/*! pdfmake v0.3.16, @license MIT, @link http://pdfmake.org */'",
+   "examples": [
+    {
+     "value": "/*! pdfmake v0.3.16, @license MIT, @link http://pdfmake.org */",
+     "version": "0.3.16"
+    }
+   ]
+  }
+ ]
+}

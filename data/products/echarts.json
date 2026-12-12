@@ -1,0 +1,45 @@
+{
+ "id": "echarts",
+ "name": "ECharts",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:apache:echarts"
+ ],
+ "npm": "echarts",
+ "cdnjs": "echarts",
+ "legacy": {
+  "hinterland": [
+   "ECharts"
+  ]
+ },
+ "rules": [
+  {
+   "id": "echarts:1",
+   "field": "script",
+   "match": "/echarts(?:\\.common|\\.simple)?(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm echarts 6.1.0 (registry tarball https://registry.npmjs.org/echarts/-/echarts-6.1.0.tgz, pulled 2026-12-12): package/dist/echarts.min.js is the distributed file; pages load it under that name",
+   "examples": [
+    {
+     "value": "/assets/echarts.min.js"
+    }
+   ]
+  },
+  {
+   "id": "echarts:2",
+   "field": "js",
+   "match": "\\.version=\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\",[A-Za-z_$]+\\.zrUtil=",
+   "confidence": 95,
+   "basis": "npm",
+   "evidence": "npm echarts 6.1.0 (registry tarball https://registry.npmjs.org/echarts/-/echarts-6.1.0.tgz, pulled 2026-12-12): package/dist/echarts.min.js carries the export t.version=\"6.1.0\",t.zrUtil=Tt",
+   "examples": [
+    {
+     "value": "t.util=iM,t.vector=jt,t.version=\"6.1.0\",t.zrUtil=Tt,t.zrender=Io",
+     "version": "6.1.0"
+    }
+   ]
+  }
+ ]
+}

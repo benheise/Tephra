@@ -1,0 +1,45 @@
+{
+ "id": "summernote",
+ "name": "Summernote",
+ "vendor": "Hackerwins",
+ "kind": "app",
+ "category": "Rich text editor",
+ "cpe": [
+  "cpe:2.3:a:summernote:summernote"
+ ],
+ "npm": "summernote",
+ "cdnjs": "summernote",
+ "legacy": {
+  "hinterland": [
+   "Summernote"
+  ]
+ },
+ "rules": [
+  {
+   "id": "summernote:1",
+   "field": "script",
+   "match": "/summernote(?:-bs[345]|-lite)?(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm summernote 0.9.1 (registry tarball https://registry.npmjs.org/summernote/-/summernote-0.9.1.tgz, pulled 2026-12-12): package/dist/summernote.min.js is the distributed file; pages load it under that name",
+   "examples": [
+    {
+     "value": "/assets/summernote.min.js"
+    }
+   ]
+  },
+  {
+   "id": "summernote:2",
+   "field": "js",
+   "match": "Summernote v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\| \\(c\\)",
+   "confidence": 95,
+   "basis": "npm",
+   "evidence": "npm summernote 0.9.1 (registry tarball https://registry.npmjs.org/summernote/-/summernote-0.9.1.tgz, pulled 2026-12-12): package/dist/summernote.min.js carries the banner '/*! Summernote v0.9.1 | (c) 2013~ Hackerwins and contributors | MIT license */'",
+   "examples": [
+    {
+     "value": "/*! Summernote v0.9.1 | (c) 2013~ Hackerwins and contributors | MIT license */",
+     "version": "0.9.1"
+    }
+   ]
+  }
+ ]
+}

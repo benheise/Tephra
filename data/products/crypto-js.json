@@ -1,0 +1,31 @@
+{
+ "id": "crypto-js",
+ "name": "crypto-js",
+ "vendor": "crypto-js project",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:crypto-js_project:crypto-js"
+ ],
+ "npm": "crypto-js",
+ "cdnjs": "crypto-js",
+ "legacy": {
+  "hinterland": [
+   "crypto-js"
+  ]
+ },
+ "rules": [
+  {
+   "id": "crypto-js:1",
+   "field": "script",
+   "match": "/crypto-js(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm crypto-js 4.2.0 (registry tarball https://registry.npmjs.org/crypto-js/-/crypto-js-4.2.0.tgz, pulled 2026-12-12): package/crypto-js.js is the distributed file; pages load it under that name",
+   "examples": [
+    {
+     "value": "/assets/crypto-js.js"
+    }
+   ]
+  }
+ ]
+}

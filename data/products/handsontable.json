@@ -1,0 +1,45 @@
+{
+ "id": "handsontable",
+ "name": "Handsontable",
+ "vendor": "Handsoncode",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:handsontable:handsontable"
+ ],
+ "npm": "handsontable",
+ "cdnjs": "handsontable",
+ "legacy": {
+  "hinterland": [
+   "Handsontable"
+  ]
+ },
+ "rules": [
+  {
+   "id": "handsontable:1",
+   "field": "script",
+   "match": "/handsontable(?:\\.full)?(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm handsontable 19.0.0 (registry tarball https://registry.npmjs.org/handsontable/-/handsontable-19.0.0.tgz, pulled 2026-12-12): package/dist/handsontable.min.js is the distributed file; pages load it under that name",
+   "examples": [
+    {
+     "value": "/assets/handsontable.min.js"
+    }
+   ]
+  },
+  {
+   "id": "handsontable:2",
+   "field": "js",
+   "match": "\\* Version: (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)[\\t\\n\\f\\r ]+\\* Release date: ",
+   "confidence": 95,
+   "basis": "npm",
+   "evidence": "npm handsontable 19.0.0 (registry tarball https://registry.npmjs.org/handsontable/-/handsontable-19.0.0.tgz, pulled 2026-12-12): package/dist/handsontable.min.js carries the header ' * Version: 19.0.0\\n * Release date: 26/11/2026'",
+   "examples": [
+    {
+     "value": " * Version: 19.0.0\n * Release date: 26/11/2026 (built at 26/11/2026)",
+     "version": "19.0.0"
+    }
+   ]
+  }
+ ]
+}

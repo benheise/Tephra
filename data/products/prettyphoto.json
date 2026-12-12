@@ -13,5 +13,18 @@
    "prettyPhoto"
   ]
  },
- "rules": []
+ "rules": [
+  {
+   "id": "prettyphoto:2",
+   "field": "script",
+   "match": "/jquery\\.prettyPhoto(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "source",
+   "evidence": "cdnjs library prettyPhoto (api.cdnjs.com, 2026-12-12) lists the project's distribution file js/jquery.prettyPhoto.min.js; pages load it under that name",
+   "examples": [
+    {
+     "value": "/js/jquery.prettyPhoto.js"
+    }
+   ]
+  }
+ ]
 }

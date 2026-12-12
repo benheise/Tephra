@@ -1,6 +1,10 @@
 {
  "_note": "Written by tephra verify-cpe: each CPE stem was found in the NVD CPE dictionary on the date given; names counts its entries; deprecated means every entry is deprecated.",
  "cpe": {
+  "cpe:2.3:a:10web:photo_gallery": {
+   "checked": "2026-12-12",
+   "names": 372
+  },
   "cpe:2.3:a:acme:mini_httpd": {
    "checked": "2026-12-12",
    "names": 34
@@ -8,6 +12,10 @@
   "cpe:2.3:a:acme:thttpd": {
    "checked": "2026-12-12",
    "names": 40
+  },
+  "cpe:2.3:a:addtoany:addtoany_share_buttons": {
+   "checked": "2026-12-12",
+   "names": 134
   },
   "cpe:2.3:a:adguard:adguardhome": {
    "checked": "2026-12-12",
@@ -28,6 +36,10 @@
   "cpe:2.3:a:adobe:experience_manager": {
    "checked": "2026-12-12",
    "names": 290
+  },
+  "cpe:2.3:a:advancedcustomfields:advanced_custom_fields": {
+   "checked": "2026-12-12",
+   "names": 336
   },
   "cpe:2.3:a:agendaless:waitress": {
    "checked": "2026-12-12",
@@ -85,6 +97,10 @@
   "cpe:2.3:a:apache:couchdb": {
    "checked": "2026-12-12",
    "names": 106
+  },
+  "cpe:2.3:a:apache:echarts": {
+   "checked": "2026-12-12",
+   "names": 150
   },
   "cpe:2.3:a:apache:flink": {
    "checked": "2026-12-12",
@@ -153,6 +169,10 @@
    "checked": "2026-12-12",
    "names": 585
   },
+  "cpe:2.3:a:asgaros:asgaros_forum": {
+   "checked": "2026-12-12",
+   "names": 151
+  },
   "cpe:2.3:a:atlassian:bamboo": {
    "checked": "2026-12-12",
    "names": 380
@@ -188,6 +208,10 @@
    "checked": "2026-12-12",
    "names": 309
   },
+  "cpe:2.3:a:auth0:lock": {
+   "checked": "2026-12-12",
+   "names": 1118
+  },
   "cpe:2.3:a:authelia:authelia": {
    "checked": "2026-12-12",
    "names": 225
@@ -199,6 +223,10 @@
   "cpe:2.3:a:automattic:jetpack": {
    "checked": "2026-12-12",
    "names": 372
+  },
+  "cpe:2.3:a:automattic:jetpack_boost": {
+   "checked": "2026-12-12",
+   "names": 136
   },
   "cpe:2.3:a:automattic:woopayments": {
    "checked": "2026-12-12",
@@ -212,13 +240,33 @@
    "checked": "2026-12-12",
    "names": 84
   },
+  "cpe:2.3:a:averta:phlox": {
+   "checked": "2026-12-12",
+   "names": 197
+  },
   "cpe:2.3:a:awesomemotive:duplicator": {
    "checked": "2026-12-12",
    "names": 470
   },
+  "cpe:2.3:a:awesomemotive:easy_digital_downloads": {
+   "checked": "2026-12-12",
+   "names": 324
+  },
+  "cpe:2.3:a:awsm:embed_any_document": {
+   "checked": "2026-12-12",
+   "names": 24
+  },
+  "cpe:2.3:a:awsm:wp_job_openings": {
+   "checked": "2026-12-12",
+   "names": 36
+  },
   "cpe:2.3:a:axios:axios": {
    "checked": "2026-12-12",
    "names": 136
+  },
+  "cpe:2.3:a:ays-pro:poll_maker": {
+   "checked": "2026-12-12",
+   "names": 689
   },
   "cpe:2.3:a:backbone_project:backbone": {
    "checked": "2026-12-12",
@@ -232,6 +280,10 @@
    "checked": "2026-12-12",
    "names": 38
   },
+  "cpe:2.3:a:benbodhi:svg_support": {
+   "checked": "2026-12-12",
+   "names": 52
+  },
   "cpe:2.3:a:bitrix24:bitrix_site_manager": {
    "checked": "2026-12-12",
    "names": 2
@@ -243,6 +295,10 @@
   "cpe:2.3:a:bludit:bludit": {
    "checked": "2026-12-12",
    "names": 113
+  },
+  "cpe:2.3:a:bluespire:aurelia_framework": {
+   "checked": "2026-12-12",
+   "names": 91
   },
   "cpe:2.3:a:boa:boa": {
    "checked": "2026-12-12",
@@ -256,9 +312,17 @@
    "checked": "2026-12-12",
    "names": 98
   },
+  "cpe:2.3:a:booking-wp-plugin:bookly": {
+   "checked": "2026-12-12",
+   "names": 178
+  },
   "cpe:2.3:a:bookstackapp:bookstack": {
    "checked": "2026-12-12",
    "names": 238
+  },
+  "cpe:2.3:a:bootboxjs:bootbox": {
+   "checked": "2026-12-12",
+   "names": 43
   },
   "cpe:2.3:a:bootstrap-table:bootstrap_table": {
    "checked": "2026-12-12",
@@ -267,6 +331,18 @@
   "cpe:2.3:a:brainstormforce:astra": {
    "checked": "2026-12-12",
    "names": 318
+  },
+  "cpe:2.3:a:brainstormforce:custom_fonts": {
+   "checked": "2026-12-12",
+   "names": 37
+  },
+  "cpe:2.3:a:brainstormforce:spectra": {
+   "checked": "2026-12-12",
+   "names": 182
+  },
+  "cpe:2.3:a:brizy:brizy": {
+   "checked": "2026-12-12",
+   "names": 421
   },
   "cpe:2.3:a:broadcom:rabbitmq_server": {
    "checked": "2026-12-12",
@@ -279,6 +355,10 @@
   "cpe:2.3:a:buddypress:buddypress": {
    "checked": "2026-12-12",
    "names": 249
+  },
+  "cpe:2.3:a:burst-statistics:burst_statistics": {
+   "checked": "2026-12-12",
+   "names": 53
   },
   "cpe:2.3:a:cacti:cacti": {
    "checked": "2026-12-12",
@@ -356,6 +436,10 @@
    "checked": "2026-12-12",
    "names": 230
   },
+  "cpe:2.3:a:code-atlantic:popup_maker": {
+   "checked": "2026-12-12",
+   "names": 163
+  },
   "cpe:2.3:a:codeigniter:codeigniter": {
    "checked": "2026-12-12",
    "names": 146
@@ -368,9 +452,25 @@
    "checked": "2026-12-12",
    "names": 32
   },
+  "cpe:2.3:a:colorlib:activello": {
+   "checked": "2026-12-12",
+   "names": 22
+  },
   "cpe:2.3:a:colorlib:fancybox": {
    "checked": "2026-12-12",
    "names": 54
+  },
+  "cpe:2.3:a:colorlib:illdy": {
+   "checked": "2026-12-12",
+   "names": 52
+  },
+  "cpe:2.3:a:colorlib:shapely": {
+   "checked": "2026-12-12",
+   "names": 25
+  },
+  "cpe:2.3:a:cometd:cometd": {
+   "checked": "2026-12-12",
+   "names": 121
   },
   "cpe:2.3:a:concretecms:concrete_cms": {
    "checked": "2026-12-12",
@@ -384,6 +484,10 @@
    "checked": "2026-12-12",
    "names": 637
   },
+  "cpe:2.3:a:contentviewspro:content_views": {
+   "checked": "2026-12-12",
+   "names": 78
+  },
   "cpe:2.3:a:cpanel:cpanel": {
    "checked": "2026-12-12",
    "names": 1330
@@ -392,13 +496,41 @@
    "checked": "2026-12-12",
    "names": 1609
   },
+  "cpe:2.3:a:creativethemes:blocksy": {
+   "checked": "2026-12-12",
+   "names": 419
+  },
+  "cpe:2.3:a:creativethemes:blocksy_companion": {
+   "checked": "2026-12-12",
+   "names": 253
+  },
   "cpe:2.3:a:crushftp:crushftp": {
    "checked": "2026-12-12",
    "names": 292
   },
+  "cpe:2.3:a:cryoutcreations:fluida": {
+   "checked": "2026-12-12",
+   "names": 86
+  },
+  "cpe:2.3:a:cryoutcreations:mantra": {
+   "checked": "2026-12-12",
+   "names": 110
+  },
+  "cpe:2.3:a:cryoutcreations:parabola": {
+   "checked": "2026-12-12",
+   "names": 66
+  },
+  "cpe:2.3:a:crypto-js_project:crypto-js": {
+   "checked": "2026-12-12",
+   "names": 21
+  },
   "cpe:2.3:a:cure53:dompurify": {
    "checked": "2026-12-12",
    "names": 135
+  },
+  "cpe:2.3:a:cyberchimps:responsive": {
+   "checked": "2026-12-12",
+   "names": 98
   },
   "cpe:2.3:a:d3.js_project:d3.js": {
    "checked": "2026-12-12",
@@ -423,6 +555,18 @@
   "cpe:2.3:a:deno:deno": {
    "checked": "2026-12-12",
    "names": 416
+  },
+  "cpe:2.3:a:designmodo:wp_maintenance_mode": {
+   "checked": "2026-12-12",
+   "names": 63
+  },
+  "cpe:2.3:a:dexie:dexie": {
+   "checked": "2026-12-12",
+   "names": 108
+  },
+  "cpe:2.3:a:dfactory:responsive_lightbox": {
+   "checked": "2026-12-12",
+   "names": 88
   },
   "cpe:2.3:a:directadmin:directadmin": {
    "checked": "2026-12-12",
@@ -464,6 +608,10 @@
    "checked": "2026-12-12",
    "names": 733
   },
+  "cpe:2.3:a:edwiser:bridge": {
+   "checked": "2026-12-12",
+   "names": 65
+  },
   "cpe:2.3:a:elastic:elasticsearch": {
    "checked": "2026-12-12",
    "names": 533
@@ -483,6 +631,10 @@
   "cpe:2.3:a:elementor:website_builder": {
    "checked": "2026-12-12",
    "names": 864
+  },
+  "cpe:2.3:a:eleopard:animate_it\\!": {
+   "checked": "2026-12-12",
+   "names": 37
   },
   "cpe:2.3:a:embedthis:appweb": {
    "checked": "2026-12-12",
@@ -512,6 +664,10 @@
    "checked": "2026-12-12",
    "names": 569
   },
+  "cpe:2.3:a:ewww:image_optimizer": {
+   "checked": "2026-12-12",
+   "names": 91
+  },
   "cpe:2.3:a:exim:exim": {
    "checked": "2026-12-12",
    "names": 186
@@ -527,6 +683,22 @@
    "deprecated_by": [
     "cpe:2.3:a:openjsf:express"
    ]
+  },
+  "cpe:2.3:a:extendthemes:calliope": {
+   "checked": "2026-12-12",
+   "names": 28
+  },
+  "cpe:2.3:a:extendthemes:empowerwp": {
+   "checked": "2026-12-12",
+   "names": 22
+  },
+  "cpe:2.3:a:extendthemes:materialis": {
+   "checked": "2026-12-12",
+   "names": 36
+  },
+  "cpe:2.3:a:extendthemes:mesmerize": {
+   "checked": "2026-12-12",
+   "names": 54
   },
   "cpe:2.3:a:f5:big-ip_access_policy_manager": {
    "checked": "2026-12-12",
@@ -636,6 +808,14 @@
    "checked": "2026-12-12",
    "names": 350
   },
+  "cpe:2.3:a:getharvest:chosen": {
+   "checked": "2026-12-12",
+   "names": 45
+  },
+  "cpe:2.3:a:getshortcodes:shortcodes_ultimate": {
+   "checked": "2026-12-12",
+   "names": 319
+  },
   "cpe:2.3:a:ghost:ghost": {
    "checked": "2026-12-12",
    "names": 899
@@ -647,6 +827,10 @@
   "cpe:2.3:a:gitlab:gitlab": {
    "checked": "2026-12-12",
    "names": 3464
+  },
+  "cpe:2.3:a:givewp:givewp": {
+   "checked": "2026-12-12",
+   "names": 283
   },
   "cpe:2.3:a:gnu:mailman": {
    "checked": "2026-12-12",
@@ -672,6 +856,10 @@
    "checked": "2026-12-12",
    "names": 115
   },
+  "cpe:2.3:a:gptaipower:gpt_ai_power": {
+   "checked": "2026-12-12",
+   "names": 114
+  },
   "cpe:2.3:a:grafana:grafana": {
    "checked": "2026-12-12",
    "names": 1289
@@ -684,6 +872,14 @@
    "checked": "2026-12-12",
    "names": 471
   },
+  "cpe:2.3:a:gtm4wp:google_tag_manager": {
+   "checked": "2026-12-12",
+   "names": 56
+  },
+  "cpe:2.3:a:gtranslate:translate_wordpress_with_gtranslate": {
+   "checked": "2026-12-12",
+   "names": 131
+  },
   "cpe:2.3:a:gunicorn:gunicorn": {
    "checked": "2026-12-12",
    "names": 74
@@ -691,6 +887,14 @@
   "cpe:2.3:a:handlebarsjs:handlebars": {
    "checked": "2026-12-12",
    "names": 89
+  },
+  "cpe:2.3:a:handsontable:handsontable": {
+   "checked": "2026-12-12",
+   "names": 197
+  },
+  "cpe:2.3:a:happyworm:jplayer": {
+   "checked": "2026-12-12",
+   "names": 92
   },
   "cpe:2.3:a:haproxy:haproxy": {
    "checked": "2026-12-12",
@@ -707,6 +911,14 @@
   "cpe:2.3:a:hashicorp:vault": {
    "checked": "2026-12-12",
    "names": 443
+  },
+  "cpe:2.3:a:hashthemes:total": {
+   "checked": "2026-12-12",
+   "names": 96
+  },
+  "cpe:2.3:a:hasthemes:ht_mega": {
+   "checked": "2026-12-12",
+   "names": 202
   },
   "cpe:2.3:a:highlightjs:highlight.js": {
    "checked": "2026-12-12",
@@ -740,6 +952,10 @@
    "checked": "2026-12-12",
    "names": 483
   },
+  "cpe:2.3:a:icegram:icegram_engage": {
+   "checked": "2026-12-12",
+   "names": 172
+  },
   "cpe:2.3:a:icinga:icinga_web_2": {
    "checked": "2026-12-12",
    "names": 44
@@ -747,6 +963,10 @@
   "cpe:2.3:a:igniterealtime:openfire": {
    "checked": "2026-12-12",
    "names": 106
+  },
+  "cpe:2.3:a:imagely:nextgen_gallery": {
+   "checked": "2026-12-12",
+   "names": 204
   },
   "cpe:2.3:a:incsub:forminator": {
    "checked": "2026-12-12",
@@ -776,6 +996,10 @@
    "checked": "2026-12-12",
    "names": 472
   },
+  "cpe:2.3:a:ithemes:security": {
+   "checked": "2026-12-12",
+   "names": 38
+  },
   "cpe:2.3:a:ivanti:connect_secure": {
    "checked": "2026-12-12",
    "names": 280
@@ -783,6 +1007,10 @@
   "cpe:2.3:a:ivanti:endpoint_manager_mobile": {
    "checked": "2026-12-12",
    "names": 83
+  },
+  "cpe:2.3:a:ivorysearch:ivory_search": {
+   "checked": "2026-12-12",
+   "names": 37
   },
   "cpe:2.3:a:jekyllrb:jekyll": {
    "checked": "2026-12-12",
@@ -843,6 +1071,10 @@
   "cpe:2.3:a:jupyter:notebook": {
    "checked": "2026-12-12",
    "names": 158
+  },
+  "cpe:2.3:a:kadencewp:gutenberg_blocks_with_ai": {
+   "checked": "2026-12-12",
+   "names": 341
   },
   "cpe:2.3:a:katex:katex": {
    "checked": "2026-12-12",
@@ -908,6 +1140,10 @@
    "checked": "2026-12-12",
    "names": 383
   },
+  "cpe:2.3:a:lifterlms:lifterlms": {
+   "checked": "2026-12-12",
+   "names": 366
+  },
   "cpe:2.3:a:lightbend:play_framework": {
    "checked": "2026-12-12",
    "names": 205
@@ -948,13 +1184,29 @@
    "checked": "2026-12-12",
    "names": 32
   },
+  "cpe:2.3:a:machothemes:newsmag": {
+   "checked": "2026-12-12",
+   "names": 33
+  },
   "cpe:2.3:a:magento:magento": {
    "checked": "2026-12-12",
    "names": 241
   },
+  "cpe:2.3:a:mailchimp:mailchimp_for_woocommerce": {
+   "checked": "2026-12-12",
+   "names": 65
+  },
+  "cpe:2.3:a:mailoptin:mailoptin": {
+   "checked": "2026-12-12",
+   "names": 171
+  },
   "cpe:2.3:a:mantisbt:mantisbt": {
    "checked": "2026-12-12",
    "names": 192
+  },
+  "cpe:2.3:a:mapbox:mapbox.js": {
+   "checked": "2026-12-12",
+   "names": 64
   },
   "cpe:2.3:a:mariadb:mariadb": {
    "checked": "2026-12-12",
@@ -963,6 +1215,10 @@
   "cpe:2.3:a:marked_project:marked": {
    "checked": "2026-12-12",
    "names": 253
+  },
+  "cpe:2.3:a:matchalabs:metaslider": {
+   "checked": "2026-12-12",
+   "names": 38
   },
   "cpe:2.3:a:mathjs:mathjs": {
    "checked": "2026-12-12",
@@ -979,6 +1235,10 @@
   "cpe:2.3:a:mediawiki:mediawiki": {
    "checked": "2026-12-12",
    "names": 495
+  },
+  "cpe:2.3:a:megamenu:max_mega_menu": {
+   "checked": "2026-12-12",
+   "names": 78
   },
   "cpe:2.3:a:mermaid_project:mermaid": {
    "checked": "2026-12-12",
@@ -1072,6 +1332,10 @@
    "checked": "2026-12-12",
    "names": 446
   },
+  "cpe:2.3:a:monsterinsights:exactmetrics": {
+   "checked": "2026-12-12",
+   "names": 39
+  },
   "cpe:2.3:a:monsterinsights:monsterinsights": {
    "checked": "2026-12-12",
    "names": 170
@@ -1115,6 +1379,10 @@
   "cpe:2.3:a:nextcloud:nextcloud_server": {
    "checked": "2026-12-12",
    "names": 1616
+  },
+  "cpe:2.3:a:nextendweb:smart_slider_3": {
+   "checked": "2026-12-12",
+   "names": 62
   },
   "cpe:2.3:a:nginx:nginx": {
    "checked": "2026-12-12",
@@ -1164,6 +1432,10 @@
    "checked": "2026-12-12",
    "names": 25
   },
+  "cpe:2.3:a:onlineoptimisation:email_encoder": {
+   "checked": "2026-12-12",
+   "names": 81
+  },
   "cpe:2.3:a:openbsd:openssh": {
    "checked": "2026-12-12",
    "names": 300
@@ -1203,6 +1475,10 @@
   "cpe:2.3:a:opnsense:opnsense": {
    "checked": "2026-12-12",
    "names": 457
+  },
+  "cpe:2.3:a:optinmonster:optinmonster": {
+   "checked": "2026-12-12",
+   "names": 181
   },
   "cpe:2.3:a:oracle:access_manager": {
    "checked": "2026-12-12",
@@ -1267,6 +1543,10 @@
    "checked": "2026-12-12",
    "names": 239
   },
+  "cpe:2.3:a:pagelayer:pagelayer": {
+   "checked": "2026-12-12",
+   "names": 125
+  },
   "cpe:2.3:a:palletsprojects:flask": {
    "checked": "2026-12-12",
    "names": 62
@@ -1274,6 +1554,10 @@
   "cpe:2.3:a:palletsprojects:werkzeug": {
    "checked": "2026-12-12",
    "names": 103
+  },
+  "cpe:2.3:a:pannellum:pannellum": {
+   "checked": "2026-12-12",
+   "names": 23
   },
   "cpe:2.3:a:papercut:papercut_mf": {
    "checked": "2026-12-12",
@@ -1294,6 +1578,10 @@
   "cpe:2.3:a:payara:payara": {
    "checked": "2026-12-12",
    "names": 131
+  },
+  "cpe:2.3:a:pdfmake:pdfmake": {
+   "checked": "2026-12-12",
+   "names": 126
   },
   "cpe:2.3:a:perl:perl": {
    "checked": "2026-12-12",
@@ -1375,6 +1663,18 @@
    "checked": "2026-12-12",
    "names": 32
   },
+  "cpe:2.3:a:premio:chaty": {
+   "checked": "2026-12-12",
+   "names": 97
+  },
+  "cpe:2.3:a:presscustomizr:customizr": {
+   "checked": "2026-12-12",
+   "names": 284
+  },
+  "cpe:2.3:a:presscustomizr:hueman": {
+   "checked": "2026-12-12",
+   "names": 202
+  },
   "cpe:2.3:a:prestashop:prestashop": {
    "checked": "2026-12-12",
    "names": 233
@@ -1394,6 +1694,10 @@
   "cpe:2.3:a:proftpd:proftpd": {
    "checked": "2026-12-12",
    "names": 128
+  },
+  "cpe:2.3:a:progress:kendo_ui": {
+   "checked": "2026-12-12",
+   "names": 107
   },
   "cpe:2.3:a:progress:moveit_transfer": {
    "checked": "2026-12-12",
@@ -1503,6 +1807,10 @@
    "checked": "2026-12-12",
    "names": 194
   },
+  "cpe:2.3:a:redux:gutenberg_template_library_\\\u0026_redux_framework": {
+   "checked": "2026-12-12",
+   "names": 64
+  },
   "cpe:2.3:a:requarks:wiki.js": {
    "checked": "2026-12-12",
    "names": 165
@@ -1566,6 +1874,10 @@
    "checked": "2026-12-12",
    "names": 343
   },
+  "cpe:2.3:a:seedprod:rafflepress": {
+   "checked": "2026-12-12",
+   "names": 70
+  },
   "cpe:2.3:a:select2:select2": {
    "checked": "2026-12-12",
    "names": 41
@@ -1574,9 +1886,21 @@
    "checked": "2026-12-12",
    "names": 879
   },
+  "cpe:2.3:a:seopress:seopress": {
+   "checked": "2026-12-12",
+   "names": 122
+  },
+  "cpe:2.3:a:shopify:react-router": {
+   "checked": "2026-12-12",
+   "names": 405
+  },
   "cpe:2.3:a:shopware:shopware": {
    "checked": "2026-12-12",
    "names": 353
+  },
+  "cpe:2.3:a:showdownjs:showdown": {
+   "checked": "2026-12-12",
+   "names": 59
   },
   "cpe:2.3:a:silverstripe:silverstripe": {
    "checked": "2026-12-12",
@@ -1590,6 +1914,14 @@
    "checked": "2026-12-12",
    "names": 52
   },
+  "cpe:2.3:a:siteorigin:page_builder": {
+   "checked": "2026-12-12",
+   "names": 233
+  },
+  "cpe:2.3:a:siteorigin:siteorigin_widgets_bundle": {
+   "checked": "2026-12-12",
+   "names": 196
+  },
   "cpe:2.3:a:slab:quill": {
    "checked": "2026-12-12",
    "names": 153
@@ -1602,12 +1934,20 @@
    "checked": "2026-12-12",
    "names": 165
   },
+  "cpe:2.3:a:smashballoon:custom_twitter_feeds": {
+   "checked": "2026-12-12",
+   "names": 53
+  },
   "cpe:2.3:a:snapcreek:duplicator": {
    "checked": "2026-12-12",
    "names": 270,
    "deprecated_by": [
     "cpe:2.3:a:awesomemotive:duplicator"
    ]
+  },
+  "cpe:2.3:a:softaculous:speedycache": {
+   "checked": "2026-12-12",
+   "names": 14
   },
   "cpe:2.3:a:solarwinds:orion_platform": {
    "checked": "2026-12-12",
@@ -1649,6 +1989,10 @@
    "checked": "2026-12-12",
    "names": 1122
   },
+  "cpe:2.3:a:summernote:summernote": {
+   "checked": "2026-12-12",
+   "names": 1
+  },
   "cpe:2.3:a:suse:rancher": {
    "checked": "2026-12-12",
    "names": 822
@@ -1669,6 +2013,10 @@
    "checked": "2026-12-12",
    "names": 62
   },
+  "cpe:2.3:a:techearty:easy_accordion": {
+   "checked": "2026-12-12",
+   "names": 71
+  },
   "cpe:2.3:a:tenable:nessus": {
    "checked": "2026-12-12",
    "names": 186
@@ -1681,9 +2029,25 @@
    "checked": "2026-12-12",
    "names": 172
   },
+  "cpe:2.3:a:themegrill:colormag": {
+   "checked": "2026-12-12",
+   "names": 96
+  },
+  "cpe:2.3:a:themehorse:newscard": {
+   "checked": "2026-12-12",
+   "names": 22
+  },
+  "cpe:2.3:a:themeisle:otter_blocks": {
+   "checked": "2026-12-12",
+   "names": 102
+  },
   "cpe:2.3:a:themepunch:slider_revolution": {
    "checked": "2026-12-12",
    "names": 136
+  },
+  "cpe:2.3:a:themify:builder": {
+   "checked": "2026-12-12",
+   "names": 285
   },
   "cpe:2.3:a:thimpress:learnpress": {
    "checked": "2026-12-12",
@@ -1692,6 +2056,10 @@
   "cpe:2.3:a:tiangolo:fastapi": {
    "checked": "2026-12-12",
    "names": 181
+  },
+  "cpe:2.3:a:tickera:tickera": {
+   "checked": "2026-12-12",
+   "names": 281
   },
   "cpe:2.3:a:tiny:tinymce": {
    "checked": "2026-12-12",
@@ -1764,6 +2132,10 @@
    "checked": "2026-12-12",
    "names": 265
   },
+  "cpe:2.3:a:updraftplus:wp-optimize": {
+   "checked": "2026-12-12",
+   "names": 98
+  },
   "cpe:2.3:a:uptime-kuma_project:uptime-kuma": {
    "checked": "2026-12-12",
    "names": 95
@@ -1804,6 +2176,10 @@
    "checked": "2026-12-12",
    "names": 321
   },
+  "cpe:2.3:a:visualcomposer:visual_composer_website_builder": {
+   "checked": "2026-12-12",
+   "names": 112
+  },
   "cpe:2.3:a:vmware:horizon": {
    "checked": "2026-12-12",
    "names": 122
@@ -1831,6 +2207,10 @@
    "checked": "2026-12-12",
    "names": 143
   },
+  "cpe:2.3:a:weavertheme:weaver_xtreme_theme": {
+   "checked": "2026-12-12",
+   "names": 1
+  },
   "cpe:2.3:a:web2py:web2py": {
    "checked": "2026-12-12",
    "names": 153
@@ -1847,13 +2227,29 @@
    "checked": "2026-12-12",
    "names": 184
   },
+  "cpe:2.3:a:webmandesign:auberge_theme": {
+   "checked": "2026-12-12",
+   "names": 1
+  },
   "cpe:2.3:a:webmin:webmin": {
    "checked": "2026-12-12",
    "names": 215
   },
+  "cpe:2.3:a:webtechstreet:elementor_addon_elements": {
+   "checked": "2026-12-12",
+   "names": 65
+  },
+  "cpe:2.3:a:webtoffee:gdpr_cookie_consent": {
+   "checked": "2026-12-12",
+   "names": 39
+  },
   "cpe:2.3:a:wftpserver:wing_ftp_server": {
    "checked": "2026-12-12",
    "names": 195
+  },
+  "cpe:2.3:a:woocommerce:stripe_payment_gateway": {
+   "checked": "2026-12-12",
+   "names": 127
   },
   "cpe:2.3:a:woocommerce:woocommerce": {
    "checked": "2026-12-12",
@@ -1875,9 +2271,33 @@
    "checked": "2026-12-12",
    "names": 178
   },
+  "cpe:2.3:a:wpchill:download_monitor": {
+   "checked": "2026-12-12",
+   "names": 153
+  },
+  "cpe:2.3:a:wpdeveloper:embedpress": {
+   "checked": "2026-12-12",
+   "names": 186
+  },
   "cpe:2.3:a:wpdeveloper:essential_addons_for_elementor": {
    "checked": "2026-12-12",
    "names": 744
+  },
+  "cpe:2.3:a:wpdeveloper:essential_blocks": {
+   "checked": "2026-12-12",
+   "names": 353
+  },
+  "cpe:2.3:a:wpengine:genesis_blocks": {
+   "checked": "2026-12-12",
+   "names": 27
+  },
+  "cpe:2.3:a:wpexperts:mycred": {
+   "checked": "2026-12-12",
+   "names": 67
+  },
+  "cpe:2.3:a:wpfastestcache:wp_fastest_cache": {
+   "checked": "2026-12-12",
+   "names": 152
   },
   "cpe:2.3:a:wpforms:contact_form": {
    "checked": "2026-12-12",

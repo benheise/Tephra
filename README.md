@@ -61,6 +61,11 @@ and a vendoring path with a checksum check. What the seed is and is not:
   in the NVD CPE dictionary (13 are deprecated there; their successors were added beside them).
 - **Basis:** 138 rules `lab`, 123 `npm`, 16 `source`, 905 `docs`, and 506 `unrecorded` (Hinterland's built-ins, whose
   kind of evidence the pack did not record). The overlap check is the control for those.
+- **Overlap check, first run** (`docs/reports/overlap-2026-12-12.md`): 227 rules are identical to an upstream
+  pattern after normalisation (106 of them 12 characters or fewer: cookie names, header names, titles) and 195
+  share a literal run of 24+ characters. 110 of the identical ones came from Geophone and 109 from Hinterland's
+  built-ins. Each is to be rewritten from primary evidence or allowed with that evidence; the Overlap workflow fails
+  until then.
 - **Held back:** 46 Hinterland version rules (41 products) whose evidence came from published samples
   (`data/reverify-queue.json`).
 - **P2 targets** (`docs/reports/p2-kev-targets.md`, KEV 2026.12.11): 1,689 network-reachable CPE products. Tephra
@@ -80,7 +85,8 @@ and a vendoring path with a checksum check. What the seed is and is not:
    Recommended: aggregate counts only, stated in the acceptable-use terms.
 4. **Go library boundary:** the engine uses the standard library only, so this does not block Craton.
 5. **Counsel review** of the clean-room and provenance process.
-6. **Overlap check pins:** set the upstream commits in `.github/workflows/overlap.yml` (now branch heads).
+6. **Overlap findings:** whether short identical patterns that are bare facts (cookie and header names) may be
+   allowed in bulk after a lab or documentation check, or must each be confirmed.
 
 ## Next
 

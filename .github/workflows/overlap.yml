@@ -14,12 +14,13 @@ permissions:
   contents: read
 
 env:
-  # Pin each to a commit SHA when you first run this (decision for Ben; see README "Open items").
-  WEBAPPANALYZER_REF: main
-  RECOG_REF: main
-  FINGERPRINTX_REF: main
-  NUCLEI_REF: main
-  WHATWEB_REF: master
+  # The commits of the first run (2026-12-12). Move a pin forward in its own pull request, so a change in the
+  # findings shows whether it came from Tephra or from upstream.
+  WEBAPPANALYZER_REF: 64231c071c49ece0314dfe2de86eea20befd00c2
+  RECOG_REF: f1191e24332c51d6a3d98457f64fba8dec340784
+  FINGERPRINTX_REF: 48019490954a735898405a4aa304067a18d8ee7b
+  NUCLEI_REF: b26700ffefd642a4934a70c309169b2db02bcd49
+  WHATWEB_REF: d279d93042d034f3fd29d5a893d44ccc0595d3f8
 
 jobs:
   overlap:

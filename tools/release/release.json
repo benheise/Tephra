@@ -37,6 +37,7 @@
     "dotnet/Test-CSharp5.ps1",
     "tephra/tephra_test.go",
     "tools/targets/",
+    "tools/schema/",
     "docs/reports/"
   ],
   "dockerignore": []

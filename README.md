@@ -57,7 +57,7 @@ P0 from the handoff brief: the spec, schema-by-lint, CPE verification, three eng
 and a vendoring path with a checksum check. What the seed is and is not:
 
 - **Seed:** Geophone's 656 technologies, Hinterland's built-in rules and its version rules (container, source,
-  WordPress-lab and CDN-path evidence), and the 27 identify-paths entries, merged by CPE and name. 472 CPEs, all found
+  WordPress-lab and CDN-path evidence), and the 27 identify-paths entries, merged by CPE and name. 473 CPEs, all found
   in the NVD CPE dictionary (13 are deprecated there; their successors were added beside them).
 - **Basis:** 198 rules `lab`, 146 `source`, 127 `npm`, 706 `docs`, 40 `observed` (a production service the vendor
   runs, fetched with a plain request), and 381 `unrecorded` (Hinterland's built-ins, whose kind of evidence the pack

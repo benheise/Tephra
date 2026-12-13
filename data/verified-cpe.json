@@ -612,6 +612,14 @@
    "checked": "2026-12-13",
    "names": 131
   },
+  "cpe:2.3:a:dovecot:dovecot": {
+   "checked": "2026-12-13",
+   "names": 267
+  },
+  "cpe:2.3:a:dropbear_ssh_project:dropbear_ssh": {
+   "checked": "2026-12-13",
+   "names": 62
+  },
   "cpe:2.3:a:drupal:drupal": {
    "checked": "2026-12-13",
    "names": 773
@@ -1495,6 +1503,10 @@
   "cpe:2.3:a:onlineoptimisation:email_encoder": {
    "checked": "2026-12-13",
    "names": 81
+  },
+  "cpe:2.3:a:openbsd:opensmtpd": {
+   "checked": "2026-12-13",
+   "names": 7
   },
   "cpe:2.3:a:openbsd:openssh": {
    "checked": "2026-12-13",

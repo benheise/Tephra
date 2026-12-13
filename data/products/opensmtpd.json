@@ -1,0 +1,29 @@
+{
+ "id": "opensmtpd",
+ "name": "OpenSMTPD",
+ "vendor": "OpenBSD",
+ "kind": "app",
+ "category": "Mail server",
+ "roles": [
+  "mail"
+ ],
+ "cpe": [
+  "cpe:2.3:a:openbsd:opensmtpd"
+ ],
+ "website": "https://www.opensmtpd.org/",
+ "rules": [
+  {
+   "id": "opensmtpd:1",
+   "field": "banner.smtp",
+   "match": "\\bESMTP OpenSMTPD\\b",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: debian:stable@sha256:a32b8984739287d78c4783b0825bdaaad187d157b16a98e0c0c5e5f2675d81fa, Debian trixie package opensmtpd 7.6.0p1-1 (a minimal smtpd.conf listening on 127.0.0.1) started with its packaged configuration (listening on loopback), greeting read on connect: '220 vm ESMTP OpenSMTPD'",
+   "examples": [
+    {
+     "value": "220 vm ESMTP OpenSMTPD"
+    }
+   ]
+  }
+ ]
+}

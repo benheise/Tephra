@@ -1,0 +1,39 @@
+{
+ "id": "dropbear",
+ "name": "Dropbear SSH",
+ "vendor": "Matt Johnston",
+ "kind": "app",
+ "category": "Remote access",
+ "roles": [
+  "remote-access"
+ ],
+ "cpe": [
+  "cpe:2.3:a:dropbear_ssh_project:dropbear_ssh"
+ ],
+ "website": "https://matt.ucc.asn.au/dropbear/dropbear.html",
+ "legacy": {
+  "hinterland": [
+   "Dropbear SSH",
+   "Dropbear"
+  ]
+ },
+ "rules": [
+  {
+   "id": "dropbear:1",
+   "field": "banner.ssh",
+   "match": "^dropbear(?:_(?P<v>[0-9]{4}\\.[0-9]+|[0-9]+\\.[0-9]+(?:\\.[0-9]+)?))?",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: debian:stable@sha256:a32b8984739287d78c4783b0825bdaaad187d157b16a98e0c0c5e5f2675d81fa, Debian trixie package dropbear-bin 2025.89-1~deb13u1 started with its packaged configuration (listening on loopback), greeting read on connect: 'SSH-2.0-dropbear_2025.89'",
+   "examples": [
+    {
+     "value": "dropbear_2025.89",
+     "version": "2025.89"
+    },
+    {
+     "value": "dropbear"
+    }
+   ]
+  }
+ ]
+}

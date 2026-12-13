@@ -16,6 +16,18 @@
    "match": "\\* Owl Carousel v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "basis": "npm",
    "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "owl-carousel:2",
+   "field": "script",
+   "match": "(?:^|/)owl\\.carousel(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm owl.carousel 2.3.4 (https://registry.npmjs.org/owl.carousel/-/owl.carousel-2.3.4.tgz): the package distributes dist/owl.carousel.min.js; a site serving its own copy loads it under that file name",
+   "examples": [
+    {
+     "value": "/wp-content/themes/newscard/assets/library/owl-carousel/owl.carousel.min.js?ver=2.3.4"
+    }
+   ]
   }
  ]
 }

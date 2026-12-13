@@ -168,7 +168,8 @@
    "roles": [],
    "tags": [],
    "rules": [
-    "angularjs:3"
+    "angularjs:3",
+    "angularjs:6"
    ]
   },
   {
@@ -184,6 +185,36 @@
    "tags": [],
    "rules": [
     "chosen:1"
+   ]
+  },
+  {
+   "product": "d3",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:d3.js_project:d3.js:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "d3:3"
+   ]
+  },
+  {
+   "product": "highlightjs",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:highlightjs:highlight.js:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "highlightjs:2"
    ]
   },
   {
@@ -211,6 +242,21 @@
    "rules": [
     "jquery:3",
     "jquery:5"
+   ]
+  },
+  {
+   "product": "jquery-ui",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jqueryui:jquery_ui:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery-ui:4"
    ]
   },
   {

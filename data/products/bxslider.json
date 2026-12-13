@@ -1,0 +1,26 @@
+{
+ "id": "bxslider",
+ "name": "bxSlider",
+ "vendor": "bxSlider",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://bxslider.com/",
+ "npm": "bxslider",
+ "implies": [
+  "jquery"
+ ],
+ "rules": [
+  {
+   "id": "bxslider:1",
+   "field": "script",
+   "match": "(?:^|/)jquery\\.bxslider(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm bxslider 4.2.17 (https://registry.npmjs.org/bxslider/-/bxslider-4.2.17.tgz): the package distributes dist/jquery.bxslider.min.js; a site serving its own copy loads it under that file name",
+   "examples": [
+    {
+     "value": "/js/jquery.bxslider.min.js"
+    }
+   ]
+  }
+ ]
+}

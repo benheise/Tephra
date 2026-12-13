@@ -25,6 +25,31 @@
    "match": "jquery-migrate[.-](?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:\\.min)?\\.js",
    "basis": "npm",
    "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "jquery-migrate:3",
+   "field": "script",
+   "match": "(?:^|/)jquery-migrate(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm jquery-migrate 4.0.2 (https://registry.npmjs.org/jquery-migrate/-/jquery-migrate-4.0.2.tgz): the package distributes dist/jquery-migrate.min.js; a site serving its own copy loads it under that file name",
+   "examples": [
+    {
+     "value": "js/vendor/jquery/jquery-migrate.min.js?v=5.2.3"
+    }
+   ]
+  },
+  {
+   "id": "jquery-migrate:4",
+   "field": "script",
+   "match": "/wp-includes/js/jquery/jquery-migrate(?:\\.min)?\\.js\\?ver=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "source",
+   "evidence": "WordPress 7.2 wp-includes/script-loader.php (lab image wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b) line 888: WordPress registers its bundled copy as 'jquery-migrate' with the library's own version (3.6.0), which it prints as ?ver=",
+   "examples": [
+    {
+     "value": "/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+     "version": "3.6.0"
+    }
+   ]
   }
  ]
 }

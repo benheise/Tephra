@@ -20,6 +20,18 @@
    "match": "Highlight\\.js v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\(git: [0-9a-f]+\\)",
    "basis": "npm",
    "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "highlightjs:2",
+   "field": "script",
+   "match": "(?:^|/)highlight(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm @highlightjs/cdn-assets 11.12.0 (https://registry.npmjs.org/@highlightjs/cdn-assets/-/cdn-assets-11.12.0.tgz): the package distributes highlight.min.js, highlight.js; a site serving its own copy loads it under that file name",
+   "examples": [
+    {
+     "value": "libs/highlight.js?_=9.11.0"
+    }
+   ]
   }
  ]
 }

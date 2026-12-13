@@ -44,7 +44,8 @@
    "roles": [],
    "tags": [],
    "rules": [
-    "moment:2"
+    "moment:2",
+    "moment:6"
    ]
   }
  ]

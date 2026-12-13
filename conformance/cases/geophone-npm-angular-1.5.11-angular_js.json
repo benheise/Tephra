@@ -45,7 +45,8 @@
    "roles": [],
    "tags": [],
    "rules": [
-    "angularjs:2"
+    "angularjs:2",
+    "angularjs:6"
    ]
   }
  ]

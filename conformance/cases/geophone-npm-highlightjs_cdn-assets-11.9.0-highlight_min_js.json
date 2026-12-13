@@ -44,7 +44,8 @@
    "roles": [],
    "tags": [],
    "rules": [
-    "highlightjs:1"
+    "highlightjs:1",
+    "highlightjs:2"
    ]
   }
  ]

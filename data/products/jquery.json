@@ -78,6 +78,21 @@
    "legacy": [
     "hinterland:b:js-jquery-ver"
    ]
+  },
+  {
+   "id": "jquery:7",
+   "field": "script",
+   "match": "(?:^|/)jquery(?:\\.slim)?(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm jquery 4.1.0 (https://registry.npmjs.org/jquery/-/jquery-4.1.0.tgz): the package distributes dist/jquery.min.js, dist/jquery.slim.min.js; a site serving its own copy loads it under that file name",
+   "examples": [
+    {
+     "value": "/core/assets/vendor/jquery/jquery.min.js?v=4.0.0"
+    },
+    {
+     "value": "js/vendor/jquery/jquery.slim.min.js"
+    }
+   ]
   }
  ]
 }

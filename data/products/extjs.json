@@ -1,0 +1,29 @@
+{
+ "id": "extjs",
+ "name": "Ext JS",
+ "vendor": "Sencha",
+ "kind": "app",
+ "category": "JavaScript framework",
+ "cpe": [
+  "cpe:2.3:a:sencha:ext_js"
+ ],
+ "website": "https://www.sencha.com/products/extjs/",
+ "rules": [
+  {
+   "id": "extjs:1",
+   "field": "script",
+   "match": "(?:^|/)ext-(?:all|base)(?:-debug)?\\.js(?:[?#]|$)",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/deluge@sha256:425e63d573960ebe8d81a2cf2e6eaa4bfb70968ad71642099c2b4b832243ed75 (image version 2.2.0) run with its defaults, plain GET on loopback: the Deluge web UI loads /js/ext-base.js and /js/ext-all.js, Ext JS's adapter and full build under their distribution names",
+   "examples": [
+    {
+     "value": "/js/ext-all.js"
+    },
+    {
+     "value": "/js/ext-base.js"
+    }
+   ]
+  }
+ ]
+}

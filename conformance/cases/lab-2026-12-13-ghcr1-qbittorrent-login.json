@@ -1,0 +1,122 @@
+{
+ "name": "lab-2026-12-13-ghcr1-qbittorrent-login",
+ "source": "Tephra lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/qbittorrent@sha256:f9ce3b344bcbb2b5921392879a2a8347fe03b52ee4c66fbe35ef5bc526545a5c, plain GET of / on loopback with Host: localhost:8080; API keys and tokens zeroed, cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:24011/",
+  "status": 200,
+  "headers": [
+   [
+    "cache-control",
+    "no-store"
+   ],
+   [
+    "content-encoding",
+    "gzip"
+   ],
+   [
+    "content-security-policy",
+    "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self' 'unsafe-inline'; object-src 'none'; form-action 'self'; frame-src 'self' blob:; frame-ancestors 'self';"
+   ],
+   [
+    "content-type",
+    "text/html"
+   ],
+   [
+    "cross-origin-opener-policy",
+    "same-origin"
+   ],
+   [
+    "referrer-policy",
+    "same-origin"
+   ],
+   [
+    "x-content-type-options",
+    "nosniff"
+   ],
+   [
+    "x-frame-options",
+    "SAMEORIGIN"
+   ],
+   [
+    "x-xss-protection",
+    "1; mode=block"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html lang=\"C\">\n\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"color-scheme\" content=\"light dark\">\n    <meta name=\"description\" content=\"qBittorrent WebUI\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\n    <title>qBittorrent WebUI</title>\n\n    <link rel=\"icon\" type=\"image/png\" href=\"images/qbittorrent32.png\">\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"images/qbittorrent-tray.svg\">\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"css/login.css?v=1xfaaux\">\n    <noscript>\n        <link rel=\"stylesheet\" type=\"text/css\" href=\"css/noscript.css?v=1xfaaux\">\n    </noscript>\n\n    <script defer src=\"scripts/login.js?locale=C&v=1xfaaux\"></script>\n</head>\n\n<body>\n    <noscript id=\"noscript\">\n        <h1>JavaScript Required! You must enable JavaScript for the WebUI to work properly</h1>\n    </noscript>\n    <div id=\"main\">\n        <h1>qBittorrent WebUI</h1>\n        <div id=\"logo\" class=\"col\">\n            <img src=\"images/qbittorrent-tray.svg\" alt=\"qBittorrent logo\">\n        </div>\n        <div id=\"formplace\" class=\"col\">\n            <form id=\"loginform\">\n                <div class=\"row\">\n                    <label for=\"username\">Username</label><br>\n                    <input type=\"text\" class=\"login-input\" id=\"username\" name=\"username\" autocomplete=\"username\" autocapitalize=\"none\" autofocus required>\n                </div>\n                <div class=\"row\">\n                    <label for=\"password\">Password</label><br>\n                    <input type=\"password\" class=\"login-input\" id=\"password\" name=\"password\" autocomplete=\"current-password\" required>\n                </div>\n                <div class=\"row\">\n                    <input type=\"submit\" id=\"loginButton\" value=\"Login\">\n                </div>\n            </form>\n        </div>\n        <div id=\"error_msg\"></div>\n    </div>\n</body>\n\n</html>\n"
+ },
+ "require": {
+  "qbittorrent": ""
+ },
+ "extracted": {
+  "header:cache-control": [
+   "no-store"
+  ],
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-security-policy": [
+   "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self' 'unsafe-inline'; object-src 'none'; form-action 'self'; frame-src 'self' blob:; frame-ancestors 'self';"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:cross-origin-opener-policy": [
+   "same-origin"
+  ],
+  "header:referrer-policy": [
+   "same-origin"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "header:x-frame-options": [
+   "SAMEORIGIN"
+  ],
+  "header:x-xss-protection": [
+   "1; mode=block"
+  ],
+  "link": [
+   "css/login.css?v=1xfaaux",
+   "css/noscript.css?v=1xfaaux"
+  ],
+  "meta:color-scheme": [
+   "light dark"
+  ],
+  "meta:description": [
+   "qBittorrent WebUI"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1.0"
+  ],
+  "script": [
+   "scripts/login.js?locale=C&v=1xfaaux"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "qBittorrent WebUI"
+  ],
+  "url": [
+   "http://127.0.0.1:24011/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "qbittorrent",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:qbittorrent:qbittorrent:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "qbittorrent:1"
+   ]
+  }
+ ]
+}

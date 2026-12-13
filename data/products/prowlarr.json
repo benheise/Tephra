@@ -1,0 +1,36 @@
+{
+ "id": "prowlarr",
+ "name": "Prowlarr",
+ "vendor": "Prowlarr",
+ "kind": "app",
+ "category": "Web application",
+ "website": "https://prowlarr.com/",
+ "rules": [
+  {
+   "id": "prowlarr:1",
+   "field": "body",
+   "match": "window\\.Prowlarr = \\{",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/prowlarr@sha256:425932f2e287921add8ce5378730de5120e4375f697006d948f1cd6abc209f67 (image version 3.1.0.5799) run with its defaults, plain GET on loopback: the page's inline script is window.Prowlarr = { urlBase: '' }; the version is only in /initialize.json, which also returns the API key, so it is not probed",
+   "examples": [
+    {
+     "value": "<script>window.Prowlarr = {\n        urlBase: ''\n      };</script>"
+    }
+   ]
+  },
+  {
+   "id": "prowlarr:2",
+   "field": "meta:description",
+   "match": "^Prowlarr$",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/prowlarr@sha256:425932f2e287921add8ce5378730de5120e4375f697006d948f1cd6abc209f67 (image version 3.1.0.5799) run with its defaults, plain GET on loopback: <meta name=\"description\" content=\"Prowlarr\">",
+   "examples": [
+    {
+     "value": "Prowlarr"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "readarr",
+ "name": "Readarr",
+ "vendor": "Readarr",
+ "kind": "app",
+ "category": "Media server",
+ "cpe": [
+  "cpe:2.3:a:readarr:readarr"
+ ],
+ "website": "https://readarr.com/",
+ "notes": "The project was archived upstream; existing installs remain.",
+ "rules": [
+  {
+   "id": "readarr:1",
+   "field": "body",
+   "match": "window\\.Readarr = \\{",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "github.com/Readarr/Readarr at 0b79d3000d4e5f8425f499970b0190e2c421fceb, frontend/src/index.ejs:17 <meta name=\"description\" content=\"Readarr\"> and :56 window.Readarr = {; the same template as Sonarr's, Radarr's and Prowlarr's, whose pages were captured in the lab 2026-12-13",
+   "examples": [
+    {
+     "value": "window.Readarr = {"
+    }
+   ]
+  },
+  {
+   "id": "readarr:2",
+   "field": "meta:description",
+   "match": "^Readarr$",
+   "confidence": 85,
+   "basis": "source",
+   "evidence": "github.com/Readarr/Readarr at 0b79d3000d4e5f8425f499970b0190e2c421fceb, frontend/src/index.ejs:17 <meta name=\"description\" content=\"Readarr\"> and :56 window.Readarr = {; the same template as Sonarr's, Radarr's and Prowlarr's, whose pages were captured in the lab 2026-12-13",
+   "examples": [
+    {
+     "value": "Readarr"
+    }
+   ]
+  }
+ ]
+}

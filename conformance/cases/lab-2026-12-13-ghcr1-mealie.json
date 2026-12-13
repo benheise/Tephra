@@ -1,0 +1,205 @@
+{
+ "name": "lab-2026-12-13-ghcr1-mealie",
+ "source": "Tephra lab 2026-12-13 (ghcr.io batch 1): ghcr.io/mealie-recipes/mealie@sha256:43e341f29ce3929e90ba3492e6f72046793bb18833d81138b0b0149903882392, plain GET of / on loopback; probe GET /api/app/about; API keys and tokens zeroed, cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:24018/",
+  "status": 200,
+  "headers": [
+   [
+    "server",
+    "uvicorn"
+   ],
+   [
+    "content-type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "accept-ranges",
+    "bytes"
+   ],
+   [
+    "cache-control",
+    "no-cache"
+   ],
+   [
+    "vary",
+    "Accept-Encoding"
+   ],
+   [
+    "content-encoding",
+    "gzip"
+   ]
+  ],
+  "body": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Mealie</title><script type=\"importmap\">{\"imports\":{\"#entry\":\"/_nuxt/CiZZMg5k.js\"}}</script><script type=\"text/javascript\">(function(){try{var d=localStorage.getItem('vueuse-color-scheme');var m=d==='dark'||(d!=='light'&&matchMedia('(prefers-color-scheme:dark)').matches);document.documentElement.style.backgroundColor=m?'#1E1E1E':'#FFFFFF'}catch(e){}})()</script><link rel=\"stylesheet\" href=\"/_nuxt/entry.3ZZAaHtQ.css\" crossorigin><link rel=\"stylesheet\" href=\"/_nuxt/VBtn.eP5czlmG.css\" crossorigin><link rel=\"modulepreload\" as=\"script\" crossorigin href=\"/_nuxt/CiZZMg5k.js\"><link rel=\"modulepreload\" as=\"script\" crossorigin href=\"/_nuxt/C107NxAw.js\"><link rel=\"modulepreload\" as=\"script\" crossorigin href=\"/_nuxt/DcOPWRa5.js\"><link rel=\"modulepreload\" as=\"script\" crossorigin href=\"/_nuxt/C1TsgEoK.js\"><link rel=\"modulepreload\" as=\"script\" crossorigin href=\"/_nuxt/DFCqAmGn.js\"><link rel=\"modulepreload\" as=\"script\" crossorigin href=\"/_nuxt/B2sPJr2k.js\"><link rel=\"modulepreload\" as=\"script\" crossorigin href=\"/_nuxt/Dhn6yipm.js\"><link rel=\"modulepreload\" as=\"script\" crossorigin href=\"/_nuxt/Bh0FXlPY.js\"><link rel=\"modulepreload\" as=\"script\" crossorigin href=\"/_nuxt/BIUG7H4O.js\"><script type=\"module\" src=\"/_nuxt/CiZZMg5k.js\" crossorigin></script><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/a-5FngWE.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/B9nBiA9R.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/BF0gYdt6.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/C9EijQ6U.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/XAqHYFBk.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/x0vkZoNF.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/EdDBdOUq.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/CJGUfVmH.js\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/AppSidebar.BiwyXfmW.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/VListItem.DFClmfak.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/VAvatar.BqsHMX3u.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/VDivider.DvkP_iX7.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/BaseDialog.uTvPD-Z5.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/VCard.jgw-EfnG.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/VToolbar.CLLulpOl.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/VDialog.CZWf1yfq.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/VOverlay.DObTzQ9r.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/VChip.D_oiX3QO.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/VList.D-vP19XD.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/VMenu.DCy1EQlK.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/VAutocomplete.ZDY-9VoU.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/VSelectionControl.B4WFlrqD.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/VField.DyG6JwAf.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/VSelect.GBjOR0pU.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/VSheet.DJrVFpaq.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/VTextField.DIZiTJ7o.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/VTooltip.BJE5Gwua.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/VNavigationDrawer.BR2VTkKW.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/AppHeader.VnyUemkh.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/RecipeCardMobile.kRunwa5T.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/SafeMarkdown.CsL-PZ6s.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/RecipeCardImage.DdyWljL5.css\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/VMain.CU7MRy6S.css\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/CJQL9lyX.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/pCVJppJG.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/BFBJu5LM.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/HknIP6My.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/CQ9Dp9nX.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/DUUpPeU-.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/CvoEl9n4.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/BI6aAp9f.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/CW-xrvwt.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/WXR_0NCx.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/74lXh17Q.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/Tod7QSaX.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/CzQdOye8.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/C1_5sHTV.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/BieL6u3v.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/BrRPf50h.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/CrgaZ18Y.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/BLUapr60.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/BOHM40iQ.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/EPnD7lXg.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/CCXuAGEs.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/DWeEjeoL.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/DxZzzfLA.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/D9IMdddt.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/DrHPUUGb.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/D49SHo7a.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/CNMELyzR.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/CSGDgaHK.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/CxrRbzaf.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/kwIeJWvF.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/BZIWvjdv.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/J8c9rjmb.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/gjGLQpXY.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/BhBUF69Y.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/CsHCdQSv.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/B_CT9nWC.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/BQxGygLK.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/B959_c_b.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/C59c7Dfm.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/phai6wKh.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/B1LQimsF.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/BQq-O6Bc.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/C_J8aGC4.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/DHpvnn-q.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/CHOjmEHL.js\"><link rel=\"prefetch\" as=\"style\" crossorigin href=\"/_nuxt/blank.BWu0rl_J.css\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/CvnJuff-.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/LjbqWHcl.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/B26bz8g0.js\"><link rel=\"prefetch\" as=\"script\" crossorigin href=\"/_nuxt/Bd17z0YL.js\"><meta property=\"og:type\" content=\"website\"><meta property=\"og:title\" content=\"Mealie\"><meta property=\"og:site_name\" content=\"Mealie\"><meta property=\"og:description\" content=\"Mealie is a recipe management app for your kitchen.\"><meta property=\"og:image\" content=\"https://raw.githubusercontent.com/mealie-recipes/mealie/9571816ac4eed5beacfc0abf6c03eff1427fd0eb/frontend/static/icons/android-chrome-512x512.png\"><meta name=\"description\" content=\"Mealie is a recipe management app for your kitchen.\"><link rel=\"icon\" type=\"image/x-icon\" href=\"/favicon.ico\"><link rel=\"shortcut icon\" type=\"image/png\" href=\"/icons/icon-x64.png\"><link rel=\"apple-touch-icon\" type=\"image/png\" href=\"/icons/apple-touch-icon.png\"><link rel=\"mask-icon\" href=\"/icons/safari-pinned-tab.svg\"><link rel=\"manifest\" href=\"/manifest.webmanifest\" crossorigin=\"use-credentials\"></head><body><div id=\"__nuxt\"></div><div id=\"teleports\"></div><script>window.__NUXT__={};window.__NUXT__.config={public:{AUTH_TOKEN:\"mealie.access_token\",GLOBAL_MIDDLEWARE:\"\",SUB_PATH:\"\",useDark:false,themes:{dark:{primary:\"#E58325\",accent:\"#007A99\",secondary:\"#973542\",success:\"#43A047\",info:\"#1976d2\",warning:\"#FF6D00\",error:\"#EF5350\",background:\"#1E1E1E\"},light:{primary:\"#E58325\",accent:\"#007A99\",secondary:\"#973542\",success:\"#43A047\",info:\"#1976d2\",warning:\"#FF6D00\",error:\"#EF5350\"}},i18n:{baseUrl:\"\",defaultLocale:\"en-US\",rootRedirect:\"\",redirectStatusCode:302,skipSettingLocaleOnNavigate:false,locales:[{code:\"af-ZA\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"ar-SA\",dir:\"rtl\",language:\"\",domains:[],defaultForDomains:[]},{code:\"bg-BG\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"ca-ES\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"cs-CZ\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"da-DK\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"de-DE\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"el-GR\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"en-GB\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"en-US\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"es-ES\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"et-EE\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"fi-FI\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"fr-BE\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"fr-CA\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"fr-FR\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"gl-ES\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"he-IL\",dir:\"rtl\",language:\"\",domains:[],defaultForDomains:[]},{code:\"hr-HR\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"hu-HU\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"is-IS\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"it-IT\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"ja-JP\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"ko-KR\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"lt-LT\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"lv-LV\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"nl-NL\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"no-NO\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"pl-PL\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"pt-BR\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"pt-PT\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"ro-RO\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"ru-RU\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"sk-SK\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"sl-SI\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"sr-SP\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"sv-SE\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"tr-TR\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"uk-UA\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"vi-VN\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"zh-CN\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]},{code:\"zh-TW\",dir:\"ltr\",language:\"\",domains:[],defaultForDomains:[]}],detectBrowserLanguage:{alwaysRedirect:true,cookieCrossOrigin:false,cookieDomain:\"\",cookieKey:\"i18n_redirected\",cookieSecure:false,fallbackLocale:\"en-US\",redirectOn:\"root\",useCookie:true},experimental:{localeDetector:\"\",typedPages:true,typedOptionsAndMessages:false,alternateLinkCanonicalQueries:true,devCache:false,cacheLifetime:\"\",stripMessagesPayload:false,preload:false,strictSeo:false,nitroContextDetection:true,httpCacheDuration:10,compactRoutes:false,prerenderMessages:false,optimizeMessageBundling:true},domainLocales:{\"af-ZA\":{domain:\"\"},\"ar-SA\":{domain:\"\"},\"bg-BG\":{domain:\"\"},\"ca-ES\":{domain:\"\"},\"cs-CZ\":{domain:\"\"},\"da-DK\":{domain:\"\"},\"de-DE\":{domain:\"\"},\"el-GR\":{domain:\"\"},\"en-GB\":{domain:\"\"},\"en-US\":{domain:\"\"},\"es-ES\":{domain:\"\"},\"et-EE\":{domain:\"\"},\"fi-FI\":{domain:\"\"},\"fr-BE\":{domain:\"\"},\"fr-CA\":{domain:\"\"},\"fr-FR\":{domain:\"\"},\"gl-ES\":{domain:\"\"},\"he-IL\":{domain:\"\"},\"hr-HR\":{domain:\"\"},\"hu-HU\":{domain:\"\"},\"is-IS\":{domain:\"\"},\"it-IT\":{domain:\"\"},\"ja-JP\":{domain:\"\"},\"ko-KR\":{domain:\"\"},\"lt-LT\":{domain:\"\"},\"lv-LV\":{domain:\"\"},\"nl-NL\":{domain:\"\"},\"no-NO\":{domain:\"\"},\"pl-PL\":{domain:\"\"},\"pt-BR\":{domain:\"\"},\"pt-PT\":{domain:\"\"},\"ro-RO\":{domain:\"\"},\"ru-RU\":{domain:\"\"},\"sk-SK\":{domain:\"\"},\"sl-SI\":{domain:\"\"},\"sr-SP\":{domain:\"\"},\"sv-SE\":{domain:\"\"},\"tr-TR\":{domain:\"\"},\"uk-UA\":{domain:\"\"},\"vi-VN\":{domain:\"\"},\"zh-CN\":{domain:\"\"},\"zh-TW\":{domain:\"\"}}}},app:{baseURL:\"/\",buildId:\"c8e11d51-8d66-4e34-90aa-e57f0b894468\",buildAssetsDir:\"/_nuxt/\",cdnURL:\"\"}}</script><script type=\"application/json\" data-nuxt-data=\"nuxt-app\" data-ssr=\"false\" id=\"__NUXT_DATA__\">[{\"prerenderedAt\":1,\"serverRendered\":2},1797094294659,false]</script></body></html>"
+ },
+ "probes": {
+  "/api/app/about": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "server",
+     "uvicorn"
+    ],
+    [
+     "content-type",
+     "application/json"
+    ]
+   ],
+   "body": "{\"production\":true,\"version\":\"v3.33.0\",\"demoStatus\":false,\"allowSignup\":false,\"allowPasswordLogin\":true,\"defaultGroupSlug\":null,\"defaultHouseholdSlug\":null,\"enableOidc\":false,\"oidcRedirect\":false,\"oidcProviderName\":\"OAuth\",\"enableReverseProxyAuth\":false,\"tokenTime\":48,\"allowedIframeHosts\":[\"youtube.com\",\"youtube-nocookie.com\",\"vimeo.com\",\"player.vimeo.com\"],\"brandingName\":\"Mealie\",\"brandingLogoUrl\":null}"
+  }
+ },
+ "require": {
+  "mealie": "3.33.0"
+ },
+ "extracted": {
+  "header:accept-ranges": [
+   "bytes"
+  ],
+  "header:cache-control": [
+   "no-cache"
+  ],
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:server": [
+   "uvicorn"
+  ],
+  "header:vary": [
+   "Accept-Encoding"
+  ],
+  "link": [
+   "/_nuxt/entry.3ZZAaHtQ.css",
+   "/_nuxt/VBtn.eP5czlmG.css",
+   "/_nuxt/CiZZMg5k.js",
+   "/_nuxt/C107NxAw.js",
+   "/_nuxt/DcOPWRa5.js",
+   "/_nuxt/C1TsgEoK.js",
+   "/_nuxt/DFCqAmGn.js",
+   "/_nuxt/B2sPJr2k.js",
+   "/_nuxt/Dhn6yipm.js",
+   "/_nuxt/Bh0FXlPY.js",
+   "/_nuxt/BIUG7H4O.js"
+  ],
+  "meta:description": [
+   "Mealie is a recipe management app for your kitchen."
+  ],
+  "meta:og:description": [
+   "Mealie is a recipe management app for your kitchen."
+  ],
+  "meta:og:image": [
+   "https://raw.githubusercontent.com/mealie-recipes/mealie/9571816ac4eed5beacfc0abf6c03eff1427fd0eb/frontend/static/icons/android-chrome-512x512.png"
+  ],
+  "meta:og:site_name": [
+   "Mealie"
+  ],
+  "meta:og:title": [
+   "Mealie"
+  ],
+  "meta:og:type": [
+   "website"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1"
+  ],
+  "path:/api/app/about.header:content-type": [
+   "application/json"
+  ],
+  "path:/api/app/about.header:server": [
+   "uvicorn"
+  ],
+  "path:/api/app/about.status": [
+   "200"
+  ],
+  "script": [
+   "/_nuxt/CiZZMg5k.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Mealie"
+  ],
+  "url": [
+   "http://127.0.0.1:24018/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "mealie",
+   "version": "3.33.0",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:mealie:mealie:3.33.0:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "mealie:1",
+    "mealie:2"
+   ]
+  },
+  {
+   "product": "nuxt",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:nuxt:nuxt:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nuxt:1",
+    "nuxt:2",
+    "nuxt:3"
+   ]
+  },
+  {
+   "product": "python",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "uvicorn",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:encode:uvicorn:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "uvicorn:1"
+   ]
+  },
+  {
+   "product": "vue",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  }
+ ]
+}

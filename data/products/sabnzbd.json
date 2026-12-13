@@ -1,0 +1,49 @@
+{
+ "id": "sabnzbd",
+ "name": "SABnzbd",
+ "vendor": "SABnzbd",
+ "kind": "app",
+ "category": "File sharing",
+ "cpe": [
+  "cpe:2.3:a:sabnzbd:sabnzbd"
+ ],
+ "website": "https://sabnzbd.org/",
+ "implies": [
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "sabnzbd:1",
+   "field": "title",
+   "match": "^SABnzbd(?: |$)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/sabnzbd@sha256:b41d0e9402e150fe9f913cb5a69888655df6722444a4dd9fbfe44f60c24db077 (image version 5.1.3) run with its defaults, plain GET on loopback: / redirects to /wizard/ before setup, whose page has <title>SABnzbd Quick-Start Wizard</title>, served with Server: CherryPy/18.10.0",
+   "examples": [
+    {
+     "value": "SABnzbd Quick-Start Wizard"
+    }
+   ]
+  },
+  {
+   "id": "sabnzbd:2",
+   "field": "link",
+   "match": "\\?v=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)-[0-9a-f]{40}$",
+   "and": [
+    {
+     "field": "title",
+     "match": "^SABnzbd(?: |$)"
+    }
+   ],
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/sabnzbd@sha256:b41d0e9402e150fe9f913cb5a69888655df6722444a4dd9fbfe44f60c24db077 (image version 5.1.3) run with its defaults, plain GET on loopback: the wizard loads static/style.css?v=5.1.3-a647f73426cb70ad60ae7964b96c2d5e939b4727: the release and its commit",
+   "examples": [
+    {
+     "value": "static/style.css?v=5.1.3-a647f73426cb70ad60ae7964b96c2d5e939b4727",
+     "version": "5.1.3"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "name": "lab-2026-12-13-ghcr1-heimdall",
+ "source": "Tephra lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/heimdall@sha256:05814ef2ee0ad03643050133f447983b31a9f9ac87cfed1bff8ec8e21415ac88, plain GET of / on loopback; API keys and tokens zeroed, cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:24007/",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "nginx"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "X-Powered-By",
+    "PHP/8.5.13"
+   ],
+   [
+    "Cache-Control",
+    "no-cache, private"
+   ],
+   [
+    "Set-Cookie",
+    "XSRF-TOKEN=redacted; expires=Sun, 13 Dec 2026 05:20:20 GMT; Max-Age=7200; path=/; samesite=lax"
+   ],
+   [
+    "Set-Cookie",
+    "heimdall_session=redacted; expires=Sun, 13 Dec 2026 05:20:20 GMT; Max-Age=7200; path=/; httponly; samesite=lax"
+   ],
+   [
+    "Strict-Transport-Security",
+    "max-age=63072000"
+   ]
+  ],
+  "body": "<!doctype html>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\">\n        <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\n        <title>Heimdall</title>\n        <link rel=\"apple-touch-icon\" sizes=\"57x57\" href=\"http://127.0.0.1:24007/apple-icon-57x57.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"60x60\" href=\"http://127.0.0.1:24007/apple-icon-60x60.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"72x72\" href=\"http://127.0.0.1:24007/apple-icon-72x72.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"76x76\" href=\"http://127.0.0.1:24007/apple-icon-76x76.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"114x114\" href=\"http://127.0.0.1:24007/apple-icon-114x114.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"120x120\" href=\"http://127.0.0.1:24007/apple-icon-120x120.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"144x144\" href=\"http://127.0.0.1:24007/apple-icon-144x144.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"152x152\" href=\"http://127.0.0.1:24007/apple-icon-152x152.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"http://127.0.0.1:24007/apple-icon-180x180.png\">\n        <link rel=\"icon\" type=\"image/png\" sizes=\"192x192\"  href=\"http://127.0.0.1:24007/android-icon-192x192.png\">\n        <link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"http://127.0.0.1:24007/favicon-32x32.png\">\n        <link rel=\"icon\" type=\"image/png\" sizes=\"96x96\" href=\"http://127.0.0.1:24007/favicon-96x96.png\">\n        <link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"http://127.0.0.1:24007/favicon-16x16.png\">\n        <link rel=\"mask-icon\" href=\"http://127.0.0.1:24007/img/heimdall-logo-small.svg\" color=\"black\">\n        <meta name=\"msapplication-TileColor\" content=\"#ffffff\">\n        <meta name=\"msapplication-TileImage\" content=\"http://127.0.0.1:24007/ms-icon-144x144.png\">\n        <meta name=\"theme-color\" content=\"#ffffff\">\n        <meta name=\"mobile-web-app-capable\" content=\"yes\">\n        <meta name=\"apple-mobile-web-app-capable\" content=\"yes\">\n        <link rel=\"preload\" as=\"style\" href=\"http://127.0.0.1:24007/build/assets/app-6Dkb8T0B.css\" /><link rel=\"stylesheet\" href=\"http://127.0.0.1:24007/build/assets/app-6Dkb8T0B.css\" />        <link rel=\"stylesheet\" href=\"http://127.0.0.1:24007/css/all.min.css?v=2.8.5\" type=\"text/css\" />\n        <script src=\"http://127.0.0.1:24007/js/fontawesome.js\"></script>\n                <base href=\"http://127.0.0.1:24007\">\n                <style id=\"custom_css\">\n        /* editable using the 'Settings > Advanced > Custom CSS' option */\n        \n        </style>\n    </head>\n    <body>\n        <div id=\"app\">\n            \n                        <nav class=\"sidenav\">\n                <a class=\"close-sidenav\" href=\"\"><i class=\"fas fa-times-circle\"></i></a>\n                                <h2>Pinned Items</h2>\n                <ul id=\"pinlist\">\n                                    </ul>\n                            </nav>\n                        <div class=\"content\">\n                <header class=\"appheader\">\n                    <ul>\n                        <li><a href=\"http://127.0.0.1:24007\">Dash</a></li><li>\n                            <a href=\"http://127.0.0.1:24007/items\">Items</a></li>\n                    </ul>\n                </header>\n                <main id=\"main\">\n                                                                                        \n        <div class=\"message-container2\">\n            <div class=\"alert alert-danger\">\n                    <p>There are currently no pinned applications, <a href=\"http://127.0.0.1:24007/items/create\">Add an application here</a> or <a id=\"pin-item\" href=\"\">Pin an item to the dash</a></p>\n                    </div>\n                    \n    </div>\n        <div id=\"sortable\">\n        <section class=\"add-item\">\n                        <a id=\"add-item\" href=\"\">Pin item to dashboard</a>\n                    </section>\n                            </div>\n    \n\n                                        <div id=\"config-buttons\">\n                                                <a id=\"config-button\" class=\"config\" href=\"\"><i class=\"fas fa-exchange\"></i><div class=\"tooltip left\">Reorder and pin items</div></a>\n                        \n                            \n                        <a id=\"dash\" class=\"config\" href=\"http://127.0.0.1:24007\"><i class=\"fas fa-th\"></i><div class=\"tooltip left\">Home dashboard</div></a>\n                                                <a id=\"users\" class=\"config\" href=\"http://127.0.0.1:24007/users\"><i class=\"fas fa-user\"></i><div class=\"tooltip left\">Users</div></a>\n                                                <a id=\"items\" class=\"config\" href=\"http://127.0.0.1:24007/items\"><i class=\"fas fa-list\"></i><div class=\"tooltip left\">Application list</div></a>\n                        <a id=\"folder\" class=\"config\" href=\"http://127.0.0.1:24007/tags\"><i class=\"fas fa-tag\"></i><div class=\"tooltip left\">Tags list</div></a>\n                        <a id=\"settings\" class=\"config\" href=\"http://127.0.0.1:24007/settings\"><i class=\"fas fa-cogs\"></i><div class=\"tooltip left\">Settings</div></a>\n                    </div>\n                                    </main>\n\n            </div>\n            <template id=\"quicklauncher-search-icon\">\n    <svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"M15.5 15.5 21 21\"/></svg>\n</template>\n<button type=\"button\" id=\"quicklauncher-button\" class=\"quicklauncher-button\" aria-label=\"Open quick launcher\"></button>\n<div id=\"quicklauncher\" class=\"quicklauncher\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Quick launcher\"\n     data-user=\"1\"\n     data-loading=\"Loading…\"\n     data-error=\"Could not load your apps\"\n     data-no-results=\"No items found\"\n     data-search-web=\"Search :provider for “:query”\">\n    <div class=\"quicklauncher-box\">\n        <input type=\"text\" class=\"quicklauncher-input\" autocomplete=\"off\" spellcheck=\"false\"\n               role=\"combobox\" aria-controls=\"quicklauncher-list\" aria-expanded=\"false\" aria-autocomplete=\"list\"\n               placeholder=\"Search apps…\" aria-label=\"Search apps…\">\n        <div id=\"quicklauncher-list\" class=\"quicklauncher-list\" role=\"listbox\"></div>\n    </div>\n</div>\n        </div>\n        <script src=\"http://127.0.0.1:24007/js/jquery.min.js\"></script>\n        <link rel=\"modulepreload\" as=\"script\" href=\"http://127.0.0.1:24007/build/assets/index-CIQJKfGf.js\" /><script type=\"module\" src=\"http://127.0.0.1:24007/build/assets/index-CIQJKfGf.js\"></script>                        \n        <script id=\"custom_js\">\n        /* editable using the 'Settings > Advanced > Custom JavaScript' option */\n        \n        </script>\n    </body>\n</html>\n"
+ },
+ "require": {
+  "fontawesome": "",
+  "heimdall-dashboard": "2.8.5"
+ },
+ "extracted": {
+  "cookie": [
+   "XSRF-TOKEN",
+   "heimdall_session"
+  ],
+  "cookie:heimdall_session": [
+   "redacted"
+  ],
+  "cookie:xsrf-token": [
+   "redacted"
+  ],
+  "header:cache-control": [
+   "no-cache, private"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:server": [
+   "nginx"
+  ],
+  "header:set-cookie": [
+   "XSRF-TOKEN=redacted; expires=Sun, 13 Dec 2026 05:20:20 GMT; Max-Age=7200; path=/; samesite=lax",
+   "heimdall_session=redacted; expires=Sun, 13 Dec 2026 05:20:20 GMT; Max-Age=7200; path=/; httponly; samesite=lax"
+  ],
+  "header:strict-transport-security": [
+   "max-age=63072000"
+  ],
+  "header:x-powered-by": [
+   "PHP/8.5.13"
+  ],
+  "link": [
+   "http://127.0.0.1:24007/build/assets/app-6Dkb8T0B.css",
+   "http://127.0.0.1:24007/build/assets/app-6Dkb8T0B.css",
+   "http://127.0.0.1:24007/css/all.min.css?v=2.8.5",
+   "http://127.0.0.1:24007/build/assets/index-CIQJKfGf.js"
+  ],
+  "meta:apple-mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:msapplication-tilecolor": [
+   "#ffffff"
+  ],
+  "meta:msapplication-tileimage": [
+   "http://127.0.0.1:24007/ms-icon-144x144.png"
+  ],
+  "meta:theme-color": [
+   "#ffffff"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1"
+  ],
+  "meta:x-ua-compatible": [
+   "IE=edge"
+  ],
+  "script": [
+   "http://127.0.0.1:24007/js/fontawesome.js",
+   "http://127.0.0.1:24007/js/jquery.min.js",
+   "http://127.0.0.1:24007/build/assets/index-CIQJKfGf.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Heimdall"
+  ],
+  "url": [
+   "http://127.0.0.1:24007/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "fontawesome",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "fontawesome:5"
+   ]
+  },
+  {
+   "product": "heimdall-dashboard",
+   "version": "2.8.5",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "heimdall-dashboard:1",
+    "heimdall-dashboard:2",
+    "heimdall-dashboard:3"
+   ]
+  },
+  {
+   "product": "jquery",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:7"
+   ]
+  },
+  {
+   "product": "nginx",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:nginx:nginx:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nginx:1",
+    "nginx:2"
+   ]
+  },
+  {
+   "product": "php",
+   "version": "8.5.13",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:php:php:8.5.13:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "php:1",
+    "php:5"
+   ]
+  }
+ ]
+}

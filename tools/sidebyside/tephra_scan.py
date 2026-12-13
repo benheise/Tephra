@@ -20,6 +20,7 @@ CTX = ssl.create_default_context(); CTX.check_hostname = False; CTX.verify_mode 
 
 def get(scheme, hostport, path, follow):
     url = '%s://%s%s' % (scheme, hostport, path)
+    chain = []  # the redirects followed before the final response: (headers, Location)
     for _ in range(follow + 1):
         u = urllib.parse.urlsplit(url)
         c = (http.client.HTTPSConnection(u.netloc, timeout=15, context=CTX) if u.scheme == 'https' else http.client.HTTPConnection(u.netloc, timeout=15))
@@ -37,9 +38,10 @@ def get(scheme, hostport, path, follow):
         if st in (301, 302, 303, 307, 308) and loc:
             nxt = urllib.parse.urljoin(url, loc)
             if urllib.parse.urlsplit(nxt).netloc == u.netloc and _ < follow:
+                chain.append((hdrs, loc))
                 url = nxt
                 continue
-        return {'url': url, 'status': st, 'headers': hdrs, 'body': body}
+        return {'url': url, 'status': st, 'headers': hdrs, 'body': body, 'chain': chain}
     return None
 
 
@@ -50,6 +52,16 @@ def scan(target, scheme='http'):
     if page is None:
         return None
     tephra.extract_http(obs, '', page)
+    # spec/vocabulary.json: location is each Location value in the redirect chain, and header:<name> each value of
+    # a response header in the chain, so the redirects followed count as well as the final response
+    for hdrs, loc in page['chain'] + ([(page['headers'], dict((k.lower(), v) for k, v in page['headers']).get('location'))]
+                                       if page['status'] in (301, 302, 303, 307, 308) else []):
+        if loc:
+            obs.fields.setdefault('location', []).append(loc.strip())
+        for k, v in hdrs:
+            vals = obs.fields.setdefault('header:' + k.lower(), [])
+            if v.strip() not in vals:
+                vals.append(v.strip())
     rb = get(scheme, target, '/robots.txt', 0)
     if rb and rb['status'] == 200 and 'html' not in dict((k.lower(), v) for k, v in rb['headers']).get('content-type', ''):
         obs.fields.setdefault('robots', []).append(rb['body'])

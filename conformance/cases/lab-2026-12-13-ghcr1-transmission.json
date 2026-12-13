@@ -1,0 +1,97 @@
+{
+ "name": "lab-2026-12-13-ghcr1-transmission",
+ "source": "Tephra lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/transmission@sha256:54d90761b75cac1c2af6901ce6edaac037cbd77ce8624236321e33154602f76a, plain GET of /transmission/web/ on loopback; API keys and tokens zeroed, cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:24012/transmission/web/",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "Transmission"
+   ],
+   [
+    "X-Frame-Options",
+    "SAMEORIGIN"
+   ],
+   [
+    "Content-Security-Policy",
+    "frame-ancestors 'self'"
+   ],
+   [
+    "Content-Type",
+    "text/html"
+   ],
+   [
+    "Content-Encoding",
+    "gzip"
+   ]
+  ],
+  "body": "<!doctype html>\n<html lang=\"en\" xml:lang=\"en\">\n  <head>\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8,IE=9,IE=10\" />\n    <!-- ticket #4555 -->\n    <meta\n      name=\"viewport\"\n      content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\"\n    />\n    <meta name=\"apple-mobile-web-app-capable\" content=\"yes\" />\n    <link href=\"./transmission-app.css\" rel=\"stylesheet\" />\n    <link href=\"./images/favicon.ico\" rel=\"icon\" sizes=\"16x16 32x32\" />\n    <link href=\"./images/favicon.svg\" rel=\"icon\" type=\"image/svg+xml\" />\n    <link href=\"./images/apple-touch-icon.png\" rel=\"apple-touch-icon\" />\n    <script type=\"text/javascript\" src=\"./transmission-app.js\"></script>\n    <title>Transmission Web Interface</title>\n  </head>\n  <body>\n    <div id=\"app\"></div>\n    <div id=\"mainwin\">\n      <header class=\"mainwin-toolbar\" id=\"mainwin-toolbar\">\n        <button\n          aria-keyshortcuts=\"Alt+O\"\n          aria-label=\"Open torrent\"\n          class=\"toolbar-button\"\n          data-action=\"open-torrent\"\n          id=\"toolbar-open\"\n          tabindex=\"0\"\n        >\n          Open\n        </button>\n        <button\n          aria-keyshortcuts=\"Alt+Delete\"\n          aria-label=\"Remove selected torrents\"\n          class=\"toolbar-button\"\n          data-action=\"remove-selected-torrents\"\n          id=\"toolbar-delete\"\n          tabindex=\"0\"\n        >\n          Delete\n        </button>\n        <div class=\"toolbar-separator\"></div>\n        <button\n          aria-keyshortcuts=\"Alt+R\"\n          aria-label=\"Resume selected torrents\"\n          class=\"toolbar-button\"\n          data-action=\"resume-selected-torrents\"\n          id=\"toolbar-start\"\n          tabindex=\"0\"\n        >\n          Start\n        </button>\n        <button\n          aria-keyshortcuts=\"Alt+P\"\n          aria-label=\"Pause selected torrents\"\n          class=\"toolbar-button\"\n          data-action=\"pause-selected-torrents\"\n          id=\"toolbar-pause\"\n          tabindex=\"0\"\n        >\n          Stop\n        </button>\n        <div class=\"toolbar-separator\"></div>\n        <button\n          aria-keyshortcuts=\"Alt+I\"\n          aria-label=\"Toggle inspector\"\n          class=\"toolbar-button\"\n          data-action=\"show-inspector\"\n          id=\"toolbar-inspector\"\n          tabindex=\"0\"\n        >\n          Inspector\n        </button>\n        <span class=\"flexible-space\"></span>\n        <button\n          aria-keyshortcuts=\"Alt+M\"\n          aria-label=\"Show sidebar menu\"\n          class=\"toolbar-button\"\n          data-action=\"show-overflow-menu\"\n          id=\"toolbar-overflow\"\n          tabindex=\"0\"\n        ></button>\n      </header>\n\n      <header id=\"mainwin-statusbar\">\n        <span>Show</span>\n        <select id=\"filter-mode\"></select>\n        <select id=\"filter-tracker\"></select>\n        <div style=\"display: flex; position: relative\">\n          <input type=\"search\" id=\"torrent-search\" placeholder=\"Filter\" />\n          <input type=\"reset\" id=\"reset\" value=\"&times;\" />\n        </div>\n        <span id=\"filter-count\">&nbsp;</span>\n        <span class=\"flexible-space\"></span>\n        <div class=\"speed-container\">\n          <div id=\"speed-down\"></div>\n        </div>\n        <div class=\"speed-container\">\n          <span class=\"flexible-space\"></span>\n          <div id=\"speed-up\"></div>\n        </div>\n        <button id=\"turtle\"></button>\n      </header>\n\n      <main id=\"mainwin-workarea\">\n        <div id=\"torrent-container\">\n          <ul id=\"torrent-list\"></ul>\n        </div>\n      </main>\n\n      <div class=\"upload-div\">\n        <h2>Drag your torrent files here to add them to Transmission.</h2>\n      </div>\n    </div>\n  </body>\n</html>\n"
+ },
+ "require": {
+  "transmission": ""
+ },
+ "extracted": {
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-security-policy": [
+   "frame-ancestors 'self'"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:server": [
+   "Transmission"
+  ],
+  "header:x-frame-options": [
+   "SAMEORIGIN"
+  ],
+  "link": [
+   "./transmission-app.css"
+  ],
+  "meta:apple-mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"
+  ],
+  "meta:x-ua-compatible": [
+   "IE=8,IE=9,IE=10"
+  ],
+  "script": [
+   "./transmission-app.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Transmission Web Interface"
+  ],
+  "url": [
+   "http://127.0.0.1:24012/transmission/web/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "transmission",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:transmissionbt:transmission:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "transmission:1",
+    "transmission:2"
+   ]
+  }
+ ]
+}

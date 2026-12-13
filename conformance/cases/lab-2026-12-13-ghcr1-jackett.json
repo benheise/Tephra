@@ -1,0 +1,85 @@
+{
+ "name": "lab-2026-12-13-ghcr1-jackett",
+ "source": "Tephra lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/jackett@sha256:11d754e4f0ef311d69f5c9ace212a5762426307f2942445f70f32fa77d0b92eb, plain GET of / on loopback; API keys and tokens zeroed, cookie values redacted",
+ "notes": "The engines take location from the sensor's redirect chain, not from http, so the Location value of this 301 is also given as an observation.",
+ "options": {},
+ "observation": {
+  "location": [
+   "/UI/Dashboard"
+  ]
+ },
+ "http": {
+  "url": "http://127.0.0.1:24005/",
+  "status": 301,
+  "headers": [
+   [
+    "Server",
+    "Kestrel"
+   ],
+   [
+    "Location",
+    "/UI/Dashboard"
+   ]
+  ],
+  "body": ""
+ },
+ "require": {
+  "jackett": ""
+ },
+ "extracted": {
+  "header:location": [
+   "/UI/Dashboard"
+  ],
+  "header:server": [
+   "Kestrel"
+  ],
+  "status": [
+   "301"
+  ],
+  "url": [
+   "http://127.0.0.1:24005/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "aspnet-core",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:microsoft:asp.net_core:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "jackett",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jackett:1"
+   ]
+  },
+  {
+   "product": "kestrel",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "kestrel:1",
+    "kestrel:2"
+   ]
+  }
+ ]
+}

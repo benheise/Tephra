@@ -22,6 +22,19 @@
      "value": "<div class=\"pure-u\">"
     }
    ]
+  },
+  {
+   "id": "purecss:2",
+   "field": "link",
+   "match": "(?:^|/)pure(?:-min)?\\.css(?:[?#]|$)",
+   "confidence": 85,
+   "basis": "npm",
+   "evidence": "npm purecss 3.0.0, build/pure.css and build/pure-min.css; seen in the lab 2026-12-13 on changedetection.io (ghcr.io/dgtlmoon/changedetection.io@sha256:0f930879aec40b9b9d1d39b07136962393972c434f6b10b9e25046103c522480) as /static/styles/pure-min.css?v=...",
+   "examples": [
+    {
+     "value": "/static/styles/pure-min.css?v=1797010903-16789"
+    }
+   ]
   }
  ]
 }

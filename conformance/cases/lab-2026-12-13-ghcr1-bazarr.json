@@ -1,0 +1,136 @@
+{
+ "name": "lab-2026-12-13-ghcr1-bazarr",
+ "source": "Tephra lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/bazarr@sha256:0cefde35456b7091f6431186d125f70b979584f1761b88e06656384a8e53fada, plain GET of / on loopback; API keys and tokens zeroed, cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:24004/",
+  "status": 200,
+  "headers": [
+   [
+    "Access-Control-Allow-Origin",
+    "*"
+   ],
+   [
+    "Content-Encoding",
+    "gzip"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "Server",
+    "waitress"
+   ],
+   [
+    "Vary",
+    "Accept-Encoding"
+   ]
+  ],
+  "body": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <title>Bazarr</title>\n    <base href=\"/\" />\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"./images/favicon.ico\" />\n    <link\n      rel=\"apple-touch-icon\"\n      href=\"./images/apple-touch-icon-180x180.png\"\n      sizes=\"180x180\"\n    />\n    <link\n      rel=\"mask-icon\"\n      href=\"./images/maskable-icon-512x512.png\"\n      color=\"#FFFFFF\"\n    />\n    <meta name=\"theme-color\" content=\"#be4bdb\" />\n    <meta\n      name=\"viewport\"\n      content=\"width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1\"\n    />\n    <meta\n      name=\"description\"\n      content=\"Bazarr is a companion application to Sonarr and Radarr. It manages and downloads subtitles based on your requirements. You define your preferences by TV show or movie and Bazarr takes care of everything for you.\"\n    />\n    <script type=\"module\" crossorigin src=\"./assets/index-BHmsRkPA.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"./assets/rolldown-runtime-hePW80VL.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"./assets/@mantine/spotlight-D4Fx3ggr.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"./assets/vendors-CUEKfF0K.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"./assets/ui-J5EvLUxO.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"./assets/query-ChBpY5Gh.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"./assets/socket.io-parser-DJlPn-3O.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"./assets/utils-DCPMpyLX.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"./assets/async-CNHqEObF.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"./assets/react-timeago-BUP5llqv.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"./assets/dompurify-Cx-3ymZN.js\">\n    <link rel=\"stylesheet\" crossorigin href=\"./assets/@mantine/spotlight-BvNUpTS_.css\">\n    <link rel=\"stylesheet\" crossorigin href=\"./assets/ui-BZPL0216.css\">\n    <link rel=\"stylesheet\" crossorigin href=\"./assets/async-1z_5PXrV.css\">\n    <link rel=\"stylesheet\" crossorigin href=\"./assets/index-CWFlFI7V.css\">\n  <link rel=\"manifest\" href=\"./manifest.webmanifest\"><script id=\"vite-plugin-pwa:register-sw\" src=\"./registerSW.js\"></script></head>\n  <body>\n    <noscript>You need to enable JavaScript to run this app.</noscript>\n    <div id=\"root\"></div>\n    <script>\n      try {\n        window.Bazarr = JSON.parse(`{\"apiKey\": \"00000000000000000000000000000000\", \"baseUrl\": \"\", \"canUpdate\": false, \"hasUpdate\": false, \"isConfigured\": false}`);\n      } catch (error) {}\n    </script>\n  </body>\n</html>"
+ },
+ "require": {
+  "bazarr": ""
+ },
+ "extracted": {
+  "header:access-control-allow-origin": [
+   "*"
+  ],
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:server": [
+   "waitress"
+  ],
+  "header:vary": [
+   "Accept-Encoding"
+  ],
+  "link": [
+   "./assets/rolldown-runtime-hePW80VL.js",
+   "./assets/@mantine/spotlight-D4Fx3ggr.js",
+   "./assets/vendors-CUEKfF0K.js",
+   "./assets/ui-J5EvLUxO.js",
+   "./assets/query-ChBpY5Gh.js",
+   "./assets/socket.io-parser-DJlPn-3O.js",
+   "./assets/utils-DCPMpyLX.js",
+   "./assets/async-CNHqEObF.js",
+   "./assets/react-timeago-BUP5llqv.js",
+   "./assets/dompurify-Cx-3ymZN.js",
+   "./assets/@mantine/spotlight-BvNUpTS_.css",
+   "./assets/ui-BZPL0216.css",
+   "./assets/async-1z_5PXrV.css",
+   "./assets/index-CWFlFI7V.css"
+  ],
+  "meta:description": [
+   "Bazarr is a companion application to Sonarr and Radarr. It manages and downloads subtitles based on your requirements. You define your preferences by TV show or movie and Bazarr takes care of everything for you."
+  ],
+  "meta:theme-color": [
+   "#be4bdb"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1"
+  ],
+  "script": [
+   "./assets/index-BHmsRkPA.js",
+   "./registerSW.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Bazarr"
+  ],
+  "url": [
+   "http://127.0.0.1:24004/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "bazarr",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:bazarr:bazarr:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "bazarr:1",
+    "bazarr:2"
+   ]
+  },
+  {
+   "product": "python",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "waitress",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:agendaless:waitress:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "waitress:1"
+   ]
+  }
+ ]
+}

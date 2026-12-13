@@ -1,0 +1,39 @@
+{
+ "id": "transmission",
+ "name": "Transmission",
+ "vendor": "Transmission",
+ "kind": "app",
+ "category": "File sharing",
+ "cpe": [
+  "cpe:2.3:a:transmissionbt:transmission"
+ ],
+ "website": "https://transmissionbt.com/",
+ "rules": [
+  {
+   "id": "transmission:1",
+   "field": "header:server",
+   "match": "^Transmission$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/transmission@sha256:54d90761b75cac1c2af6901ce6edaac037cbd77ce8624236321e33154602f76a (image version 4.1.4) run with its defaults, plain GET on loopback: / answers 301 to /transmission/web/ with Server: Transmission",
+   "examples": [
+    {
+     "value": "Transmission"
+    }
+   ]
+  },
+  {
+   "id": "transmission:2",
+   "field": "title",
+   "match": "^Transmission Web Interface$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/transmission@sha256:54d90761b75cac1c2af6901ce6edaac037cbd77ce8624236321e33154602f76a (image version 4.1.4) run with its defaults, plain GET on loopback: /transmission/web/ has <title>Transmission Web Interface</title>",
+   "examples": [
+    {
+     "value": "Transmission Web Interface"
+    }
+   ]
+  }
+ ]
+}

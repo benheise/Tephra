@@ -1,0 +1,36 @@
+{
+ "id": "radarr",
+ "name": "Radarr",
+ "vendor": "Radarr",
+ "kind": "app",
+ "category": "Media server",
+ "website": "https://radarr.video/",
+ "rules": [
+  {
+   "id": "radarr:1",
+   "field": "body",
+   "match": "window\\.Radarr = \\{",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/radarr@sha256:aadd795db4c32fd8a94afce373491d37e8030a1c876b845b5eb37f18e79b9bda (image version 7.0.3.10918) run with its defaults, plain GET on loopback: the page's inline script is window.Radarr = { urlBase: '' }; the version is only in /initialize.json, which also returns the API key, so it is not probed",
+   "examples": [
+    {
+     "value": "<script>window.Radarr = {\n        urlBase: ''\n      };</script>"
+    }
+   ]
+  },
+  {
+   "id": "radarr:2",
+   "field": "meta:description",
+   "match": "^Radarr$",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/radarr@sha256:aadd795db4c32fd8a94afce373491d37e8030a1c876b845b5eb37f18e79b9bda (image version 7.0.3.10918) run with its defaults, plain GET on loopback: <meta name=\"description\" content=\"Radarr\">",
+   "examples": [
+    {
+     "value": "Radarr"
+    }
+   ]
+  }
+ ]
+}

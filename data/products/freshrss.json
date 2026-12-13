@@ -1,0 +1,32 @@
+{
+ "id": "freshrss",
+ "name": "FreshRSS",
+ "vendor": "FreshRSS",
+ "kind": "app",
+ "category": "Web application",
+ "cpe": [
+  "cpe:2.3:a:freshrss:freshrss"
+ ],
+ "website": "https://freshrss.org/",
+ "implies": [
+  "php"
+ ],
+ "rules": [
+  {
+   "id": "freshrss:1",
+   "field": "title",
+   "match": "(?:^| \\xB7 )FreshRSS(?:$|: )",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/freshrss@sha256:da82ba5f86ba4b4207b799ad265ba8924aa8e537f6aa65cbf9fedfea86c05e3b (image version 1.31.0) run with its defaults, plain GET on loopback: / is a page with <title>FreshRSS</title> and <meta http-equiv=\"Refresh\" content=\"0; url=i/\" />; /i/ has <title>Installation · FreshRSS: step 1</title> before setup",
+   "examples": [
+    {
+     "value": "FreshRSS"
+    },
+    {
+     "value": "Installation · FreshRSS: step 1"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "tautulli",
+ "name": "Tautulli",
+ "vendor": "Tautulli",
+ "kind": "app",
+ "category": "Monitoring",
+ "cpe": [
+  "cpe:2.3:a:tautulli:tautulli"
+ ],
+ "website": "https://tautulli.com/",
+ "implies": [
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "tautulli:1",
+   "field": "title",
+   "match": "^Tautulli(?: - |$)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/tautulli@sha256:6f2fff64e6c5f826893d705c0e68099dd0afa3ece9d60f20e1d39ac26beecff6 (image version 2.19.2) run with its defaults, plain GET on loopback: / redirects to /auth/login, whose page has <title>Tautulli - Login</title>",
+   "examples": [
+    {
+     "value": "Tautulli - Login"
+    }
+   ]
+  },
+  {
+   "id": "tautulli:2",
+   "field": "cookie",
+   "match": "^tautulli_session_[0-9a-f]+$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/tautulli@sha256:6f2fff64e6c5f826893d705c0e68099dd0afa3ece9d60f20e1d39ac26beecff6 (image version 2.19.2) run with its defaults, plain GET on loopback: every response sets a cookie named tautulli_session_<hex>",
+   "examples": [
+    {
+     "value": "tautulli_session_379fc331c5"
+    }
+   ]
+  },
+  {
+   "id": "tautulli:3",
+   "field": "link",
+   "match": "/css/tautulli\\.css\\?v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:[&#]|$)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/tautulli@sha256:6f2fff64e6c5f826893d705c0e68099dd0afa3ece9d60f20e1d39ac26beecff6 (image version 2.19.2) run with its defaults, plain GET on loopback: the login page loads /css/tautulli.css?v2.19.2, tagged with the release",
+   "examples": [
+    {
+     "value": "/css/tautulli.css?v2.19.2",
+     "version": "2.19.2"
+    }
+   ]
+  }
+ ]
+}

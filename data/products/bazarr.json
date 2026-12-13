@@ -1,0 +1,42 @@
+{
+ "id": "bazarr",
+ "name": "Bazarr",
+ "vendor": "Bazarr",
+ "kind": "app",
+ "category": "Media server",
+ "cpe": [
+  "cpe:2.3:a:bazarr:bazarr"
+ ],
+ "website": "https://www.bazarr.media/",
+ "implies": [
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "bazarr:1",
+   "field": "title",
+   "match": "^Bazarr$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/bazarr@sha256:0cefde35456b7091f6431186d125f70b979584f1761b88e06656384a8e53fada (image version 1.6.2) run with its defaults, plain GET on loopback: / has <title>Bazarr</title>, served with Server: waitress",
+   "examples": [
+    {
+     "value": "Bazarr"
+    }
+   ]
+  },
+  {
+   "id": "bazarr:2",
+   "field": "body",
+   "match": "window\\.Bazarr = JSON\\.parse\\(`\\{\\\"apiKey\\\": ",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/bazarr@sha256:0cefde35456b7091f6431186d125f70b979584f1761b88e06656384a8e53fada (image version 1.6.2) run with its defaults, plain GET on loopback: / sets window.Bazarr = JSON.parse(`{\"apiKey\": \"<key>\", \"baseUrl\": \"\", \"canUpdate\": false, ...}`) in an inline script (the rule stops before the key's value)",
+   "examples": [
+    {
+     "value": "window.Bazarr = JSON.parse(`{\"apiKey\": \"00000000000000000000000000000000\", \"baseUrl\": \"\""
+    }
+   ]
+  }
+ ]
+}

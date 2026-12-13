@@ -1,0 +1,40 @@
+{
+ "id": "navidrome",
+ "name": "Navidrome",
+ "vendor": "Navidrome",
+ "kind": "app",
+ "category": "Media server",
+ "cpe": [
+  "cpe:2.3:a:navidrome:navidrome"
+ ],
+ "website": "https://www.navidrome.org/",
+ "rules": [
+  {
+   "id": "navidrome:1",
+   "field": "meta:description",
+   "match": "^Navidrome Music Server - v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\(",
+   "confidence": 100,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/navidrome/navidrome@sha256:9e53a54af883627d7c4ca54a7a11c804e4b89844544eb715656fa93badce0ce4 (image version 0.65.0) run with its defaults, plain GET on loopback: / redirects to /app/, whose page has <meta name=\"description\" content=\"Navidrome Music Server - v0.65.0 (b2debbb3)\"> and <title>Navidrome</title>",
+   "examples": [
+    {
+     "value": "Navidrome Music Server - v0.65.0 (b2debbb3)",
+     "version": "0.65.0"
+    }
+   ]
+  },
+  {
+   "id": "navidrome:2",
+   "field": "title",
+   "match": "^Navidrome$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/navidrome/navidrome@sha256:9e53a54af883627d7c4ca54a7a11c804e4b89844544eb715656fa93badce0ce4 (image version 0.65.0) run with its defaults, plain GET on loopback: /app/ has <title>Navidrome</title>",
+   "examples": [
+    {
+     "value": "Navidrome"
+    }
+   ]
+  }
+ ]
+}

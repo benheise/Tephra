@@ -32,6 +32,19 @@
    "legacy": [
     "hinterland:b:cherrypy"
    ]
+  },
+  {
+   "id": "cherrypy:2",
+   "field": "header:server",
+   "match": "^CherryPy/unknown$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/tautulli@sha256:6f2fff64e6c5f826893d705c0e68099dd0afa3ece9d60f20e1d39ac26beecff6 (image version 2.19.2) run with its defaults, plain GET on loopback: Tautulli's responses carry Server: CherryPy/unknown (no version)",
+   "examples": [
+    {
+     "value": "CherryPy/unknown"
+    }
+   ]
   }
  ]
 }

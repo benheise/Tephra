@@ -37,6 +37,32 @@
    "match": "//kit\\.fontawesome\\.com/",
    "basis": "npm",
    "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "fontawesome:5",
+   "field": "script",
+   "match": "(?:^|/)fontawesome(?:\\.min)?\\.js(?:[?#]|$)",
+   "confidence": 85,
+   "basis": "npm",
+   "evidence": "npm @fortawesome/fontawesome-free 6.7.2: js/fontawesome.js, js/fontawesome.min.js, css/fontawesome.css and css/fontawesome.min.css; seen in the lab 2026-12-13 on Heimdall 2.8.5 (ghcr.io/linuxserver/heimdall@sha256:05814ef2ee0ad03643050133f447983b31a9f9ac87cfed1bff8ec8e21415ac88) as <script src=\"/js/fontawesome.js\">",
+   "examples": [
+    {
+     "value": "http://127.0.0.1:24007/js/fontawesome.js"
+    }
+   ]
+  },
+  {
+   "id": "fontawesome:6",
+   "field": "link",
+   "match": "(?:^|/)fontawesome(?:\\.min)?\\.css(?:[?#]|$)",
+   "confidence": 85,
+   "basis": "npm",
+   "evidence": "npm @fortawesome/fontawesome-free 6.7.2: js/fontawesome.js, js/fontawesome.min.js, css/fontawesome.css and css/fontawesome.min.css; seen in the lab 2026-12-13 on Heimdall 2.8.5 (ghcr.io/linuxserver/heimdall@sha256:05814ef2ee0ad03643050133f447983b31a9f9ac87cfed1bff8ec8e21415ac88) as <script src=\"/js/fontawesome.js\">",
+   "examples": [
+    {
+     "value": "/css/fontawesome.min.css"
+    }
+   ]
   }
  ]
 }

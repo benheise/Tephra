@@ -1,0 +1,116 @@
+{
+ "name": "lab-2026-12-13-ghcr1-freshrss",
+ "source": "Tephra lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/freshrss@sha256:da82ba5f86ba4b4207b799ad265ba8924aa8e537f6aa65cbf9fedfea86c05e3b, plain GET of / on loopback; API keys and tokens zeroed, cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:24008/",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "nginx"
+   ],
+   [
+    "Content-Type",
+    "text/html"
+   ],
+   [
+    "Strict-Transport-Security",
+    "max-age=63072000"
+   ],
+   [
+    "Accept-Ranges",
+    "bytes"
+   ]
+  ],
+  "body": "﻿<!DOCTYPE html>\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en-GB\" lang=\"en-GB\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"initial-scale=1.0\" />\n<meta http-equiv=\"Refresh\" content=\"0; url=i/\" />\n<title>FreshRSS</title>\n<link rel=\"stylesheet\" href=\"themes/p.css\" />\n<link rel=\"shortcut icon\" type=\"image/x-icon\" sizes=\"16x16 64x64\" href=\"favicon.ico\" />\n<link rel=\"icon msapplication-TileImage apple-touch-icon\" type=\"image/png\" sizes=\"256x256\" href=\"themes/icons/favicon-256.png\" />\n<meta name=\"msapplication-TileColor\" content=\"#FFF\" />\n<meta name=\"robots\" content=\"noindex\" />\n</head>\n\n<body>\n<h1><a href=\"i/\">FreshRSS</a></h1>\n<p><a href=\"i/\"><img class=\"logo\" width=\"25%\" src=\"themes/icons/icon.svg\" alt=\"⊚\" loading=\"lazy\" /></a></p>\n</body>\n</html>\n"
+ },
+ "require": {
+  "freshrss": ""
+ },
+ "extracted": {
+  "header:accept-ranges": [
+   "bytes"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:server": [
+   "nginx"
+  ],
+  "header:strict-transport-security": [
+   "max-age=63072000"
+  ],
+  "link": [
+   "themes/p.css"
+  ],
+  "meta:msapplication-tilecolor": [
+   "#FFF"
+  ],
+  "meta:refresh": [
+   "0; url=i/"
+  ],
+  "meta:robots": [
+   "noindex"
+  ],
+  "meta:viewport": [
+   "initial-scale=1.0"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "FreshRSS"
+  ],
+  "url": [
+   "http://127.0.0.1:24008/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "freshrss",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:freshrss:freshrss:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "freshrss:1"
+   ]
+  },
+  {
+   "product": "nginx",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:nginx:nginx:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nginx:1",
+    "nginx:2"
+   ]
+  },
+  {
+   "product": "php",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:php:php:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  }
+ ]
+}

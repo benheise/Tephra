@@ -1,0 +1,145 @@
+{
+ "name": "lab-2026-12-13-ghcr1-prowlarr",
+ "source": "Tephra lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/prowlarr@sha256:425932f2e287921add8ce5378730de5120e4375f697006d948f1cd6abc209f67, plain GET of / on loopback; API keys and tokens zeroed, cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:24003/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html"
+   ],
+   [
+    "Server",
+    "Kestrel"
+   ],
+   [
+    "Cache-Control",
+    "no-cache, no-store"
+   ],
+   [
+    "Content-Encoding",
+    "br"
+   ],
+   [
+    "Pragma",
+    "no-cache"
+   ],
+   [
+    "Vary",
+    "Accept-Encoding"
+   ]
+  ],
+  "body": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><meta name=\"theme-color\" content=\"#e66001\"/><meta name=\"msapplication-navbutton-color\" content=\"#464b51\"/><meta name=\"mobile-web-app-capable\" content=\"yes\"/><meta name=\"apple-mobile-web-app-capable\" content=\"yes\"/><meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black-translucent\"/><meta name=\"format-detection\" content=\"telephone=no\"><meta name=\"description\" content=\"Prowlarr\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/Content/Images/Icons/apple-touch-icon.png?h=6OFTjFECz9UsB7H/TlShUg\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/Content/Images/Icons/favicon-32x32.png?h=lmqCw7GaBq+Sl0mzceEopQ\"/><link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/Content/Images/Icons/favicon-16x16.png?h=eoRdw1mTmIIEK5L0pTH5mw\"/><link rel=\"manifest\" href=\"/Content/manifest.json?h=9rX1zcejLhv6e5hZHkCydQ\" crossorigin=\"use-credentials\"/><link rel=\"mask-icon\" href=\"/Content/Images/Icons/safari-pinned-tab.svg?h=D8kxvQdNZQhWkyStrIiagA\" color=\"#00ccff\"/><link rel=\"shortcut icon\" type=\"image/ico\" href=\"/favicon.ico\"/><meta name=\"msapplication-config\" content=\"/Content/browserconfig.xml\"/><link rel=\"stylesheet\" href=\"/Content/Fonts/fonts.css?h=ZYP7+3tB+/eme7MGOlDOLg\"><script>window.Prowlarr = {\r\n        urlBase: ''\r\n      };</script><script src=\"/index-d544db047b1c672f284c.js\"></script><link href=\"/Content/styles.css?h=zd/NtvlL8ktbpoBZYtb1Yw\" rel=\"stylesheet\"><title>Prowlarr</title><style>.root {\r\n        overflow: hidden;\r\n        height: 100%; /* needed for proper layout */\r\n      }\r\n\r\n      @media only screen and (max-width: 768px) {\r\n        .root {\r\n          display: flex;\r\n          flex-direction: column;\r\n          min-height: 100%;\r\n          height: auto;\r\n        }\r\n      }</style></head><body><div id=\"portal-root\"></div><div id=\"root\" class=\"root\"></div></body></html>"
+ },
+ "require": {
+  "prowlarr": ""
+ },
+ "extracted": {
+  "header:cache-control": [
+   "no-cache, no-store"
+  ],
+  "header:content-encoding": [
+   "br"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:pragma": [
+   "no-cache"
+  ],
+  "header:server": [
+   "Kestrel"
+  ],
+  "header:vary": [
+   "Accept-Encoding"
+  ],
+  "link": [
+   "/Content/Fonts/fonts.css?h=ZYP7+3tB+/eme7MGOlDOLg",
+   "/Content/styles.css?h=zd/NtvlL8ktbpoBZYtb1Yw"
+  ],
+  "meta:apple-mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:apple-mobile-web-app-status-bar-style": [
+   "black-translucent"
+  ],
+  "meta:description": [
+   "Prowlarr"
+  ],
+  "meta:format-detection": [
+   "telephone=no"
+  ],
+  "meta:mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:msapplication-config": [
+   "/Content/browserconfig.xml"
+  ],
+  "meta:msapplication-navbutton-color": [
+   "#464b51"
+  ],
+  "meta:theme-color": [
+   "#e66001"
+  ],
+  "meta:viewport": [
+   "width=device-width,initial-scale=1"
+  ],
+  "script": [
+   "/index-d544db047b1c672f284c.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Prowlarr"
+  ],
+  "url": [
+   "http://127.0.0.1:24003/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "aspnet-core",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:microsoft:asp.net_core:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "kestrel",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "kestrel:1",
+    "kestrel:2"
+   ]
+  },
+  {
+   "product": "prowlarr",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "prowlarr:1",
+    "prowlarr:2"
+   ]
+  }
+ ]
+}

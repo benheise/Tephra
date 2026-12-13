@@ -1,0 +1,47 @@
+{
+ "id": "mealie",
+ "name": "Mealie",
+ "vendor": "Mealie",
+ "kind": "app",
+ "category": "Web application",
+ "cpe": [
+  "cpe:2.3:a:mealie:mealie"
+ ],
+ "website": "https://mealie.io/",
+ "implies": [
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "mealie:1",
+   "field": "title",
+   "match": "^Mealie$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/mealie-recipes/mealie@sha256:43e341f29ce3929e90ba3492e6f72046793bb18833d81138b0b0149903882392 (image version 3.33.0) run with its defaults, plain GET on loopback: / has <title>Mealie</title>, served with server: uvicorn",
+   "examples": [
+    {
+     "value": "Mealie"
+    }
+   ]
+  },
+  {
+   "id": "mealie:2",
+   "field": "path:/api/app/about.body",
+   "match": "^\\{\\\"production\\\":(?:true|false),\\\"version\\\":\\\"v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\\\"",
+   "version_only": true,
+   "probe": {
+    "path": "/api/app/about",
+    "when": "version"
+   },
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/mealie-recipes/mealie@sha256:43e341f29ce3929e90ba3492e6f72046793bb18833d81138b0b0149903882392 (image version 3.33.0) run with its defaults, plain GET on loopback: GET /api/app/about, which the login page calls without authentication, returns {\"production\":true,\"version\":\"v3.33.0\",...}",
+   "examples": [
+    {
+     "value": "{\"production\":true,\"version\":\"v3.33.0\",\"demoStatus\":false}",
+     "version": "3.33.0"
+    }
+   ]
+  }
+ ]
+}

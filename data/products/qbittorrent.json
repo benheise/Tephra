@@ -1,0 +1,45 @@
+{
+ "id": "qbittorrent",
+ "name": "qBittorrent",
+ "vendor": "qBittorrent",
+ "kind": "app",
+ "category": "File sharing",
+ "cpe": [
+  "cpe:2.3:a:qbittorrent:qbittorrent"
+ ],
+ "website": "https://www.qbittorrent.org/",
+ "rules": [
+  {
+   "id": "qbittorrent:1",
+   "field": "title",
+   "match": "^qBittorrent WebUI$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/qbittorrent@sha256:f9ce3b344bcbb2b5921392879a2a8347fe03b52ee4c66fbe35ef5bc526545a5c (image version 5.3.1) run with its defaults, plain GET on loopback: with a Host header naming the port it listens on, / returns the login page with <title>qBittorrent WebUI</title> and <meta name=\"description\" content=\"qBittorrent WebUI\">",
+   "examples": [
+    {
+     "value": "qBittorrent WebUI"
+    }
+   ]
+  },
+  {
+   "id": "qbittorrent:2",
+   "field": "body",
+   "match": "^Unauthorized",
+   "and": [
+    {
+     "field": "header:content-security-policy",
+     "match": "^default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self' 'unsafe-inline'; object-src 'none'; form-action 'self'; frame-src 'self' blob:; frame-ancestors 'self';$"
+    }
+   ],
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/qbittorrent@sha256:f9ce3b344bcbb2b5921392879a2a8347fe03b52ee4c66fbe35ef5bc526545a5c (image version 5.3.1) run with its defaults, plain GET on loopback: behind a port mapping (Host header port differs from the WebUI's), / answers 401 with the text body Unauthorized and the WebUI's Content-Security-Policy default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self' 'unsafe-inline'; object-src 'none'; form-action 'self'; frame-src 'self' blob:; frame-ancestors 'self';",
+   "examples": [
+    {
+     "value": "Unauthorized"
+    }
+   ]
+  }
+ ]
+}

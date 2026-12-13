@@ -11,5 +11,20 @@
  "legacy": {
   "geophone": "erlang"
  },
- "rules": []
+ "rules": [
+  {
+   "id": "erlang:1",
+   "field": "header:server",
+   "match": "\\(Erlang OTP/(?P<v>[0-9]+)\\)",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Geophone lab capture 2026-12-11 (sidecar/fingerprints/corpus/lab/couchdb.json; conformance case geophone-lab-couchdb): mirror.gcr.io/library/couchdb@sha256:0ba6b4b8dd823232185fa2c7de04634b925be62f97c9b7cbece7dd9119470e17 answers with Server: CouchDB/3.5.3 (Erlang OTP/27), naming the Erlang/OTP release it runs on",
+   "examples": [
+    {
+     "value": "CouchDB/3.5.3 (Erlang OTP/27)",
+     "version": "27"
+    }
+   ]
+  }
+ ]
 }

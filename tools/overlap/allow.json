@@ -363,6 +363,16 @@
    "evidence": "github.com/cherrypy/cherrypy at 265dad8723b9, cherrypy/_cprequest.py:935: 'Server': 'CherryPy/' + cherrypy.__version__,",
    "reviewed": "2026-12-12"
   },
+  "chronograf:1": {
+   "patterns_sha256": "8db8cbf422f5c3c144c59b3db9f9310faca2b71d85fcb39ca2ad4050916c81ee",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is Chronograf's UI title, as captured from its image in the lab. Rule evidence: Lab 2026-12-13: mirror.gcr.io/library/chronograf@sha256:4392c52304c40ea5256fb81a26292be0caee8d91439b93bcae935c03a18daa8a run with its defaults, plain GET on loopback: the UI page (port 8888) has <title>Chronograf</title> and <div id=react-root data-basepath>",
+   "reviewed": "2026-12-13"
+  },
   "cisco-ios:1": {
    "patterns_sha256": "06c9cb59c20c2df95d1e1c30fe9fde0e3989cb49759580bce26c59f551430d82",
    "kinds": [
@@ -779,6 +789,16 @@
    "basis": "source",
    "evidence": "github.com/drone/drone-ui at d71d0188d2bc, public/index.html:27: <title>Drone CI</title> (the UI Drone serves)",
    "reviewed": "2026-12-12"
+  },
+  "drupal:11": {
+   "patterns_sha256": "e95d8d66fd6cda40bb18aa6490e2347cfb1a2b6a42f703fda9aa66de7802991c",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is the MD5 of Drupal's own favicon as served by its image in the lab; any list hashing the same file gets the same value. Rule evidence: Lab 2026-12-13: mirror.gcr.io/library/drupal@sha256:eb565ffb4449db2e5d2c21df6acc5de33c3c6dee74c3a2a4991467878d8c0d49 run with its defaults, plain GET on loopback: GET /core/misc/favicon.ico returns the product's own icon (5430 bytes, MD5 fe22dd2bb09daccf58256611ac491469, SHA-256 299a899d58416e84ead0",
+   "reviewed": "2026-12-13"
   },
   "ecwid:1": {
    "patterns_sha256": "657883c9b5166b12581c58c0811b803ea8224e7973c766bc01e2eebc1790be83",
@@ -1469,6 +1489,16 @@
    "evidence": "github.com/jenkinsci/jenkins at b0ade03e0daf, core/src/main/java/hudson/Functions.java:2703: rsp.setHeader(\"X-Jenkins\", Jenkins.VERSION);",
    "reviewed": "2026-12-12"
   },
+  "jetty:3": {
+   "patterns_sha256": "a52f1e6f56e6c3e02895a3d9fab6611344e7531365b1f27558cdecaeeaf7165c",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is the MD5 of Jetty's own favicon as served by its image in the lab; any list hashing the same file gets the same value. Rule evidence: Lab 2026-12-13: mirror.gcr.io/library/jetty@sha256:06f55fb7ee5668e0fa5a5b4b98d8f5e0e09c25871fd5b171dafe7d148ed61df9 run with its defaults, plain GET on loopback: GET /favicon.ico returns the product's own icon (1150 bytes, MD5 ed7d5c39c69262f4ba95418d4f909b10, SHA-256 981bbee0ea0e46529f52f67a286ffd8",
+   "reviewed": "2026-12-13"
+  },
   "jira:1": {
    "patterns_sha256": "0946fcf9862fd220780ad08db6006f78d7f75102d942d0614afc1b13d9cbb77c",
    "kinds": [
@@ -1847,6 +1877,16 @@
    "evidence": "lab capture of lab:mirror.gcr.io/n8nio/n8n@sha256:9a233a6b05e1265c17b6969e4e8514529981cb2b9711c8b8e3d5be2b6b44eb03, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-n8n.json)",
    "reviewed": "2026-12-12"
   },
+  "nats:1": {
+   "patterns_sha256": "dcc50c88cbe4eaa958f6f14ca4cafebd0f0e131d8c1daaa2f83e2c5f6f1ef6b5",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is the favicon link in the NATS monitoring page, as captured from its image in the lab. Rule evidence: Lab 2026-12-13: mirror.gcr.io/library/nats@sha256:6d7d130826bfe0aab94096ad635de3475b963b128e0a5788ba84fe9f76c51961 run with its defaults, plain GET on loopback: the monitoring endpoint (port 8222) answers an HTML index whose head is <link rel=\"shortcut icon\" href=\"https://nats.io/favicon.ico\">",
+   "reviewed": "2026-12-13"
+  },
   "netdata:2": {
    "patterns_sha256": "bea7e29d4dce7c3d757278fa8dd1d4fcc86d110e5a2a319d0bc76f96aff42b2e",
    "kinds": [
@@ -2089,6 +2129,16 @@
    "evidence": "github.com/php/php-src at e7ddd3495c7b, ext/standard/info.c:742: php_info_printf(\"<title>PHP %s - %s</title>\", PHP_VERSION, title); with title 'phpinfo()', so current PHP prints <title>PHP 8.x.y - phpinfo()</title>; the rule now anchors at the end of the title",
    "reviewed": "2026-12-12"
   },
+  "phpmyadmin:5": {
+   "patterns_sha256": "53b01124f6a94a5739f59582feeeaadcd91c1e18eb4397039d559a5a8482f8b4",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is the MD5 of phpMyAdmin's own favicon as served by its image in the lab; any list hashing the same file gets the same value. Rule evidence: Lab 2026-12-13: mirror.gcr.io/library/phpmyadmin@sha256:fdc649bd0f1aeef696807e6fe26fb727ccb82aea8505cf2740719b0132ab4fcd run with its defaults, plain GET on loopback: GET /favicon.ico returns the product's own icon (22486 bytes, MD5 531b63a51234bb06c9d77f219eb25553, SHA-256 e2905705920b2636309d785c2",
+   "reviewed": "2026-12-13"
+  },
   "pixelyoursite:1": {
    "patterns_sha256": "f6ec76d67c13b497fd2bdbc4571235267e092f27a80790d5cfe8c75575dbb657",
    "kinds": [
@@ -2239,6 +2289,16 @@
    "evidence": "lab capture of lab:mirror.gcr.io/library/rabbitmq@sha256:e9c134e8b52728c318298028ece105cee663df795de370155869843fcdd04a1a, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-rabbitmq.json)",
    "reviewed": "2026-12-12"
   },
+  "rabbitmq:3": {
+   "patterns_sha256": "15dabec2cc3b2c42d9e27dd87aa04bf00b49d3217ced1839ca71268a5439bd0c",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is the MD5 of the RabbitMQ management plugin's own favicon as served by its image in the lab. Rule evidence: Lab 2026-12-13: mirror.gcr.io/library/rabbitmq@sha256:73dca939cbad888a3111f3db20800f1d30d6c66cae55339423bbfa4e7a425fb7 run with its defaults, plain GET on loopback: GET /favicon.ico returns the product's own icon (102856 bytes, MD5 4aef220ab05308e3a3e8e4bec5984b2b, SHA-256 df2d5e3411607f81ae8820114c",
+   "reviewed": "2026-12-13"
+  },
   "rails:1": {
    "patterns_sha256": "1b6138bf4cecda6487d9ad6f1104fba6999340ea0594d139912cc8730cf6e0a2",
    "kinds": [
@@ -2310,6 +2370,16 @@
    "basis": "lab",
    "evidence": "Conformance corpus case geophone-lab-redmine (lab: mirror.gcr.io/library/redmine@sha256:fe0cf9a87d286d1a213298e2e592903b20724dd573b39622570b315853b0fd4a, captured 2026-12-11): the footer reads Powered by <a target=\"_blank\" rel=\"noopener\" href=\"https://www.redmine.org/\">Redmine</a>; github.com/redmine/redmine at f04b986033d5, app/views/layouts/base.html.erb:157: Powered by <%= link_to Redmine::Info.app_name, Redmine::Info.url, :target => '_blank', :rel => 'noopener' %>. Rails writes href after the other attributes, so the old pattern (href first) never matched",
    "reviewed": "2026-12-12"
+  },
+  "redmine:5": {
+   "patterns_sha256": "d78aafd9469fbadf52d527a15d5e14ea83045495958ca5f280f84d10911a1a93",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is the MD5 of Redmine's own favicon as served by its image in the lab; any list hashing the same file gets the same value. Rule evidence: Lab 2026-12-13: mirror.gcr.io/library/redmine@sha256:fe0cf9a87d286d1a213298e2e592903b20724dd573b39622570b315853b0fd4a run with its defaults, plain GET on loopback: GET /assets/favicon-0e291875.ico returns the product's own icon (7886 bytes, MD5 d316e1622c58825727e7e4e6c954d289, SHA-256 5210ac65f1413",
+   "reviewed": "2026-12-13"
   },
   "rstudio-server:1": {
    "patterns_sha256": "25ee3030f6c5c88fef49f53a8dae05ccb7a2d5e9104a9dbe13a169fc2fa6c252",

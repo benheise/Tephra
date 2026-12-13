@@ -62,6 +62,16 @@
    "evidence": "github.com/angular/angular at 5dd2c450a1ca, packages/core/src/render3/component_ref.ts:464: ? ['ng-version', '0.0.0-PLACEHOLDER'] (the placeholder is replaced by the release version at build time; the attribute lands on each bootstrapped root component)",
    "reviewed": "2026-12-12"
   },
+  "apache-flink:2": {
+   "patterns_sha256": "b1baa3496c32bd10d273db4caee9cca3cb71296cba31c5fcf0758ecde8c22fa4",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The overlapping text is the dashboard's own <title> in Flink's source (web-dashboard/src/index.html:25). Rule evidence: apache/flink flink-runtime-web/web-dashboard/src/index.html:25 (commit ca85e88, 2026-12-11): <title>Apache Flink Web Dashboard</title>, the JobManager's web UI",
+   "reviewed": "2026-12-13"
+  },
   "artifactory:4": {
    "patterns_sha256": "84ed21b5d651be88ee96e034aab54a9c77a14fe1c9b2a8b88bac51ae3f21b4ee",
    "kinds": [
@@ -241,6 +251,16 @@
    "basis": "lab",
    "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; bold-page-builder 5.9.13 loads css/front_end/content_elements.crush.css and content_elements_misc/js/content_elements.js with ?ver=5.9.13",
    "reviewed": "2026-12-12"
+  },
+  "bold-page-builder:2": {
+   "patterns_sha256": "e481434bb73d68a897e26541993707983f9beacc022a306ad156caa9493ee2f9",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The overlapping text is the install folder, the top-level folder of the plugin's WordPress.org zip. Rule evidence: WordPress.org plugin directory: bold-page-builder 5.9.13 (https://downloads.wordpress.org/plugin/bold-page-builder.5.9.13.zip) unpacks to the top-level folder bold-page-builder/, so WordPress serves its files from /wp-content/plugins/bold-page-builder/",
+   "reviewed": "2026-12-13"
   },
   "bugzilla:4": {
    "patterns_sha256": "accb3a243806c388d58be1a8771181793917ed20baf1d9f1dc3bf6a7a3380892",
@@ -586,6 +606,16 @@
    "evidence": "github.com/craftcms/cms at 5463ea783a42, src/config/GeneralConfig.php:2224: public string $phpSessionName = 'CraftSessionId';",
    "reviewed": "2026-12-12"
   },
+  "daphne:1": {
+   "patterns_sha256": "89991f406b52f6e19a371210b4f128d288a72ff53e0ada16efd0dc99d6f54daa",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is the Server value Daphne sends, as captured from the Debian package in the lab. Rule evidence: Lab 2026-12-13: debian:stable@sha256:a32b8984739287d78c4783b0825bdaaad187d157b16a98e0c0c5e5f2675d81fa, Debian trixie package daphne 4.1.2-2+deb13u1 (serving a minimal ASGI application) started with a minimal configuration, plain GET of / on loopback answers Server: daphne",
+   "reviewed": "2026-12-13"
+  },
   "datadog-rum:1": {
    "patterns_sha256": "7af1c035bb5f0ba5eaa71e49732fc2bea8974612ba63842c21d2f2c2f9296bad",
    "kinds": [
@@ -840,6 +870,16 @@
    "evidence": "F5 DevCentral posts by F5 staff (\"Historic F5 Account\", 2006-2015): responses that BIG-IP itself generates with HTTP::redirect or HTTP::respond carry Server: BigIP (earlier releases: Server: BIG-IP); from 9.4.2 the noserver keyword suppresses it",
    "reviewed": "2026-12-12"
   },
+  "fasthttp:1": {
+   "patterns_sha256": "9956e65f45cdb5e0e26edb86a0040b1df7f01eadeb1d823392038379a7173a4b",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The overlapping text is fasthttp's default Server name in its source (strings.go:4). Rule evidence: valyala/fasthttp strings.go:4 (commit 4d5cd5d, 2026-12-12): defaultServerName = \"fasthttp\", sent as the Server header unless the application sets Server.Name",
+   "reviewed": "2026-12-13"
+  },
   "fedora:1": {
    "patterns_sha256": "7fb56b942f65e6910c2b884be948086a224f9d599f690c9ec5ecc32da66c89ce",
    "kinds": [
@@ -860,6 +900,26 @@
    "basis": "docs",
    "evidence": "vendor installation snippet at https://firebase.google.com/docs/web/alt-setup (retrieved 2026-12-12)",
    "reviewed": "2026-12-12"
+  },
+  "fluxbb:1": {
+   "patterns_sha256": "6a45ca8dcf8b5fff960d8b316f8c39407cf14d63c6dec6e58050b2ec2aab53c4",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The overlapping text is FluxBB's own footer link in its source (footer.php:119). Rule evidence: fluxbb/fluxbb footer.php:119 (commit 5a2f95a, 2021-05-12): <p id=\"poweredby\"> prints lang 'Powered by %s' (lang/English/common.php:134) with '<a href=\"https://fluxbb.org/\">FluxBB</a>' followed by ' ' and o_cur_version when the board shows its version (o_show_version)",
+   "reviewed": "2026-12-13"
+  },
+  "flyspray:1": {
+   "patterns_sha256": "4113ddfa31c48fe9736d5c891ed4c71d4dbf414d01cdf366b2ae6c6bf27b33a4",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The overlapping text is Flyspray's own footer link in its source (themes/CleanFS/templates/footer.tpl:7). Rule evidence: flyspray/flyspray themes/CleanFS/templates/footer.tpl:7 (commit a1ffafd, 2025-12-17): the footer link is <a href=\"https://www.flyspray.org/\" class=\"offsite\"><?= eL('poweredby') ?> (the version only for admins)",
+   "reviewed": "2026-12-13"
   },
   "fortigate:8": {
    "patterns_sha256": "cab896a08d8dbdd081eb01aadc4596680e09dd361e001c0c21b29ba935b7d122",
@@ -1022,6 +1082,16 @@
    "basis": "lab",
    "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; coblocks 3.1.17 loads dist/js/coblocks-animation.js?ver=3.1.17 (other coblocks files carry a content hash or the GoDaddy styles library's 2.0.2)",
    "reviewed": "2026-12-12"
+  },
+  "godaddy-coblocks:2": {
+   "patterns_sha256": "60618c43d700bc09bad32f7315b892450db98f3e4f4b491d0298698b3b52265e",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The overlapping text is the install folder, the top-level folder of the plugin's WordPress.org zip. Rule evidence: WordPress.org plugin directory: coblocks 3.1.17 (https://downloads.wordpress.org/plugin/coblocks.3.1.17.zip) unpacks to the top-level folder coblocks/, so WordPress serves its files from /wp-content/plugins/coblocks/",
+   "reviewed": "2026-12-13"
   },
   "google-ad-manager:1": {
    "patterns_sha256": "be04bc30d9b4d2e48a6e36ead14b729ac9e268c7062905792020c7e0d42ea41e",
@@ -1196,6 +1266,16 @@
    "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; gutenberg 24.6.0 loads build/styles/block-library/navigation/style.min.css?ver=24.6.0 on the front end (its script modules carry content hashes); the old pattern named build/components/style.css, an editor-only stylesheet",
    "reviewed": "2026-12-12"
   },
+  "gutenberg:2": {
+   "patterns_sha256": "1e1f41b4621a89fd85f158791c0675d324763cc23c787d3d0783bfcd71dbe0ae",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The overlapping text is the install folder, the top-level folder of the plugin's WordPress.org zip. Rule evidence: WordPress.org plugin directory: gutenberg 24.6.0 (https://downloads.wordpress.org/plugin/gutenberg.24.6.0.zip) unpacks to the top-level folder gutenberg/, so WordPress serves its files from /wp-content/plugins/gutenberg/",
+   "reviewed": "2026-12-13"
+  },
   "haproxy:1": {
    "patterns_sha256": "e7cd9ec2bff081ec8fbd2612862a4ff9e4b81b322545da54618c622093fdc2d9",
    "kinds": [
@@ -1268,6 +1348,26 @@
    "basis": "observed",
    "evidence": "Observed 2026-12-12 on www.imperva.com (plain GET): x-cdn: Imperva. The header value is the vendor's own name.",
    "reviewed": "2026-12-12"
+  },
+  "influxdb:1": {
+   "patterns_sha256": "dae3769d427e2a5c5b6c7557839e75c5ef7f04633e2e7f1916fd0ef0ccd43e80",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is the X-Influxdb-Version header InfluxDB sends, as captured from its image in the lab. Rule evidence: Lab 2026-12-13: influxdb@sha256:b8d940ca9376f85118260f5b6bd236b8a00b1749c3350c5578d4cde8e27f31f2 run with its defaults, plain GET on loopback: every response carries X-Influxdb-Version: v2.7.12 and X-Influxdb-Build: OSS",
+   "reviewed": "2026-12-13"
+  },
+  "influxdb:3": {
+   "patterns_sha256": "eb21c08c583b3268f2273050d0c69f8753a73e7a4e51251757fbfefa798ad25c",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is InfluxDB's UI title, as captured from its image in the lab. Rule evidence: Lab 2026-12-13: influxdb@sha256:b8d940ca9376f85118260f5b6bd236b8a00b1749c3350c5578d4cde8e27f31f2 run with its defaults, plain GET on loopback: the UI page's title is InfluxDB",
+   "reviewed": "2026-12-13"
   },
   "ingress-nginx:1": {
    "patterns_sha256": "84cfc7cff1101f34c2a86e6abb94ee37d75444f636fdd2e526f3068b01d85dc4",
@@ -1574,6 +1674,16 @@
    "basis": "observed",
    "evidence": "downloads.mailchimp.com (Mailchimp's host, CloudFront in front of S3) and the S3 path s3.amazonaws.com/downloads.mailchimp.com serve the same /js/mc-validate.js, byte for byte (143,249 bytes, sha256 b15aceb04dbf5604...; Server: AmazonS3; observed 2026-12-12), and /js/signup-forms/popup/unique-methods/embed.js comes from the same host. No Mailchimp page documents the URL, so the rule rests on the vendor-owned host; the S3 path form is added because the bucket carries the host's name and content",
    "reviewed": "2026-12-12"
+  },
+  "mailhog:1": {
+   "patterns_sha256": "338b6ac8288e60bac227ec69c329cd5a3567d5294350c2e6d0055257dfb136f0",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is MailHog's UI title, as captured from its image in the lab. Rule evidence: Lab 2026-12-13: mailhog/mailhog@sha256:8d76a3d4ffa32a3661311944007a415332c4bb855657f4f6c57996405c009bea run with its defaults, plain GET on loopback: the UI page (port 8025) has <html ng-app=\"mailhogApp\"> and <title>MailHog</title>",
+   "reviewed": "2026-12-13"
   },
   "matomo:3": {
    "patterns_sha256": "090b5fb67b91f2f3a1ec0ce76d6da7c74acac31e2e31796ae090f6c4b9f09dee",
@@ -1898,6 +2008,16 @@
    "evidence": "My Oracle Support note 1395722.1 (public summary, support.oracle.com/knowledge/Middleware/1395722_1.html): by default the server name is returned as Oracle-iPlanet-Web-Server/7.0",
    "reviewed": "2026-12-12"
   },
+  "osticket:1": {
+   "patterns_sha256": "dddbb4e9a9bd4d3cd9ff612ea3a068993faa4854ee5a77c7b77bd38aed224875",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The overlapping text is osTicket's own footer link in its source (include/client/footer.inc.php:6). Rule evidence: osTicket/osTicket include/client/footer.inc.php:6 (commit c0cb19a): the client portal footer has <a id=\"poweredBy\" href=\"https://osticket.com\" target=\"_blank\">Helpdesk software - powered by osTicket</a>",
+   "reviewed": "2026-12-13"
+  },
   "pfsense:1": {
    "patterns_sha256": "0faa0bd0c274ed1705182686c1747756fd84590cfd6396e2119161fc5aad0963",
    "kinds": [
@@ -1978,6 +2098,16 @@
    "basis": "lab",
    "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; pixelyoursite 11.4.9 loads dist/scripts/public.js?ver=11.4.9 (its bundled libraries carry their own versions: js.cookie 2.1.3, bind-first 0.2.3, sha256 0.11.0)",
    "reviewed": "2026-12-12"
+  },
+  "pixelyoursite:2": {
+   "patterns_sha256": "dc7b8edffc22ed1e9a614bbf47e08610af6183e3ed63c1bca4cb112debdbca19",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The overlapping text is the install folder, the top-level folder of the plugin's WordPress.org zip. Rule evidence: WordPress.org plugin directory: pixelyoursite 11.4.9 (https://downloads.wordpress.org/plugin/pixelyoursite.11.4.9.zip) unpacks to the top-level folder pixelyoursite/, so WordPress serves its files from /wp-content/plugins/pixelyoursite/",
+   "reviewed": "2026-12-13"
   },
   "plone:3": {
    "patterns_sha256": "d6c3294269ed26d55ff1d3eac39b0b32aff36a327a2680258359ca13a4cdec32",
@@ -2191,6 +2321,26 @@
    "evidence": "github.com/rstudio/rstudio at e07bc05196c8, src/gwt/www/templates/encrypted-sign-in.htm:22: <title>RStudio Sign In</title> (src/gwt/www/404.htm:7: <title>RStudio Server</title>)",
    "reviewed": "2026-12-12"
   },
+  "rundeck:1": {
+   "patterns_sha256": "99ec873a72bdb111ace743977fed4cda837bf524ae4d6d7944278fde7e331f82",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is Rundeck's login-page title, as captured from its image in the lab. Rule evidence: Lab 2026-12-13: rundeck/rundeck@sha256:8aebd86c96f21ec11f96c648f682d872cc3894077a6c64f1ede286aec4fb7c54 run with its defaults, plain GET on loopback: / redirects to /user/login, whose title is 'Rundeck - Login' (with the Rundeck logo /assets/static/img/rundeck-combination-*.svg)",
+   "reviewed": "2026-12-13"
+  },
+  "rundeck:3": {
+   "patterns_sha256": "6fb3ba60ff425110f78491b5d0aba1ccc97386990ea24f17da1113d23a1f2c0a",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is the MD5 of Rundeck's own favicon as served by its image in the lab; any list hashing the same file gets the same value. Rule evidence: Lab 2026-12-13: rundeck/rundeck@sha256:8aebd86c96f21ec11f96c648f682d872cc3894077a6c64f1ede286aec4fb7c54, GET /static/images/favicon.ico on loopback returns its own icon (15086 bytes, MD5 e1fab9a2d736f845ef487ae6dc2cb4b8, SHA-256 e38a7f6990452ff35e435e707ed1015edcaf65ec6762595527de2d52d5ee29b3)",
+   "reviewed": "2026-12-13"
+  },
   "sap-netweaver:1": {
    "patterns_sha256": "149eec5170fd0df7968f7a24a08d383eef6543dd058194bee602ac4fdf12d5e2",
    "kinds": [
@@ -2240,6 +2390,16 @@
    "basis": "observed",
    "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://microsoft.sharepoint.com/ (Microsoft's SharePoint Online) answers microsoftsharepointteamservices: 16.0.0.28002",
    "reviewed": "2026-12-12"
+  },
+  "shellinabox:1": {
+   "patterns_sha256": "1ce94d5ce313a5f553c2539b8487f37d6f4dcec1f8fa9d8061f473c3c0bb9244",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "source",
+   "evidence": "The overlapping text is Shell In A Box's page title in its source (shellinabox/root_page.html:51). Rule evidence: shellinabox/shellinabox shellinabox/root_page.html:51 (commit 4f0ecc3): the terminal page served at / has <title>Shell In A Box</title>",
+   "reviewed": "2026-12-13"
   },
   "shopify:3": {
    "patterns_sha256": "148eef9fe5fb1feb8ad8734f8216cebae79bfa21c7607c345863562681ffdaa6",
@@ -2411,6 +2571,16 @@
    "basis": "source",
    "evidence": "github.com/apache/superset at 9275e26c793f, superset/config.py:526: APP_NAME = \"Superset\" (the page title is the Flask-AppBuilder app name)",
    "reviewed": "2026-12-12"
+  },
+  "syncthing:1": {
+   "patterns_sha256": "0429c7b25846e78df7a09b21e52922f66bf04a0f4fa70d706483bd17207a96e8",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is the X-Syncthing-Version header Syncthing sends, as captured from its image in the lab. Rule evidence: Lab 2026-12-13: syncthing/syncthing@sha256:49a99e4b6c1304ecd7b726a0fc04c6481a51aa47b5b1cecfb7b595f2ef4f9078 run with its defaults, plain GET on loopback: the GUI (port 8384) answers with X-Syncthing-Version: v2.2.0 and X-Syncthing-Id: <device ID>",
+   "reviewed": "2026-12-13"
   },
   "tailwindcss:1": {
    "patterns_sha256": "c6c44f5533e918c81c1a2ce905a932b4bccfc91d1e0ff995363ba29516249271",

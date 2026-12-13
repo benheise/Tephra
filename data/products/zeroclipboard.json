@@ -1,0 +1,27 @@
+{
+ "id": "zeroclipboard",
+ "name": "ZeroClipboard",
+ "vendor": "ZeroClipboard",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:zeroclipboard_project:zeroclipboard"
+ ],
+ "website": "https://github.com/zeroclipboard/zeroclipboard",
+ "npm": "zeroclipboard",
+ "rules": [
+  {
+   "id": "zeroclipboard:1",
+   "field": "script",
+   "match": "(?:^|/)ZeroClipboard(?:\\.Core)?(?:\\.min)?\\.js(?:[?#]|$)",
+   "confidence": 90,
+   "basis": "npm",
+   "evidence": "npm zeroclipboard 2.3.0, dist/: ZeroClipboard.js, ZeroClipboard.min.js, ZeroClipboard.Core.js, ZeroClipboard.Core.min.js; seen on the RethinkDB 2.4.4 console in the lab 2026-12-13 (mirror.gcr.io/library/rethinkdb@sha256:2a19a4d4a7351fba859bdd02fb3d8e0ec942104c618fe4585707ddaf4470e6a7) as js/ZeroClipboard.min.js?v=2.4.4",
+   "examples": [
+    {
+     "value": "js/ZeroClipboard.min.js?v=2.4.4"
+    }
+   ]
+  }
+ ]
+}

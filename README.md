@@ -11,14 +11,14 @@ the same layer at sites hundreds of kilometres apart.
 
 | | |
 |---|---|
-| `data/products/` | the library source: 978 products, 1,780 rules (1,910 in the build, with the generated CDN rules) |
+| `data/products/` | the library source: 1,050 products, 1,958 rules (2,102 in the build, with the generated CDN rules) |
 | `dist/tephra.json` | the built library consumers vendor (`tephra build`) |
 | `docs/SPEC.md` | the format, field vocabulary, regex dialect, matching and version rules: the contract |
 | `CLEAN-ROOM.md` | how rules are written and checked, and what may never be read |
 | `tephra/` | the reference engine, Go standard library only (Craton, Geophone, Tideline) |
 | `python/tephra.py` | the engine for Python, standard library only (Outcrop) |
 | `dotnet/Tephra.cs`, `Tephra.ps1` | the engine in C# 5 for Windows PowerShell 5.1 and PowerShell 7 (Hinterland) |
-| `conformance/` | 256 cases every engine must pass identically (docs in `conformance/README.md`) |
+| `conformance/` | 285 cases every engine must pass identically (docs in `conformance/README.md`) |
 | `cmd/tephra` | build, lint, CPE verification, conformance, match, explain, stats |
 | `tools/vendor.sh`, `tools/check_vendored.py` | vendoring into a consumer, and the consumer's CI check (`docs/VENDORING.md`) |
 | `tools/overlap/` | the CI-only overlap check against upstream sets (`CLEAN-ROOM.md`, section 5) |
@@ -52,7 +52,7 @@ A new rule needs a `basis` and `evidence` (CLEAN-ROOM.md). A new CPE needs `teph
 NVD CPE dictionary feed. A rule that changes detections changes conformance output: run `conformance -update` and
 check the diff is what you meant.
 
-## Status (2026-12-12)
+## Status (2026-12-13)
 
 P0 from the handoff brief: the spec, schema-by-lint, CPE verification, three engines passing one conformance corpus,
 and a vendoring path with a checksum check. What the seed is and is not:
@@ -83,10 +83,22 @@ and a vendoring path with a checksum check. What the seed is and is not:
   version for 4 and 6 of them; the top of the list is commercial appliances and suites whose evidence needs their own
   images. Many of the 1,541 uncovered entries are one firmware CPE per device model (Zyxel ATP, SonicWall SMA) that
   one rule family covers.
-- **Gaps:** 19 products have no detection rule of their own (`tephra stats` lists them): some are only ever implied
-  (Node.js, Erlang, Spring Framework), most lost their detection with the GPL/BSD packs, and Cisco IMC, Cisco ISE,
-  Konica Minolta MFPs and Polycom phones lost theirs in the overlap review, for want of primary evidence. 419 products
-  have no vendor name yet: the NVD dictionary names a vendor only for products with a CPE, and those have one.
+- **Gap measurement** (`docs/reports/gap-2026-12-12.md`, then `docs/reports/gap-2026-12-13.md` after closing):
+  a names-only checklist of the upstream sets (CI) and side-by-side runs against Hinterland 3.3.0 with its packs.
+  PR #2 and #3 added self-hosted JavaScript library file names, detection for products that had only version rules,
+  server and banner products and favicons from our own lab images, and 10 products from two fresh hold-outs. On our
+  captures, Hinterland-only rule detections fell from 127 to 18 (replay) and from 19 to 12 (live). What is left is
+  Hinterland false positives, response features (HSTS, Basic) and libraries hidden inside bundles. On 15 fresh
+  images, Tephra had named 7 primary products and Hinterland 9; neither knew 6 of them, which are now added. Name
+  coverage of the upstream sets is still 8% (webappanalyzer) and 14% (Recog), mostly SaaS and marketing names that
+  can't be run in a lab.
+- **Library now:** 1,050 products, 1,958 rules (2,102 built), 636 CPEs, all in the NVD dictionary. Basis: 383 `lab`,
+  245 `source`, 188 `npm`, 717 `docs`, 44 `observed`, 381 `unrecorded`. Overlap passes 3 to 5 confirmed every finding
+  on the new rules (`docs/reports/overlap-review-*-2026-12-13.md`).
+- **Gaps:** 7 products have no detection rule of their own (`tephra stats` lists them). Node.js and Spring Framework
+  are only ever implied. Cisco IMC, Cisco ISE, Dell PowerEdge, Konica Minolta MFPs and Polycom phones have no
+  primary evidence we can get (no image, source or vendor document showing a response). 419 products have no vendor
+  name yet: the NVD dictionary names a vendor only for products with a CPE, and those have one.
 
 ## Decisions (Ben's)
 
@@ -110,3 +122,5 @@ and a vendoring path with a checksum check. What the seed is and is not:
   first `tephra-v*` tag); Geophone's sidecar next.
 - **P2 content:** the Xenolith-ordered list, the 191 checklist names in the inventory report, the 44 queued version
   rules, and edge version rules, which need the appliances' own images (published hash tables are third-party data).
+- **More lab images:** further hold-out rounds from unused official images and ghcr.io (the LinuxServer.io catalogue),
+  the main remaining source of self-hosted products with lab evidence (`docs/reports/gap-2026-12-13.md`).

@@ -1,0 +1,33 @@
+{
+ "id": "cratedb",
+ "name": "CrateDB",
+ "vendor": "Crate.io",
+ "kind": "app",
+ "category": "Database",
+ "roles": [
+  "data-store"
+ ],
+ "cpe": [
+  "cpe:2.3:a:cratedb:cratedb"
+ ],
+ "website": "https://cratedb.com/",
+ "implies": [
+  "java"
+ ],
+ "rules": [
+  {
+   "id": "cratedb:1",
+   "field": "body",
+   "match": "^\\{[\\t\\n\\f\\r ]+\\\"ok\\\" : true,[\\t\\n\\f\\r ]+\\\"status\\\" : 200,[\\t\\n\\f\\r ]+\\\"name\\\" : \\\"[^\\\"]*\\\",[\\t\\n\\f\\r ]+\\\"cluster_name\\\" : \\\"[^\\\"]*\\\",[\\t\\n\\f\\r ]+\\\"version\\\" : \\{[\\t\\n\\f\\r ]+\\\"number\\\" : \\\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\\\"",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (hold-out run 2): mirror.gcr.io/library/crate@sha256:9503ed5b7d09c585ddbf01b3b44622e31e5fe84c32b76561c65c29715b339401 run with -Cdiscovery.type=single-node, plain GET on loopback: the HTTP endpoint (port 4200) answers / with JSON starting {\"ok\" : true, \"status\" : 200, \"name\" : \"<node>\", \"cluster_name\" : \"crate\", \"version\" : {\"number\" : \"6.5.2\", ...}; Elasticsearch's root response has no \"ok\" field since 1.0 and CrateDB's has no tagline",
+   "examples": [
+    {
+     "value": "{\n  \"ok\" : true,\n  \"status\" : 200,\n  \"name\" : \"node-1\",\n  \"cluster_name\" : \"crate\",\n  \"version\" : {\n    \"number\" : \"6.5.2\",",
+     "version": "6.5.2"
+    }
+   ]
+  }
+ ]
+}

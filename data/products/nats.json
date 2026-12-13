@@ -1,0 +1,26 @@
+{
+ "id": "nats",
+ "name": "NATS Server",
+ "vendor": "Linux Foundation",
+ "kind": "app",
+ "category": "Message broker",
+ "cpe": [
+  "cpe:2.3:a:linuxfoundation:nats-server"
+ ],
+ "website": "https://nats.io/",
+ "rules": [
+  {
+   "id": "nats:1",
+   "field": "body",
+   "match": "<link rel=\\\"shortcut icon\\\" href=\\\"https://nats\\.io/favicon\\.ico\\\">",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/nats@sha256:6d7d130826bfe0aab94096ad635de3475b963b128e0a5788ba84fe9f76c51961 run with its defaults, plain GET on loopback: the monitoring endpoint (port 8222) answers an HTML index whose head is <link rel=\"shortcut icon\" href=\"https://nats.io/favicon.ico\">",
+   "examples": [
+    {
+     "value": "<link rel=\"shortcut icon\" href=\"https://nats.io/favicon.ico\">"
+    }
+   ]
+  }
+ ]
+}

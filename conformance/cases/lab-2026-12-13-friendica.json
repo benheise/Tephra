@@ -1,0 +1,259 @@
+{
+ "name": "lab-2026-12-13-friendica",
+ "source": "Tephra lab 2026-12-13: mirror.gcr.io/library/friendica@sha256:8dcdec007cd31b706335695bad942c8c92ae726f27d82678eaef2f421e8d811d, plain GET of /install on loopback",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1/install",
+  "status": 200,
+  "headers": [
+   [
+    "Date",
+    "Sun, 13 Dec 2026 00:50:59 GMT"
+   ],
+   [
+    "Server",
+    "Apache/2.4.71 (Debian)"
+   ],
+   [
+    "X-Powered-By",
+    "PHP/8.4.28"
+   ],
+   [
+    "X-Account-Management-Status",
+    "none"
+   ],
+   [
+    "Vary",
+    "Accept-Language,Accept-Encoding"
+   ],
+   [
+    "X-Friendica-Version",
+    "2026.05"
+   ],
+   [
+    "X-Content-Type-Options",
+    "nosniff"
+   ],
+   [
+    "X-XSS-Protection",
+    "1; mode=block"
+   ],
+   [
+    "X-Permitted-Cross-Domain-Policies",
+    "none"
+   ],
+   [
+    "X-Frame-Options",
+    "sameorigin"
+   ],
+   [
+    "X-RESPONSE-TYPE",
+    "html"
+   ],
+   [
+    "Transfer-Encoding",
+    "chunked"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html itemscope itemtype=\"http://schema.org/Blog\" lang=\"en-gb\">\n<head>\n  <title>Install | Friendica Social Network</title>\n  <script>var baseurl=\"http://127.0.0.1:24009\";</script>\n  <meta http-equiv=\"Content-Type\" content=\"text/html;charset=utf-8\" />\n<base href=\"http://127.0.0.1:24009/\" />\n<meta name=\"generator\" content=\"Friendica 2026.05\" />\n<link rel=\"stylesheet\" href=\"view/global.css?v=2026.05\" type=\"text/css\" media=\"all\" />\n<link rel=\"stylesheet\" href=\"view/asset/jquery-colorbox/example5/colorbox.css?v=2026.05\" type=\"text/css\" media=\"screen\" />\n<link rel=\"stylesheet\" href=\"view/asset/jgrowl/jquery.jgrowl.min.css?v=2026.05\" type=\"text/css\" media=\"screen\" />\n<link rel=\"stylesheet\" href=\"view/asset/jquery-datetimepicker/build/jquery.datetimepicker.min.css?v=2026.05\" type=\"text/css\" media=\"screen\" />\n<link rel=\"stylesheet\" href=\"view/asset/perfect-scrollbar/dist/css/perfect-scrollbar.min.css?v=2026.05\" type=\"text/css\" media=\"screen\" />\n<link rel=\"stylesheet\" href=\"view/js/fancybox/jquery.fancybox.min.css?v=2026.05\" type=\"text/css\" media=\"screen\" />\n\n\t<link rel=\"stylesheet\" href=\"http://127.0.0.1:24009/view/install/style.css?v=2026.05\" type=\"text/css\" media=\"screen\" />\n\n<link rel=\"icon\" href=\"images/friendica.svg\" />\n<link rel=\"apple-touch-icon\" href=\"images/friendica-192.png\"/>\n\n<meta name=\"apple-mobile-web-app-capable\" content=\"yes\" />\n<link rel=\"manifest\" href=\"http://127.0.0.1:24009/manifest\" />\n<script>\n// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat\n// Prevents links to switch to Safari in a home screen app - see https://gist.github.com/irae/1042167\n(function(a,b,c){if(c in b&&b[c]){var d,e=a.location,f=/^(a|html)$/i;a.addEventListener(\"click\",function(a){d=a.target;while(!f.test(d.nodeName))d=d.parentNode;\"href\"in d&&(chref=d.href).replace(\"http://127.0.0.1:24009/\", \"\").replace(e.href,\"\").indexOf(\"#\")&&(!/^[a-z\\+\\.\\-]+:/i.test(chref)||chref.indexOf(e.protocol+\"//\"+e.host)===0)&&(a.preventDefault(),e.href=d.href)},!1)}})(document,window.navigator,\"standalone\");\n// |license-end\n</script>\n\n<link rel=\"search\"\n         href=\"http://127.0.0.1:24009/opensearch\"\n         type=\"application/opensearchdescription+xml\"\n         title=\"Search in Friendica\" />\n\n<!--[if IE]>\n<script type=\"text/javascript\" src=\"https://html5shiv.googlecode.com/svn/trunk/html5.js?v=2026.05\"></script>\n<![endif]-->\n<script type=\"text/javascript\" src=\"view/js/modernizr.js?v=2026.05\"></script>\n<script type=\"text/javascript\" src=\"view/asset/jquery/dist/jquery.min.js?v=2026.05\"></script>\n<script type=\"text/javascript\" src=\"view/js/jquery.textinputs.js?v=2026.05\"></script>\n<script type=\"text/javascript\" src=\"view/asset/jquery-textcomplete/dist/jquery.textcomplete.min.js?v=2026.05\"></script>\n<script type=\"text/javascript\" src=\"view/js/autocomplete.js?v=2026.05\"></script>\n<script type=\"text/javascript\" src=\"view/asset/jquery-colorbox/jquery.colorbox-min.js?v=2026.05\"></script>\n<script type=\"text/javascript\" src=\"view/asset/jgrowl/jquery.jgrowl.min.js?v=2026.05\"></script>\n<script type=\"text/javascript\" src=\"view/asset/jquery-datetimepicker/build/jquery.datetimepicker.full.min.js?v=2026.05\"></script>\n<script type=\"text/javascript\" src=\"view/asset/perfect-scrollbar/dist/js/perfect-scrollbar.jquery.min.js?v=2026.05\"></script>\n<script type=\"text/javascript\" src=\"view/asset/imagesloaded/imagesloaded.pkgd.min.js?v=2026.05\"></script>\n<script type=\"text/javascript\" src=\"view/asset/base64/base64.min.js?v=2026.05\"></script>\n<script type=\"text/javascript\" src=\"view/asset/dompurify/dist/purify.min.js?v=2026.05\"></script>\n<script type=\"text/javascript\" src=\"view/js/fancybox/jquery.fancybox.min.js?v=2026.05\"></script>\n<script type=\"text/javascript\" src=\"view/js/fancybox/fancybox.config.js?v=2026.05\"></script>\n<script type=\"text/javascript\" src=\"view/js/vanillaEmojiPicker/vanillaEmojiPicker.min.js?v=2026.05\"></script>\n<script>\nwindow.onload = function(){\n\tnew EmojiPicker({\n\t\ttrigger: [\n\t\t\t{\n\t\t\t\tselector: '.emojis-post',\n\t\t\t\tinsertInto: ['#comment-edit-text-0', '#profile-jot-text']\n\t\t\t},\n\t\t\t{\n\t\t\t\tselector: '.emojis',\n\t\t\t\tinsertInto: ['.comment-edit-text-full']\n\t\t\t}\n\t\t],\n\t\tcloseButton: true\n\t});\n};\n</script>\n<script type=\"text/javascript\">\n\tconst updateContent = 0;\n\tconst localUser = false;\n</script>\n<script type=\"text/javascript\" src=\"view/js/main.js?v=2026.05\"></script>\n<script>\n\t// Lifted from https://css-tricks.com/snippets/jquery/move-cursor-to-end-of-textarea-or-input/\n    jQuery.fn.putCursorAtEnd = function() {\n        return this.each(function() {\n            // Cache references\n            var $el = $(this),\n                el = this;\n\n            // Only focus if input isn't already\n            if (!$el.is(\":focus\")) {\n                $el.focus();\n            }\n\n            // If this function exists... (IE 9+)\n            if (el.setSelectionRange) {\n                // Double the length because Opera is inconsistent about whether a carriage return is one character or two.\n                var len = $el.val().length * 2;\n\n                // Timeout seems to be required for Blink\n                setTimeout(function() {\n                    el.setSelectionRange(len, len);\n                }, 1);\n            } else {\n                // As a fallback, replace the contents with itself\n                // Doesn't work in Chrome, but Chrome supports setSelectionRange\n                $el.val($el.val());\n            }\n\n            // Scroll to the bottom, in case we're in a tall textarea\n            // (Necessary for Firefox and Chrome)\n            this.scrollTop = 999999;\n        });\n    };\n\n\tfunction confirmDelete() { return confirm(\"\"); }\n\tfunction commentExpand(id) {\n\t\t$(\"#comment-edit-text-\" + id).putCursorAtEnd();\n\t\t$(\"#comment-edit-text-\" + id).addClass(\"comment-edit-text-full\");\n\t\t$(\"#comment-edit-text-\" + id).removeClass(\"comment-edit-text-empty\");\n\t\t$(\"#mod-cmnt-wrap-\" + id).show();\n\t\topenMenu(\"comment-edit-submit-wrapper-\" + id);\n\t\treturn true;\n\t}\n\tfunction commentOpen(obj,id) {\n\t\tif (obj.value == \"\") {\n\t\t\t$(\"#comment-edit-text-\" + id).addClass(\"comment-edit-text-full\");\n\t\t\t$(\"#comment-edit-text-\" + id).removeClass(\"comment-edit-text-empty\");\n\t\t\t$(\"#mod-cmnt-wrap-\" + id).show();\n\t\t\topenMenu(\"comment-edit-submit-wrapper-\" + id);\n\t\t\treturn true;\n\t\t}\n\t\treturn false;\n\t}\n\tfunction commentClose(obj,id) {\n\t\tif (obj.value == \"\") {\n\t\t\t$(\"#comment-edit-text-\" + id).removeClass(\"comment-edit-text-full\");\n\t\t\t$(\"#comment-edit-text-\" + id).addClass(\"comment-edit-text-empty\");\n\t\t\t$(\"#mod-cmnt-wrap-\" + id).hide();\n\t\t\tcloseMenu(\"comment-edit-submit-wrapper-\" + id);\n\t\t\treturn true;\n\t\t}\n\t\treturn false;\n\t}\n\n\tfunction commentInsert(obj,id) {\n\t\tvar tmpStr = $(\"#comment-edit-text-\" + id).val();\n\t\tif (tmpStr == \"\") {\n\t\t\t$(\"#comment-edit-text-\" + id).addClass(\"comment-edit-text-full\");\n\t\t\t$(\"#comment-edit-text-\" + id).removeClass(\"comment-edit-text-empty\");\n\t\t\topenMenu(\"comment-edit-submit-wrapper-\" + id);\n\t\t}\n\t\tvar ins = $(obj).html();\n\t\tins = ins.replace(\"&lt;\",\"<\");\n\t\tins = ins.replace(\"&gt;\",\">\");\n\t\tins = ins.replace(\"&amp;\",\"&\");\n\t\tins = ins.replace(\"&quot;\",\"\\\"\");\n\t\t$(\"#comment-edit-text-\" + id).val(tmpStr + ins);\n\t}\n\n\tfunction showHideCommentBox(id) {\n\t\tif ($(\"#comment-edit-form-\" + id).is(\":visible\")) {\n\t\t\t$(\"#comment-edit-form-\" + id).hide();\n\t\t} else {\n\t\t\t$(\"#comment-edit-form-\" + id).show();\n\t\t}\n\t}\n</script>\n</head>\n<body>\n\t\t<aside></aside>\n\t<section>\n\t\t<h1><img width=\"32\" height=\"32\" src=\"http://127.0.0.1:24009/images/friendica.svg\"> Friendica Communications Server - Setup</h1>\n<h2>System check</h2>\n<form  action=\"http://127.0.0.1:24009/index.php?pagename=install\" method=\"post\">\n<table>\n\t<tr><td>Command line PHP (<tt>/usr/local/bin/php</tt>) </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td></td></tr>\n\t\t<tr><td>PHP cli binary </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td>Required</td></tr>\n\t\t<tr><td>PHP register_argc_argv </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td>Required</td></tr>\n\t\t<tr><td>Apache mod_rewrite module </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td>Required</td></tr>\n\t\t<tr><td>PDO or MySQLi PHP module </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td>Required</td></tr>\n\t\t<tr><td>IntlChar PHP module </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td>Required</td></tr>\n\t\t<tr><td>XML PHP module </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td>Required</td></tr>\n\t\t<tr><td>libCurl PHP module </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td>Required</td></tr>\n\t\t<tr><td>GD graphics PHP module </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td>Required</td></tr>\n\t\t<tr><td>OpenSSL PHP module </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td>Required</td></tr>\n\t\t<tr><td>mb_string PHP module </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td>Required</td></tr>\n\t\t<tr><td>iconv PHP module </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td>Required</td></tr>\n\t\t<tr><td>POSIX PHP module </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td>Required</td></tr>\n\t\t<tr><td>Program execution functions </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td>Required</td></tr>\n\t\t<tr><td>JSON PHP module </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td>Required</td></tr>\n\t\t<tr><td>File Information PHP module </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td>Required</td></tr>\n\t\t<tr><td>GNU Multiple Precision PHP module </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td>Required</td></tr>\n\t\t<tr><td>IDN Functions PHP module </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td>Required</td></tr>\n\t\t<tr><td>ImageMagick PHP extension is installed </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td></td></tr>\n\t\t<tr><td>config/local.config.php is writable </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td></td></tr>\n\t\t<tr><td>view/smarty3 is writeable </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td>Required</td></tr>\n\t\t<tr><td>No TLS detected </td><td>\n\t\t\t\t\t\t<img src=\"http://127.0.0.1:24009/view/install/yellow.png\" alt=\"Optional requirement not satisfied\">\n\t\t\t\t</td><td></td></tr>\n\t\t<tr><td class=\"help\" colspan=\"3\">\n\t\t<blockquote>Failed to detect TLS that secures the communication between the browser and the new Friendica server. It's highly encouraged using Friendica only over a secure connection as sensitive information like passwords will be transmitted. Please ensure that the connection to the server is secure.</blockquote>\n\t\t\t</td></tr>\n\t\t<tr><td>Generate encryption keys </td><td>\n\t\t\t<img src=\"http://127.0.0.1:24009/view/install/green.png\" alt=\"OK\">\n\t\t</td><td>Required</td></tr>\n\t\t<tr><td>URL rewrite is working </td><td>\n\t\t\t\t\t\t<img src=\"http://127.0.0.1:24009/view/install/yellow.png\" alt=\"Optional requirement not satisfied\">\n\t\t\t\t</td><td></td></tr>\n\t\t<tr><td class=\"help\" colspan=\"3\">\n\t\t<blockquote>Url rewrite in .htaccess seems not working. Make sure you copied .htaccess-dist to .htaccess.<br />In some situations like running inside a container, you can skip this error.</blockquote>\n\t\t\t\t<div class=\"error_header\"><b>Error message from Curl while fetching<br><a href=\"\"></a></b></div>\n\t\t<blockquote></blockquote>\n\t\t\t</td></tr>\n\t</table>\n\n\n\t<input type=\"hidden\" name=\"pass\" value=\"2\">\n\t<input type=\"submit\" value=\"Next\">\n</form>\n\t\t<div id=\"pause\"></div> <!-- The pause/resume Ajax indicator -->\n\t\t<div id=\"page-footer\"></div>\n\t</section>\n\t<right_aside></right_aside>\n\t<footer></footer>\n</body>\n</html>\n"
+ },
+ "require": {
+  "friendica": "2026.05"
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:date": [
+   "Sun, 13 Dec 2026 00:50:59 GMT"
+  ],
+  "header:server": [
+   "Apache/2.4.71 (Debian)"
+  ],
+  "header:transfer-encoding": [
+   "chunked"
+  ],
+  "header:vary": [
+   "Accept-Language,Accept-Encoding"
+  ],
+  "header:x-account-management-status": [
+   "none"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "header:x-frame-options": [
+   "sameorigin"
+  ],
+  "header:x-friendica-version": [
+   "2026.05"
+  ],
+  "header:x-permitted-cross-domain-policies": [
+   "none"
+  ],
+  "header:x-powered-by": [
+   "PHP/8.4.28"
+  ],
+  "header:x-response-type": [
+   "html"
+  ],
+  "header:x-xss-protection": [
+   "1; mode=block"
+  ],
+  "link": [
+   "view/global.css?v=2026.05",
+   "view/asset/jquery-colorbox/example5/colorbox.css?v=2026.05",
+   "view/asset/jgrowl/jquery.jgrowl.min.css?v=2026.05",
+   "view/asset/jquery-datetimepicker/build/jquery.datetimepicker.min.css?v=2026.05",
+   "view/asset/perfect-scrollbar/dist/css/perfect-scrollbar.min.css?v=2026.05",
+   "view/js/fancybox/jquery.fancybox.min.css?v=2026.05",
+   "http://127.0.0.1:24009/view/install/style.css?v=2026.05"
+  ],
+  "meta:apple-mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:content-type": [
+   "text/html;charset=utf-8"
+  ],
+  "meta:generator": [
+   "Friendica 2026.05"
+  ],
+  "script": [
+   "view/js/modernizr.js?v=2026.05",
+   "view/asset/jquery/dist/jquery.min.js?v=2026.05",
+   "view/js/jquery.textinputs.js?v=2026.05",
+   "view/asset/jquery-textcomplete/dist/jquery.textcomplete.min.js?v=2026.05",
+   "view/js/autocomplete.js?v=2026.05",
+   "view/asset/jquery-colorbox/jquery.colorbox-min.js?v=2026.05",
+   "view/asset/jgrowl/jquery.jgrowl.min.js?v=2026.05",
+   "view/asset/jquery-datetimepicker/build/jquery.datetimepicker.full.min.js?v=2026.05",
+   "view/asset/perfect-scrollbar/dist/js/perfect-scrollbar.jquery.min.js?v=2026.05",
+   "view/asset/imagesloaded/imagesloaded.pkgd.min.js?v=2026.05",
+   "view/asset/base64/base64.min.js?v=2026.05",
+   "view/asset/dompurify/dist/purify.min.js?v=2026.05",
+   "view/js/fancybox/jquery.fancybox.min.js?v=2026.05",
+   "view/js/fancybox/fancybox.config.js?v=2026.05",
+   "view/js/vanillaEmojiPicker/vanillaEmojiPicker.min.js?v=2026.05",
+   "view/js/main.js?v=2026.05"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Install | Friendica Social Network"
+  ],
+  "url": [
+   "http://127.0.0.1/install"
+  ]
+ },
+ "expect": [
+  {
+   "product": "apache-httpd",
+   "version": "2.4.71",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:apache:http_server:2.4.71:*:*:*:*:*:*:*",
+    "cpe:2.3:a:oracle:http_server:2.4.71:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "apache-httpd:1",
+    "apache-httpd:2"
+   ]
+  },
+  {
+   "product": "debian-linux",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 70,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:o:debian:debian_linux:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "debian-linux:1"
+   ]
+  },
+  {
+   "product": "friendica",
+   "version": "2026.05",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:friendica:friendica:2026.05:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "friendica:1"
+   ]
+  },
+  {
+   "product": "imagesloaded",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "imagesloaded:2"
+   ]
+  },
+  {
+   "product": "jquery",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:7"
+   ]
+  },
+  {
+   "product": "modernizr",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "modernizr:3"
+   ]
+  },
+  {
+   "product": "php",
+   "version": "8.4.28",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:php:php:8.4.28:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "php:1",
+    "php:5"
+   ]
+  }
+ ]
+}

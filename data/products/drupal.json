@@ -96,6 +96,19 @@
    "legacy": [
     "hinterland:b:c-drupal"
    ]
+  },
+  {
+   "id": "drupal:11",
+   "field": "favicon.md5",
+   "match": "^fe22dd2bb09daccf58256611ac491469$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/drupal@sha256:eb565ffb4449db2e5d2c21df6acc5de33c3c6dee74c3a2a4991467878d8c0d49 run with its defaults, plain GET on loopback: GET /core/misc/favicon.ico returns the product's own icon (5430 bytes, MD5 fe22dd2bb09daccf58256611ac491469, SHA-256 299a899d58416e84ead0d75af019bd1d6a7c12d931372e16b0d2fee5cfb74f7b)",
+   "examples": [
+    {
+     "value": "fe22dd2bb09daccf58256611ac491469"
+    }
+   ]
   }
  ]
 }

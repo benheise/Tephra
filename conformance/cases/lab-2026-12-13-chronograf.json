@@ -1,0 +1,141 @@
+{
+ "name": "lab-2026-12-13-chronograf",
+ "source": "Tephra lab 2026-12-13: mirror.gcr.io/library/chronograf@sha256:4392c52304c40ea5256fb81a26292be0caee8d91439b93bcae935c03a18daa8a, plain GET of / on loopback",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1/",
+  "status": 200,
+  "headers": [
+   [
+    "Accept-Ranges",
+    "bytes"
+   ],
+   [
+    "Cache-Control",
+    "public, max-age=3600"
+   ],
+   [
+    "Content-Length",
+    "305"
+   ],
+   [
+    "Content-Security-Policy",
+    "script-src 'self'; object-src 'self'"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "Cross-Origin-Resource-Policy",
+    "same-origin"
+   ],
+   [
+    "Etag",
+    "kHrjqXho8q8f8M6gp37jgohqIT4="
+   ],
+   [
+    "Vary",
+    "Accept-Encoding"
+   ],
+   [
+    "X-Chronograf-Version",
+    "1.11.9"
+   ],
+   [
+    "X-Content-Type-Options",
+    "nosniff"
+   ],
+   [
+    "X-Frame-Options",
+    "SAMEORIGIN"
+   ],
+   [
+    "X-Xss-Protection",
+    "1; mode=block"
+   ],
+   [
+    "Date",
+    "Sun, 13 Dec 2026 00:45:17 GMT"
+   ]
+  ],
+  "body": "<!DOCTYPE html><link rel=stylesheet href=/ui.f8bbc9c4.css><meta http-equiv=Content-type content=\"text/html; charset=utf-8\"><title>Chronograf</title><link rel=\"icon shortcut\" href=/favicon.70d63073.ico><body>\n  <div id=react-root data-basepath></div>\n  <script type=module src=/ui.640e5b2d.js></script>\n\n\n\n"
+ },
+ "require": {
+  "chronograf": ""
+ },
+ "extracted": {
+  "header:accept-ranges": [
+   "bytes"
+  ],
+  "header:cache-control": [
+   "public, max-age=3600"
+  ],
+  "header:content-length": [
+   "305"
+  ],
+  "header:content-security-policy": [
+   "script-src 'self'; object-src 'self'"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:cross-origin-resource-policy": [
+   "same-origin"
+  ],
+  "header:date": [
+   "Sun, 13 Dec 2026 00:45:17 GMT"
+  ],
+  "header:etag": [
+   "kHrjqXho8q8f8M6gp37jgohqIT4="
+  ],
+  "header:vary": [
+   "Accept-Encoding"
+  ],
+  "header:x-chronograf-version": [
+   "1.11.9"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "header:x-frame-options": [
+   "SAMEORIGIN"
+  ],
+  "header:x-xss-protection": [
+   "1; mode=block"
+  ],
+  "link": [
+   "/ui.f8bbc9c4.css"
+  ],
+  "meta:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "script": [
+   "/ui.640e5b2d.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Chronograf"
+  ],
+  "url": [
+   "http://127.0.0.1/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "chronograf",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "chronograf:1"
+   ]
+  }
+ ]
+}

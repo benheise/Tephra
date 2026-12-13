@@ -64,6 +64,32 @@
    "legacy": [
     "hinterland:b:kong-srv"
    ]
+  },
+  {
+   "id": "kong:6",
+   "field": "title",
+   "match": "^Kong Manager OSS$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/kong@sha256:68befe568d7fa6b97106cce18c619659529a065c6ae9d7717b77e906bf216e9e run with its defaults, plain GET on loopback: with KONG_DATABASE=off the Manager GUI (port 8002) has <title>Kong Manager OSS</title>",
+   "examples": [
+    {
+     "value": "Kong Manager OSS"
+    }
+   ]
+  },
+  {
+   "id": "kong:7",
+   "field": "favicon.md5",
+   "match": "^75057c7f7a2d7700082604517ef374ee$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/kong@sha256:68befe568d7fa6b97106cce18c619659529a065c6ae9d7717b77e906bf216e9e run with its defaults, plain GET on loopback: GET /favicon.ico returns the product's own icon (32038 bytes, MD5 75057c7f7a2d7700082604517ef374ee, SHA-256 c6a8ab826ef85f8a268d21cbeb6692afcaeac9e490071860acd3264701e48dde)",
+   "examples": [
+    {
+     "value": "75057c7f7a2d7700082604517ef374ee"
+    }
+   ]
   }
  ]
 }

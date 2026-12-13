@@ -1,0 +1,109 @@
+{
+ "name": "lab-2026-12-13-hold-orientdb",
+ "source": "Tephra lab 2026-12-13 (hold-out run): mirror.gcr.io/library/orientdb@sha256:64a212b2001e601c38d52cebf15d799def2a6fedd1666e96498704f6268ed1a0, plain GET of / on loopback",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:23002/",
+  "status": 200,
+  "headers": [
+   [
+    "Cache-Control",
+    "no-cache, no-store, max-age=0, must-revalidate\\r\\nPragma: no-cache"
+   ],
+   [
+    "Date",
+    "Sun, 13 Dec 2026 02:02:07 UTC"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "Server",
+    "OrientDB"
+   ],
+   [
+    "Content-Security-Policy",
+    "frame-ancestors 'none'"
+   ],
+   [
+    "Content-Transfer-Encoding",
+    "binary"
+   ]
+  ],
+  "body": "<!--\n    ~ /*\n    ~  *  Copyright 2014 Orient Technologies LTD (info(at)orientechnologies.com)\n    ~  *\n    ~  *  Licensed under the Apache License, Version 2.0 (the \"License\");\n    ~  *  you may not use this file except in compliance with the License.\n    ~  *  You may obtain a copy of the License at\n    ~  *\n    ~  *       http://www.apache.org/licenses/LICENSE-2.0\n    ~  *\n    ~  *  Unless required by applicable law or agreed to in writing, software\n    ~  *  distributed under the License is distributed on an \"AS IS\" BASIS,\n    ~  *  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n    ~  *  See the License for the specific language governing permissions and\n    ~  *  limitations under the License.\n    ~  *\n    ~  * For more information: http://www.orientechnologies.com\n    ~  */\n    -->\n\n <!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\n <html>\n <head>\n <title>Redirecting to OrientDB Studio...</title>\n <meta name=\"title\" content=\"Document | DBMS | Database | Java | Studio\" />\n <meta name=\"description\" content=\"OrientDB Studio\" />\n <meta http-equiv=\"refresh\" content=\"0;URL=/studio/index.html\">\n <style type=\"text/css\">\n body {\n     font-size: 9pt;\n     font-family: Arial;\n }\n </style>\n </head>\n <body>Redirecting to OrientDB Studio...\n </body>\n </html>\n"
+ },
+ "require": {
+  "orientdb": ""
+ },
+ "extracted": {
+  "header:cache-control": [
+   "no-cache, no-store, max-age=0, must-revalidate\\r\\nPragma: no-cache"
+  ],
+  "header:content-security-policy": [
+   "frame-ancestors 'none'"
+  ],
+  "header:content-transfer-encoding": [
+   "binary"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:date": [
+   "Sun, 13 Dec 2026 02:02:07 UTC"
+  ],
+  "header:server": [
+   "OrientDB"
+  ],
+  "meta:description": [
+   "OrientDB Studio"
+  ],
+  "meta:refresh": [
+   "0;URL=/studio/index.html"
+  ],
+  "meta:title": [
+   "Document | DBMS | Database | Java | Studio"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Redirecting to OrientDB Studio..."
+  ],
+  "url": [
+   "http://127.0.0.1:23002/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "orientdb",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:orientdb:orientdb:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:sap:orientdb:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [
+    "data-store"
+   ],
+   "tags": [],
+   "rules": [
+    "orientdb:1",
+    "orientdb:2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "name": "lab-2026-12-13-websphere-liberty",
+ "source": "Tephra lab 2026-12-13: mirror.gcr.io/library/websphere-liberty@sha256:4be0de404383d5600c4b915cb5738d1a31598adec6ebd8c73331e710956e988d, plain GET of / on loopback",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1/",
+  "status": 200,
+  "headers": [
+   [
+    "Cache-Control",
+    "max-age=604800"
+   ],
+   [
+    "Connection",
+    "Close"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=UTF-8"
+   ],
+   [
+    "Content-Length",
+    "13286"
+   ],
+   [
+    "Date",
+    "Sun, 13 Dec 2026 01:19:43 GMT"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\r\n<html lang=\"en\" xml:lang=\"en\">\r\n<head>\r\n<meta charset=\"utf-8\" name=\"viewport\"\r\n\tcontent=\"width=device-width,initial-scale=1.0\">\r\n<!--title data-externalizedString=\"WELCOME_TITLE\"></title-->\r\n<title>WebSphere Liberty 26.0.0.11</title>\r\n<style>\r\n@font-face {\r\n\tfont-family: IBMPlexSans-Medium;\r\n\tsrc: url('fonts/IBMPlexSans-Medium.woff');\r\n}\r\n\r\n@font-face {\r\n\tfont-family: IBMPlexSans-ExtraLight;\r\n\tsrc: url('fonts/IBMPlexSans-ExtraLight.woff');\r\n}\r\n\r\n@font-face {\r\n\tfont-family: IBMPlexSans;\r\n\tsrc: url('fonts/IBMPlexSans-Regular.woff');\r\n}\r\n\r\nbody {\r\n\tcolor: white;\r\n\tdisplay: block;\r\n\tbackground-color: #4178BE;\r\n\tfont-family: IBMPlexSans, Helvetica, Arial, sans-serif;\r\n\tfont-size: 1rem;\r\n\tfont-weight: 100;\r\n\theight: 100%;\r\n\tmargin: 0px;\r\n\tpadding: 0px;\r\n\tposition: absolute;\r\n\ttop: 0px;\r\n\twidth: 100%;\r\n\tz-index: 1;\r\n}\r\n\r\na {\r\n\tcolor: inherit;\r\n}\r\n\r\na:hover {\r\n\tcursor: pointer;\r\n\topacity: 0.85;\r\n}\r\n\r\na:active {\r\n\topacity: 0.7;\r\n}\r\n\r\narticle {\r\n\tmargin-left: 75px;\r\n\tmargin-right: 75px;\r\n\tmax-width: 1200px;\r\n}\r\n\r\nh1 {\r\n\tcolor: white;\r\n\tfont-size: 3.125rem;\r\n\tfont-weight: lighter;\r\n\tfont-family: IBMPlexSans-Medium;\r\n\tmargin: 0px;\r\n\ttext-align: left;\r\n\tline-height: 65px;\r\n\tpadding-top: 20px;\r\n}\r\n\r\nh2 {\r\n\tcolor: white;\r\n\tfont-size: 1.5625rem;\r\n\tfont-weight: lighter;\r\n\tfont-family: IBMPlexSans-ExtraLight;\r\n\tline-height: 2.2rem;\r\n\tmargin: 0px;\r\n\ttext-align: left;\r\n}\r\n\r\nh3 {\r\n\tfont-size: 1.0625rem;\r\n\tfont-weight: lighter;\r\n\tfont-family: IBMPlexSans-Medium;\r\n\tline-height: 1.7rem;\r\n\tmargin: 0px;\r\n\ttext-align: left;\r\n}\r\n\r\np {\r\n\tmargin-bottom: 40px;\r\n}\r\n\r\nhr {\r\n\tbackground-color: white;\r\n\tborder: 0px;\r\n\theight: 1px;\r\n\tmargin: 20px 0px 28px 0px;\r\n\twidth: 70px;\r\n}\r\n\r\nsection, footer {\r\n\tposition: relative;\r\n\twidth: 100%;\r\n\tz-index: 5;\r\n}\r\n\r\nul {\r\n\tdisplay: block;\r\n\tlist-style-type: none;\r\n\tmargin: 18px 0px 0px 0px;\r\n\tpadding: 0px;\r\n\tposition: relative;\r\n\ttext-indent: 0px;\r\n}\r\n\r\nul li {\r\n\tline-height: 1.8rem;\r\n}\r\n\r\n.background {\r\n\tbackground-color: #4178BE;\r\n\theight: 100%;\r\n\tmax-height: 700px;\r\n\tleft: 0px;\r\n\tposition: fixed;\r\n\ttop: 0px;\r\n\twidth: 100%;\r\n\tz-index: 4;\r\n}\r\n\r\n.bolded {\r\n\tfont-weight: 600;\r\n}\r\n\r\n#welcome-section {\r\n\tmargin: 75px 0px 0px 0px;\r\n}\r\n\r\n#welcome-section .libertyLogoImg {\r\n\tfloat: right;\r\n\theight: 170px;\r\n\tdisplay: block;\r\n\tpadding: 35px 0px 0px 0px;\r\n}\r\n\r\n#welcome-section .olContainer {\r\n\tpadding: 20px 0 40px 0;\r\n}\r\n\r\n#welcome-section .openLibertyImg {\r\n\twidth: 159px;\r\n\theight: 35px;\r\n\tvertical-align: middle;\r\n\tpadding-bottom: 8px;\r\n}\r\n\r\n#welcome-section .builtOn {\r\n\tfont-family: IBMPlexSans-ExtraLight;\r\n\tfont-size: 1.0625rem;\r\n\tvertical-align: middle;\r\n}\r\n\r\n#welcome-section h3 {\r\n\tdisplay: inline-block;\r\n\tfont-family: IBMPlexSans-ExtraLight;\r\n}\r\n\r\n#welcome-section button {\r\n\tcolor: white;\r\n\tfont-family: IBMPlexSans-ExtraLight;\r\n\tfont-weight: lighter;\r\n\tmargin-top: 10px;\r\n\tpadding: 0px;\r\n}\r\n\r\n#welcome-section button:hover {\r\n\tcursor: pointer;\r\n\topacity: 0.8;\r\n}\r\n\r\n#welcome-section button:active {\r\n\topacity: 0.6;\r\n}\r\n\r\n#resources {\r\n\tbackground-color: #2A4E7B;\r\n\tmargin: 48px 0px 0px 0px;\r\n}\r\n\r\n#resources article {\r\n\tpadding: 50px 0px 55px 0px;\r\n}\r\n\r\nfooter {\r\n\tbackground-color: #152935;\r\n\tdisplay: block;\r\n\tmargin: 0px;\r\n\tbox-shadow: 0 100vh 0 100vh #152935;\r\n}\r\n\r\nfooter article {\r\n\tpadding: 50px 0px 65px 0px;\r\n}\r\n\r\nfooter img {\r\n\tdisplay: inline-block;\r\n\topacity: 0.5;\r\n\twidth: 90px;\r\n}\r\n\r\nfooter p {\r\n\tdisplay: inline-block;\r\n\tfont-size: 0.7rem;\r\n\tpadding: 0px 50px;\r\n\tmax-width: 700px;\r\n\topacity: 0.5;\r\n}\r\n\r\nbutton {\r\n\tbackground: none;\r\n\tborder: 0px;\r\n}\r\n\r\n.right-carrot {\r\n\tborder-right: 2px solid;\r\n\tborder-top: 2px solid;\r\n\tdisplay: inline-block;\r\n\theight: 15px;\r\n\tmargin-bottom: -2px;\r\n\twidth: 15px;\r\n\t-ms-transform: rotate(45deg);\r\n\t-webkit-transform: rotate(45deg);\r\n\ttransform: rotate(45deg);\r\n}\r\n\r\n#update-banner {\r\n\tbackground-color: #F8CD00;\r\n\tbox-shadow: 0px 1px 3px #00649D;\r\n\tdisplay: block;\r\n\tfloat: left;\r\n\tmargin: 0px auto;\r\n\tmax-width: 1200px;\r\n\topacity: 0.98;\r\n\tposition: fixed;\r\n\twidth: 100%;\r\n\tz-index: 50;\r\n}\r\n\r\n#banner-container {\r\n\tleft: 0px;\r\n\tmargin-left: 56px;\r\n\twidth: calc(100% - 100px);\r\n}\r\n\r\n.banner-text {\r\n\tcolor: #25334F;\r\n\tdisplay: inline-block;\r\n\tfloat: left;\r\n\tfont-weight: lighter;\r\n\tmargin: 15px auto;\r\n\tletter-spacing: 0.2px;\r\n\tpadding: 2px 20px 0px 20px;\r\n\tposition: relative;\r\n\ttext-align: left;\r\n\twidth: 100%;\r\n\tfont-size: 0.875rem;\r\n}\r\n\r\n.banner-downloadLink {\r\n\tmargin-left: 5px;\r\n}\r\n\r\na.banner-downloadLink {\r\n\tcolor: #25334F;\r\n}\r\n\r\n.x-close {\r\n\tcursor: pointer;\r\n\tdisplay: inline-block;\r\n\theight: 23px;\r\n\tposition: absolute;\r\n\tright: 20px;\r\n\ttop: 15px;\r\n\twidth: 23px;\r\n\tz-index: 60;\r\n}\r\n\r\nbutton.x-close:hover {\r\n\topacity: 0.8;\r\n}\r\n\r\nbutton.x-close:active {\r\n\topacity: 0.6;\r\n}\r\n\r\n.x-close-right-tilt, .x-close-left-tilt {\r\n\tbackground-color: #5A6872;\r\n\theight: 13px;\r\n\tposition: absolute;\r\n\tright: 49%;\r\n\ttop: 4px;\r\n\twidth: 2px;\r\n\tz-index: 40;\r\n\t-ms-transform: rotate(45deg);\r\n\t-webkit-transform: rotate(45deg);\r\n\ttransform: rotate(45deg);\r\n}\r\n\r\n.x-close-left-tilt {\r\n\t-ms-transform: rotate(-45deg);\r\n\t-webkit-transform: rotate(-45deg);\r\n\ttransform: rotate(-45deg);\r\n}\r\n\r\n@media ( min-width : 1200px) {\r\n\tarticle {\r\n\t\tmargin-left: calc(50% - 524px);\r\n\t\twidth: 1048px;\r\n\t}\r\n\t#update-banner {\r\n\t\tleft: calc(50% - 600px);\r\n\t}\r\n}\r\n\r\n@media ( max-width : 1000px) {\r\n\tfooter p {\r\n\t\tpadding: 0px 20px;\r\n\t\tmax-width: 600px;\r\n\t}\r\n}\r\n\r\n@media (min-width : 850px) and (max-width: 898px), \r\n       (min-width : 1000px ) and (max-width: 1065px) {\r\n    article {\r\n        margin-right: 0px;\r\n    }\r\n}\r\n\r\n@media ( max-width : 850px) {\r\n\tarticle {\r\n\t\tmargin: 0px auto;\r\n\t}\r\n\tfooter p {\r\n\t\tdisplay: block;\r\n\t\tmargin: 30px auto;\r\n\t\tpadding: 0px 40px;\r\n\t\ttext-align: center;\r\n\t}\r\n\tfooter img {\r\n\t\tdisplay: block;\r\n\t\tmargin: 0px auto;\r\n\t}\r\n\th1 {\r\n\t\tfont-size: 2.441rem;\r\n\t\tpadding-top: unset;\r\n\t}\r\n\th2 {\r\n\t\tmargin-top: 8px;\r\n\t}\r\n\th1, h2, h3, ul {\r\n\t\ttext-align: center;\r\n\t}\r\n\t#resources h3 {\r\n\t\tmargin-bottom: 16px;\r\n\t}\r\n\tul {\r\n\t\twidth: calc(100% - 24px);\r\n\t}\r\n\tul li {\r\n\t\twidth: 100%;\r\n\t\tmargin: 0px;\r\n\t}\r\n\t#banner-container {\r\n\t\tmargin: 50px 0px 0px 0px;\r\n\t\twidth: calc(100% - 16px);\r\n\t}\r\n\t.banner-text {\r\n\t\tpadding: 0px 8px;\r\n\t\ttext-align: center;\r\n\t\twidth: 100%;\r\n\t}\r\n\t#welcome-section {\r\n\t\tmargin-top: 100px;\r\n\t\tmargin-bottom: 20px;\r\n\t}\r\n\t#welcome-section .olContainer {\r\n\t\ttext-align: center;\r\n\t}\r\n\t#welcome-section .libertyLogoImg {\r\n\t\tmargin: 0px auto 30px auto;\r\n\t\tfloat: unset;\r\n\t\theight: 100px;\r\n\t}\r\n\t#welcome-section .linkButton {\r\n\t\ttext-align: center;\r\n\t}\r\n\t#welcome-section button {\r\n\t\tdisplay: block;\r\n\t\tmargin: 20px auto 0px auto;\r\n\t\twidth: 215px;\r\n\t}\r\n\t#resources {\r\n\t\tmargin-top: 0px;\r\n\t}\r\n\t#resources ul {\r\n\t\twidth: auto;\r\n\t}\r\n\t#resources ul li {\r\n\t\tmargin: 0px auto;\r\n\t}\r\n\thr {\r\n\t\tmargin: 24px auto 30px auto;\r\n\t}\r\n\t.x-close-right-tilt, .x-close-left-tilt {\r\n\t\theight: 30px;\r\n\t}\r\n\t.x-close {\r\n\t\tleft: calc(50% - 15px);\r\n\t\ttop: 16px;\r\n\t\theight: 35px;\r\n\t\twidth: 35px;\r\n\t}\r\n}\r\n\r\n@media ( max-width : 600px) {\r\n\tarticle {\r\n\t\tmargin: 0px 24px;\r\n\t}\r\n\t.banner-text {\r\n\t\twidth: 90%;\r\n\t\tleft: 5%;\r\n\t}\r\n\tfooter img {\r\n\t\topacity: 1;\r\n\t}\r\n\tfooter p {\r\n\t\topacity: 1;\r\n\t}\r\n\t#welcome-section {\r\n\t\tmargin-top: 110px;\r\n\t}\r\n}\r\n\r\n@media ( max-width : 375px) {\r\n\t#welcome-section {\r\n\t\tmargin-top: 125px;\r\n\t\tmargin-bottom: 25px;\r\n\t}\r\n\t#welcome-section button {\r\n\t\twidth: 175px;\r\n\t}\r\n\th1 {\r\n\t\tfont-size: 2.25rem;\r\n\t}\r\n\th2 {\r\n\t\tfont-size: 1.5rem;\r\n\t}\r\n}\r\n</style>\r\n</head>\r\n<body>\r\n\t<main>\r\n\t<section id=\"welcome-section\"\r\n\t\tdata-externalizedAriaLabel=\"WELCOME_SECTION\">\r\n\t\t<article id=\"welcome-section-content\"\r\n\t\t\tdata-externalizedAriaLabel=\"WELCOME_SECTION_CONTENT\">\r\n\t\t\t<!-- Inject section from wasdev -->\r\n\t\t\t<img class=\"libertyLogoImg\" src=\"images/WAS-Liberty-Logo-White.png\"\r\n\t\t\t\tdata-externalizedAlt=\"WEBSPHERE_LIBERTY_LOGO\">\r\n\t\t\t<h1 data-externalizedString=\"WELCOME\"></h1>\r\n\t\t\t<h2>WebSphere Liberty 26.0.0.11</h2>\r\n\t\t\t<div class=\"olContainer\">\r\n\t\t\t\t<span class=\"builtOn\" data-externalizedString=\"BUILT_ON\"></span> \r\n\t\t\t\t<a href=\"https://openliberty.io/\"> \r\n\t\t\t\t\t<img class=\"openLibertyImg\" src=\"images/OL-Icon.png\"\r\n\t\t\t\t\tdata-externalizedAlt=\"OPEN_LIBERTY_LOGO\">\r\n\t\t\t\t</a>\r\n\t\t\t</div>\r\n\t\t</article>\r\n\t</section>\r\n\t<section id=\"resources\" data-externalizedAriaLabel=\"EXTERNAL_RESOURCES\">\r\n\t\t<article data-externalizedAriaLabel=\"ADDITIONAL_RESOURCES\">\r\n\t\t\t<h3 data-externalizedString=\"ADDITIONAL_RESOURCES\"></h3>\r\n\t\t\t<ul>\r\n\t\t\t\t<li><a href=\"https://www.ibm.com/support/knowledgecenter/SSAW57_liberty/com.ibm.websphere.wlp.nd.multiplatform.doc/ae/cwlp_about.html\" data-externalizedString=\"WEBSPHERE_LIBERTY_DOC\"></a></li>\r\n\t\t\t\t<li><a href=\"https://www.ibm.com/mysupport/s/forumsproduct?language=en_US&name=WebSphere+Application+Server+Liberty&id=0TO50000000IMp2GAG\"\r\n\t\t\t\t\tdata-externalizedString=\"WEBSPHERE_LIBERTY_FORUM\"></a></li>\r\n\t\t\t\t<br>\r\n\t\t\t\t<li data-externalizedString=\"APPLICABLE_CONTENT\"></li>\r\n\t\t\t\t<li><a href=\"https://openliberty.io/support/\"\r\n\t\t\t\t\tdata-externalizedString=\"OPEN_LIBERT_SUPPORT\"></a></li>\r\n\t\t\t\t<li><a href=\"https://openliberty.io/docs/26.0.0.11/overview.html\"\r\n\t\t\t\t\tdata-externalizedString=\"OPEN_LIBERTY_DOC\"></a></li>\r\n\t\t\t\t<li><a href=\"https://openliberty.io/guides/\"\r\n\t\t\t\t\tdata-externalizedString=\"OPEN_LIBERTY_GUIDES\"></a></li>\r\n\t\t\t</ul>\r\n\t\t</article>\r\n\t</section>\r\n\t</main>\r\n\t<footer>\r\n        <article data-externalizedAriaLabel=\"COPYRIGHT\">\r\n            <img src=\"images/ibm-white-logo-small.png\"\r\n                data-externalizedAlt=\"IBM_LOGO\">\r\n            <p id=\"footer-copy\"></p>\r\n        </article>\r\n    </footer>\r\n</body>\r\n<script type=\"text/javascript\" src=\"js/externalize-string.js\"></script>\r\n<script type=\"text/javascript\" src=\"js/welcome.js\"></script>\r\n<!-- The call below attempts to get a latest release marker file from a specific location. -->\r\n<!-- It's expected that the returned object will be a piece of JavaScript defining a       -->\r\n<!-- variable called latestReleasedVersion that contains the following fields:             -->\r\n<!-- version: The version number of the latest released product                            -->\r\n<!-- availableAt: The URL where you can get the latest version (from a Web Browser)        -->\r\n<!-- availableAtLabel: The label to show on the anchor tag                                 -->\r\n<script type=\"text/javascript\"\r\n\tsrc=\"https://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/wasdev/downloads/wlp_ga_latestversion.js\"></script>\r\n<!-- The call below attempts to get urls link from a file from a specific location.                                                      -->\r\n<!-- It's expected that the returned object will be a piece of JavaScript defining                                                       -->\r\n<!-- variables called links and links_[locale] that contains the following fields:                                                       -->\r\n<!-- name: The name/description of the url link                                                                                          -->\r\n<!-- urls: The list of URLs where if the first URL can't be reached the second one will be used instead.                                 -->\r\n<script type=\"text/javascript\"\r\n\tsrc=\"https://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/wasdev/downloads/wlp_links.js\"></script>\r\n<script type=\"text/javascript\" src=\"version.js\"></script>\r\n<script type=\"text/javascript\">\r\n\r\n    var isLibertyUpdateAvailable = false;\r\n    function doVersionCheck(latestVersion) {\r\n        // Check that the remote file was located\r\n        // and contains the required version details\r\n        if (latestVersion != null && latestVersion.productName != null\r\n            && latestVersion.availableFrom != null\r\n            && latestVersion.version != null) {\r\n\r\n            // Check if the online version differs from this current version\r\n            if (latestVersion.version != current.version) {\r\n                isLibertyUpdateAvailable = true;\r\n            }\r\n        }\r\n    }\r\n    doVersionCheck(latestReleasedVersion);\r\n    \r\n    // the Built on with Open Liberty Logo image doesn't line up well on Mac with Chrome/FF browser\r\n    // patch the css for now\r\n    function patchCssForBuiltOn() {\r\n    \tif (navigator.appVersion.indexOf(\"Mac\")!=-1) {\r\n            var updateBuiltOnCss = document.getElementsByClassName(\"openLibertyImg\")[0];\r\n            if (updateBuiltOnCss) {\r\n                if (navigator.userAgent.indexOf(\"Firefox\") != -1 ) {\r\n                    updateBuiltOnCss.setAttribute(\"style\", \"padding-bottom: 6px\");\r\n                } else {\r\n                    updateBuiltOnCss.setAttribute(\"style\", \"padding-bottom: 5px\");\r\n                }            \r\n            }\r\n        }\r\n    }\r\n    \r\n    //replace all externalized strings with nls\r\n    var url = getUrl();\r\n    var languageCode = getLanguageCode();\r\n    var linksURL = getVariableLinks(languageCode, links);\r\n   \r\n    externalizedStrings(url).then(function(response) {\r\n    \tbuildContent(response, linksURL);     \r\n        patchCssForBuiltOn();\r\n    }).catch(function(error) {\r\n        // get default english message\r\n        externalizedStrings(\"/nls/messages.js\").then(function(response2) {\r\n        \tbuildContent(response, linksURL);\r\n            patchCssForBuiltOn();\r\n        }, function(error2) {\r\n            console.error(\"Failed to externalize strings!\", error2);\r\n        });\r\n    });\r\n</script>\r\n</html>\r\n"
+ },
+ "require": {
+  "websphere-liberty": "26.0.0.11"
+ },
+ "extracted": {
+  "header:cache-control": [
+   "max-age=604800"
+  ],
+  "header:connection": [
+   "Close"
+  ],
+  "header:content-length": [
+   "13286"
+  ],
+  "header:content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "header:date": [
+   "Sun, 13 Dec 2026 01:19:43 GMT"
+  ],
+  "meta:viewport": [
+   "width=device-width,initial-scale=1.0"
+  ],
+  "script": [
+   "js/externalize-string.js",
+   "js/welcome.js",
+   "https://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/wasdev/downloads/wlp_ga_latestversion.js",
+   "https://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/wasdev/downloads/wlp_links.js",
+   "version.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "WebSphere Liberty 26.0.0.11"
+  ],
+  "url": [
+   "http://127.0.0.1/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "websphere-liberty",
+   "version": "26.0.0.11",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:ibm:websphere_application_server_liberty:26.0.0.11:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "websphere-liberty:1"
+   ]
+  }
+ ]
+}

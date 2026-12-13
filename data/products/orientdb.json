@@ -1,0 +1,49 @@
+{
+ "id": "orientdb",
+ "name": "OrientDB",
+ "vendor": "OrientDB",
+ "kind": "app",
+ "category": "Database",
+ "roles": [
+  "data-store"
+ ],
+ "cpe": [
+  "cpe:2.3:a:orientdb:orientdb",
+  "cpe:2.3:a:sap:orientdb"
+ ],
+ "website": "https://orientdb.dev/",
+ "implies": [
+  "java"
+ ],
+ "rules": [
+  {
+   "id": "orientdb:1",
+   "field": "header:server",
+   "match": "^OrientDB$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (hold-out run): mirror.gcr.io/library/orientdb@sha256:64a212b2001e601c38d52cebf15d799def2a6fedd1666e96498704f6268ed1a0 run with ORIENTDB_ROOT_PASSWORD set (image ORIENTDB_VERSION=3.2.58), plain GET on loopback: the HTTP listener (port 2480) answers every request with Server: OrientDB",
+   "examples": [
+    {
+     "value": "OrientDB"
+    }
+   ]
+  },
+  {
+   "id": "orientdb:2",
+   "field": "title",
+   "match": "^(?:Redirecting to )?OrientDB Studio(?:\\.\\.\\.)?$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (hold-out run): mirror.gcr.io/library/orientdb@sha256:64a212b2001e601c38d52cebf15d799def2a6fedd1666e96498704f6268ed1a0 run with ORIENTDB_ROOT_PASSWORD set (image ORIENTDB_VERSION=3.2.58), plain GET on loopback: / has <title>Redirecting to OrientDB Studio...</title> and /studio/index.html has <title>OrientDB Studio</title>",
+   "examples": [
+    {
+     "value": "Redirecting to OrientDB Studio..."
+    },
+    {
+     "value": "OrientDB Studio"
+    }
+   ]
+  }
+ ]
+}

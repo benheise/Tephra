@@ -1,0 +1,23 @@
+{
+ "id": "chronograf",
+ "name": "Chronograf",
+ "vendor": "InfluxData",
+ "kind": "app",
+ "category": "Monitoring",
+ "website": "https://www.influxdata.com/time-series-platform/chronograf/",
+ "rules": [
+  {
+   "id": "chronograf:1",
+   "field": "title",
+   "match": "^Chronograf$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/chronograf@sha256:4392c52304c40ea5256fb81a26292be0caee8d91439b93bcae935c03a18daa8a run with its defaults, plain GET on loopback: the UI page (port 8888) has <title>Chronograf</title> and <div id=react-root data-basepath>",
+   "examples": [
+    {
+     "value": "Chronograf"
+    }
+   ]
+  }
+ ]
+}

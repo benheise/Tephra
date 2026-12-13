@@ -41,6 +41,19 @@
    "legacy": [
     "hinterland:b:jetty"
    ]
+  },
+  {
+   "id": "jetty:3",
+   "field": "favicon.md5",
+   "match": "^ed7d5c39c69262f4ba95418d4f909b10$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/jetty@sha256:06f55fb7ee5668e0fa5a5b4b98d8f5e0e09c25871fd5b171dafe7d148ed61df9 run with its defaults, plain GET on loopback: GET /favicon.ico returns the product's own icon (1150 bytes, MD5 ed7d5c39c69262f4ba95418d4f909b10, SHA-256 981bbee0ea0e46529f52f67a286ffd8b74f9d6a364c46650ddba5902eb7b04c6)",
+   "examples": [
+    {
+     "value": "ed7d5c39c69262f4ba95418d4f909b10"
+    }
+   ]
   }
  ]
 }

@@ -64,6 +64,19 @@
    "legacy": [
     "hinterland:b:t-redmine"
    ]
+  },
+  {
+   "id": "redmine:5",
+   "field": "favicon.md5",
+   "match": "^d316e1622c58825727e7e4e6c954d289$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/redmine@sha256:fe0cf9a87d286d1a213298e2e592903b20724dd573b39622570b315853b0fd4a run with its defaults, plain GET on loopback: GET /assets/favicon-0e291875.ico returns the product's own icon (7886 bytes, MD5 d316e1622c58825727e7e4e6c954d289, SHA-256 5210ac65f141394a8540d408a9b56ed64c21c6b212cb28144c874f5715be9ed1)",
+   "examples": [
+    {
+     "value": "d316e1622c58825727e7e4e6c954d289"
+    }
+   ]
   }
  ]
 }

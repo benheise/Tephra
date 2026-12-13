@@ -1,0 +1,122 @@
+{
+ "name": "lab-2026-12-13-lightstreamer",
+ "source": "Tephra lab 2026-12-13: mirror.gcr.io/library/lightstreamer@sha256:451848a1a15ea1977570481316e3638599c6a37594e310c33db6c944e27335ef, plain GET of / on loopback",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1/",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "Lightstreamer-Server/7.4.9 build 3545 (Lightstreamer Server - www.lightstreamer.com) ENTERPRISE edition"
+   ],
+   [
+    "Content-Type",
+    "text/html"
+   ],
+   [
+    "Expires",
+    "Thu, 1 Jan 1970 00:00:00 GMT"
+   ],
+   [
+    "Date",
+    "Sun, 13 Dec 2026 01:26:21 GMT"
+   ],
+   [
+    "Content-Length",
+    "7446"
+   ],
+   [
+    "x-accel-buffering",
+    "no"
+   ]
+  ],
+  "body": "﻿<!DOCTYPE html>\n\n<!--\n  LIGHTSTREAMER - www.lightstreamer.com\n  Welcome Page\n-->\n\n<html>\n\n<head>\n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n  <title>Welcome to Lightstreamer</title>\n  <link rel=\"stylesheet\" type=\"text/css\" href=\"welcome_res/css/fonts.css\">\n  <link rel=\"stylesheet\" type=\"text/css\" href=\"welcome_res/css/index.css\" />\n</head>\n\n<body>\n<div id=\"wrap1\">\n\t<div class=\"contents\">\n\t\t<div id=\"welcome\">\n\t\t\tWelcome!\n\t\t</div>\n\t\t<div id=\"logo\">\n\t\t\t<a href=\"https://www.lightstreamer.com\" target=\"_blank\">\n\t\t\t\t<img src=\"welcome_res/img/logo.svg\" style=\"border: 0; width: 280px;\"/>\n\t\t\t</a>\n\t\t</div>\n\t\t<div id=\"welcomeMsg\">\n\t\t\tConnecting to Lightstreamer Server...\n\t\t</div>\n\t</div>\n</div>\n\n<div id=\"wrap2\">\n\t<div class=\"contents\" style=\"padding-top: 30px\">\n\n\t\t<!-- Stock-List Demo -->\n\t\t<div class=\"demoBox\" style=\"margin: 0 0 20px 0; float: left\">\n\t\t\t<table id=\"stockTable\">\n\t\t\t\t<tr>\n\t\t\t\t\t<td class=\"stockColumnTitle\" style=\"width: 120px; text-align: left;\">Stock</td>\n\t\t\t\t\t<td class=\"stockColumnTitle\">Price</td>\n\t\t\t\t\t<td class=\"stockColumnTitle\">Time</td>\n\t\t\t\t\t<td class=\"stockColumnTitle\" style=\"width: 40px;\"></td>\n\t\t\t\t\t<td class=\"stockColumnTitle\">Change</td>\n\t\t\t\t\t<td class=\"stockColumnTitle\">Min</td>\n\t\t\t\t\t<td class=\"stockColumnTitle\" style=\"padding-right: 3px;\">Max</td>\n\t\t\t\t</tr>\n\t\t\t\t<!-- stock row template; will be cloned for each subscribed stock -->\n\t\t\t\t<tr id=\"stocks\" data-source=\"lightstreamer\">\n\t\t\t\t\t<td class=\"stockCell\" style=\"text-align: left; padding-left: 3px\">\n\t\t\t\t\t\t<div data-source=\"lightstreamer\" data-field=\"stock_name\">Loading...</div>\n\t\t\t\t\t</td>\n\t\t\t\t\t<td class=\"stockCell\">\n\t\t\t\t\t\t<div data-source=\"lightstreamer\" data-field=\"last_price\">-</div>\n\t\t\t\t\t</td>\n\t\t\t\t\t<td class=\"stockCell\">\n\t\t\t\t\t\t<div data-source=\"lightstreamer\" data-field=\"time\">-</div>\n\t\t\t\t\t</td>\n\t\t\t\t\t<td class=\"stockCell\" style=\"text-align: center\">\n\t\t\t\t\t\t<div><img data-source=\"lightstreamer\" data-field=\"arrow\" data-update=\"src\" src=\"./welcome_res/img/spacer.gif\" width=\"20\" height=\"8\" border=\"0\"></div>\n\t\t\t\t\t</td>\n\t\t\t\t\t<td class=\"stockCell\" style=\"font-family: 'oxygenbold', sans-serif\">\n\t\t\t\t\t\t<div data-source=\"lightstreamer\" data-field=\"pct_change\">-</div>\n\t\t\t\t\t</td>\n\t\t\t\t\t<td class=\"stockCell\">\n\t\t\t\t\t\t<div data-source=\"lightstreamer\" data-field=\"min\">-</div>\n\t\t\t\t\t</td>\n\t\t\t\t\t<td class=\"stockCell\" style=\"padding-right: 3px;\">\n\t\t\t\t\t\t<div data-source=\"lightstreamer\" data-field=\"max\">-</div>\n\t\t\t\t\t</td>\n\t\t\t\t</tr>\n\t\t\t</table>\n\t\t</div>\n\n\t\t<!-- Telemetry Demo -->\n\t\t<div class=\"demoBox\" style=\"margin: 0 0 20px 0; float: right\">\n\t\t\t<div id=\"telemetryContainer\">\n\t\t\t\t<div id=\"telemetryTableContainer\">\n\t\t\t\t\t<table style=\"height: 100%; width:100%\">\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<span class=\"telemetryTag\">Lap Time (s):</span>\n\t\t\t\t\t\t\t\t<div class=\"telemetryValue\" data-source=\"lightstreamer\" data-grid=\"data\" data-row=\"1\" data-field=\"TIME\">-</div>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<span class=\"telemetryTag\">Speed (mph):</span>\n\t\t\t\t\t\t\t\t<div class=\"telemetryValue\" data-source=\"lightstreamer\" data-grid=\"data\" data-row=\"1\" data-field=\"Speed\">-</div>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<span class=\"telemetryTag\">Gear:</span>\n\t\t\t\t\t\t\t\t<div class=\"telemetryValue\" data-source=\"lightstreamer\" data-grid=\"data\" data-row=\"1\" data-field=\"Gear_output\">-</div>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<span class=\"telemetryTag\">Engine RPM:</span>\n\t\t\t\t\t\t\t\t<div class=\"telemetryValue\" data-source=\"lightstreamer\" data-grid=\"data\" data-row=\"1\" data-field=\"Rpm\">-</div>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<span class=\"telemetryTag\">Mileage:</span>\n\t\t\t\t\t\t\t\t<div class=\"telemetryValue\" data-source=\"lightstreamer\" data-grid=\"data\" data-row=\"1\" data-field=\"Distance\">-</div>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t</table>\n\t\t\t\t</div>\n\t\t\t\t<div id=\"telemetryChartContainer\">\n\t\t\t\t\t<div class=\"telemetryChartTitle\" style=\"color: #00CC22\">Speed Graph</div>\n\t\t\t\t\t<div class=\"telemetryChart\" data-source=\"lightstreamer\" id=\"speedChart\"></div>\n\t\t\t\t\t<div class=\"telemetryChartTitle\">RPM Graph</div>\n\t\t\t\t\t<div class=\"telemetryChart\" data-source=\"lightstreamer\" id=\"rpmChart\"></div>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\n\t\t<!-- Chat Demo -->\n\t\t<div class=\"demoBox\" style=\"margin: 0 0 20px 0; float: left\">\n\t\t\t<div id=\"chatContainer\">\n\t\t\t\t<div id=\"chatInnerContainer\">\n\t\t\t\t\t<!-- message row template; will be cloned for each incoming message -->\n\t\t\t\t\t<div class=\"chatMessage\" id=\"messages\" data-source=\"lightstreamer\">\n\t\t\t\t\t\t<div class=\"chatMessageTimestamp\" data-source=\"lightstreamer\" data-field=\"timestamp\"></div>\n\t\t\t\t\t\t<div class=\"chatMessageText\" data-source=\"lightstreamer\" data-field=\"message\"></div>\n\t\t\t\t\t\t<span style=\"display: none\" data-source=\"lightstreamer\" data-field=\"IP\"></span>\n\t\t\t\t\t\t<span style=\"display: none\" data-source=\"lightstreamer\" data-field=\"nick\"></span>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t<form onSubmit=\"chatSubmitForm(); return false;\">\n\t\t\t\t<input id=\"chatInput\" class=\"chatInputEmpty\" type=\"text\" size=\"35\" placeholder=\"Type a message here\" autocomplete=\"off\"/><input id=\"chatButton\" type=\"submit\" disabled value=\"Send\" />\n\t\t\t</form>\n\t\t</div>\n\n\t\t<!-- Room-Ball Demo -->\n\t\t<div class=\"demoBox\" style=\"margin: 0 0 20px 0; float: right\">\n\t\t\t<div id=\"roomContainer\">\n\t\t\t\t<div id=\"up\" class=\"roomButton upButton\" style=\"width: 38px; height: 28px; bottom: 81px; left: 38px\"><div style=\"padding-top: 11px\">W</div></div>\n\t\t\t\t<div id=\"down\" class=\"roomButton downButton\" style=\"width: 38px; height: 28px; bottom: 5px; left: 38px\"><div style=\"padding-top: 2px\">S</div></div>\n\t\t\t\t<div id=\"left\" class=\"roomButton leftButton\" style=\"height: 38px; width: 28px; bottom: 38px; left: 5px\"><div style=\"padding-top: 10px; padding-left: 8px\">A</div></div>\n\t\t\t\t<div id=\"right\" class=\"roomButton rightButton\" style=\"height: 38px; width: 28px; bottom: 38px; left: 81px\"><div style=\"padding-top: 10px; padding-right: 8px\">D</div></div>\n\t\t\t</div>\n\t\t\t<div id=\"messageDiv\" style=\"display: none\"></div>\n\t\t</div>\n\n\t\t<div id=\"moreBrowsers\" onclick=\"moreBrowsers()\" style=\"clear: both\">\n\t\t\t<img src=\"./welcome_res/img/window.png\" style=\"vertical-align: top\"> Open more windows to enjoy interaction!\n\t\t</div>\n\n\t\t<div class=\"buttonContainer\">\n\t\t\t<a class=\"button\" href=\"https://demos.lightstreamer.com\" target=\"_blank\">\n\t\t\t\t<input id=\"moreDemosButton\" type=\"submit\" value=\"Explore more examples online ►\" />\n\t\t\t</a>\n\t\t</div>\n\t</div>\n</div>\n\n<div id=\"wrap3\">\n\t<div class=\"contents\">\n\t\t<div id=\"monitorIntro\">\n\t\t\tYour Lightstreamer Server includes an awesome Monitoring Dashboard. Why don't you check it out right now?\n\t\t</div>\n\n\t\t<div id=\"monitorImgContainer\">\n\t\t\t<a class=\"button\" onclick=\"return checkURL()\" href=\"/dashboard/\" target=\"_blank\">\n\t\t\t\t<img id=\"monitorFront\" src=\"./welcome_res/img/dashboard.png\">\n\t\t\t</a>\n\t\t</div>\n\n\t\t<div class=\"buttonContainer\">\n\t\t\t<a class=\"button\" onclick=\"return checkURL()\" href=\"/dashboard/\" target=\"_blank\">\n\t\t\t\t<input id=\"monitorButton\" type=\"submit\" value=\"Launch Monitoring Dashboard ►\" />\n\t\t\t</a>\n\t\t</div>\n\n\t\t<div class=\"buttonContainer\">\n\t\t\t<a class=\"button\" onclick=\"return checkURL()\" href=\"/dashboard/?tab=license\" target=\"_blank\">\n\t\t\t\t<input id=\"monitorButton\" type=\"submit\" value=\"Check the available licenses ►\" />\n\t\t\t</a>\n\t\t</div>\n\t</div>\n</div>\n\n<script src=\"welcome_res/lib/require.js\"></script>\n<script src=\"welcome_res/lib/lightstreamer.min.js\"></script>\n<script src=\"welcome_res/lib/index.js\"></script>\n\n</body>\n</html>\n"
+ },
+ "require": {
+  "lightstreamer": "7.4.9"
+ },
+ "extracted": {
+  "header:content-length": [
+   "7446"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:date": [
+   "Sun, 13 Dec 2026 01:26:21 GMT"
+  ],
+  "header:expires": [
+   "Thu, 1 Jan 1970 00:00:00 GMT"
+  ],
+  "header:server": [
+   "Lightstreamer-Server/7.4.9 build 3545 (Lightstreamer Server - www.lightstreamer.com) ENTERPRISE edition"
+  ],
+  "header:x-accel-buffering": [
+   "no"
+  ],
+  "link": [
+   "welcome_res/css/fonts.css",
+   "welcome_res/css/index.css"
+  ],
+  "meta:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "script": [
+   "welcome_res/lib/require.js",
+   "welcome_res/lib/lightstreamer.min.js",
+   "welcome_res/lib/index.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Welcome to Lightstreamer"
+  ],
+  "url": [
+   "http://127.0.0.1/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "lightstreamer",
+   "version": "7.4.9",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "lightstreamer:1",
+    "lightstreamer:2"
+   ]
+  },
+  {
+   "product": "requirejs",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 80,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:requirejs:requirejs:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "requirejs:3"
+   ]
+  }
+ ]
+}

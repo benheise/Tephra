@@ -69,6 +69,19 @@
    "legacy": [
     "hinterland:v:nextcloud"
    ]
+  },
+  {
+   "id": "nextcloud:6",
+   "field": "favicon.md5",
+   "match": "^68f33e69aa1a4a9cbfbacd6a553ef422$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/nextcloud@sha256:5431512180199cf20f008e51f364399d277f532ccbf1c61dec6ea4f98959d378 run with its defaults, plain GET on loopback: GET /core/img/favicon.ico returns the product's own icon (3262 bytes, MD5 68f33e69aa1a4a9cbfbacd6a553ef422, SHA-256 bea7d85401905c569359239339770d962854ccda24f134a76f492ab58ecde9f5)",
+   "examples": [
+    {
+     "value": "68f33e69aa1a4a9cbfbacd6a553ef422"
+    }
+   ]
   }
  ]
 }

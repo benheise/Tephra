@@ -47,6 +47,32 @@
    "legacy": [
     "hinterland:b:meta-plone"
    ]
+  },
+  {
+   "id": "plone:4",
+   "field": "body",
+   "match": "plone-admin-ui\\.css",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/plone@sha256:e73ae6e9864e43d4d49169f9fda09012d48c7720e8e204a8b0304b764600923b run with its defaults, plain GET on loopback: a fresh instance's root page (title Plone) loads plone-admin-ui.css and plone-logo.png",
+   "examples": [
+    {
+     "value": "<link rel=\"stylesheet\" href=\"/++resource++plone-admin-ui.css\""
+    }
+   ]
+  },
+  {
+   "id": "plone:5",
+   "field": "header:x-powered-by",
+   "match": "^Zope \\(www\\.zope\\.dev\\), Python",
+   "confidence": 80,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/plone@sha256:e73ae6e9864e43d4d49169f9fda09012d48c7720e8e204a8b0304b764600923b run with its defaults, plain GET on loopback: X-Powered-By: Zope (www.zope.dev), Python (www.python.org); the earlier rule plone:2 knew only www.zope.org",
+   "examples": [
+    {
+     "value": "Zope (www.zope.dev), Python (www.python.org)"
+    }
+   ]
   }
  ]
 }

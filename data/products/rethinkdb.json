@@ -1,0 +1,47 @@
+{
+ "id": "rethinkdb",
+ "name": "RethinkDB",
+ "vendor": "RethinkDB",
+ "kind": "app",
+ "category": "Database",
+ "roles": [
+  "data-store"
+ ],
+ "website": "https://rethinkdb.com/",
+ "notes": "No CPE in the NVD dictionary (checked 2026-12-13).",
+ "rules": [
+  {
+   "id": "rethinkdb:1",
+   "field": "title",
+   "match": "^RethinkDB Administration Console$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (hold-out run 2): mirror.gcr.io/library/rethinkdb@sha256:2a19a4d4a7351fba859bdd02fb3d8e0ec942104c618fe4585707ddaf4470e6a7 (image RETHINKDB_PACKAGE_VERSION=2.4.4~0bookworm), plain GET on loopback: the web console (port 8080) has <title>RethinkDB Administration Console</title>",
+   "examples": [
+    {
+     "value": "RethinkDB Administration Console"
+    }
+   ]
+  },
+  {
+   "id": "rethinkdb:2",
+   "field": "script",
+   "match": "^cluster-min\\.js\\?v=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)$",
+   "and": [
+    {
+     "field": "title",
+     "match": "^RethinkDB Administration Console$"
+    }
+   ],
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (hold-out run 2): mirror.gcr.io/library/rethinkdb@sha256:2a19a4d4a7351fba859bdd02fb3d8e0ec942104c618fe4585707ddaf4470e6a7 (image RETHINKDB_PACKAGE_VERSION=2.4.4~0bookworm), plain GET on loopback: the console loads its own cluster-min.js?v=2.4.4 and cluster.css?v=2.4.4, tagged with the server version",
+   "examples": [
+    {
+     "value": "cluster-min.js?v=2.4.4",
+     "version": "2.4.4"
+    }
+   ]
+  }
+ ]
+}

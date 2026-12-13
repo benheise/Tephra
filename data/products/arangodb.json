@@ -1,0 +1,73 @@
+{
+ "id": "arangodb",
+ "name": "ArangoDB",
+ "vendor": "ArangoDB",
+ "kind": "app",
+ "category": "Database",
+ "roles": [
+  "data-store"
+ ],
+ "cpe": [
+  "cpe:2.3:a:arangodb:arangodb"
+ ],
+ "website": "https://arangodb.com/",
+ "rules": [
+  {
+   "id": "arangodb:1",
+   "field": "header:server",
+   "match": "^ArangoDB$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (hold-out run): mirror.gcr.io/library/arangodb@sha256:c9e1107262f21ebc3b09ac9b3b3dcf70ad99a29f65a3b88ec087bd5d886a2cec run with ARANGO_NO_AUTH=1 (image ARANGO_VERSION=3.12.14), plain GET on loopback: every response, including the 301 from / to /_db/_system/_admin/aardvark/index.html, carries Server: ArangoDB",
+   "examples": [
+    {
+     "value": "ArangoDB"
+    }
+   ]
+  },
+  {
+   "id": "arangodb:2",
+   "field": "header:x-arango-queue-time-seconds",
+   "match": "^[0-9]+\\.[0-9]+$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (hold-out run): mirror.gcr.io/library/arangodb@sha256:c9e1107262f21ebc3b09ac9b3b3dcf70ad99a29f65a3b88ec087bd5d886a2cec run with ARANGO_NO_AUTH=1 (image ARANGO_VERSION=3.12.14), plain GET on loopback: every response carries X-Arango-Queue-Time-Seconds: 0.000000",
+   "examples": [
+    {
+     "value": "0.000000"
+    }
+   ]
+  },
+  {
+   "id": "arangodb:3",
+   "field": "title",
+   "match": "^ArangoDB Web Interface$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (hold-out run): mirror.gcr.io/library/arangodb@sha256:c9e1107262f21ebc3b09ac9b3b3dcf70ad99a29f65a3b88ec087bd5d886a2cec run with ARANGO_NO_AUTH=1 (image ARANGO_VERSION=3.12.14), plain GET on loopback: the web UI at /_db/_system/_admin/aardvark/index.html has <title>ArangoDB Web Interface</title>",
+   "examples": [
+    {
+     "value": "ArangoDB Web Interface"
+    }
+   ]
+  },
+  {
+   "id": "arangodb:4",
+   "field": "path:/_api/version.body",
+   "match": "^\\{\\\"server\\\":\\\"arango\\\"[^{}]*\\\"version\\\":\\\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\\\"",
+   "version_only": true,
+   "probe": {
+    "path": "/_api/version",
+    "when": "version"
+   },
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (hold-out run): mirror.gcr.io/library/arangodb@sha256:c9e1107262f21ebc3b09ac9b3b3dcf70ad99a29f65a3b88ec087bd5d886a2cec run with ARANGO_NO_AUTH=1 (image ARANGO_VERSION=3.12.14), plain GET on loopback: GET /_api/version returns {\"server\":\"arango\",\"license\":\"enterprise\",\"version\":\"3.12.14\",...}; with authentication on it answers 401 and the rule does not match",
+   "examples": [
+    {
+     "value": "{\"server\":\"arango\",\"license\":\"enterprise\",\"version\":\"3.12.14\",\"apiVersions\":[\"v0\"]}",
+     "version": "3.12.14"
+    }
+   ]
+  }
+ ]
+}

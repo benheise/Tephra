@@ -41,6 +41,19 @@
    "legacy": [
     "hinterland:v:xwiki-webjar"
    ]
+  },
+  {
+   "id": "xwiki:4",
+   "field": "title",
+   "match": "^XWiki is initializing",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/xwiki@sha256:83fce37f7d8a115b4e7c0738e502a3c2bc035b440fdcb31affda336aeb8d27a1 run with its defaults, plain GET on loopback: while it starts, every page (here /bin/view/Main/, status 202) has the title 'XWiki is initializing (12%)...'",
+   "examples": [
+    {
+     "value": "XWiki is initializing (12%)..."
+    }
+   ]
   }
  ]
 }

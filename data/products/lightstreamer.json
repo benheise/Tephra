@@ -1,0 +1,53 @@
+{
+ "id": "lightstreamer",
+ "name": "Lightstreamer",
+ "vendor": "Lightstreamer",
+ "kind": "app",
+ "category": "Message broker",
+ "website": "https://lightstreamer.com/",
+ "implies": [
+  "java"
+ ],
+ "rules": [
+  {
+   "id": "lightstreamer:1",
+   "field": "header:server",
+   "match": "^Lightstreamer-Server/(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/lightstreamer@sha256:451848a1a15ea1977570481316e3638599c6a37594e310c33db6c944e27335ef run with its defaults, plain GET on loopback: Server: Lightstreamer-Server/7.4.9 build 3545 (Lightstreamer Push Server - www.lightstreamer.com) ..., and the welcome page's title 'Welcome to Lightstreamer'",
+   "examples": [
+    {
+     "value": "Lightstreamer-Server/7.4.9 build 3545 (Lightstreamer Push Server - www.lightstreamer.com)",
+     "version": "7.4.9"
+    }
+   ]
+  },
+  {
+   "id": "lightstreamer:2",
+   "field": "title",
+   "match": "^Welcome to Lightstreamer$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/lightstreamer@sha256:451848a1a15ea1977570481316e3638599c6a37594e310c33db6c944e27335ef run with its defaults, plain GET on loopback: <title>Welcome to Lightstreamer</title>",
+   "examples": [
+    {
+     "value": "Welcome to Lightstreamer"
+    }
+   ]
+  },
+  {
+   "id": "lightstreamer:3",
+   "field": "favicon.md5",
+   "match": "^7cdd5cb402624ad9627fda11d65a5296$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/lightstreamer@sha256:451848a1a15ea1977570481316e3638599c6a37594e310c33db6c944e27335ef run with its defaults, plain GET on loopback: GET /favicon.ico returns the product's own icon (15406 bytes, MD5 7cdd5cb402624ad9627fda11d65a5296, SHA-256 10718fc0984d1413b5693a36c21a9f0204cf608ea55c854092bdf5dd92615757)",
+   "examples": [
+    {
+     "value": "7cdd5cb402624ad9627fda11d65a5296"
+    }
+   ]
+  }
+ ]
+}

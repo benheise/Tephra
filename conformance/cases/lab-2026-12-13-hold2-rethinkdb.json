@@ -1,0 +1,229 @@
+{
+ "name": "lab-2026-12-13-hold2-rethinkdb",
+ "source": "Tephra lab 2026-12-13 (hold-out run 2): mirror.gcr.io/library/rethinkdb@sha256:2a19a4d4a7351fba859bdd02fb3d8e0ec942104c618fe4585707ddaf4470e6a7, plain GET of / on loopback",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:23102/",
+  "status": 200,
+  "headers": [
+   [
+    "content-encoding",
+    "gzip"
+   ],
+   [
+    "content-type",
+    "text/html"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html>\n    <head>\n        <meta charset=\"utf-8\">\n        <title>RethinkDB Administration Console</title>\n        <meta name=\"description\" content=\"\">\n        <meta name=\"author\" content=\"\">\n        <meta http-equiv=\"no-cache\">\n        <meta http-equiv=\"Expires\" content=\"-1\">\n        <meta http-equiv=\"Cache-Control\" content=\"no-cache\">\n\n        <link rel=\"stylesheet\" type=\"text/css\" href=\"cluster.css?v=2.4.4\" />\n        <link rel=\"stylesheet\" type=\"text/css\" href=\"js/chosen/chosen.css?v=2.4.4\" />\n        <link rel=\"stylesheet\" type=\"text/css\" href=\"js/codemirror/codemirror.css?v=2.4.4\" />\n        <link rel=\"stylesheet\" type=\"text/css\" href=\"js/codemirror/ambiance.css?v=2.4.4\" />\n        <link rel=\"stylesheet\" type=\"text/css\" href=\"fonts/stylesheet.css?v=2.4.4\" />\n        <link rel=\"stylesheet\" type=\"text/css\" href=\"js/nanoscroller/nanoscroller.css?v=2.4.4\" />\n\n        <script type=\"text/javascript\" src=\"js/jquery-3.6.1.min.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/jquery.browser-0.1.0.min.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/ZeroClipboard.min.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/underscore-min.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/backbone.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/bootstrap/bootstrap-modal.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/bootstrap/bootstrap-alert.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/bootstrap/bootstrap-typeahead.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/bootstrap/bootstrap-button.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/bootstrap/bootstrap-dropdown.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/bootstrap/bootstrap-tooltip.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/bootstrap/bootstrap-popover.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/jquery.form.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/nanoscroller/jquery.nanoscroller.min.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/jquery.color.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/jquery.timeago.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/date-en-US.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/d3.v2.min.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/rdb_cubism.v1.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/xdate.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/chosen/chosen.jquery.min.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"cluster-min.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/codemirror/codemirror.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/codemirror/javascript.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/codemirror/matchbrackets.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/reql_docs.js?v=2.4.4\"></script>\n        <script type=\"text/javascript\" src=\"js/tableview.js?v=2.4.4\"></script>\n\n    </head>\n    <body>\n        <div class=\"alert global_loading\">Loading...</div>\n    </body>\n</html>\n"
+ },
+ "require": {
+  "bootstrap": "",
+  "d3": "",
+  "rethinkdb": "2.4.4",
+  "zeroclipboard": ""
+ },
+ "extracted": {
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "link": [
+   "cluster.css?v=2.4.4",
+   "js/chosen/chosen.css?v=2.4.4",
+   "js/codemirror/codemirror.css?v=2.4.4",
+   "js/codemirror/ambiance.css?v=2.4.4",
+   "fonts/stylesheet.css?v=2.4.4",
+   "js/nanoscroller/nanoscroller.css?v=2.4.4"
+  ],
+  "meta:author": [
+   ""
+  ],
+  "meta:cache-control": [
+   "no-cache"
+  ],
+  "meta:description": [
+   ""
+  ],
+  "meta:expires": [
+   "-1"
+  ],
+  "script": [
+   "js/jquery-3.6.1.min.js?v=2.4.4",
+   "js/jquery.browser-0.1.0.min.js?v=2.4.4",
+   "js/ZeroClipboard.min.js?v=2.4.4",
+   "js/underscore-min.js?v=2.4.4",
+   "js/backbone.js?v=2.4.4",
+   "js/bootstrap/bootstrap-modal.js?v=2.4.4",
+   "js/bootstrap/bootstrap-alert.js?v=2.4.4",
+   "js/bootstrap/bootstrap-typeahead.js?v=2.4.4",
+   "js/bootstrap/bootstrap-button.js?v=2.4.4",
+   "js/bootstrap/bootstrap-dropdown.js?v=2.4.4",
+   "js/bootstrap/bootstrap-tooltip.js?v=2.4.4",
+   "js/bootstrap/bootstrap-popover.js?v=2.4.4",
+   "js/jquery.form.js?v=2.4.4",
+   "js/nanoscroller/jquery.nanoscroller.min.js?v=2.4.4",
+   "js/jquery.color.js?v=2.4.4",
+   "js/jquery.timeago.js?v=2.4.4",
+   "js/date-en-US.js?v=2.4.4",
+   "js/d3.v2.min.js?v=2.4.4",
+   "js/rdb_cubism.v1.js?v=2.4.4",
+   "js/xdate.js?v=2.4.4",
+   "js/chosen/chosen.jquery.min.js?v=2.4.4",
+   "cluster-min.js?v=2.4.4",
+   "js/codemirror/codemirror.js?v=2.4.4",
+   "js/codemirror/javascript.js?v=2.4.4",
+   "js/codemirror/matchbrackets.js?v=2.4.4",
+   "js/reql_docs.js?v=2.4.4",
+   "js/tableview.js?v=2.4.4"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "RethinkDB Administration Console"
+  ],
+  "url": [
+   "http://127.0.0.1:23102/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "backbone",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:backbone_project:backbone:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "backbone:5"
+   ]
+  },
+  {
+   "product": "bootstrap",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 80,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "bootstrap:8"
+   ]
+  },
+  {
+   "product": "chosen",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:getharvest:chosen:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "chosen:1"
+   ]
+  },
+  {
+   "product": "d3",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:d3.js_project:d3.js:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "d3:4"
+   ]
+  },
+  {
+   "product": "jquery",
+   "version": "3.6.1",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:3.6.1:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:3",
+    "jquery:5"
+   ]
+  },
+  {
+   "product": "rethinkdb",
+   "version": "2.4.4",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [
+    "data-store"
+   ],
+   "tags": [],
+   "rules": [
+    "rethinkdb:1",
+    "rethinkdb:2"
+   ]
+  },
+  {
+   "product": "timeago",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "timeago:1"
+   ]
+  },
+  {
+   "product": "underscore",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:underscorejs:underscore:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "underscore:2"
+   ]
+  },
+  {
+   "product": "zeroclipboard",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:zeroclipboard_project:zeroclipboard:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "zeroclipboard:1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "name": "lab-2026-12-13-emqx",
+ "source": "Tephra lab 2026-12-13: mirror.gcr.io/library/emqx@sha256:4337e8705d960d3b7d86506ef23332dab256b6bd165e664f3aad568b81d0826b, plain GET of / on loopback",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1/",
+  "status": 200,
+  "headers": [
+   [
+    "accept-ranges",
+    "bytes"
+   ],
+   [
+    "content-length",
+    "10723"
+   ],
+   [
+    "content-type",
+    "text/html"
+   ],
+   [
+    "date",
+    "Sun, 13 Dec 2026 00:50:45 GMT"
+   ],
+   [
+    "etag",
+    "\"2070246731\""
+   ],
+   [
+    "last-modified",
+    "Mon, 24 Feb 2025 07:47:44 GMT"
+   ],
+   [
+    "server",
+    "Cowboy"
+   ]
+  ],
+  "body": "<!DOCTYPE html><html lang=\"\"><head><meta charset=\"utf-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><link rel=\"icon\" href=\"static/favicon.ico\"><title>EMQX Dashboard</title><link href=\"static/css/chunk-0847319a.d3ececcf.css\" rel=\"prefetch\"><link href=\"static/css/chunk-0866ec13.902ebb66.css\" rel=\"prefetch\"><link href=\"static/css/chunk-0a577384.61ae8b20.css\" rel=\"prefetch\"><link href=\"static/css/chunk-0c5dea3f.2f7e7316.css\" rel=\"prefetch\"><link href=\"static/css/chunk-0f540c14.464affcd.css\" rel=\"prefetch\"><link href=\"static/css/chunk-0fabfcea.d1f25ad0.css\" rel=\"prefetch\"><link href=\"static/css/chunk-11e0624e.c45dfb6e.css\" rel=\"prefetch\"><link href=\"static/css/chunk-133f7e12.67ff3d67.css\" rel=\"prefetch\"><link href=\"static/css/chunk-14091a0a.543b92ac.css\" rel=\"prefetch\"><link href=\"static/css/chunk-17e4a655.b4863a5f.css\" rel=\"prefetch\"><link href=\"static/css/chunk-1804ecf4.eb70a9c6.css\" rel=\"prefetch\"><link href=\"static/css/chunk-1a255708.eacd7e7f.css\" rel=\"prefetch\"><link href=\"static/css/chunk-1a878f7a.c5dbab33.css\" rel=\"prefetch\"><link href=\"static/css/chunk-1f8d1693.e48da5c3.css\" rel=\"prefetch\"><link href=\"static/css/chunk-2129997b.d43cbbcf.css\" rel=\"prefetch\"><link href=\"static/css/chunk-22f1343e.61fc47e3.css\" rel=\"prefetch\"><link href=\"static/css/chunk-233de2e0.6436ec50.css\" rel=\"prefetch\"><link href=\"static/css/chunk-24035164.0868da95.css\" rel=\"prefetch\"><link href=\"static/css/chunk-25ce8aac.cfdcbd1b.css\" rel=\"prefetch\"><link href=\"static/css/chunk-2e40a612.3e00beb0.css\" rel=\"prefetch\"><link href=\"static/css/chunk-3335f04b.00ce84a9.css\" rel=\"prefetch\"><link href=\"static/css/chunk-379c2b3b.82870342.css\" rel=\"prefetch\"><link href=\"static/css/chunk-38ed3754.3e87ef10.css\" rel=\"prefetch\"><link href=\"static/css/chunk-3aa5dab9.9dd19f80.css\" rel=\"prefetch\"><link href=\"static/css/chunk-3c23d9d0.2d98a22e.css\" rel=\"prefetch\"><link href=\"static/css/chunk-3eaad02d.5da7859a.css\" rel=\"prefetch\"><link href=\"static/css/chunk-3fe659d6.34bdb92a.css\" rel=\"prefetch\"><link href=\"static/css/chunk-40976972.cb307680.css\" rel=\"prefetch\"><link href=\"static/css/chunk-44ce32a2.92ef8079.css\" rel=\"prefetch\"><link href=\"static/css/chunk-474a8ba6.01980bae.css\" rel=\"prefetch\"><link href=\"static/css/chunk-4821f81c.f9f604d9.css\" rel=\"prefetch\"><link href=\"static/css/chunk-4b2542b9.d8e6f1fa.css\" rel=\"prefetch\"><link href=\"static/css/chunk-512dca2a.670141c4.css\" rel=\"prefetch\"><link href=\"static/css/chunk-51b664be.e48da5c3.css\" rel=\"prefetch\"><link href=\"static/css/chunk-51d7035c.c419eb6d.css\" rel=\"prefetch\"><link href=\"static/css/chunk-558e36f4.2f7e7316.css\" rel=\"prefetch\"><link href=\"static/css/chunk-56c01689.a14b10c9.css\" rel=\"prefetch\"><link href=\"static/css/chunk-5cfdee1b.69e76d0b.css\" rel=\"prefetch\"><link href=\"static/css/chunk-5e35f724.8f4616a9.css\" rel=\"prefetch\"><link href=\"static/css/chunk-5e5a5680.fb4d65c0.css\" rel=\"prefetch\"><link href=\"static/css/chunk-5edc1f3a.24da2d80.css\" rel=\"prefetch\"><link href=\"static/css/chunk-615ff128.36cb912c.css\" rel=\"prefetch\"><link href=\"static/css/chunk-696989e3.482b380e.css\" rel=\"prefetch\"><link href=\"static/css/chunk-69a6bafa.902ebb66.css\" rel=\"prefetch\"><link href=\"static/css/chunk-69ac11c6.38926344.css\" rel=\"prefetch\"><link href=\"static/css/chunk-6cc3b723.94b965ca.css\" rel=\"prefetch\"><link href=\"static/css/chunk-6e4c8c33.121198de.css\" rel=\"prefetch\"><link href=\"static/css/chunk-711bbad8.a8c6492f.css\" rel=\"prefetch\"><link href=\"static/css/chunk-7451c493.add4c7bd.css\" rel=\"prefetch\"><link href=\"static/css/chunk-74933189.3f244d46.css\" rel=\"prefetch\"><link href=\"static/css/chunk-757f0d0c.96afdf97.css\" rel=\"prefetch\"><link href=\"static/css/chunk-779e1452.47033903.css\" rel=\"prefetch\"><link href=\"static/css/chunk-7933915b.892aa194.css\" rel=\"prefetch\"><link href=\"static/css/chunk-7ac34e98.2f7e7316.css\" rel=\"prefetch\"><link href=\"static/css/chunk-7eca81b2.1da9519d.css\" rel=\"prefetch\"><link href=\"static/css/chunk-89bbe5f6.902ebb66.css\" rel=\"prefetch\"><link href=\"static/css/chunk-8d938850.7db7c71a.css\" rel=\"prefetch\"><link href=\"static/css/chunk-9087bfe6.68f08186.css\" rel=\"prefetch\"><link href=\"static/css/chunk-91ea80bc.596e3f6f.css\" rel=\"prefetch\"><link href=\"static/css/chunk-94350010.81893845.css\" rel=\"prefetch\"><link href=\"static/css/chunk-a979bc06.902ebb66.css\" rel=\"prefetch\"><link href=\"static/css/chunk-b9784136.30d5965d.css\" rel=\"prefetch\"><link href=\"static/css/chunk-bbbe2eac.f457d0ce.css\" rel=\"prefetch\"><link href=\"static/css/chunk-be87bdb0.902ebb66.css\" rel=\"prefetch\"><link href=\"static/css/chunk-c1c2c100.52bca5a2.css\" rel=\"prefetch\"><link href=\"static/css/chunk-c6265774.359998df.css\" rel=\"prefetch\"><link href=\"static/css/chunk-e6cf69b2.7f7f9833.css\" rel=\"prefetch\"><link href=\"static/css/chunk-f04cf68e.902ebb66.css\" rel=\"prefetch\"><link href=\"static/css/chunk-fb1a8178.2301c024.css\" rel=\"prefetch\"><link href=\"static/css/chunk-monaco-editor.7ee3669f.css\" rel=\"prefetch\"><link href=\"static/js/chunk-032fb8c6.4b6476c5.js\" rel=\"prefetch\"><link href=\"static/js/chunk-07399487.f23dee7e.js\" rel=\"prefetch\"><link href=\"static/js/chunk-0847319a.fb45ca2d.js\" rel=\"prefetch\"><link href=\"static/js/chunk-0866ec13.91e3c35e.js\" rel=\"prefetch\"><link href=\"static/js/chunk-0a577384.fc860991.js\" rel=\"prefetch\"><link href=\"static/js/chunk-0c5dea3f.d2776629.js\" rel=\"prefetch\"><link href=\"static/js/chunk-0f540c14.058cc1ff.js\" rel=\"prefetch\"><link href=\"static/js/chunk-0fabfcea.ca1f013d.js\" rel=\"prefetch\"><link href=\"static/js/chunk-11e0624e.875068ee.js\" rel=\"prefetch\"><link href=\"static/js/chunk-133f7e12.d1ed262a.js\" rel=\"prefetch\"><link href=\"static/js/chunk-14091a0a.6d29058a.js\" rel=\"prefetch\"><link href=\"static/js/chunk-17e4a655.2ec62715.js\" rel=\"prefetch\"><link href=\"static/js/chunk-1804ecf4.ee359179.js\" rel=\"prefetch\"><link href=\"static/js/chunk-1a255708.1d53ff98.js\" rel=\"prefetch\"><link href=\"static/js/chunk-1a878f7a.aedf7ca8.js\" rel=\"prefetch\"><link href=\"static/js/chunk-1f8d1693.feea873c.js\" rel=\"prefetch\"><link href=\"static/js/chunk-2129997b.b432abcc.js\" rel=\"prefetch\"><link href=\"static/js/chunk-22f1343e.87355005.js\" rel=\"prefetch\"><link href=\"static/js/chunk-233de2e0.250f883f.js\" rel=\"prefetch\"><link href=\"static/js/chunk-24035164.808b8a5f.js\" rel=\"prefetch\"><link href=\"static/js/chunk-25ce8aac.ec7a6e1d.js\" rel=\"prefetch\"><link href=\"static/js/chunk-2d237515.64cae462.js\" rel=\"prefetch\"><link href=\"static/js/chunk-2e40a612.ea481d60.js\" rel=\"prefetch\"><link href=\"static/js/chunk-3335f04b.910640fa.js\" rel=\"prefetch\"><link href=\"static/js/chunk-379c2b3b.e7bc6c23.js\" rel=\"prefetch\"><link href=\"static/js/chunk-38ed3754.46d750c8.js\" rel=\"prefetch\"><link href=\"static/js/chunk-3aa5dab9.9263dff5.js\" rel=\"prefetch\"><link href=\"static/js/chunk-3b8fd1c6.c71425ff.js\" rel=\"prefetch\"><link href=\"static/js/chunk-3c23d9d0.19189dca.js\" rel=\"prefetch\"><link href=\"static/js/chunk-3eaad02d.309eb240.js\" rel=\"prefetch\"><link href=\"static/js/chunk-3fe659d6.3e56732b.js\" rel=\"prefetch\"><link href=\"static/js/chunk-40976972.07f52475.js\" rel=\"prefetch\"><link href=\"static/js/chunk-44ce32a2.ebd102e3.js\" rel=\"prefetch\"><link href=\"static/js/chunk-474a8ba6.05143b49.js\" rel=\"prefetch\"><link href=\"static/js/chunk-4821f81c.ab1cd6fd.js\" rel=\"prefetch\"><link href=\"static/js/chunk-4b2542b9.a19aacd5.js\" rel=\"prefetch\"><link href=\"static/js/chunk-512dca2a.d2c67f97.js\" rel=\"prefetch\"><link href=\"static/js/chunk-51b664be.c437817f.js\" rel=\"prefetch\"><link href=\"static/js/chunk-51d7035c.d54d80a3.js\" rel=\"prefetch\"><link href=\"static/js/chunk-558e36f4.62f57b81.js\" rel=\"prefetch\"><link href=\"static/js/chunk-56c01689.ad500ee2.js\" rel=\"prefetch\"><link href=\"static/js/chunk-5cfdee1b.5eded0be.js\" rel=\"prefetch\"><link href=\"static/js/chunk-5e35f724.0ba72ebe.js\" rel=\"prefetch\"><link href=\"static/js/chunk-5e5a5680.b8a5b477.js\" rel=\"prefetch\"><link href=\"static/js/chunk-5e8688fc.1d0d7ca5.js\" rel=\"prefetch\"><link href=\"static/js/chunk-5edc1f3a.15528de0.js\" rel=\"prefetch\"><link href=\"static/js/chunk-615ff128.c4050e85.js\" rel=\"prefetch\"><link href=\"static/js/chunk-696989e3.4f64b38a.js\" rel=\"prefetch\"><link href=\"static/js/chunk-69a6bafa.06ed63b1.js\" rel=\"prefetch\"><link href=\"static/js/chunk-69ac11c6.4d380422.js\" rel=\"prefetch\"><link href=\"static/js/chunk-6c56e8e6.1901dbdb.js\" rel=\"prefetch\"><link href=\"static/js/chunk-6cc3b723.342fe235.js\" rel=\"prefetch\"><link href=\"static/js/chunk-6e4c8c33.9006249e.js\" rel=\"prefetch\"><link href=\"static/js/chunk-711bbad8.251f4615.js\" rel=\"prefetch\"><link href=\"static/js/chunk-7451c493.e3167f09.js\" rel=\"prefetch\"><link href=\"static/js/chunk-74933189.852fc30a.js\" rel=\"prefetch\"><link href=\"static/js/chunk-757f0d0c.0fc5c0aa.js\" rel=\"prefetch\"><link href=\"static/js/chunk-779e1452.0ab4609e.js\" rel=\"prefetch\"><link href=\"static/js/chunk-7933915b.7e86402e.js\" rel=\"prefetch\"><link href=\"static/js/chunk-7ac34e98.0107fad8.js\" rel=\"prefetch\"><link href=\"static/js/chunk-7eca81b2.22048195.js\" rel=\"prefetch\"><link href=\"static/js/chunk-81a08c98.18809835.js\" rel=\"prefetch\"><link href=\"static/js/chunk-89bbe5f6.1e7ad896.js\" rel=\"prefetch\"><link href=\"static/js/chunk-8d938850.0cc62607.js\" rel=\"prefetch\"><link href=\"static/js/chunk-9087bfe6.961f7c69.js\" rel=\"prefetch\"><link href=\"static/js/chunk-91ea80bc.8650e6b6.js\" rel=\"prefetch\"><link href=\"static/js/chunk-94350010.f4a02866.js\" rel=\"prefetch\"><link href=\"static/js/chunk-a979bc06.f0343634.js\" rel=\"prefetch\"><link href=\"static/js/chunk-b9784136.b4d9408a.js\" rel=\"prefetch\"><link href=\"static/js/chunk-bbbe2eac.df4eb968.js\" rel=\"prefetch\"><link href=\"static/js/chunk-be87bdb0.ccedd204.js\" rel=\"prefetch\"><link href=\"static/js/chunk-c1c2c100.97cc1d0d.js\" rel=\"prefetch\"><link href=\"static/js/chunk-c2238278.6c02ec70.js\" rel=\"prefetch\"><link href=\"static/js/chunk-c6265774.7d71c31d.js\" rel=\"prefetch\"><link href=\"static/js/chunk-e6cf69b2.13777955.js\" rel=\"prefetch\"><link href=\"static/js/chunk-f04cf68e.db66e008.js\" rel=\"prefetch\"><link href=\"static/js/chunk-fb1a8178.66d48ca4.js\" rel=\"prefetch\"><link href=\"static/js/chunk-monaco-editor.c3e8be78.js\" rel=\"prefetch\"><link href=\"static/css/app.0cdd3e5b.css\" rel=\"preload\" as=\"style\"><link href=\"static/css/vendors~app.8df31955.css\" rel=\"preload\" as=\"style\"><link href=\"static/js/app.f4123194.js\" rel=\"preload\" as=\"script\"><link href=\"static/js/vendors~app.e9a0890e.js\" rel=\"preload\" as=\"script\"><link href=\"static/css/vendors~app.8df31955.css\" rel=\"stylesheet\"><link href=\"static/css/app.0cdd3e5b.css\" rel=\"stylesheet\"></head><body><noscript><strong>We're sorry but emqx-dashboard5 doesn't work properly without JavaScript enabled. Please enable it to continue.</strong></noscript><div id=\"app\"></div><script src=\"static/js/vendors~app.e9a0890e.js\"></script><script src=\"static/js/app.f4123194.js\"></script></body></html>"
+ },
+ "require": {
+  "emqx": ""
+ },
+ "extracted": {
+  "header:accept-ranges": [
+   "bytes"
+  ],
+  "header:content-length": [
+   "10723"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:date": [
+   "Sun, 13 Dec 2026 00:50:45 GMT"
+  ],
+  "header:etag": [
+   "\"2070246731\""
+  ],
+  "header:last-modified": [
+   "Mon, 24 Feb 2025 07:47:44 GMT"
+  ],
+  "header:server": [
+   "Cowboy"
+  ],
+  "meta:viewport": [
+   "width=device-width,initial-scale=1"
+  ],
+  "meta:x-ua-compatible": [
+   "IE=edge"
+  ],
+  "script": [
+   "static/js/vendors~app.e9a0890e.js",
+   "static/js/app.f4123194.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "EMQX Dashboard"
+  ],
+  "url": [
+   "http://127.0.0.1/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "cowboy",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "cowboy:1",
+    "cowboy:2"
+   ]
+  },
+  {
+   "product": "emqx",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:emqx:emqx:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "emqx:1"
+   ]
+  },
+  {
+   "product": "erlang",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:erlang:erlang\\/otp:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  }
+ ]
+}

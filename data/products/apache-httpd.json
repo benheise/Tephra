@@ -20,17 +20,17 @@
   {
    "id": "apache-httpd:1",
    "field": "header:server",
-   "match": "(?i)^apache(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?(?:[\\t\\n\\f\\r ]|$)",
+   "match": "(?i)^apache(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+)(?:[\\t\\n\\f\\r ]|$)|$|[\\t\\n\\f\\r ]+\\()",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone Tightened 2026-12-13: after a bare 'Apache' only the end, a version or an OS token in parentheses may follow (ServerTokens Prod/Major/OS/Full), so 'Apache TomEE' (TomEE's own Server value, lab capture mirror.gcr.io/library/tomee) no longer reads as Apache httpd."
   },
   {
    "id": "apache-httpd:2",
    "field": "header:server",
-   "match": "^Apache(?:/(?P<v>[0-9.]+))?(?:[\\t\\n\\f\\r ]|$)",
+   "match": "^Apache(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+)(?:[\\t\\n\\f\\r ]|$)|$|[\\t\\n\\f\\r ]+\\()",
    "confidence": 95,
    "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded Tightened 2026-12-13: after a bare 'Apache' only the end, a version or an OS token in parentheses may follow (ServerTokens Prod/Major/OS/Full), so 'Apache TomEE' (TomEE's own Server value, lab capture mirror.gcr.io/library/tomee) no longer reads as Apache httpd.",
    "examples": [
     {
      "value": "Apache/2.4.41 (Ubuntu)",

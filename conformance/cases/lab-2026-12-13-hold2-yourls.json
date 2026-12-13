@@ -1,0 +1,174 @@
+{
+ "name": "lab-2026-12-13-hold2-yourls",
+ "source": "Tephra lab 2026-12-13 (hold-out run 2): mirror.gcr.io/library/yourls@sha256:4cba895921644f6d45cc9c84f062ffb65894aa3cc070c6fe0d2c244c38062dc5, plain GET of / on loopback; probes GET /admin/",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:23106/",
+  "status": 403,
+  "headers": [
+   [
+    "Server",
+    "Apache/2.4.71 (Debian)"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=iso-8859-1"
+   ]
+  ],
+  "body": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n<p>You don't have permission to access this resource.</p>\n<hr>\n<address>Apache/2.4.71 (Debian) Server at 127.0.0.1 Port 23106</address>\n</body></html>\n"
+ },
+ "probes": {
+  "/admin/": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "Server",
+     "Apache/2.4.71 (Debian)"
+    ],
+    [
+     "X-Powered-By",
+     "PHP/8.5.13"
+    ],
+    [
+     "Cache-Control",
+     "no-cache, must-revalidate, max-age=0"
+    ],
+    [
+     "Pragma",
+     "no-cache"
+    ],
+    [
+     "X-Frame-Options",
+     "SAMEORIGIN"
+    ],
+    [
+     "Vary",
+     "Accept-Encoding"
+    ],
+    [
+     "Content-Encoding",
+     "gzip"
+    ],
+    [
+     "Content-Type",
+     "text/html; charset=utf-8"
+    ]
+   ],
+   "body": "<!DOCTYPE html>\n<html dir=\"ltr\">\n<head>\n    <title>Login &mdash; YOURLS &mdash; Your Own URL Shortener | http://127.0.0.1:23106/</title>\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n    <meta name=\"generator\" content=\"YOURLS 1.10.6\" />\n    <meta name=\"description\" content=\"YOURLS &raquo; Your Own URL Shortener' | http://127.0.0.1:23106\" />\n        <link rel=\"shortcut icon\" href=\"http://127.0.0.1:23106/images/favicon.svg\" />    <script src=\"http://127.0.0.1:23106/js/jquery-3.5.1.min.js?v=1.10.6\" type=\"text/javascript\"></script>\n    <script src=\"http://127.0.0.1:23106/js/common.js?v=1.10.6\" type=\"text/javascript\"></script>\n    <script src=\"http://127.0.0.1:23106/js/jquery.notifybar.js?v=1.10.6\" type=\"text/javascript\"></script>\n    <link rel=\"stylesheet\" href=\"http://127.0.0.1:23106/css/style.css?v=1.10.6\" type=\"text/css\" media=\"screen\" />\n                            <script type=\"text/javascript\">\n    //<![CDATA[\n        var ajaxurl  = 'http://127.0.0.1:23106/admin/admin-ajax.php';\n    //]]>\n    </script>\n    </head>\n<body class=\"login desktop\">\n<div id=\"wrap\">\n        <header role=\"banner\">\n    <h1>\n        <a href=\"http://127.0.0.1:23106/admin/index.php\" title=\"YOURLS\"><span>YOURLS</span>: <span>Y</span>our <span>O</span>wn <span>URL</span> <span>S</span>hortener<br/>\n        <img src=\"http://127.0.0.1:23106/images/yourls-logo.svg?v=1.10.6\" id=\"yourls-logo\" alt=\"YOURLS\" title=\"YOURLS\" /></a>\n    </h1>\n    </header>\n        <main role=\"main\">\n        <div id=\"login\">\n            <form method=\"post\" action=\"\">                 <p id=\"error-message\" class=\"error\">Please log in</p>                <p>\n                    <label for=\"username\">Username</label><br />\n                    <input type=\"text\" id=\"username\" aria-describedby=\"error-message\" name=\"username\" class=\"text\" autocomplete=\"username\" />\n                </p>\n                <p>\n                    <label for=\"password\">Password</label><br />\n                    <input type=\"password\" id=\"password\" name=\"password\" class=\"text\" autocomplete=\"current-password\" />\n                </p>\n                                <p style=\"text-align: right;\">\n                    <input type=\"hidden\" id=\"nonce\" name=\"nonce\" value=\"aaaf66fe3c\" />\n                    <input type=\"submit\" id=\"submit\" name=\"submit\" value=\"Login\" class=\"button\" />\n                </p>\n                            </form>\n            <script type=\"text/javascript\">$('#username').focus();</script>\n        </div>\n    </main>\n        </div>    <footer id=\"footer\" role=\"contentinfo\"><p>\n        Powered by <a href=\"http://yourls.org/\" title=\"YOURLS\">YOURLS</a> v 1.10.6    </p></footer>\n            </body>\n    </html>\n    "
+  }
+ },
+ "require": {
+  "yourls": "1.10.6"
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=iso-8859-1"
+  ],
+  "header:server": [
+   "Apache/2.4.71 (Debian)"
+  ],
+  "path:/admin/.header:cache-control": [
+   "no-cache, must-revalidate, max-age=0"
+  ],
+  "path:/admin/.header:content-encoding": [
+   "gzip"
+  ],
+  "path:/admin/.header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "path:/admin/.header:pragma": [
+   "no-cache"
+  ],
+  "path:/admin/.header:server": [
+   "Apache/2.4.71 (Debian)"
+  ],
+  "path:/admin/.header:vary": [
+   "Accept-Encoding"
+  ],
+  "path:/admin/.header:x-frame-options": [
+   "SAMEORIGIN"
+  ],
+  "path:/admin/.header:x-powered-by": [
+   "PHP/8.5.13"
+  ],
+  "path:/admin/.status": [
+   "200"
+  ],
+  "path:/admin/.title": [
+   "Login &mdash; YOURLS &mdash; Your Own URL Shortener | http://127.0.0.1:23106/"
+  ],
+  "status": [
+   "403"
+  ],
+  "title": [
+   "403 Forbidden"
+  ],
+  "url": [
+   "http://127.0.0.1:23106/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "apache-httpd",
+   "version": "2.4.71",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:apache:http_server:2.4.71:*:*:*:*:*:*:*",
+    "cpe:2.3:a:oracle:http_server:2.4.71:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "apache-httpd:1",
+    "apache-httpd:2",
+    "apache-httpd:5"
+   ]
+  },
+  {
+   "product": "debian-linux",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 70,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:o:debian:debian_linux:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "debian-linux:1"
+   ]
+  },
+  {
+   "product": "php",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 100,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:php:php:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "yourls",
+   "version": "1.10.6",
+   "version_conflict": false,
+   "confidence": 100,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:yourls:yourls:1.10.6:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "yourls:2"
+   ]
+  }
+ ]
+}

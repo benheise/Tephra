@@ -1,0 +1,38 @@
+{
+ "id": "google-hosted-libraries",
+ "name": "Google Hosted Libraries",
+ "vendor": "Google",
+ "kind": "app",
+ "category": "Script CDN",
+ "website": "https://developers.google.com/speed/libraries",
+ "notes": "A third-party CDN the page loads libraries from, not software on the host.",
+ "rules": [
+  {
+   "id": "google-hosted-libraries:1",
+   "field": "script",
+   "match": "^(?:https?:)?//ajax\\.googleapis\\.com/ajax/libs/",
+   "basis": "docs",
+   "evidence": "Google for Developers, 'Hosted Libraries' (developers.google.com/speed/libraries): every library snippet loads from https://ajax.googleapis.com/ajax/libs/<library>/<version>/..., for example <script src=\"https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js\"></script> and <link rel=\"stylesheet\" href=\"https://ajax.googleapis.com/ajax/libs/jqueryui/1.14.1/themes/smoothness/jquery-ui.css\">",
+   "examples": [
+    {
+     "value": "https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    },
+    {
+     "value": "//ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js?ver="
+    }
+   ]
+  },
+  {
+   "id": "google-hosted-libraries:2",
+   "field": "link",
+   "match": "^(?:https?:)?//ajax\\.googleapis\\.com/ajax/libs/",
+   "basis": "docs",
+   "evidence": "Google for Developers, 'Hosted Libraries' (developers.google.com/speed/libraries): every library snippet loads from https://ajax.googleapis.com/ajax/libs/<library>/<version>/..., for example <script src=\"https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js\"></script> and <link rel=\"stylesheet\" href=\"https://ajax.googleapis.com/ajax/libs/jqueryui/1.14.1/themes/smoothness/jquery-ui.css\">",
+   "examples": [
+    {
+     "value": "https://ajax.googleapis.com/ajax/libs/jqueryui/1.14.1/themes/smoothness/jquery-ui.css"
+    }
+   ]
+  }
+ ]
+}

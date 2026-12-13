@@ -73,6 +73,21 @@
     "couchdb:1",
     "couchdb:2"
    ]
+  },
+  {
+   "product": "erlang",
+   "version": "27",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:erlang:erlang\\/otp:27:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "erlang:1"
+   ]
   }
  ]
 }

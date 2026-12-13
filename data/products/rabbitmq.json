@@ -53,6 +53,19 @@
    "legacy": [
     "hinterland:b:t-rabbitmq"
    ]
+  },
+  {
+   "id": "rabbitmq:3",
+   "field": "favicon.md5",
+   "match": "^4aef220ab05308e3a3e8e4bec5984b2b$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/rabbitmq@sha256:73dca939cbad888a3111f3db20800f1d30d6c66cae55339423bbfa4e7a425fb7 run with its defaults, plain GET on loopback: GET /favicon.ico returns the product's own icon (102856 bytes, MD5 4aef220ab05308e3a3e8e4bec5984b2b, SHA-256 df2d5e3411607f81ae8820114c3d684ca67854662b5e52e4d9fc04fc8e398a39)",
+   "examples": [
+    {
+     "value": "4aef220ab05308e3a3e8e4bec5984b2b"
+    }
+   ]
   }
  ]
 }

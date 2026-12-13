@@ -1,0 +1,60 @@
+{
+ "name": "lab-2026-12-13-hold2-cratedb",
+ "source": "Tephra lab 2026-12-13 (hold-out run 2): mirror.gcr.io/library/crate@sha256:9503ed5b7d09c585ddbf01b3b44622e31e5fe84c32b76561c65c29715b339401, plain GET of / on loopback",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:23103/",
+  "status": 200,
+  "headers": [
+   [
+    "content-type",
+    "application/json"
+   ]
+  ],
+  "body": "{\n  \"ok\" : true,\n  \"status\" : 200,\n  \"name\" : \"Mont Bégo\",\n  \"cluster_name\" : \"crate\",\n  \"version\" : {\n    \"number\" : \"6.5.2\",\n    \"build_hash\" : \"e53ca51addeba3794075dbf5754a54eb5dacd985\",\n    \"build_timestamp\" : \"NA\",\n    \"build_snapshot\" : false,\n    \"lucene_version\" : \"10.5.2\"\n  }\n}\n"
+ },
+ "require": {
+  "cratedb": "6.5.2"
+ },
+ "extracted": {
+  "header:content-type": [
+   "application/json"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "http://127.0.0.1:23103/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "cratedb",
+   "version": "6.5.2",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:cratedb:cratedb:6.5.2:*:*:*:*:*:*:*"
+   ],
+   "roles": [
+    "data-store"
+   ],
+   "tags": [],
+   "rules": [
+    "cratedb:1"
+   ]
+  },
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  }
+ ]
+}

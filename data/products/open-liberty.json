@@ -1,0 +1,43 @@
+{
+ "id": "open-liberty",
+ "name": "Open Liberty",
+ "vendor": "IBM",
+ "kind": "app",
+ "category": "Application server",
+ "cpe": [
+  "cpe:2.3:a:ibm:open_liberty"
+ ],
+ "website": "https://openliberty.io/",
+ "implies": [
+  "java"
+ ],
+ "rules": [
+  {
+   "id": "open-liberty:1",
+   "field": "title",
+   "match": "^Open Liberty (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+\\.[0-9]+)$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/open-liberty@sha256:935546765df3dced5c26f7e70ecad13c010816413c1a9c43e22accd02b0435b8 run with its defaults, plain GET on loopback: the default welcome page (port 9080) has <title>Open Liberty 26.0.0.11</title>",
+   "examples": [
+    {
+     "value": "Open Liberty 26.0.0.11",
+     "version": "26.0.0.11"
+    }
+   ]
+  },
+  {
+   "id": "open-liberty:2",
+   "field": "favicon.md5",
+   "match": "^3951568d5fc466539e4500baa226034b$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/open-liberty@sha256:935546765df3dced5c26f7e70ecad13c010816413c1a9c43e22accd02b0435b8 run with its defaults, plain GET on loopback: GET /favicon.ico returns the product's own icon (15086 bytes, MD5 3951568d5fc466539e4500baa226034b, SHA-256 67b1b99e2e27a1d5346678debf1d4fc979c88e7158e78b1e075a88de92c171c5)",
+   "examples": [
+    {
+     "value": "3951568d5fc466539e4500baa226034b"
+    }
+   ]
+  }
+ ]
+}

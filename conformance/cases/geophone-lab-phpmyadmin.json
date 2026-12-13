@@ -248,12 +248,12 @@
   },
   {
    "product": "bootstrap",
-   "version": "5.2.3",
+   "version": "",
    "version_conflict": false,
    "confidence": 75,
    "implied": false,
    "cpe": [
-    "cpe:2.3:a:getbootstrap:bootstrap:5.2.3:*:*:*:*:*:*:*"
+    "cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*"
    ],
    "roles": [],
    "tags": [],

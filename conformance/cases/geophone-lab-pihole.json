@@ -125,17 +125,18 @@
  "expect": [
   {
    "product": "bootstrap",
-   "version": "1794426000",
+   "version": "",
    "version_conflict": false,
-   "confidence": 75,
+   "confidence": 85,
    "implied": false,
    "cpe": [
-    "cpe:2.3:a:getbootstrap:bootstrap:1794426000:*:*:*:*:*:*:*"
+    "cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*"
    ],
    "roles": [],
    "tags": [],
    "rules": [
-    "bootstrap:4"
+    "bootstrap:4",
+    "bootstrap:5"
    ]
   },
   {

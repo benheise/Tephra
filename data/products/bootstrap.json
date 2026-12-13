@@ -42,12 +42,29 @@
   {
    "id": "bootstrap:4",
    "field": "script",
-   "match": "bootstrap(?:\\.bundle)?(?:\\.min)?\\.js(?:\\?v(?:er)?=(?P<v>[0-9.]+))?",
+   "match": "(?:^|/)bootstrap(?:\\.bundle)?(?:\\.min)?\\.js(?:[?#]|$)",
    "confidence": 75,
    "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded Changed 2026-12-13: no longer reads ?v= or ?ver= as Bootstrap's version; in the side-by-side lab those were the application's version or cache-buster (phpMyAdmin ?v=5.2.3, Pi-hole ?v=1794426000).",
    "legacy": [
     "hinterland:b:js-bootstrap"
+   ],
+   "examples": [
+    {
+     "value": "js/vendor/bootstrap/bootstrap.bundle.min.js?v=5.2.3"
+    }
+   ]
+  },
+  {
+   "id": "bootstrap:5",
+   "field": "link",
+   "match": "(?:^|/)bootstrap(?:\\.min)?\\.css(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm bootstrap 5.3.9 (https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz): the package distributes dist/css/bootstrap.min.css; a site serving its own copy loads it under that file name",
+   "examples": [
+    {
+     "value": "/wp-content/themes/shapely/assets/css/bootstrap.min.css?ver=3.4.1-1"
+    }
    ]
   }
  ]

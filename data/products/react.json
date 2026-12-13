@@ -66,6 +66,19 @@
      "version": "18.3.1"
     }
    ]
+  },
+  {
+   "id": "react:7",
+   "field": "script",
+   "match": "node_modules\\.react-dom\\.bundle\\.js",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab capture (Tephra conformance case geophone-lab-jellyfin): Jellyfin's web client loads webpack chunks named after the npm package they contain, node_modules.react-dom.bundle.js for react-dom",
+   "examples": [
+    {
+     "value": "node_modules.react-dom.bundle.js?c4b2af8a2931aff1f2de"
+    }
+   ]
   }
  ]
 }

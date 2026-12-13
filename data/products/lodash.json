@@ -96,6 +96,32 @@
      "version": "4.18.1"
     }
    ]
+  },
+  {
+   "id": "lodash:10",
+   "field": "script",
+   "match": "node_modules\\.lodash(?:-es)?\\.bundle\\.js",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab capture (Tephra conformance case geophone-lab-jellyfin): Jellyfin's web client loads webpack chunks named after the npm package they contain, node_modules.lodash-es.bundle.js for lodash-es",
+   "examples": [
+    {
+     "value": "node_modules.lodash-es.bundle.js?c4b2af8a2931aff1f2de"
+    }
+   ]
+  },
+  {
+   "id": "lodash:11",
+   "field": "script",
+   "match": "applinks-plugin:lodash-amd",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab capture (Confluence 9 in the Atlassian lab, 2026-12-12): Atlassian's web-resource batches name the plugin module they contain, com.atlassian.applinks.applinks-plugin:lodash-amd for the bundled Lodash",
+   "examples": [
+    {
+     "value": "/s/x/_/download/batch/com.atlassian.applinks.applinks-plugin:lodash-amd/com.atlassian.applinks.applinks-plugin:lodash-amd.js"
+    }
+   ]
   }
  ]
 }

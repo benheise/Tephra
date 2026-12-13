@@ -40,6 +40,18 @@
    "legacy": [
     "hinterland:v:file-select2"
    ]
+  },
+  {
+   "id": "select2:4",
+   "field": "script",
+   "match": "(?:^|/)select2(?:\\.full)?(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm select2 4.2.0 (https://registry.npmjs.org/select2/-/select2-4.2.0.tgz): the package distributes dist/js/select2.full.min.js, dist/js/select2.js; a site serving its own copy loads it under that file name",
+   "examples": [
+    {
+     "value": "/wp-content/themes/phlox/js/solo/select2/select2.full.js?ver=4.1.0"
+    }
+   ]
   }
  ]
 }

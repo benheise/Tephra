@@ -11,6 +11,9 @@
  "implies": [
   "wordpress"
  ],
+ "aliases": [
+  "CookieYes"
+ ],
  "legacy": {
   "hinterland": [
    "GDPR Cookie Consent Plugin by Webtoffee"

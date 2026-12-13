@@ -42,7 +42,8 @@
    "roles": [],
    "tags": [],
    "rules": [
-    "popper:1"
+    "popper:1",
+    "popper:3"
    ]
   }
  ]

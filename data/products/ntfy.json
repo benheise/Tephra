@@ -31,6 +31,19 @@
      "value": "<link rel=\"mask-icon\" href=\"/static/images/ntfy-mask.svg\" color=\"#317f6f\" />"
     }
    ]
+  },
+  {
+   "id": "ntfy:3",
+   "field": "favicon.md5",
+   "match": "^4007ba25da97bb5c241d3fa63e2cb290$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: binwiederhier/ntfy@sha256:921f9adcb8687d2e72904519b572f7dafdcba51fc37984d0df5466c88ec15559, GET /static/images/favicon.ico on loopback returns its own icon (15406 bytes, MD5 4007ba25da97bb5c241d3fa63e2cb290, SHA-256 f4d25f77f0e2703c7c9db2fb28febc617d2f0449ffa65d1e067f6f6a40ce6f8f)",
+   "examples": [
+    {
+     "value": "4007ba25da97bb5c241d3fa63e2cb290"
+    }
+   ]
   }
  ]
 }

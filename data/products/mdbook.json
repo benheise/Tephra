@@ -1,0 +1,31 @@
+{
+ "id": "mdbook",
+ "name": "mdBook",
+ "vendor": "Rust project",
+ "kind": "app",
+ "category": "Documentation",
+ "cpe": [
+  "cpe:2.3:a:rust-lang:mdbook"
+ ],
+ "website": "https://rust-lang.github.io/mdBook/",
+ "legacy": {
+  "hinterland": [
+   "mdBook"
+  ]
+ },
+ "rules": [
+  {
+   "id": "mdbook:1",
+   "field": "body",
+   "match": "<!-- Book generated using mdBook -->",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "rust-lang/mdBook crates/mdbook-html/front-end/templates/index.hbs:4 (commit c14af2e): every generated page starts its head with <!-- Book generated using mdBook -->",
+   "examples": [
+    {
+     "value": "<!-- Book generated using mdBook -->"
+    }
+   ]
+  }
+ ]
+}

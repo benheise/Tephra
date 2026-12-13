@@ -1,0 +1,47 @@
+{
+ "id": "trac",
+ "name": "Trac",
+ "vendor": "Edgewall Software",
+ "kind": "app",
+ "category": "Issue tracker",
+ "cpe": [
+  "cpe:2.3:a:edgewall:trac"
+ ],
+ "website": "https://trac.edgewall.org/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Trac"
+  ]
+ },
+ "rules": [
+  {
+   "id": "trac:1",
+   "field": "body",
+   "match": "<a id=\\\"tracpowered\\\" href=\\\"https?://trac\\.edgewall\\.org/\\\"",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "edgewall/trac trac/templates/theme.html:144-147 (commit fe3d843): every page's footer has <a id=\"tracpowered\" href=\"https://trac.edgewall.org/\"> around the 'Trac Powered' logo",
+   "examples": [
+    {
+     "value": "<a id=\"tracpowered\" href=\"https://trac.edgewall.org/\"\n         ><img src=\"/chrome/common/trac_logo_mini.png\""
+    }
+   ]
+  },
+  {
+   "id": "trac:2",
+   "field": "body",
+   "match": "<strong>Trac (?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)[^<]*</strong>",
+   "basis": "source",
+   "evidence": "edgewall/trac trac/templates/theme.html:150-159 (commit fe3d843): the footer reads 'Powered by <a href=\"/about\"><strong>Trac ${trac.version}</strong></a>'",
+   "examples": [
+    {
+     "value": "<a href=\"/trac/about\"><strong>Trac 1.6</strong></a>",
+     "version": "1.6"
+    }
+   ]
+  }
+ ]
+}

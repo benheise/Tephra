@@ -52,6 +52,19 @@
      "value": "InfluxDB"
     }
    ]
+  },
+  {
+   "id": "influxdb:4",
+   "field": "favicon.md5",
+   "match": "^6429a96b2434f9bcd565f36ccbeee420$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: influxdb@sha256:b8d940ca9376f85118260f5b6bd236b8a00b1749c3350c5578d4cde8e27f31f2, GET /favicon.ico on loopback returns its own icon (266302 bytes, MD5 6429a96b2434f9bcd565f36ccbeee420, SHA-256 bbd06ed049c0625a1a0788c8d155fe3b07bf25170d44032635100a8a9379ba3f)",
+   "examples": [
+    {
+     "value": "6429a96b2434f9bcd565f36ccbeee420"
+    }
+   ]
   }
  ]
 }

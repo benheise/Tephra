@@ -624,6 +624,10 @@
    "checked": "2026-12-13",
    "names": 733
   },
+  "cpe:2.3:a:edgewall:trac": {
+   "checked": "2026-12-13",
+   "names": 16
+  },
   "cpe:2.3:a:edwiser:bridge": {
    "checked": "2026-12-13",
    "names": 65
@@ -671,6 +675,10 @@
   "cpe:2.3:a:encode:uvicorn": {
    "checked": "2026-12-13",
    "names": 117
+  },
+  "cpe:2.3:a:enhancesoft:osticket": {
+   "checked": "2026-12-13",
+   "names": 129
   },
   "cpe:2.3:a:envoyproxy:envoy": {
    "checked": "2026-12-13",
@@ -1655,6 +1663,10 @@
    "checked": "2026-12-13",
    "names": 391
   },
+  "cpe:2.3:a:phppgadmin_project:phppgadmin": {
+   "checked": "2026-12-13",
+   "names": 9
+  },
   "cpe:2.3:a:phusion:passenger": {
    "checked": "2026-12-13",
    "names": 456
@@ -1670,6 +1682,10 @@
   "cpe:2.3:a:piwigo:piwigo": {
    "checked": "2026-12-13",
    "names": 301
+  },
+  "cpe:2.3:a:pixelfed:pixelfed": {
+   "checked": "2026-12-13",
+   "names": 29
   },
   "cpe:2.3:a:pixelyoursite:pixelyoursite": {
    "checked": "2026-12-13",
@@ -1782,6 +1798,10 @@
   "cpe:2.3:a:proxmox:virtual_environment": {
    "checked": "2026-12-13",
    "names": 43
+  },
+  "cpe:2.3:a:pterodactyl:panel": {
+   "checked": "2026-12-13",
+   "names": 141
   },
   "cpe:2.3:a:puma:puma": {
    "checked": "2026-12-13",
@@ -1899,6 +1919,10 @@
    "checked": "2026-12-13",
    "names": 509
   },
+  "cpe:2.3:a:rust-lang:mdbook": {
+   "checked": "2026-12-13",
+   "names": 26
+  },
   "cpe:2.3:a:sailsjs:sails": {
    "checked": "2026-12-13",
    "names": 251
@@ -1945,6 +1969,10 @@
   "cpe:2.3:a:seopress:seopress": {
    "checked": "2026-12-13",
    "names": 122
+  },
+  "cpe:2.3:a:shellinabox_project:shellinabox": {
+   "checked": "2026-12-13",
+   "names": 32
   },
   "cpe:2.3:a:shopify:react-router": {
    "checked": "2026-12-13",
@@ -2056,6 +2084,10 @@
   "cpe:2.3:a:swiperjs:swiper": {
    "checked": "2026-12-13",
    "names": 383
+  },
+  "cpe:2.3:a:sympa:sympa": {
+   "checked": "2026-12-13",
+   "names": 246
   },
   "cpe:2.3:a:syncthing:syncthing": {
    "checked": "2026-12-13",
@@ -2406,6 +2438,10 @@
   "cpe:2.3:a:zimbra:collaboration": {
    "checked": "2026-12-13",
    "names": 183
+  },
+  "cpe:2.3:a:znuny:znuny": {
+   "checked": "2026-12-13",
+   "names": 101
   },
   "cpe:2.3:a:zope:zope": {
    "checked": "2026-12-13",

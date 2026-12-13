@@ -21,6 +21,19 @@
      "value": "Gotify"
     }
    ]
+  },
+  {
+   "id": "gotify:2",
+   "field": "favicon.md5",
+   "match": "^7f631958a08de232bf8e73e9c32b6002$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: gotify/server@sha256:0d136716127ca81f2ffd451b9aaf98c3e9e335e50c0c16d5a49180b5a40468eb, GET /static/favicon.ico on loopback returns its own icon (34494 bytes, MD5 7f631958a08de232bf8e73e9c32b6002, SHA-256 e18b41682d9344a77e59a808eed51f8b862ca43528d3a4f8578c28014c8543ec)",
+   "examples": [
+    {
+     "value": "7f631958a08de232bf8e73e9c32b6002"
+    }
+   ]
   }
  ]
 }

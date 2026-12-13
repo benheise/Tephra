@@ -1,0 +1,34 @@
+{
+ "id": "znuny",
+ "name": "Znuny",
+ "vendor": "Znuny",
+ "kind": "app",
+ "category": "Help desk",
+ "cpe": [
+  "cpe:2.3:a:znuny:znuny"
+ ],
+ "website": "https://www.znuny.org/",
+ "implies": [
+  "perl"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Znuny"
+  ]
+ },
+ "rules": [
+  {
+   "id": "znuny:1",
+   "field": "body",
+   "match": "Powered by Znuny\\b",
+   "confidence": 90,
+   "basis": "source",
+   "evidence": "znuny/Znuny Kernel/Output/HTML/Templates/Standard/Footer.tt:17 (commit 98556d4): the footer prints Translate(\"Powered by %s\", Config(\"Product\")), Product being Znuny in a default installation",
+   "examples": [
+    {
+     "value": "Powered by Znuny"
+    }
+   ]
+  }
+ ]
+}

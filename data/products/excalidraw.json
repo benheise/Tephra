@@ -18,6 +18,19 @@
      "value": "Excalidraw Whiteboard"
     }
    ]
+  },
+  {
+   "id": "excalidraw:2",
+   "field": "favicon.md5",
+   "match": "^5944c5856f39ed4a6379fae7c5ec48f7$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: excalidraw/excalidraw@sha256:f7ee194addd607bf831d2af0f0a34463dd4225e426cf35199ef0b12a803398e9, GET /favicon.ico on loopback returns its own icon (15086 bytes, MD5 5944c5856f39ed4a6379fae7c5ec48f7, SHA-256 17bedebdf21bd5d0770d916c92f1bdc471166fde27f20986e3d1ceca97070a5f)",
+   "examples": [
+    {
+     "value": "5944c5856f39ed4a6379fae7c5ec48f7"
+    }
+   ]
   }
  ]
 }

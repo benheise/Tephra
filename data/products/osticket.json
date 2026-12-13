@@ -1,0 +1,34 @@
+{
+ "id": "osticket",
+ "name": "osTicket",
+ "vendor": "Enhancesoft",
+ "kind": "app",
+ "category": "Help desk",
+ "cpe": [
+  "cpe:2.3:a:enhancesoft:osticket"
+ ],
+ "website": "https://osticket.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "hinterland": [
+   "osTicket"
+  ]
+ },
+ "rules": [
+  {
+   "id": "osticket:1",
+   "field": "body",
+   "match": "id=\\\"poweredBy\\\" href=\\\"https://osticket\\.com\\\"",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "osTicket/osTicket include/client/footer.inc.php:6 (commit c0cb19a): the client portal footer has <a id=\"poweredBy\" href=\"https://osticket.com\" target=\"_blank\">Helpdesk software - powered by osTicket</a>",
+   "examples": [
+    {
+     "value": "<a id=\"poweredBy\" href=\"https://osticket.com\" target=\"_blank\">Helpdesk software - powered by osTicket</a>"
+    }
+   ]
+  }
+ ]
+}

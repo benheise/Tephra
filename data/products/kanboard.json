@@ -29,6 +29,19 @@
      "value": "KB_SID"
     }
    ]
+  },
+  {
+   "id": "kanboard:2",
+   "field": "favicon.md5",
+   "match": "^eac8baa51168eb0939bf75a73c0baae8$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: kanboard/kanboard@sha256:51a912ecd3b6df0cca2cfb521edb2cb92462c59fff427a4938465178b1f54d19, GET /favicon.ico on loopback returns its own icon (13094 bytes, MD5 eac8baa51168eb0939bf75a73c0baae8, SHA-256 535cfb52715d25b521b4edd07007ba630d691c793144741a952a0755d94f649b)",
+   "examples": [
+    {
+     "value": "eac8baa51168eb0939bf75a73c0baae8"
+    }
+   ]
   }
  ]
 }

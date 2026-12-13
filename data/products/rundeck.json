@@ -42,6 +42,19 @@
      "version": "5.8.0"
     }
    ]
+  },
+  {
+   "id": "rundeck:3",
+   "field": "favicon.md5",
+   "match": "^e1fab9a2d736f845ef487ae6dc2cb4b8$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: rundeck/rundeck@sha256:8aebd86c96f21ec11f96c648f682d872cc3894077a6c64f1ede286aec4fb7c54, GET /static/images/favicon.ico on loopback returns its own icon (15086 bytes, MD5 e1fab9a2d736f845ef487ae6dc2cb4b8, SHA-256 e38a7f6990452ff35e435e707ed1015edcaf65ec6762595527de2d52d5ee29b3)",
+   "examples": [
+    {
+     "value": "e1fab9a2d736f845ef487ae6dc2cb4b8"
+    }
+   ]
   }
  ]
 }

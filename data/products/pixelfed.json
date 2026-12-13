@@ -1,0 +1,34 @@
+{
+ "id": "pixelfed",
+ "name": "Pixelfed",
+ "vendor": "Pixelfed",
+ "kind": "app",
+ "category": "Web application",
+ "cpe": [
+  "cpe:2.3:a:pixelfed:pixelfed"
+ ],
+ "website": "https://pixelfed.org/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Pixelfed"
+  ]
+ },
+ "rules": [
+  {
+   "id": "pixelfed:1",
+   "field": "meta:generator",
+   "match": "^pixelfed$",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "pixelfed/pixelfed resources/views/profile/show.blade.php:40 (commit 665d9f9): profile pages carry <meta name=\"generator\" content=\"pixelfed\">",
+   "examples": [
+    {
+     "value": "pixelfed"
+    }
+   ]
+  }
+ ]
+}

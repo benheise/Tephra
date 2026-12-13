@@ -1,0 +1,32 @@
+{
+ "id": "searxng",
+ "name": "SearXNG",
+ "vendor": "SearXNG",
+ "kind": "app",
+ "category": "Search engine",
+ "website": "https://docs.searxng.org/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "hinterland": [
+   "SearXNG"
+  ]
+ },
+ "rules": [
+  {
+   "id": "searxng:1",
+   "field": "meta:generator",
+   "match": "^searxng/(?P<v>[0-9][0-9.+a-z-]*)",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "searxng/searxng searx/templates/simple/base.html:8 (commit 24d2ed5): <meta name=\"generator\" content=\"searxng/{{ searxng_version }}\">",
+   "examples": [
+    {
+     "value": "searxng/2026.12.12+24d2ed5",
+     "version": "2026.12.12+24d2ed5"
+    }
+   ]
+  }
+ ]
+}

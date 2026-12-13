@@ -17,9 +17,8 @@
    "id": "openui5:1",
    "field": "script",
    "match": "(?i)(?:^|//)(?:openui5\\.hana\\.ondemand\\.com/|sdk\\.openui5\\.org/)(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
-   "version_only": true,
    "basis": "docs",
-   "evidence": "CDN path version (exact package release); the example version exists on that CDN (Hinterland v:cdn-openui5)",
+   "evidence": "CDN path version (exact package release); the example version exists on that CDN (Hinterland v:cdn-openui5) Detects on its own since 2026-12-12: the pattern is OpenUI5's own CDN hosts, so it no longer waits for another rule.",
    "examples": [
     {
      "value": "https://openui5.hana.ondemand.com/1.120.1/resources/sap-ui-core.js",

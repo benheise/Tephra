@@ -29,6 +29,19 @@
    "legacy": [
     "hinterland:v:spark"
    ]
+  },
+  {
+   "id": "apache-spark:2",
+   "field": "body",
+   "match": "class=\\\"spark-logo\\\" src=\\\"[^\\\"]*/static/spark-logo\\.svg\\\"",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "apache/spark core/src/main/scala/org/apache/spark/ui/UIUtils.scala:316 and 392 (commit cfb0290, 2026-12-12): every web UI page's header has <img class=\"spark-logo\" src={prependBaseUri(request, \"/static/spark-logo.svg\")}",
+   "examples": [
+    {
+     "value": "<img class=\"spark-logo\" src=\"/static/spark-logo.svg\" alt=\"spark-logo\""
+    }
+   ]
   }
  ]
 }

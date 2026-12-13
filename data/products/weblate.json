@@ -17,9 +17,8 @@
    "id": "weblate:1",
    "field": "body",
    "match": "Powered by <a href=\"https://weblate\\.org/[^\"]*\">Weblate (?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)</a>",
-   "version_only": true,
    "basis": "source",
-   "evidence": "github.com/WeblateOrg/weblate at 563426c9864d, weblate/trans/context_processors.py:159-178: weblate_label = \"Weblate\" if hide_prominent_version(...) else f\"Weblate {VERSION}\"; weblate_version_link = format_html('<a href=\"{}\">{}</a>', WEBLATE_URL, weblate_label); weblate/templates/footer.html:6 prints \"Powered by {{ weblate_version_link }}\"",
+   "evidence": "github.com/WeblateOrg/weblate at 563426c9864d, weblate/trans/context_processors.py:159-178: weblate_label = \"Weblate\" if hide_prominent_version(...) else f\"Weblate {VERSION}\"; weblate_version_link = format_html('<a href=\"{}\">{}</a>', WEBLATE_URL, weblate_label); weblate/templates/footer.html:6 prints \"Powered by {{ weblate_version_link }}\" Detects on its own since 2026-12-12: the pattern is Weblate's own 'Powered by Weblate' footer, so it no longer waits for another rule.",
    "examples": [
     {
      "value": "Powered by <a href=\"https://weblate.org/\">Weblate 5.14</a>",

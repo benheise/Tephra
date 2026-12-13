@@ -29,6 +29,19 @@
    "legacy": [
     "hinterland:v:piwigo"
    ]
+  },
+  {
+   "id": "piwigo:2",
+   "field": "meta:generator",
+   "match": "^Piwigo \\(aka PWG\\)",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "Piwigo/Piwigo themes/default/template/header.tpl:8 (commit 2a3e6fc, 2026-12-12): <meta name=\"generator\" content=\"Piwigo (aka PWG), see piwigo.org\">",
+   "examples": [
+    {
+     "value": "Piwigo (aka PWG), see piwigo.org"
+    }
+   ]
   }
  ]
 }

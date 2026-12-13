@@ -1,0 +1,29 @@
+{
+ "id": "daphne",
+ "name": "Daphne",
+ "vendor": "Django Software Foundation",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:djangoproject:daphne"
+ ],
+ "website": "https://github.com/django/daphne",
+ "implies": [
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "daphne:1",
+   "field": "header:server",
+   "match": "^daphne$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: debian:stable@sha256:a32b8984739287d78c4783b0825bdaaad187d157b16a98e0c0c5e5f2675d81fa, Debian trixie package daphne 4.1.2-2+deb13u1 (serving a minimal ASGI application) started with a minimal configuration, plain GET of / on loopback answers Server: daphne",
+   "examples": [
+    {
+     "value": "daphne"
+    }
+   ]
+  }
+ ]
+}

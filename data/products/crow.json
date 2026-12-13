@@ -1,0 +1,30 @@
+{
+ "id": "crow",
+ "name": "Crow",
+ "vendor": "CrowCpp",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:crowcpp:crow"
+ ],
+ "website": "https://crowcpp.org/",
+ "rules": [
+  {
+   "id": "crow:1",
+   "field": "header:server",
+   "match": "^Crow/(?:(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)|[A-Za-z]+)$",
+   "confidence": 90,
+   "basis": "source",
+   "evidence": "CrowCpp/Crow include/crow/app.h:937 and include/crow/http_server.h:66 (commit db8e533, 2026-12-11): the default server name is \"Crow/\" + VERSION (a release number, or 'master' for a development build), sent as the Server header",
+   "examples": [
+    {
+     "value": "Crow/1.2.0",
+     "version": "1.2.0"
+    },
+    {
+     "value": "Crow/master"
+    }
+   ]
+  }
+ ]
+}

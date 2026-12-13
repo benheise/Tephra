@@ -1,0 +1,26 @@
+{
+ "id": "fasthttp",
+ "name": "FastHTTP",
+ "vendor": "FastHTTP Project",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:fasthttp_project:fasthttp"
+ ],
+ "website": "https://github.com/valyala/fasthttp",
+ "rules": [
+  {
+   "id": "fasthttp:1",
+   "field": "header:server",
+   "match": "^fasthttp$",
+   "confidence": 90,
+   "basis": "source",
+   "evidence": "valyala/fasthttp strings.go:4 (commit 4d5cd5d, 2026-12-12): defaultServerName = \"fasthttp\", sent as the Server header unless the application sets Server.Name",
+   "examples": [
+    {
+     "value": "fasthttp"
+    }
+   ]
+  }
+ ]
+}

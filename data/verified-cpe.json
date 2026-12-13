@@ -45,6 +45,10 @@
    "checked": "2026-12-13",
    "names": 45
   },
+  "cpe:2.3:a:aiohttp:aiohttp": {
+   "checked": "2026-12-13",
+   "names": 329
+  },
   "cpe:2.3:a:aioseo:all_in_one_seo": {
    "checked": "2026-12-13",
    "names": 279
@@ -508,6 +512,10 @@
    "checked": "2026-12-13",
    "names": 253
   },
+  "cpe:2.3:a:crowcpp:crow": {
+   "checked": "2026-12-13",
+   "names": 14
+  },
   "cpe:2.3:a:crushftp:crushftp": {
    "checked": "2026-12-13",
    "names": 292
@@ -579,6 +587,10 @@
   "cpe:2.3:a:discourse:discourse": {
    "checked": "2026-12-13",
    "names": 971
+  },
+  "cpe:2.3:a:djangoproject:daphne": {
+   "checked": "2026-12-13",
+   "names": 63
   },
   "cpe:2.3:a:djangoproject:django": {
    "checked": "2026-12-13",
@@ -739,6 +751,10 @@
    "deprecated_by": [
     "cpe:2.3:a:colorlib:fancybox"
    ]
+  },
+  "cpe:2.3:a:fasthttp_project:fasthttp": {
+   "checked": "2026-12-13",
+   "names": 39
   },
   "cpe:2.3:a:fastlinemedia:beaver_builder": {
    "checked": "2026-12-13",
@@ -1455,6 +1471,10 @@
   "cpe:2.3:a:odoo:odoo": {
    "checked": "2026-12-13",
    "names": 25
+  },
+  "cpe:2.3:a:ollama:ollama": {
+   "checked": "2026-12-13",
+   "names": 525
   },
   "cpe:2.3:a:onlineoptimisation:email_encoder": {
    "checked": "2026-12-13",
@@ -2362,6 +2382,10 @@
   "cpe:2.3:a:yahoo:yui": {
    "checked": "2026-12-13",
    "names": 36
+  },
+  "cpe:2.3:a:yaws:yaws": {
+   "checked": "2026-12-13",
+   "names": 27
   },
   "cpe:2.3:a:yiiframework:yii": {
    "checked": "2026-12-13",

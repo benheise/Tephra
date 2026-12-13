@@ -70,21 +70,6 @@
  },
  "expect": [
   {
-   "product": "bootstrap",
-   "version": "",
-   "version_conflict": false,
-   "confidence": 75,
-   "implied": false,
-   "cpe": [
-    "cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*"
-   ],
-   "roles": [],
-   "tags": [],
-   "rules": [
-    "bootstrap:4"
-   ]
-  },
-  {
    "product": "node-red",
    "version": "",
    "version_conflict": false,

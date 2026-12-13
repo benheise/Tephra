@@ -1,0 +1,23 @@
+{
+ "id": "nprogress",
+ "name": "NProgress",
+ "vendor": "Rico Sta. Cruz",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://ricostacruz.com/nprogress/",
+ "npm": "nprogress",
+ "rules": [
+  {
+   "id": "nprogress:1",
+   "field": "script",
+   "match": "(?:^|/)nprogress(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm nprogress 0.2.0 (https://registry.npmjs.org/nprogress/-/nprogress-0.2.0.tgz): the package distributes nprogress.js; a site serving its own copy loads it under that file name (Pi-hole's lab page loads the minified nprogress.min.js)",
+   "examples": [
+    {
+     "value": "/admin/vendor/nprogress/nprogress.min.js?v=1794426000"
+    }
+   ]
+  }
+ ]
+}

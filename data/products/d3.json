@@ -23,6 +23,18 @@
    "match": "// https://d3js\\.org v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) Copyright",
    "basis": "npm",
    "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "d3:3",
+   "field": "script",
+   "match": "(?:^|/)d3(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm d3 7.9.2 (https://registry.npmjs.org/d3/-/d3-7.9.2.tgz): the package distributes dist/d3.min.js; a site serving its own copy loads it under that file name",
+   "examples": [
+    {
+     "value": "libs/d3.js?_=9.11.0"
+    }
+   ]
   }
  ]
 }

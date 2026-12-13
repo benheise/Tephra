@@ -248,12 +248,12 @@
   },
   {
    "product": "bootstrap",
-   "version": "5.2.3",
+   "version": "",
    "version_conflict": false,
    "confidence": 75,
    "implied": false,
    "cpe": [
-    "cpe:2.3:a:getbootstrap:bootstrap:5.2.3:*:*:*:*:*:*:*"
+    "cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*"
    ],
    "roles": [],
    "tags": [],
@@ -274,6 +274,49 @@
    "tags": [],
    "rules": [
     "debian-linux:1"
+   ]
+  },
+  {
+   "product": "jquery",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:7"
+   ]
+  },
+  {
+   "product": "jquery-migrate",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery-migrate:3"
+   ]
+  },
+  {
+   "product": "jquery-ui",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jqueryui:jquery_ui:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery-ui:4"
    ]
   },
   {

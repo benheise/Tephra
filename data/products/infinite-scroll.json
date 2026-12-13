@@ -1,0 +1,23 @@
+{
+ "id": "infinite-scroll",
+ "name": "Infinite Scroll",
+ "vendor": "Metafizzy",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://infinite-scroll.com/",
+ "npm": "infinite-scroll",
+ "rules": [
+  {
+   "id": "infinite-scroll:1",
+   "field": "script",
+   "match": "(?:^|/)infinite-scroll(?:\\.pkgd)?(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm infinite-scroll 5.0.0 (https://registry.npmjs.org/infinite-scroll/-/infinite-scroll-5.0.0.tgz): the package distributes dist/infinite-scroll.pkgd.min.js; a site serving its own copy loads it under that file name",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/responsive-lightbox/js/infinite-scroll.js?ver=2.7.13"
+    }
+   ]
+  }
+ ]
+}

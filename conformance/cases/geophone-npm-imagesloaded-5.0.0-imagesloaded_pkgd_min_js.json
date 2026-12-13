@@ -42,7 +42,8 @@
    "roles": [],
    "tags": [],
    "rules": [
-    "imagesloaded:1"
+    "imagesloaded:1",
+    "imagesloaded:2"
    ]
   }
  ]

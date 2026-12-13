@@ -45,7 +45,8 @@
    "tags": [],
    "rules": [
     "lodash:1",
-    "lodash:3"
+    "lodash:3",
+    "lodash:8"
    ]
   }
  ]

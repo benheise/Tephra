@@ -1,0 +1,23 @@
+{
+ "id": "headroom-js",
+ "name": "Headroom.js",
+ "vendor": "Nick Williams",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://wicky.nillia.ms/headroom.js/",
+ "npm": "headroom.js",
+ "rules": [
+  {
+   "id": "headroom-js:1",
+   "field": "script",
+   "match": "(?:^|/)(?:jQuery\\.)?headroom(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm headroom.js 0.12.0 (https://registry.npmjs.org/headroom.js/-/headroom.js-0.12.0.tgz): the package distributes dist/headroom.min.js, dist/jQuery.headroom.js; a site serving its own copy loads it under that file name",
+   "examples": [
+    {
+     "value": "/wp-content/themes/total/js/headroom.js?ver=2.4.4"
+    }
+   ]
+  }
+ ]
+}

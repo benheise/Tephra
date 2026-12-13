@@ -1,0 +1,38 @@
+{
+ "id": "sympa",
+ "name": "Sympa",
+ "vendor": "Sympa community",
+ "kind": "app",
+ "category": "Mail server",
+ "roles": [
+  "mail"
+ ],
+ "cpe": [
+  "cpe:2.3:a:sympa:sympa"
+ ],
+ "website": "https://www.sympa.community/",
+ "implies": [
+  "perl"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Sympa"
+  ]
+ },
+ "rules": [
+  {
+   "id": "sympa:1",
+   "field": "meta:generator",
+   "match": "^Sympa (?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "sympa-community/sympa default/web_tt2/main.tt2:6 (commit 1d59e9a): <meta name=\"generator\" content=\"Sympa [% version %]\" />",
+   "examples": [
+    {
+     "value": "Sympa 6.2.76",
+     "version": "6.2.76"
+    }
+   ]
+  }
+ ]
+}

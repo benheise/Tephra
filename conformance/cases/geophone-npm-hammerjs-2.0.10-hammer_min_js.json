@@ -42,7 +42,8 @@
    "roles": [],
    "tags": [],
    "rules": [
-    "hammerjs:1"
+    "hammerjs:1",
+    "hammerjs:2"
    ]
   }
  ]

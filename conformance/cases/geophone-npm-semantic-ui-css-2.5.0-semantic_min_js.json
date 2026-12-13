@@ -42,7 +42,8 @@
    "roles": [],
    "tags": [],
    "rules": [
-    "semantic-ui:1"
+    "semantic-ui:1",
+    "semantic-ui:3"
    ]
   }
  ]

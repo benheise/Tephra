@@ -1,0 +1,34 @@
+{
+ "id": "shellinabox",
+ "name": "Shell In A Box",
+ "vendor": "Markus Gutschke",
+ "kind": "app",
+ "category": "Remote access",
+ "roles": [
+  "remote-access"
+ ],
+ "cpe": [
+  "cpe:2.3:a:shellinabox_project:shellinabox"
+ ],
+ "website": "https://github.com/shellinabox/shellinabox",
+ "legacy": {
+  "hinterland": [
+   "ShellInABox"
+  ]
+ },
+ "rules": [
+  {
+   "id": "shellinabox:1",
+   "field": "title",
+   "match": "^Shell In A Box$",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "shellinabox/shellinabox shellinabox/root_page.html:51 (commit 4f0ecc3): the terminal page served at / has <title>Shell In A Box</title>",
+   "examples": [
+    {
+     "value": "Shell In A Box"
+    }
+   ]
+  }
+ ]
+}

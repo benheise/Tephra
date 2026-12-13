@@ -15,6 +15,18 @@
    "match": "/\\*! Hammer\\.JS - v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) - ",
    "basis": "npm",
    "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "hammerjs:2",
+   "field": "script",
+   "match": "(?:^|/)hammer(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm hammerjs 2.0.10 (https://registry.npmjs.org/hammerjs/-/hammerjs-2.0.10.tgz): the package distributes hammer.min.js; a site serving its own copy loads it under that file name",
+   "examples": [
+    {
+     "value": "/frontend/resources/js/hammer.min.js?ver=29.1"
+    }
+   ]
   }
  ]
 }

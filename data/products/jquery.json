@@ -71,12 +71,72 @@
   {
    "id": "jquery:6",
    "field": "script",
-   "match": "(?i)jquery(?:\\.min)?\\.js\\?ver=(?P<v>[0-9.]+)",
+   "match": "/wp-includes/js/jquery/jquery(?:\\.min)?\\.js\\?ver=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "confidence": 85,
    "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded Narrowed 2026-12-13 to WordPress core's own copy: wp-includes/script-loader.php:887 (WordPress 7.2) registers jquery-core with jQuery's version (3.7.1); a plugin or theme serving its own jquery.min.js?ver= prints its own version there.",
    "legacy": [
     "hinterland:b:js-jquery-ver"
+   ],
+   "examples": [
+    {
+     "value": "/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+     "version": "3.7.1"
+    }
+   ]
+  },
+  {
+   "id": "jquery:7",
+   "field": "script",
+   "match": "(?:^|/)jquery(?:\\.slim)?(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm jquery 4.1.0 (https://registry.npmjs.org/jquery/-/jquery-4.1.0.tgz): the package distributes dist/jquery.min.js, dist/jquery.slim.min.js; a site serving its own copy loads it under that file name",
+   "examples": [
+    {
+     "value": "/core/assets/vendor/jquery/jquery.min.js?v=4.0.0"
+    },
+    {
+     "value": "js/vendor/jquery/jquery.slim.min.js"
+    }
+   ]
+  },
+  {
+   "id": "jquery:8",
+   "field": "script",
+   "match": "(?:^|/)jquery-(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)-ui-[0-9]+\\.[0-9]+\\.[0-9]+[^/]*\\.js(?:[?#]|$)",
+   "basis": "lab",
+   "evidence": "Lab capture (Tephra conformance case geophone-lab-redmine): Redmine serves jQuery and jQuery UI as one file named /assets/jquery-3.7.1-ui-1.13.3-<digest>.js",
+   "examples": [
+    {
+     "value": "/assets/jquery-3.7.1-ui-1.13.3-3ca148b8.js",
+     "version": "3.7.1"
+    }
+   ]
+  },
+  {
+   "id": "jquery:9",
+   "field": "script",
+   "match": "node_modules\\.jquery\\.bundle\\.js",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab capture (Tephra conformance case geophone-lab-jellyfin): Jellyfin's web client loads webpack chunks named after the npm package they contain, node_modules.jquery.bundle.js for jquery",
+   "examples": [
+    {
+     "value": "node_modules.jquery.bundle.js?c4b2af8a2931aff1f2de"
+    }
+   ]
+  },
+  {
+   "id": "jquery:10",
+   "field": "script",
+   "match": "com\\.atlassian\\.plugins\\.jquery:jquery-lib",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab capture (Confluence 9 in the Atlassian lab, 2026-12-12): Atlassian's web-resource batches name the plugin module they contain, com.atlassian.plugins.jquery:jquery-lib for the bundled jQuery",
+   "examples": [
+    {
+     "value": "/s/x/_/download/batch/com.atlassian.plugins.jquery:jquery-lib/com.atlassian.plugins.jquery:jquery-lib.js"
+    }
    ]
   }
  ]

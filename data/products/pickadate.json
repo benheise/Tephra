@@ -1,0 +1,24 @@
+{
+ "id": "pickadate",
+ "name": "pickadate.js",
+ "vendor": "Amsul",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://amsul.ca/pickadate.js/",
+ "npm": "pickadate",
+ "rules": [
+  {
+   "id": "pickadate:1",
+   "field": "script",
+   "match": "(?:^|/)picker(?:\\.date|\\.time)?(?:\\.min)?\\.js(?:[?#]|$)",
+   "confidence": 75,
+   "basis": "npm",
+   "evidence": "npm pickadate 3.6.4 (https://registry.npmjs.org/pickadate/-/pickadate-3.6.4.tgz): the package distributes lib/picker.js, lib/picker.date.js, lib/compressed/picker.js; a site serving its own copy loads it under that file name",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.min.js?ver=3.6.2"
+    }
+   ]
+  }
+ ]
+}

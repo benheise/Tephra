@@ -1,0 +1,26 @@
+{
+ "id": "magnific-popup",
+ "name": "Magnific Popup",
+ "vendor": "Dmitry Semenov",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://dimsemenov.com/plugins/magnific-popup/",
+ "npm": "magnific-popup",
+ "implies": [
+  "jquery"
+ ],
+ "rules": [
+  {
+   "id": "magnific-popup:1",
+   "field": "script",
+   "match": "(?:^|/)jquery\\.magnific-popup(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm magnific-popup 1.2.0 (https://registry.npmjs.org/magnific-popup/-/magnific-popup-1.2.0.tgz): the package distributes dist/jquery.magnific-popup.min.js; a site serving its own copy loads it under that file name",
+   "examples": [
+    {
+     "value": "/js/jquery.magnific-popup.min.js"
+    }
+   ]
+  }
+ ]
+}

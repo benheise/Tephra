@@ -1,0 +1,24 @@
+{
+ "id": "zurb-foundation",
+ "name": "ZURB Foundation",
+ "vendor": "ZURB",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://get.foundation/",
+ "npm": "foundation-sites",
+ "rules": [
+  {
+   "id": "zurb-foundation:1",
+   "field": "script",
+   "match": "(?:^|/)foundation(?:\\.min)?\\.js(?:[?#]|$)",
+   "confidence": 85,
+   "basis": "npm",
+   "evidence": "npm foundation-sites 6.9.0 (https://registry.npmjs.org/foundation-sites/-/foundation-sites-6.9.0.tgz): the package distributes dist/js/foundation.min.js; a site serving its own copy loads it under that file name",
+   "examples": [
+    {
+     "value": "/js/foundation.min.js"
+    }
+   ]
+  }
+ ]
+}

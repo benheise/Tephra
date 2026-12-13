@@ -45,7 +45,8 @@
    "tags": [],
    "rules": [
     "moment:1",
-    "moment:3"
+    "moment:3",
+    "moment:6"
    ]
   }
  ]

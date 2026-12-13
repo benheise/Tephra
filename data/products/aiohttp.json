@@ -1,0 +1,30 @@
+{
+ "id": "aiohttp",
+ "name": "AIOHTTP",
+ "vendor": "aio-libs",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:aiohttp:aiohttp"
+ ],
+ "website": "https://docs.aiohttp.org/",
+ "implies": [
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "aiohttp:1",
+   "field": "header:server",
+   "match": "\\baiohttp/(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: debian:stable@sha256:a32b8984739287d78c4783b0825bdaaad187d157b16a98e0c0c5e5f2675d81fa, Debian trixie package python3-aiohttp 3.11.16-1+deb13u1 started with a minimal configuration, plain GET of / on loopback answers Server: Python/3.13 aiohttp/3.11.16",
+   "examples": [
+    {
+     "value": "Python/3.13 aiohttp/3.11.16",
+     "version": "3.11.16"
+    }
+   ]
+  }
+ ]
+}

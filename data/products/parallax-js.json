@@ -1,0 +1,24 @@
+{
+ "id": "parallax-js",
+ "name": "parallax.js",
+ "vendor": "PixelCog",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://pixelcog.github.io/parallax.js/",
+ "npm": "jquery-parallax.js",
+ "rules": [
+  {
+   "id": "parallax-js:1",
+   "field": "script",
+   "match": "(?:^|/)parallax(?:\\.min)?\\.js(?:[?#]|$)",
+   "confidence": 60,
+   "basis": "npm",
+   "evidence": "npm jquery-parallax.js 1.5.0 (https://registry.npmjs.org/jquery-parallax.js/-/jquery-parallax.js-1.5.0.tgz): the package distributes parallax.min.js; a site serving its own copy loads it under that file name (another library, Matthew Wagerfield's Parallax, also ships parallax.min.js, hence the low confidence)",
+   "examples": [
+    {
+     "value": "/wp-content/themes/illdy/layout/js/parallax/parallax.min.js?ver=2.4.0"
+    }
+   ]
+  }
+ ]
+}

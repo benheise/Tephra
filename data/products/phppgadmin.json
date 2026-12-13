@@ -1,0 +1,34 @@
+{
+ "id": "phppgadmin",
+ "name": "phpPgAdmin",
+ "vendor": "phpPgAdmin project",
+ "kind": "app",
+ "category": "Database administration",
+ "cpe": [
+  "cpe:2.3:a:phppgadmin_project:phppgadmin"
+ ],
+ "website": "https://github.com/phppgadmin/phppgadmin",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "hinterland": [
+   "phpPgAdmin"
+  ]
+ },
+ "rules": [
+  {
+   "id": "phppgadmin:1",
+   "field": "title",
+   "match": "^phpPgAdmin\\b",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "phppgadmin/phppgadmin libraries/lib.inc.php:16 and classes/Misc.php:552 (commit 104a1b9): $appName = 'phpPgAdmin' and every page's <title> starts with htmlspecialchars($appName)",
+   "examples": [
+    {
+     "value": "phpPgAdmin"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "glpi",
+ "name": "GLPI",
+ "vendor": "Teclib",
+ "kind": "app",
+ "category": "IT management",
+ "cpe": [
+  "cpe:2.3:a:glpi-project:glpi"
+ ],
+ "website": "https://glpi-project.org/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "hinterland": [
+   "GLPI"
+  ]
+ },
+ "rules": [
+  {
+   "id": "glpi:1",
+   "field": "title",
+   "match": "(?:^| - )GLPI$",
+   "confidence": 85,
+   "basis": "source",
+   "evidence": "glpi-project/glpi templates/layout/parts/head.html.twig:50 and src/autoload/CFG_GLPI.php:49 (commit 324505b, 2026-12-11): <title>{% if title is defined %}{{ title }} - {% endif %}{{ config('app_name') }}</title> with app_name 'GLPI' by default",
+   "examples": [
+    {
+     "value": "Authentication - GLPI"
+    },
+    {
+     "value": "GLPI"
+    }
+   ]
+  }
+ ]
+}

@@ -44,6 +44,19 @@
    "rules": [
     "fomantic-ui:1"
    ]
+  },
+  {
+   "product": "semantic-ui",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 70,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "semantic-ui:3"
+   ]
   }
  ]
 }

@@ -45,7 +45,8 @@
    "tags": [],
    "rules": [
     "react:1",
-    "react:3"
+    "react:3",
+    "react:5"
    ]
   }
  ]

@@ -1,0 +1,26 @@
+{
+ "id": "timeago",
+ "name": "timeago",
+ "vendor": "Ryan McGeary",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://timeago.yarp.com/",
+ "npm": "timeago",
+ "implies": [
+  "jquery"
+ ],
+ "rules": [
+  {
+   "id": "timeago:1",
+   "field": "script",
+   "match": "(?:^|/)jquery\\.timeago(?:\\.[a-z-]+)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm timeago 1.6.7 (https://registry.npmjs.org/timeago/-/timeago-1.6.7.tgz): the package distributes jquery.timeago.js; a site serving its own copy loads it under that file name",
+   "examples": [
+    {
+     "value": "/js/jquery.timeago.js"
+    }
+   ]
+  }
+ ]
+}

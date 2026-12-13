@@ -33,6 +33,19 @@
    "legacy": [
     "hinterland:v:flink-config"
    ]
+  },
+  {
+   "id": "apache-flink:2",
+   "field": "title",
+   "match": "^Apache Flink Web Dashboard$",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "apache/flink flink-runtime-web/web-dashboard/src/index.html:25 (commit ca85e88, 2026-12-11): <title>Apache Flink Web Dashboard</title>, the JobManager's web UI",
+   "examples": [
+    {
+     "value": "Apache Flink Web Dashboard"
+    }
+   ]
   }
  ]
 }

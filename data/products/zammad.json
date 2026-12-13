@@ -1,0 +1,29 @@
+{
+ "id": "zammad",
+ "name": "Zammad",
+ "vendor": "Zammad",
+ "kind": "app",
+ "category": "Help desk",
+ "cpe": [
+  "cpe:2.3:a:zammad:zammad"
+ ],
+ "website": "https://zammad.org/",
+ "implies": [
+  "ruby"
+ ],
+ "rules": [
+  {
+   "id": "zammad:1",
+   "field": "body",
+   "match": "Turn on JavaScript to use Zammad\\.",
+   "confidence": 90,
+   "basis": "source",
+   "evidence": "zammad/zammad app/views/init/index.html.erb:41 (commit 74db3a60, 2026-12-11): the start page's noscript text is Translation.translate(locale, 'Turn on JavaScript to use Zammad.') (English unless the locale is another)",
+   "examples": [
+    {
+     "value": "Turn on JavaScript to use Zammad."
+    }
+   ]
+  }
+ ]
+}

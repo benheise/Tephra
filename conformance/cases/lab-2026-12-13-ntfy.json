@@ -1,0 +1,130 @@
+{
+ "name": "lab-2026-12-13-ntfy",
+ "source": "Tephra lab 2026-12-13: binwiederhier/ntfy@sha256:921f9adcb8687d2e72904519b572f7dafdcba51fc37984d0df5466c88ec15559, plain GET of / on loopback",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:23004/",
+  "status": 200,
+  "headers": [
+   [
+    "Accept-Ranges",
+    "bytes"
+   ],
+   [
+    "Content-Length",
+    "4310"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "Last-Modified",
+    "Sun, 13 Dec 2026 00:16:40 GMT"
+   ],
+   [
+    "Date",
+    "Sun, 13 Dec 2026 00:18:42 GMT"
+   ]
+  ],
+  "body": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <title>ntfy web</title>\n\n    <!-- Mobile view -->\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no\" />\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\" />\n    <meta name=\"HandheldFriendly\" content=\"true\" />\n\n    <!-- Mobile browsers, background color -->\n    <meta name=\"theme-color\" content=\"#317f6f\" />\n    <meta name=\"msapplication-navbutton-color\" content=\"#317f6f\" />\n    <meta name=\"apple-mobile-web-app-status-bar-style\" content=\"#317f6f\" />\n    <link rel=\"apple-touch-icon\" href=\"/static/images/apple-touch-icon.png\" sizes=\"180x180\" />\n    <link rel=\"mask-icon\" href=\"/static/images/ntfy-mask.svg\" color=\"#317f6f\" />\n\n    <!-- Favicon, see favicon.io -->\n    <link rel=\"icon\" type=\"image/png\" href=\"/static/images/favicon.ico\" />\n\n    <!-- Previews in Google, Slack, WhatsApp, etc. -->\n    <meta\n      name=\"description\"\n      content=\"ntfy lets you send push notifications via scripts from any computer or phone. Made with ❤ by Philipp C. Heckel, Apache License 2.0, source at https://heckel.io/ntfy.\"\n    />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:locale\" content=\"en_US\" />\n    <meta property=\"og:site_name\" content=\"ntfy web\" />\n    <meta property=\"og:title\" content=\"ntfy web\" />\n    <meta\n      property=\"og:description\"\n      content=\"ntfy lets you send push notifications via scripts from any computer or phone. Made with ❤ by Philipp C. Heckel, Apache License 2.0, source at https://heckel.io/ntfy.\"\n    />\n    <meta property=\"og:image\" content=\"/static/images/ntfy.png\" />\n    <meta property=\"og:url\" content=\"https://ntfy.sh\" />\n\n    <!-- Never index -->\n    <meta name=\"robots\" content=\"noindex, nofollow\" />\n\n    <!-- Style overrides & fonts -->\n    <link rel=\"stylesheet\" href=\"/static/css/app.css\" type=\"text/css\" />\n    <link rel=\"stylesheet\" href=\"/static/css/fonts.css\" type=\"text/css\" />\n\n    <!-- PWA -->\n    <link rel=\"manifest\" href=\"/manifest.webmanifest\" />\n\n    <!-- Splash: painted before the JS bundle loads, faded out by the app once ready (see\n       src/app/splash.js). Background matches MUI's grey[100]/grey[900] for a seamless handoff. -->\n    <style>html{background-color:#f5f5f5}html.dark{background-color:#212121}#splash{z-index:200000;opacity:1;background-color:#f5f5f5;justify-content:center;align-items:center;transition:opacity .1s ease-out;display:flex;position:fixed;inset:0}html.dark #splash{background-color:#212121}#splash.splash-hidden{opacity:0;pointer-events:none}#splash img{width:112px;height:112px;animation:1.4s ease-in-out infinite splash-pulse}@keyframes splash-pulse{0%,to{opacity:1}50%{opacity:.35}}@media (prefers-reduced-motion:reduce){#splash{transition:none}#splash img{animation:none}}</style>\n\n    <!-- Decide light/dark before first paint from the \"prefcache\" blob (written by PrefCache.jsx) --\n       avoids the async-IndexedDB theme flash. Keep the key in sync with PrefCache.jsx. -->\n    <script>\n      (function () {\n        try {\n          var cache = JSON.parse(localStorage.getItem(\"prefcache\"));\n          var theme = cache && cache.theme;\n          var prefersDark = window.matchMedia && window.matchMedia(\"(prefers-color-scheme: dark)\").matches;\n          var dark = theme === \"dark\" || ((!theme || theme === \"system\") && prefersDark);\n          if (dark) {\n            document.documentElement.classList.add(\"dark\");\n          }\n        } catch (e) {\n          /* localStorage/matchMedia/JSON unavailable -- fall back to the default light splash */\n        }\n      })();\n    </script>\n    <script type=\"module\" crossorigin src=\"/static/media/index-CCsdhfBY.js\"></script>\n  </head>\n  <body>\n    <noscript>\n      ntfy web requires JavaScript, but you can also use the\n      <a href=\"https://ntfy.sh/docs/subscribe/cli/\">CLI</a> or <a href=\"https://ntfy.sh/docs/subscribe/phone/\">Android/iOS app</a> to\n      subscribe.\n    </noscript>\n\n    <!-- Static splash, removed by src/app/splash.js once ready. Logo is a same-origin SVG (precached by the SW). -->\n    <div id=\"splash\" aria-hidden=\"true\">\n      <img src=\"/static/images/ntfy-splash.svg\" alt=\"\" />\n    </div>\n    <div id=\"root\"></div>\n    <script src=\"/config.js\"></script>\n  </body>\n</html>\n"
+ },
+ "require": {
+  "ntfy": ""
+ },
+ "extracted": {
+  "header:accept-ranges": [
+   "bytes"
+  ],
+  "header:content-length": [
+   "4310"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:date": [
+   "Sun, 13 Dec 2026 00:18:42 GMT"
+  ],
+  "header:last-modified": [
+   "Sun, 13 Dec 2026 00:16:40 GMT"
+  ],
+  "link": [
+   "/static/css/app.css",
+   "/static/css/fonts.css"
+  ],
+  "meta:apple-mobile-web-app-status-bar-style": [
+   "#317f6f"
+  ],
+  "meta:description": [
+   "ntfy lets you send push notifications via scripts from any computer or phone. Made with ❤ by Philipp C. Heckel, Apache License 2.0, source at https://heckel.io/ntfy."
+  ],
+  "meta:handheldfriendly": [
+   "true"
+  ],
+  "meta:msapplication-navbutton-color": [
+   "#317f6f"
+  ],
+  "meta:og:description": [
+   "ntfy lets you send push notifications via scripts from any computer or phone. Made with ❤ by Philipp C. Heckel, Apache License 2.0, source at https://heckel.io/ntfy."
+  ],
+  "meta:og:image": [
+   "/static/images/ntfy.png"
+  ],
+  "meta:og:locale": [
+   "en_US"
+  ],
+  "meta:og:site_name": [
+   "ntfy web"
+  ],
+  "meta:og:title": [
+   "ntfy web"
+  ],
+  "meta:og:type": [
+   "website"
+  ],
+  "meta:og:url": [
+   "https://ntfy.sh"
+  ],
+  "meta:robots": [
+   "noindex, nofollow"
+  ],
+  "meta:theme-color": [
+   "#317f6f"
+  ],
+  "meta:viewport": [
+   "width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"
+  ],
+  "meta:x-ua-compatible": [
+   "IE=edge,chrome=1"
+  ],
+  "script": [
+   "/static/media/index-CCsdhfBY.js",
+   "/config.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "ntfy web"
+  ],
+  "url": [
+   "http://127.0.0.1:23004/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "ntfy",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "ntfy:1",
+    "ntfy:2"
+   ]
+  }
+ ]
+}

@@ -17,9 +17,8 @@
    "id": "ignite-realtime-openfire:1",
    "field": "body",
    "match": "id=\"jive-loginVersion\">[\\t\\n\\f\\r ]*Openfire, [^:<]{1,30}: (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
-   "version_only": true,
    "basis": "source",
-   "evidence": "openfire xmppserver/src/main/webapp/login.jsp (the admin console redirects to it): <div id=\"jive-loginVersion\"> AppName, <fmt:message key=\"login.version\"/>: getVersionString() (Hinterland v:openfire)",
+   "evidence": "openfire xmppserver/src/main/webapp/login.jsp (the admin console redirects to it): <div id=\"jive-loginVersion\"> AppName, <fmt:message key=\"login.version\"/>: getVersionString() (Hinterland v:openfire) Detects on its own since 2026-12-12: the pattern is Openfire's own login-page version element, so it no longer waits for another rule.",
    "examples": [
     {
      "value": "<div class=\"text\" id=\"jive-loginVersion\"> Openfire, Version: 4.7.5</div>",

@@ -1,0 +1,44 @@
+{
+ "id": "alternc",
+ "name": "AlternC",
+ "vendor": "AlternC",
+ "kind": "app",
+ "category": "Hosting panel",
+ "website": "https://alternc.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "hinterland": [
+   "AlternC"
+  ]
+ },
+ "rules": [
+  {
+   "id": "alternc:1",
+   "field": "title",
+   "match": "^AlternC Control Panel$",
+   "confidence": 90,
+   "basis": "source",
+   "evidence": "AlternC/AlternC bureau/admin/html-head.php:32 (commit ee8bee8): <title><?php __(\"AlternC Control Panel\"); ?></title> (translated; English default)",
+   "examples": [
+    {
+     "value": "AlternC Control Panel"
+    }
+   ]
+  },
+  {
+   "id": "alternc:2",
+   "field": "body",
+   "match": "alt=\\\"Powered by AlternC\\\"",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "AlternC/AlternC bureau/admin/index.php:126 (commit ee8bee8): the login page shows <img src=\"images/powered_by_alternc2.png\" ... alt=\"Powered by AlternC\" />",
+   "examples": [
+    {
+     "value": "<img src=\"images/powered_by_alternc2.png\" width=\"128\" height=\"32\" alt=\"Powered by AlternC\" />"
+    }
+   ]
+  }
+ ]
+}

@@ -44,7 +44,8 @@
    "roles": [],
    "tags": [],
    "rules": [
-    "backbone:1"
+    "backbone:1",
+    "backbone:5"
    ]
   },
   {

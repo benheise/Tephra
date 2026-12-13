@@ -17,9 +17,8 @@
    "id": "apache-jspwiki:1",
    "field": "body",
    "match": "(?m)<div class=\"wiki-version\">JSPWiki v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:[^0-9A-Za-z_.-]|$)",
-   "version_only": true,
    "basis": "source",
-   "evidence": "jspwiki templates/default/Footer.jsp: <div class=\"wiki-version\"><%=Release.APPNAME%> v<%=Release.getVersionString()%>; milestone builds (-M7) are not matched (Hinterland v:jspwiki, lookahead rewritten for RE2)",
+   "evidence": "jspwiki templates/default/Footer.jsp: <div class=\"wiki-version\"><%=Release.APPNAME%> v<%=Release.getVersionString()%>; milestone builds (-M7) are not matched (Hinterland v:jspwiki, lookahead rewritten for RE2) Detects on its own since 2026-12-12: the pattern is JSPWiki's own footer text, so it no longer waits for another rule.",
    "examples": [
     {
      "value": "<div class=\"wiki-version\">JSPWiki v2.12.1\n",

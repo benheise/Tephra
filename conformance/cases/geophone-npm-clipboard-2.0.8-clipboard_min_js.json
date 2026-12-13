@@ -42,7 +42,8 @@
    "roles": [],
    "tags": [],
    "rules": [
-    "clipboardjs:1"
+    "clipboardjs:1",
+    "clipboardjs:2"
    ]
   }
  ]

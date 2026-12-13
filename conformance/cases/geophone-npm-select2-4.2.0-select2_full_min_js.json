@@ -44,7 +44,8 @@
    "roles": [],
    "tags": [],
    "rules": [
-    "select2:1"
+    "select2:1",
+    "select2:4"
    ]
   }
  ]

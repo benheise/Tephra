@@ -1,0 +1,28 @@
+{
+ "id": "typedoc",
+ "name": "TypeDoc",
+ "vendor": "TypeStrong",
+ "kind": "app",
+ "category": "Documentation",
+ "website": "https://typedoc.org/",
+ "legacy": {
+  "hinterland": [
+   "TypeDoc"
+  ]
+ },
+ "rules": [
+  {
+   "id": "typedoc:1",
+   "field": "body",
+   "match": "<p class=\\\"tsd-generator\\\">[^<]*<a href=\\\"https://typedoc\\.org/\\\"",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "TypeStrong/typedoc src/lib/output/themes/default/partials/footer.tsx:14-24 (commit 6d8c856): the default theme's footer is <p class=\"tsd-generator\">Generated using <a href=\"https://typedoc.org/\" target=\"_blank\">TypeDoc</a></p> unless hideGenerator is set",
+   "examples": [
+    {
+     "value": "<p class=\"tsd-generator\">Generated using <a href=\"https://typedoc.org/\" target=\"_blank\">TypeDoc</a></p>"
+    }
+   ]
+  }
+ ]
+}

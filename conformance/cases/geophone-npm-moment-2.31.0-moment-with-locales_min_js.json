@@ -46,7 +46,8 @@
    "rules": [
     "moment:1",
     "moment:2",
-    "moment:3"
+    "moment:3",
+    "moment:6"
    ]
   }
  ]

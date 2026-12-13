@@ -45,6 +45,19 @@
     "foundation:1",
     "foundation:2"
    ]
+  },
+  {
+   "product": "zurb-foundation",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "zurb-foundation:1"
+   ]
   }
  ]
 }

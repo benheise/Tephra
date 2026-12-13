@@ -173,6 +173,21 @@
    "roles": [],
    "tags": [],
    "rules": []
+  },
+  {
+   "product": "requirejs",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 80,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:requirejs:requirejs:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "requirejs:3"
+   ]
   }
  ]
 }

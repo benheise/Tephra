@@ -27,6 +27,19 @@
    "match": "\\* @license r\\.js (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "basis": "npm",
    "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "requirejs:3",
+   "field": "script",
+   "match": "(?:^|/)require(?:\\.min)?\\.js(?:[?#]|$)",
+   "confidence": 80,
+   "basis": "npm",
+   "evidence": "npm requirejs 2.3.8 (https://registry.npmjs.org/requirejs/-/requirejs-2.3.8.tgz): the package distributes require.js; a site serving its own copy loads it under that file name",
+   "examples": [
+    {
+     "value": "/static/vendor/require/require.min.js?ver=92000"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,188 @@
+{
+ "name": "lab-2026-12-13-excalidraw",
+ "source": "Tephra lab 2026-12-13: excalidraw/excalidraw@sha256:f7ee194addd607bf831d2af0f0a34463dd4225e426cf35199ef0b12a803398e9, plain GET of / on loopback",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:23009/",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "nginx/1.27.5"
+   ],
+   [
+    "Date",
+    "Sun, 13 Dec 2026 00:18:42 GMT"
+   ],
+   [
+    "Content-Type",
+    "text/html"
+   ],
+   [
+    "Content-Length",
+    "6843"
+   ],
+   [
+    "Last-Modified",
+    "Wed, 06 May 2026 21:19:55 GMT"
+   ],
+   [
+    "Connection",
+    "keep-alive"
+   ],
+   [
+    "ETag",
+    "\"69fbb07b-1abb\""
+   ],
+   [
+    "Accept-Ranges",
+    "bytes"
+   ]
+  ],
+  "body": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><title>Excalidraw Whiteboard</title><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover,shrink-to-fit=no\"/><meta name=\"referrer\" content=\"origin\"/><meta name=\"mobile-web-app-capable\" content=\"yes\"/><meta name=\"theme-color\" content=\"#121212\"/><meta name=\"title\" content=\"Free, collaborative whiteboard • Hand-drawn look & feel | Excalidraw\"/><meta name=\"description\" content=\"Excalidraw is a virtual collaborative whiteboard tool that lets you easily sketch diagrams that have a hand-drawn feel to them.\"/><meta name=\"image\" content=\"https://excalidraw.com/og-image-3.png\"/><meta property=\"og:site_name\" content=\"Excalidraw\"/><meta property=\"og:type\" content=\"website\"/><meta property=\"og:url\" content=\"https://excalidraw.com\"/><meta property=\"og:title\" content=\"Excalidraw — Collaborative whiteboarding made easy\"/><meta property=\"og:image:alt\" content=\"Excalidraw logo\"/><meta property=\"og:description\" content=\"Excalidraw is a virtual collaborative whiteboard tool that lets you easily sketch diagrams that have a hand-drawn feel to them.\"/><meta property=\"og:image\" content=\"https://excalidraw.com/og-image-3.png\"/><meta property=\"twitter:card\" content=\"summary_large_image\"/><meta property=\"twitter:site\" content=\"@excalidraw\"/><meta property=\"twitter:url\" content=\"https://excalidraw.com\"/><meta property=\"twitter:title\" content=\"Excalidraw — Collaborative whiteboarding made easy\"/><meta property=\"twitter:description\" content=\"Excalidraw is a virtual collaborative whiteboard tool that lets you easily sketch diagrams that have a hand-drawn feel to them.\"/><meta property=\"twitter:image\" content=\"https://excalidraw.com/og-image-3.png\"/><link rel=\"canonical\" href=\"https://excalidraw.com\"/><script>try {\n        function setTheme(theme) {\n          if (theme === \"dark\") {\n            document.documentElement.classList.add(\"dark\");\n          } else {\n            document.documentElement.classList.remove(\"dark\");\n          }\n        }\n\n        function getTheme() {\n          const theme = window.localStorage.getItem(\"excalidraw-theme\");\n\n          if (theme && theme === \"system\") {\n            return window.matchMedia(\"(prefers-color-scheme: dark)\").matches\n              ? \"dark\"\n              : \"light\";\n          } else {\n            return theme || \"light\";\n          }\n        }\n\n        setTheme(getTheme());\n      } catch (e) {\n        console.error(\"Error setting dark mode\", e);\n      }</script><style>html.dark{background-color:#121212;color:#fff}</style><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"/><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin/><script>// Redirect Excalidraw+ users which have auto-redirect enabled.\n      //\n      // Redirect only the bare root path, so link/room/library urls are not\n      // redirected.\n      //\n      // Putting into index.html for best performance (can't redirect on server\n      // due to location.hash checks).\n      if (\n        window.location.pathname === \"/\" &&\n        !window.location.hash &&\n        !window.location.search &&\n        // if its present redirect\n        document.cookie.includes(\"excplus-autoredirect=true\")\n      ) {\n        window.location.href = \"https://app.excalidraw.com\";\n      }</script><script>// point into our CDN in prod, fallback to root (excalidraw.com) domain in case of issues\n        window.EXCALIDRAW_ASSET_PATH = [\n          \"https://excalidraw.nyc3.cdn.digitaloceanspaces.com/oss/\",\n          \"/\",\n        ];</script><link rel=\"preload\" href=\"https://excalidraw.nyc3.cdn.digitaloceanspaces.com/oss/fonts/Excalifont/Excalifont-Regular-a88b72a24fb54c9f94e3b5fdaa7481c9.woff2\" as=\"font\" type=\"font/woff2\" crossorigin=\"anonymous\"/><link rel=\"preload\" href=\"https://excalidraw.nyc3.cdn.digitaloceanspaces.com/oss/fonts/Nunito/Nunito-Regular-XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdTQ3j6zbXWjgeg.woff2\" as=\"font\" type=\"font/woff2\" crossorigin=\"anonymous\"/><link rel=\"preload\" href=\"https://excalidraw.nyc3.cdn.digitaloceanspaces.com/oss/fonts/Assistant/Assistant-SemiBold.woff2\" as=\"font\" type=\"font/woff2\" crossorigin=\"anonymous\"/><link rel=\"preload\" href=\"https://excalidraw.nyc3.cdn.digitaloceanspaces.com/oss/fonts/ComicShanns/ComicShanns-Regular-279a7b317d12eb88de06167bd672b4b4.woff2\" as=\"font\" type=\"font/woff2\" crossorigin=\"anonymous\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32x32.png\"/><link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicon-16x16.png\"/><meta name=\"version\" content=\"{version}\"/><script>// setting this so that libraries installation reuses this window tab.\n      window.name = \"_excalidraw\";</script><style>body,html{margin:0;-webkit-text-size-adjust:100%;width:100%;height:100%;overflow:hidden}.visually-hidden{position:absolute!important;height:1px;width:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap;user-select:none}#root{height:100%;-webkit-touch-callout:none;-webkit-user-select:none;-khtml-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}@media screen and (min-width:1200px){#root{-webkit-touch-callout:default;-webkit-user-select:auto;-khtml-user-select:auto;-moz-user-select:auto;-ms-user-select:auto;user-select:auto}}</style><script type=\"module\" crossorigin src=\"/assets/index-CAT-yvBO.js\"></script><link rel=\"modulepreload\" crossorigin href=\"/assets/mermaid-to-excalidraw-D-aVQaad.js\"><link rel=\"stylesheet\" crossorigin href=\"/assets/index-CHkX3_bi.css\"><link rel=\"sitemap\" type=\"application/xml\" title=\"Sitemap\" href=\"/sitemap.xml\"><link rel=\"manifest\" href=\"/manifest.webmanifest\"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><header><h1 class=\"visually-hidden\">Excalidraw</h1></header><div id=\"root\"></div><script>// need to load this script dynamically bcs. of iframe embed tracking\n      var scriptEle = document.createElement(\"script\");\n      scriptEle.setAttribute(\n        \"src\",\n        \"https://scripts.simpleanalyticscdn.com/latest.js\",\n      );\n      scriptEle.setAttribute(\"type\", \"text/javascript\");\n      scriptEle.setAttribute(\"defer\", true);\n      scriptEle.setAttribute(\"async\", true);\n      // if iframe\n      if (window.self !== window.top) {\n        scriptEle.setAttribute(\"data-auto-collect\", true);\n      }\n\n      document.body.appendChild(scriptEle);\n\n      // if iframe\n      if (window.self !== window.top) {\n        scriptEle.addEventListener(\"load\", () => {\n          if (window.sa_pageview) {\n            window.window.sa_event(action, {\n              category: \"iframe\",\n              label: \"embed\",\n              value: window.location.pathname,\n            });\n          }\n        });\n      }</script></body></html>"
+ },
+ "require": {
+  "excalidraw": ""
+ },
+ "extracted": {
+  "header:accept-ranges": [
+   "bytes"
+  ],
+  "header:connection": [
+   "keep-alive"
+  ],
+  "header:content-length": [
+   "6843"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:date": [
+   "Sun, 13 Dec 2026 00:18:42 GMT"
+  ],
+  "header:etag": [
+   "\"69fbb07b-1abb\""
+  ],
+  "header:last-modified": [
+   "Wed, 06 May 2026 21:19:55 GMT"
+  ],
+  "header:server": [
+   "nginx/1.27.5"
+  ],
+  "link": [
+   "https://excalidraw.nyc3.cdn.digitaloceanspaces.com/oss/fonts/Excalifont/Excalifont-Regular-a88b72a24fb54c9f94e3b5fdaa7481c9.woff2",
+   "https://excalidraw.nyc3.cdn.digitaloceanspaces.com/oss/fonts/Nunito/Nunito-Regular-XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdTQ3j6zbXWjgeg.woff2",
+   "https://excalidraw.nyc3.cdn.digitaloceanspaces.com/oss/fonts/Assistant/Assistant-SemiBold.woff2",
+   "https://excalidraw.nyc3.cdn.digitaloceanspaces.com/oss/fonts/ComicShanns/ComicShanns-Regular-279a7b317d12eb88de06167bd672b4b4.woff2",
+   "/assets/mermaid-to-excalidraw-D-aVQaad.js",
+   "/assets/index-CHkX3_bi.css"
+  ],
+  "meta:description": [
+   "Excalidraw is a virtual collaborative whiteboard tool that lets you easily sketch diagrams that have a hand-drawn feel to them."
+  ],
+  "meta:image": [
+   "https://excalidraw.com/og-image-3.png"
+  ],
+  "meta:mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:og:description": [
+   "Excalidraw is a virtual collaborative whiteboard tool that lets you easily sketch diagrams that have a hand-drawn feel to them."
+  ],
+  "meta:og:image": [
+   "https://excalidraw.com/og-image-3.png"
+  ],
+  "meta:og:image:alt": [
+   "Excalidraw logo"
+  ],
+  "meta:og:site_name": [
+   "Excalidraw"
+  ],
+  "meta:og:title": [
+   "Excalidraw — Collaborative whiteboarding made easy"
+  ],
+  "meta:og:type": [
+   "website"
+  ],
+  "meta:og:url": [
+   "https://excalidraw.com"
+  ],
+  "meta:referrer": [
+   "origin"
+  ],
+  "meta:theme-color": [
+   "#121212"
+  ],
+  "meta:title": [
+   "Free, collaborative whiteboard • Hand-drawn look & feel | Excalidraw"
+  ],
+  "meta:twitter:card": [
+   "summary_large_image"
+  ],
+  "meta:twitter:description": [
+   "Excalidraw is a virtual collaborative whiteboard tool that lets you easily sketch diagrams that have a hand-drawn feel to them."
+  ],
+  "meta:twitter:image": [
+   "https://excalidraw.com/og-image-3.png"
+  ],
+  "meta:twitter:site": [
+   "@excalidraw"
+  ],
+  "meta:twitter:title": [
+   "Excalidraw — Collaborative whiteboarding made easy"
+  ],
+  "meta:twitter:url": [
+   "https://excalidraw.com"
+  ],
+  "meta:version": [
+   "{version}"
+  ],
+  "meta:viewport": [
+   "width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover,shrink-to-fit=no"
+  ],
+  "script": [
+   "/assets/index-CAT-yvBO.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Excalidraw Whiteboard"
+  ],
+  "url": [
+   "http://127.0.0.1:23009/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "excalidraw",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "excalidraw:1"
+   ]
+  },
+  {
+   "product": "nginx",
+   "version": "1.27.5",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:f5:nginx:1.27.5:*:*:*:*:*:*:*",
+    "cpe:2.3:a:nginx:nginx:1.27.5:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nginx:1",
+    "nginx:2"
+   ]
+  }
+ ]
+}

@@ -170,6 +170,36 @@
  },
  "expect": [
   {
+   "product": "jquery",
+   "version": "3.7.1",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:3.7.1:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:8"
+   ]
+  },
+  {
+   "product": "jquery-ui",
+   "version": "1.13.3",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jqueryui:jquery_ui:1.13.3:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery-ui:6"
+   ]
+  },
+  {
    "product": "rails",
    "version": "",
    "version_conflict": false,

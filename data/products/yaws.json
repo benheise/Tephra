@@ -1,0 +1,30 @@
+{
+ "id": "yaws",
+ "name": "Yaws",
+ "vendor": "Yaws",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:yaws:yaws"
+ ],
+ "website": "https://erlyaws.github.io/",
+ "implies": [
+  "erlang"
+ ],
+ "rules": [
+  {
+   "id": "yaws:1",
+   "field": "header:server",
+   "match": "^Yaws(?: (?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?))?$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: debian:stable@sha256:a32b8984739287d78c4783b0825bdaaad187d157b16a98e0c0c5e5f2675d81fa, Debian trixie package yaws 2.2.0+dfsg-2 (packaged /etc/yaws/yaws.conf) started with a minimal configuration, plain GET of / on loopback answers Server: Yaws 2.2.0",
+   "examples": [
+    {
+     "value": "Yaws 2.2.0",
+     "version": "2.2.0"
+    }
+   ]
+  }
+ ]
+}

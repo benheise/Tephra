@@ -1,0 +1,34 @@
+{
+ "id": "pterodactyl",
+ "name": "Pterodactyl Panel",
+ "vendor": "Pterodactyl",
+ "kind": "app",
+ "category": "Hosting panel",
+ "cpe": [
+  "cpe:2.3:a:pterodactyl:panel"
+ ],
+ "website": "https://pterodactyl.io/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Pterodactyl Panel"
+  ]
+ },
+ "rules": [
+  {
+   "id": "pterodactyl:1",
+   "field": "title",
+   "match": "^Pterodactyl$",
+   "confidence": 80,
+   "basis": "source",
+   "evidence": "pterodactyl/panel resources/views/templates/wrapper.blade.php:5 (commit 21303c3): <title>{{ config('app.name', 'Pterodactyl') }}</title>: the panel's name, Pterodactyl unless the operator renames it",
+   "examples": [
+    {
+     "value": "Pterodactyl"
+    }
+   ]
+  }
+ ]
+}

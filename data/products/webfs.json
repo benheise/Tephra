@@ -1,0 +1,24 @@
+{
+ "id": "webfs",
+ "name": "webfs",
+ "vendor": "Gerd Hoffmann",
+ "kind": "app",
+ "category": "Web server",
+ "website": "https://linux.bytesex.org/misc/webfs.html",
+ "rules": [
+  {
+   "id": "webfs:1",
+   "field": "header:server",
+   "match": "^webfs/(?P<v>[0-9]+\\.[0-9]+)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: debian:stable@sha256:a32b8984739287d78c4783b0825bdaaad187d157b16a98e0c0c5e5f2675d81fa, Debian trixie package webfs 1.21+ds1-16 started with a minimal configuration, plain GET of / on loopback answers Server: webfs/1.21",
+   "examples": [
+    {
+     "value": "webfs/1.21",
+     "version": "1.21"
+    }
+   ]
+  }
+ ]
+}

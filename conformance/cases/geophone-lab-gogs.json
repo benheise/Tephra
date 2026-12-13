@@ -137,6 +137,19 @@
  },
  "expect": [
   {
+   "product": "clipboardjs",
+   "version": "2.0.4",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "clipboardjs:3"
+   ]
+  },
+  {
    "product": "gogs",
    "version": "",
    "version_conflict": false,
@@ -169,6 +182,19 @@
    "rules": [
     "jquery:3",
     "jquery:5"
+   ]
+  },
+  {
+   "product": "semantic-ui",
+   "version": "2.4.2",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "semantic-ui:4"
    ]
   }
  ]

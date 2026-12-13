@@ -176,6 +176,21 @@
    ]
   },
   {
+   "product": "jquery",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:9"
+   ]
+  },
+  {
    "product": "kestrel",
    "version": "",
    "version_conflict": false,
@@ -187,6 +202,49 @@
    "rules": [
     "kestrel:1",
     "kestrel:2"
+   ]
+  },
+  {
+   "product": "lodash",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:lodash:lodash:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "lodash:10"
+   ]
+  },
+  {
+   "product": "popper",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "popper:4"
+   ]
+  },
+  {
+   "product": "react",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:facebook:react:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "react:7"
    ]
   }
  ]

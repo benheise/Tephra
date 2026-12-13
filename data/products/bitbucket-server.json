@@ -80,6 +80,19 @@
    "legacy": [
     "hinterland:b:p-atl-bb"
    ]
+  },
+  {
+   "id": "bitbucket-server:5",
+   "field": "body",
+   "match": "feature-wrm-data:build-version\\.data\\\"\\]=\\\"\\\\u0022(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\\\\u0022",
+   "basis": "lab",
+   "evidence": "Lab capture (Bitbucket Data Center 11.0.0 in the Atlassian lab, 2026-12-12): the page carries WRM._unparsedData[\"com.atlassian.bitbucket.server.feature-wrm-data:build-version.data\"]=\"\\u002211.0.0\\u0022\"",
+   "examples": [
+    {
+     "value": "WRM._unparsedData[\"com.atlassian.bitbucket.server.feature-wrm-data:build-version.data\"]=\"\\u002211.0.0\\u0022\";",
+     "version": "11.0.0"
+    }
+   ]
   }
  ]
 }

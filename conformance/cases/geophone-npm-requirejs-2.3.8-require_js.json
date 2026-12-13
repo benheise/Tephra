@@ -44,7 +44,8 @@
    "roles": [],
    "tags": [],
    "rules": [
-    "requirejs:1"
+    "requirejs:1",
+    "requirejs:3"
    ]
   }
  ]

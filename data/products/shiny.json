@@ -1,0 +1,23 @@
+{
+ "id": "shiny",
+ "name": "Shiny",
+ "vendor": "Posit",
+ "kind": "app",
+ "category": "Web framework",
+ "website": "https://shiny.posit.co/",
+ "rules": [
+  {
+   "id": "shiny:1",
+   "field": "script",
+   "match": "(?:^|/)shiny(?:\\.min)?\\.js(?:[?#]|$)",
+   "confidence": 90,
+   "basis": "source",
+   "evidence": "rstudio/shiny R/shinyui.R:130 (commit 9175353, 2026-12-11): every Shiny page includes the shiny.min.js script (shiny.js when minification is off)",
+   "examples": [
+    {
+     "value": "shared/shiny.min.js"
+    }
+   ]
+  }
+ ]
+}

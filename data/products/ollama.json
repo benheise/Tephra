@@ -1,0 +1,26 @@
+{
+ "id": "ollama",
+ "name": "Ollama",
+ "vendor": "Ollama",
+ "kind": "app",
+ "category": "Web application",
+ "cpe": [
+  "cpe:2.3:a:ollama:ollama"
+ ],
+ "website": "https://ollama.com/",
+ "rules": [
+  {
+   "id": "ollama:1",
+   "field": "body",
+   "match": "^Ollama is running",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "ollama/ollama server/routes.go:2434-2435 (commit 1d3e7b7, 2026-12-11): GET and HEAD / answer the plain text 'Ollama is running' (the API listens on 11434 by default)",
+   "examples": [
+    {
+     "value": "Ollama is running"
+    }
+   ]
+  }
+ ]
+}

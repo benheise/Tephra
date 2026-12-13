@@ -1,0 +1,47 @@
+{
+ "id": "dovecot",
+ "name": "Dovecot",
+ "vendor": "Open-Xchange",
+ "kind": "app",
+ "category": "Mail server",
+ "roles": [
+  "mail"
+ ],
+ "cpe": [
+  "cpe:2.3:a:dovecot:dovecot"
+ ],
+ "website": "https://www.dovecot.org/",
+ "legacy": {
+  "hinterland": [
+   "Dovecot"
+  ]
+ },
+ "rules": [
+  {
+   "id": "dovecot:1",
+   "field": "banner.imap",
+   "match": "\\bDovecot(?: \\([^)]*\\))? ready\\.",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: debian:stable@sha256:a32b8984739287d78c4783b0825bdaaad187d157b16a98e0c0c5e5f2675d81fa, Debian trixie package dovecot-imapd 1:2.4.1+dfsg1-6+deb13u7 started with its packaged configuration (listening on loopback), greeting read on connect: '* OK [CAPABILITY IMAP4rev1 LOGIN-REFERRALS ID ENABLE IDLE SASL-IR LITERAL+ STARTTLS AUTH=PLAIN] Dovecot ready.'",
+   "examples": [
+    {
+     "value": "* OK [CAPABILITY IMAP4rev1 LOGIN-REFERRALS ID ENABLE IDLE SASL-IR LITERAL+ STARTTLS AUTH=PLAIN] Dovecot ready."
+    }
+   ]
+  },
+  {
+   "id": "dovecot:2",
+   "field": "banner.pop3",
+   "match": "\\bDovecot(?: \\([^)]*\\))? ready\\.",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: debian:stable@sha256:a32b8984739287d78c4783b0825bdaaad187d157b16a98e0c0c5e5f2675d81fa, Debian trixie package dovecot-pop3d 1:2.4.1+dfsg1-6+deb13u7 started with its packaged configuration (listening on loopback), greeting read on connect: '+OK Dovecot ready.'",
+   "examples": [
+    {
+     "value": "+OK Dovecot ready."
+    }
+   ]
+  }
+ ]
+}

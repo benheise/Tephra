@@ -1,0 +1,23 @@
+{
+ "id": "fitvids",
+ "name": "FitVids.JS",
+ "vendor": "Dave Rupert",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://github.com/davatron5000/FitVids.js",
+ "npm": "fitvids.js",
+ "rules": [
+  {
+   "id": "fitvids:1",
+   "field": "script",
+   "match": "(?:^|/)(?:jquery\\.)?fitvids(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm fitvids.js 1.2.0 (https://registry.npmjs.org/fitvids.js/-/fitvids.js-1.2.0.tgz): the package distributes jquery.fitvids.js; a site serving its own copy loads it under that file name (the later 'fitvids' package distributes dist/fitvids.min.js)",
+   "examples": [
+    {
+     "value": "/js/jquery.fitvids.js"
+    }
+   ]
+  }
+ ]
+}

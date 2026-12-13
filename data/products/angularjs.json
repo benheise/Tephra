@@ -57,6 +57,18 @@
    "legacy": [
     "hinterland:b:js-angularjs"
    ]
+  },
+  {
+   "id": "angularjs:6",
+   "field": "script",
+   "match": "(?:^|/)angular(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm angular 1.8.3 (https://registry.npmjs.org/angular/-/angular-1.8.3.tgz): the package distributes angular.min.js; a site serving its own copy loads it under that file name",
+   "examples": [
+    {
+     "value": "libs/angular.min.js?_=9.11.0"
+    }
+   ]
   }
  ]
 }

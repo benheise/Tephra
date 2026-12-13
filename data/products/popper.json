@@ -22,6 +22,31 @@
    "match": "@license[\\t\\n\\f\\r ]+Copyright \\(c\\) [0-9]{4} Federico Zivolo(?s:.){0,200}?\\b(?P<v>1\\.[0-9]+\\.[0-9]+)\\b",
    "basis": "npm",
    "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "popper:3",
+   "field": "script",
+   "match": "(?:^|/)popper(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm @popperjs/core 2.11.8 (https://registry.npmjs.org/@popperjs/core/-/core-2.11.8.tgz): the package distributes dist/umd/popper.min.js; a site serving its own copy loads it under that file name",
+   "examples": [
+    {
+     "value": "/wp-content/themes/newscard/assets/library/bootstrap/js/popper.min.js?ver=1.12.9"
+    }
+   ]
+  },
+  {
+   "id": "popper:4",
+   "field": "script",
+   "match": "node_modules\\.%40popperjs\\.core\\.bundle\\.js",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab capture (Tephra conformance case geophone-lab-jellyfin): Jellyfin's web client loads webpack chunks named after the npm package they contain, node_modules.%40popperjs.core.bundle.js for @popperjs/core",
+   "examples": [
+    {
+     "value": "node_modules.%40popperjs.core.bundle.js?c4b2af8a2931aff1f2de"
+    }
+   ]
   }
  ]
 }

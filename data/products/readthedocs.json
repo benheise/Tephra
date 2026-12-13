@@ -1,0 +1,24 @@
+{
+ "id": "readthedocs",
+ "name": "Read the Docs",
+ "kind": "app",
+ "category": "Hosting",
+ "website": "https://about.readthedocs.com/",
+ "legacy": {
+  "geophone": "readthedocs"
+ },
+ "rules": [
+  {
+   "id": "readthedocs:1",
+   "field": "header:x-rtd-project",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "readthedocs:2",
+   "field": "header:x-rtd-version",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

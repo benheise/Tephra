@@ -1,0 +1,28 @@
+{
+ "id": "mustache",
+ "name": "Mustache.js",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://github.com/janl/mustache.js",
+ "npm": "mustache",
+ "cdnjs": "mustache.js",
+ "legacy": {
+  "geophone": "mustache"
+ },
+ "rules": [
+  {
+   "id": "mustache:1",
+   "field": "js",
+   "match": "name:\"mustache\\.js\",version:\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\"",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "mustache:2",
+   "field": "js",
+   "match": "name: \\'mustache\\.js\\',[\\t\\n\\f\\r ]*version: \\'(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\\'",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

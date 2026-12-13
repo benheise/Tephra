@@ -1,0 +1,19 @@
+{
+ "id": "olark",
+ "name": "Olark",
+ "kind": "app",
+ "category": "Live chat",
+ "website": "https://www.olark.com/",
+ "legacy": {
+  "geophone": "olark"
+ },
+ "rules": [
+  {
+   "id": "olark:1",
+   "field": "script",
+   "match": "//static\\.olark\\.com/jsclient/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

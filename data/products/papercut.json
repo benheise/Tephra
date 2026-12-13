@@ -1,0 +1,38 @@
+{
+ "id": "papercut",
+ "name": "PaperCut",
+ "vendor": "Papercut",
+ "kind": "app",
+ "category": "Printing",
+ "roles": [
+  "embedded-device"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:papercut:papercut_mf",
+  "cpe:2.3:a:papercut:papercut_ng"
+ ],
+ "website": "https://www.papercut.com/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "papercut"
+ },
+ "rules": [
+  {
+   "id": "papercut:1",
+   "field": "body",
+   "match": "PaperCut (?:MF|NG)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "papercut:2",
+   "field": "cookie",
+   "match": "^PAPERCUT",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

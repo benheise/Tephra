@@ -1,0 +1,33 @@
+{
+ "id": "concrete-cms",
+ "name": "Concrete CMS",
+ "vendor": "Concretecms",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:concretecms:concrete_cms"
+ ],
+ "website": "https://www.concretecms.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "concrete-cms"
+ },
+ "rules": [
+  {
+   "id": "concrete-cms:1",
+   "field": "meta:generator",
+   "match": "^(?:concrete5|Concrete CMS)(?: - (?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "concrete-cms:2",
+   "field": "cookie",
+   "match": "^CONCRETE5$|^CONCRETE$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "woodpecker",
+ "name": "Woodpecker CI",
+ "kind": "app",
+ "category": "CI/CD",
+ "roles": [
+  "devops"
+ ],
+ "website": "https://woodpecker-ci.org/",
+ "legacy": {
+  "geophone": "woodpecker"
+ },
+ "rules": [
+  {
+   "id": "woodpecker:1",
+   "field": "title",
+   "match": "^Woodpecker$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

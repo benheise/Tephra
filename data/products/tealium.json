@@ -1,0 +1,19 @@
+{
+ "id": "tealium",
+ "name": "Tealium iQ",
+ "kind": "app",
+ "category": "Tag manager",
+ "website": "https://tealium.com/",
+ "legacy": {
+  "geophone": "tealium"
+ },
+ "rules": [
+  {
+   "id": "tealium:1",
+   "field": "script",
+   "match": "//tags\\.tiqcdn\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

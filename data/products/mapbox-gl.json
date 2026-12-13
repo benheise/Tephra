@@ -1,0 +1,20 @@
+{
+ "id": "mapbox-gl",
+ "name": "Mapbox GL JS",
+ "kind": "app",
+ "category": "Maps",
+ "website": "https://www.mapbox.com/mapbox-gljs",
+ "npm": "mapbox-gl",
+ "legacy": {
+  "geophone": "mapbox-gl"
+ },
+ "rules": [
+  {
+   "id": "mapbox-gl:1",
+   "field": "script",
+   "match": "//api\\.mapbox\\.com/mapbox-gl-js/v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "prettyphoto",
+ "name": "prettyPhoto",
+ "vendor": "No-margin-for-errors",
+ "kind": "app",
+ "category": "Unclassified",
+ "cpe": [
+  "cpe:2.3:a:no-margin-for-errors:prettyphoto"
+ ],
+ "cdnjs": "prettyPhoto",
+ "legacy": {
+  "hinterland": [
+   "prettyPhoto"
+  ]
+ },
+ "rules": [
+  {
+   "id": "prettyphoto:2",
+   "field": "script",
+   "match": "/jquery\\.prettyPhoto(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "source",
+   "evidence": "cdnjs library prettyPhoto (api.cdnjs.com, 2026-12-12) lists the project's distribution file js/jquery.prettyPhoto.min.js; pages load it under that name",
+   "examples": [
+    {
+     "value": "/js/jquery.prettyPhoto.js"
+    }
+   ]
+  }
+ ]
+}

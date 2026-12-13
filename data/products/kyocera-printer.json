@@ -1,0 +1,28 @@
+{
+ "id": "kyocera-printer",
+ "name": "Kyocera printer",
+ "kind": "hw",
+ "category": "Printing",
+ "roles": [
+  "embedded-device"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Kyocera printer"
+  ]
+ },
+ "rules": [
+  {
+   "id": "kyocera-printer:1",
+   "field": "title",
+   "match": "Kyocera Command Center|KYOCERA",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-kyocera"
+   ]
+  }
+ ]
+}

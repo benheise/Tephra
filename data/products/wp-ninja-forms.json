@@ -1,0 +1,31 @@
+{
+ "id": "wp-ninja-forms",
+ "name": "Ninja Forms",
+ "vendor": "Ninjaforms",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:ninjaforms:ninja_forms"
+ ],
+ "website": "https://wordpress.org/plugins/ninja-forms/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-ninja-forms"
+ },
+ "rules": [
+  {
+   "id": "wp-ninja-forms:2",
+   "field": "body",
+   "match": "/wp-content/plugins/ninja\\-forms/",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: ninja-forms 3.16.2 (https://downloads.wordpress.org/plugin/ninja-forms.3.16.2.zip) unpacks to the top-level folder ninja-forms/, so WordPress serves its files from /wp-content/plugins/ninja-forms/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/ninja-forms/readme.txt"
+    }
+   ]
+  }
+ ]
+}

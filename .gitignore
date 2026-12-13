@@ -1,0 +1,4 @@
+/tephra-cli
+__pycache__/
+*.pyc
+/work/

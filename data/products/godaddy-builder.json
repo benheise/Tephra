@@ -1,0 +1,31 @@
+{
+ "id": "godaddy-builder",
+ "name": "GoDaddy Website Builder",
+ "kind": "app",
+ "category": "Website builder",
+ "website": "https://www.godaddy.com/websites/website-builder",
+ "legacy": {
+  "geophone": "godaddy-builder"
+ },
+ "rules": [
+  {
+   "id": "godaddy-builder:1",
+   "field": "body",
+   "match": "//img1\\.wsimg\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "godaddy-builder:2",
+   "field": "meta:generator",
+   "match": "^Starfield Technologies; Go Daddy Website Builder",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a public small-business site that GoDaddy's builder hosts and serves (assets from GoDaddy's img1.wsimg.com): <meta name=\"generator\" content=\"Starfield Technologies; Go Daddy Website Builder 8.0.0000\"/>",
+   "examples": [
+    {
+     "value": "Starfield Technologies; Go Daddy Website Builder 8.0.0000"
+    }
+   ]
+  }
+ ]
+}

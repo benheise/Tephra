@@ -1,0 +1,19 @@
+{
+ "id": "chartbeat",
+ "name": "Chartbeat",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://chartbeat.com/",
+ "legacy": {
+  "geophone": "chartbeat"
+ },
+ "rules": [
+  {
+   "id": "chartbeat:1",
+   "field": "script",
+   "match": "//static\\.chartbeat\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

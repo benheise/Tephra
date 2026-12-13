@@ -1,0 +1,35 @@
+{
+ "id": "swiper",
+ "name": "Swiper",
+ "vendor": "Swiperjs",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:swiperjs:swiper"
+ ],
+ "website": "https://swiperjs.com/",
+ "npm": "swiper",
+ "cdnjs": "Swiper",
+ "legacy": {
+  "geophone": "swiper",
+  "hinterland": [
+   "Swiper"
+  ]
+ },
+ "rules": [
+  {
+   "id": "swiper:1",
+   "field": "js",
+   "match": "\\* Swiper (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)[\\t\\n\\f\\r ]+\\* Most modern mobile touch slider",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "swiper:2",
+   "field": "css",
+   "match": "\\* Swiper (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)[\\t\\n\\f\\r ]+\\* Most modern mobile touch slider",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "taboola",
+ "name": "Taboola",
+ "kind": "app",
+ "category": "Advertising",
+ "website": "https://www.taboola.com/",
+ "legacy": {
+  "geophone": "taboola"
+ },
+ "rules": [
+  {
+   "id": "taboola:1",
+   "field": "script",
+   "match": "//cdn\\.taboola\\.com/libtrc/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

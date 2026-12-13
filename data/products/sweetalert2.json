@@ -1,0 +1,20 @@
+{
+ "id": "sweetalert2",
+ "name": "SweetAlert2",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://sweetalert2.github.io/",
+ "npm": "sweetalert2",
+ "legacy": {
+  "geophone": "sweetalert2"
+ },
+ "rules": [
+  {
+   "id": "sweetalert2:1",
+   "field": "js",
+   "match": "\\* sweetalert2 v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

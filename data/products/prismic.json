@@ -1,0 +1,19 @@
+{
+ "id": "prismic",
+ "name": "Prismic",
+ "kind": "app",
+ "category": "CMS",
+ "website": "https://prismic.io/",
+ "legacy": {
+  "geophone": "prismic"
+ },
+ "rules": [
+  {
+   "id": "prismic:1",
+   "field": "body",
+   "match": "//images\\.prismic\\.io/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

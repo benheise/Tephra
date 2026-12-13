@@ -1,0 +1,19 @@
+{
+ "id": "calendly",
+ "name": "Calendly",
+ "kind": "app",
+ "category": "Marketing",
+ "website": "https://calendly.com/",
+ "legacy": {
+  "geophone": "calendly"
+ },
+ "rules": [
+  {
+   "id": "calendly:1",
+   "field": "script",
+   "match": "//assets\\.calendly\\.com/assets/external/widget\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

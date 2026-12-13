@@ -1,0 +1,19 @@
+{
+ "id": "userway",
+ "name": "UserWay",
+ "kind": "app",
+ "category": "Accessibility",
+ "website": "https://userway.org/",
+ "legacy": {
+  "geophone": "userway"
+ },
+ "rules": [
+  {
+   "id": "userway:1",
+   "field": "script",
+   "match": "//cdn\\.userway\\.org/widget\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "adminer",
+ "name": "Adminer",
+ "vendor": "Adminer",
+ "kind": "app",
+ "category": "Database administration",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:adminer:adminer"
+ ],
+ "website": "https://www.adminer.org/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "adminer",
+  "hinterland": [
+   "Adminer"
+  ]
+ },
+ "rules": [
+  {
+   "id": "adminer:1",
+   "field": "title",
+   "match": "^.*Adminer$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "adminer:2",
+   "field": "body",
+   "match": "id='h1'>(?:<img[^>]*>)?Adminer</a> <span class='version'>(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "source",
+   "evidence": "github.com/vrana/adminer at c8e16f294796, adminer/include/adminer.inc.php:14-15,1218: name() returns <a href='https://www.adminer.org/'...id='h1'><img ... id='logo'>Adminer</a>; navigation() echoes <h1>name() <span class='version'>VERSION; the attributes use single quotes, so the old pattern (class=\"version\") never matched current Adminer",
+   "examples": [
+    {
+     "value": "<h1><a href='https://www.adminer.org/' target=\"_blank\" rel=\"noreferrer noopener\" id='h1'><img src='static/logo.svg' width='24' height='24' alt='' id='logo'>Adminer</a> <span class='version'>5.4.1",
+     "version": "5.4.1"
+    }
+   ]
+  },
+  {
+   "id": "adminer:3",
+   "field": "cookie",
+   "match": "^adminer_(?:sid|key|version)$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "adminer:4",
+   "field": "body",
+   "match": "\\?file=[0-9A-Za-z_.-]+&(?:amp;)?version=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "adminer:5",
+   "field": "title",
+   "match": "\\bAdminer\\b",
+   "confidence": 90,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-adminer"
+   ]
+  }
+ ]
+}

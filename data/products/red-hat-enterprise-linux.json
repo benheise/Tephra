@@ -1,0 +1,33 @@
+{
+ "id": "red-hat-enterprise-linux",
+ "name": "Red Hat Enterprise Linux",
+ "vendor": "Red Hat",
+ "kind": "os",
+ "category": "Operating system",
+ "cpe": [
+  "cpe:2.3:o:redhat:enterprise_linux"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Red Hat Enterprise Linux"
+  ]
+ },
+ "rules": [
+  {
+   "id": "red-hat-enterprise-linux:1",
+   "field": "header:server",
+   "match": "\\(Red Hat Enterprise Linux\\)",
+   "confidence": 70,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: registry.access.redhat.com/ubi9/ubi@sha256:b53a088876cc7b894a4facb45f9e9833bd13f33c017208932ad24d263314c7b9 (ubi9) with httpd-2.4.62-13.el9_9.10: Server: Apache/2.4.62 (Red Hat Enterprise Linux). The bare (Red Hat) form is dropped for want of evidence",
+   "examples": [
+    {
+     "value": "Apache/2.4.62 (Red Hat Enterprise Linux)"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:os-rhel"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "criteo",
+ "name": "Criteo",
+ "kind": "app",
+ "category": "Advertising",
+ "website": "https://www.criteo.com/",
+ "legacy": {
+  "geophone": "criteo"
+ },
+ "rules": [
+  {
+   "id": "criteo:1",
+   "field": "script",
+   "match": "//static\\.criteo\\.net/js/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

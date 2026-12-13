@@ -1,0 +1,54 @@
+{
+ "name": "engine-conflict",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "two detection-rule versions that disagree: the one with more components wins and the conflict is reported",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "X-Lambda",
+    "lambda/5"
+   ],
+   [
+    "X-Lambda-Alt",
+    "lambda/6.1"
+   ]
+  ],
+  "body": ""
+ },
+ "require": {
+  "lambda": "6.1"
+ },
+ "extracted": {
+  "header:x-lambda": [
+   "lambda/5"
+  ],
+  "header:x-lambda-alt": [
+   "lambda/6.1"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "lambda",
+   "version": "6.1",
+   "version_conflict": true,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "lambda:1",
+    "lambda:4"
+   ]
+  }
+ ]
+}

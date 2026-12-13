@@ -1,0 +1,19 @@
+{
+ "id": "antora",
+ "name": "Antora",
+ "kind": "app",
+ "category": "Static site generator",
+ "website": "https://antora.org/",
+ "legacy": {
+  "geophone": "antora"
+ },
+ "rules": [
+  {
+   "id": "antora:1",
+   "field": "meta:generator",
+   "match": "^Antora (?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

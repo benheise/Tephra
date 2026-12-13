@@ -1,0 +1,19 @@
+{
+ "id": "directory-listing",
+ "name": "Directory listing",
+ "kind": "condition",
+ "category": "Condition",
+ "rules": [
+  {
+   "id": "directory-listing:1",
+   "field": "title",
+   "match": "(?i)^(?:Index of /|Directory listing for /|Directory Listing For /)",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-dirlist"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "reblaze",
+ "name": "Reblaze",
+ "kind": "app",
+ "category": "WAF",
+ "roles": [
+  "waf"
+ ],
+ "website": "https://www.reblaze.com/",
+ "legacy": {
+  "geophone": "reblaze"
+ },
+ "rules": [
+  {
+   "id": "reblaze:1",
+   "field": "cookie",
+   "match": "^rbzid$|^rbzsessionid$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "reblaze:2",
+   "field": "header:server",
+   "match": "^Reblaze",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

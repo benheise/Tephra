@@ -1,0 +1,33 @@
+{
+ "id": "wp-engine",
+ "name": "WP Engine",
+ "kind": "app",
+ "category": "Hosting",
+ "website": "https://wpengine.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-engine"
+ },
+ "rules": [
+  {
+   "id": "wp-engine:1",
+   "field": "header:x-powered-by",
+   "match": "^WP Engine",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://wpengine.com/ answers x-powered-by: WP Engine Headless Platform",
+   "examples": [
+    {
+     "value": "WP Engine Headless Platform"
+    }
+   ]
+  },
+  {
+   "id": "wp-engine:2",
+   "field": "header:wpe-backend",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

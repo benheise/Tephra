@@ -1,0 +1,24 @@
+{
+ "id": "tiddlywiki",
+ "name": "TiddlyWiki",
+ "kind": "app",
+ "category": "Wiki",
+ "website": "https://tiddlywiki.com/",
+ "legacy": {
+  "geophone": "tiddlywiki"
+ },
+ "rules": [
+  {
+   "id": "tiddlywiki:1",
+   "field": "meta:application-name",
+   "match": "^TiddlyWiki$",
+   "basis": "source",
+   "evidence": "github.com/TiddlyWiki/TiddlyWiki5 at 5d90309f4ec7, core/templates/tiddlywiki5.html.tid:11: <meta name=\"application-name\" content=\"TiddlyWiki\" />",
+   "examples": [
+    {
+     "value": "TiddlyWiki"
+    }
+   ]
+  }
+ ]
+}

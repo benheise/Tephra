@@ -1,0 +1,50 @@
+{
+ "id": "wp-blocksy-companion",
+ "name": "Blocksy Companion",
+ "vendor": "Creative Themes",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:creativethemes:blocksy_companion"
+ ],
+ "website": "https://wordpress.org/plugins/blocksy-companion/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Blocksy Companion"
+  ]
+ },
+ "rules": [
+  {
+   "id": "wp-blocksy-companion:1",
+   "field": "body",
+   "match": "/wp\\-content/plugins/blocksy\\-companion/",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), the Blocksy 2.1.65 theme and the plugin active from its WordPress.org zip; front page, sample post and wp-login.php captured; blocksy-companion 2.1.65: the page references /wp-content/plugins/blocksy-companion/ (e.g. /wp-content/plugins/blocksy-companion/static/bundle/header-account-dropdown-lazy.min.css?ver=2.1.65). WordPress.org plugin directory: blocksy-companion 2.1.65 (https://downloads.wordpress.org/plugin/blocksy-companion.2.1.65.zip) unpacks to the top-level folder blocksy-companion/, so WordPress serves its files from /wp-content/plugins/blocksy-companion/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/blocksy-companion/static/bundle/header-account-dropdown-lazy.min.css?ver=2.1.65"
+    }
+   ]
+  },
+  {
+   "id": "wp-blocksy-companion:2",
+   "field": "body",
+   "match": "/wp\\-content/plugins/blocksy\\-companion/(?:static/bundle/header\\-account\\-dropdown\\-lazy\\.min\\.css|static/bundle/header\\-account\\-modal\\-lazy\\.min\\.css|static/bundle/sticky\\.js)\\?ver=(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), the Blocksy 2.1.65 theme and the plugin active from its WordPress.org zip; front page, sample post and wp-login.php captured; blocksy-companion 2.1.65 loads static/bundle/header-account-dropdown-lazy.min.css, static/bundle/header-account-modal-lazy.min.css, static/bundle/sticky.js with ?ver=2.1.65, the plugin's own version (every reference to these files carries it)",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/blocksy-companion/static/bundle/header-account-dropdown-lazy.min.css?ver=2.1.65",
+     "version": "2.1.65"
+    },
+    {
+     "value": "/wp-content/plugins/blocksy-companion/static/bundle/header-account-modal-lazy.min.css?ver=2.1.65",
+     "version": "2.1.65"
+    }
+   ]
+  }
+ ]
+}

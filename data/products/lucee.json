@@ -1,0 +1,19 @@
+{
+ "id": "lucee",
+ "name": "Lucee",
+ "kind": "app",
+ "category": "Application server",
+ "website": "https://www.lucee.org/",
+ "legacy": {
+  "geophone": "lucee"
+ },
+ "rules": [
+  {
+   "id": "lucee:1",
+   "field": "header:x-cf-powered-by",
+   "match": "(?i)lucee(?: (?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

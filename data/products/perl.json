@@ -1,0 +1,23 @@
+{
+ "id": "perl",
+ "name": "Perl",
+ "vendor": "Perl",
+ "kind": "app",
+ "category": "Programming language",
+ "cpe": [
+  "cpe:2.3:a:perl:perl"
+ ],
+ "website": "https://www.perl.org/",
+ "legacy": {
+  "geophone": "perl"
+ },
+ "rules": [
+  {
+   "id": "perl:1",
+   "field": "header:server",
+   "match": "(?i)\\bPerl/v?(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

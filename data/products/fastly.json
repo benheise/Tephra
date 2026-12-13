@@ -1,0 +1,35 @@
+{
+ "id": "fastly",
+ "name": "Fastly",
+ "kind": "app",
+ "category": "CDN",
+ "roles": [
+  "cdn"
+ ],
+ "website": "https://www.fastly.com/",
+ "legacy": {
+  "geophone": "fastly",
+  "hinterland": [
+   "Fastly"
+  ]
+ },
+ "rules": [
+  {
+   "id": "fastly:1",
+   "field": "header:x-served-by",
+   "match": "^cache-",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "fastly:2",
+   "field": "header:x-fastly-request-id",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:fastly"
+   ],
+   "confidence": 95
+  }
+ ]
+}

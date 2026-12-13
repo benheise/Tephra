@@ -1,0 +1,91 @@
+{
+ "id": "keycloak",
+ "name": "Keycloak",
+ "vendor": "Red Hat",
+ "kind": "app",
+ "category": "Identity provider",
+ "roles": [
+  "idp"
+ ],
+ "cpe": [
+  "cpe:2.3:a:redhat:keycloak"
+ ],
+ "website": "https://www.keycloak.org/",
+ "eol": "keycloak",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "keycloak",
+  "hinterland": [
+   "Keycloak"
+  ]
+ },
+ "rules": [
+  {
+   "id": "keycloak:1",
+   "field": "url",
+   "match": "/realms/[^/]+/protocol/openid-connect/",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "keycloak:2",
+   "field": "body",
+   "match": "id=\"kc-form-login\"",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "keycloak:3",
+   "field": "body",
+   "match": "/resources/[0-9A-Za-z_]+/(?:login|common|welcome)/keycloak",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "keycloak:4",
+   "field": "title",
+   "match": "^Welcome to Keycloak$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "keycloak:5",
+   "field": "title",
+   "match": "\\bKeycloak\\b",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-keycloak"
+   ]
+  },
+  {
+   "id": "keycloak:6",
+   "field": "cookie",
+   "match": "^(?:KEYCLOAK_|AUTH_SESSION_ID$)",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-keycloak"
+   ]
+  },
+  {
+   "id": "keycloak:7",
+   "field": "path:/.well-known/openid-configuration.body",
+   "match": "\"issuer\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\"[^\"]*/realms/",
+   "confidence": 90,
+   "probe": {
+    "path": "/.well-known/openid-configuration",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-oidc-kc"
+   ]
+  }
+ ]
+}

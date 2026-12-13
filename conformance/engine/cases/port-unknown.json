@@ -1,0 +1,15 @@
+{
+ "name": "engine-port-unknown",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "a port-scoped rule when the port is not known",
+ "observation": {
+  "banner": [
+   "ETA ready\r\n"
+  ]
+ },
+ "require": {},
+ "absent": [
+  "eta"
+ ],
+ "expect": []
+}

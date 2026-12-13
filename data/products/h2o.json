@@ -1,0 +1,23 @@
+{
+ "id": "h2o",
+ "name": "H2O",
+ "vendor": "Dena",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:dena:h2o"
+ ],
+ "website": "https://h2o.examp1e.net/",
+ "legacy": {
+  "geophone": "h2o"
+ },
+ "rules": [
+  {
+   "id": "h2o:1",
+   "field": "header:server",
+   "match": "^h2o(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

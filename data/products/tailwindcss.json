@@ -1,0 +1,33 @@
+{
+ "id": "tailwindcss",
+ "name": "Tailwind CSS",
+ "kind": "app",
+ "category": "CSS framework",
+ "website": "https://tailwindcss.com/",
+ "npm": "tailwindcss",
+ "legacy": {
+  "geophone": "tailwindcss"
+ },
+ "rules": [
+  {
+   "id": "tailwindcss:1",
+   "field": "css",
+   "match": "/\\*! tailwindcss v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\| MIT License \\| https://tailwindcss\\.com \\*/",
+   "basis": "source",
+   "evidence": "github.com/tailwindlabs/tailwindcss at 4a74dde2ee97, packages/tailwindcss/src/index.ts:728: ast.unshift(comment(`! tailwindcss v${version} | MIT License | https://tailwindcss.com `))",
+   "examples": [
+    {
+     "value": "/*! tailwindcss v4.1.13 | MIT License | https://tailwindcss.com */",
+     "version": "4.1.13"
+    }
+   ]
+  },
+  {
+   "id": "tailwindcss:2",
+   "field": "body",
+   "match": "/\\*! tailwindcss v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\| MIT License",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

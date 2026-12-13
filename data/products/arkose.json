@@ -1,0 +1,26 @@
+{
+ "id": "arkose",
+ "name": "Arkose Labs",
+ "kind": "app",
+ "category": "Security",
+ "website": "https://www.arkoselabs.com/",
+ "legacy": {
+  "geophone": "arkose"
+ },
+ "rules": [
+  {
+   "id": "arkose:1",
+   "field": "script",
+   "match": "//client-api\\.arkoselabs\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "arkose:2",
+   "field": "script",
+   "match": "//[0-9A-Za-z_-]+-api\\.arkoselabs\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

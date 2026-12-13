@@ -1,0 +1,38 @@
+{
+ "id": "mybb",
+ "name": "MyBB",
+ "vendor": "Mybb",
+ "kind": "app",
+ "category": "Forum",
+ "cpe": [
+  "cpe:2.3:a:mybb:mybb"
+ ],
+ "website": "https://mybb.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "mybb"
+ },
+ "rules": [
+  {
+   "id": "mybb:1",
+   "field": "cookie",
+   "match": "^mybb\\[lastvisit\\]$|^mybbuser$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "mybb:2",
+   "field": "body",
+   "match": "Powered By <a href=\"https?://(?:www\\.)?mybb\\.com/?\"",
+   "basis": "source",
+   "evidence": "github.com/mybb/mybb at master (883effc24774), install/resources/mybb_theme.xml:2699: {$lang->powered_by} <a href=\"http://mybb.com/\" target=\"_blank\">MyBB{$mybbversion}</a>; inc/languages/english/global.lang.php:289 $l['powered_by'] = \"Powered By\". The link has no www, so the old pattern did not match MyBB 1.8's footer",
+   "examples": [
+    {
+     "value": "Powered By <a href=\"http://mybb.com/\" target=\"_blank\">MyBB</a>, &copy; 2002-2026 <a href=\"http://mybb.com/\" target=\"_blank\">MyBB Group</a>."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "wp-oceanwp-theme",
+ "name": "OceanWP",
+ "vendor": "Oceanwp",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:oceanwp:oceanwp"
+ ],
+ "website": "https://wordpress.org/themes/oceanwp/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-oceanwp-theme"
+ },
+ "rules": [
+  {
+   "id": "wp-oceanwp-theme:1",
+   "field": "body",
+   "match": "/wp-content/themes/oceanwp/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-oceanwp-theme:2",
+   "field": "body",
+   "match": "/wp-content/themes/oceanwp/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

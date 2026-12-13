@@ -1,0 +1,26 @@
+{
+ "id": "waitress",
+ "name": "Waitress",
+ "vendor": "Agendaless",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:agendaless:waitress"
+ ],
+ "website": "https://docs.pylonsproject.org/projects/waitress/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "waitress"
+ },
+ "rules": [
+  {
+   "id": "waitress:1",
+   "field": "header:server",
+   "match": "^waitress$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

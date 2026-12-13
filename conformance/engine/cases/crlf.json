@@ -1,0 +1,77 @@
+{
+ "name": "engine-crlf",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "(?m)$ matches before \\n only: a version followed by \\r\\n is not read",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "Alpha/1"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "alpha-build 1.2.3\r\nnext"
+ },
+ "require": {
+  "alpha": "1"
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:server": [
+   "Alpha/1"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "alpha",
+   "version": "1",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:example:alpha:1:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "alpha:1"
+   ]
+  },
+  {
+   "product": "beta",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "gamma",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  }
+ ]
+}

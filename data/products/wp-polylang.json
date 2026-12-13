@@ -1,0 +1,33 @@
+{
+ "id": "wp-polylang",
+ "name": "Polylang",
+ "vendor": "Polylang Plugin Project",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:polylang_plugin_project:polylang"
+ ],
+ "website": "https://polylang.pro/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-polylang"
+ },
+ "rules": [
+  {
+   "id": "wp-polylang:1",
+   "field": "body",
+   "match": "/wp-content/plugins/polylang/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-polylang:2",
+   "field": "body",
+   "match": "/wp-content/plugins/polylang/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "livewire",
+ "name": "Laravel Livewire",
+ "vendor": "Laravel",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:laravel:livewire"
+ ],
+ "website": "https://livewire.laravel.com/",
+ "implies": [
+  "laravel"
+ ],
+ "legacy": {
+  "geophone": "livewire"
+ },
+ "rules": [
+  {
+   "id": "livewire:1",
+   "field": "body",
+   "match": "\\bwire:(?:id|snapshot|effects)=\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "livewire:2",
+   "field": "script",
+   "match": "/livewire/livewire(?:\\.min)?\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

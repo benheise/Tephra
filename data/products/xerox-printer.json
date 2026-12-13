@@ -1,0 +1,39 @@
+{
+ "id": "xerox-printer",
+ "name": "Xerox printer",
+ "kind": "hw",
+ "category": "Printing",
+ "roles": [
+  "embedded-device"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Xerox printer"
+  ]
+ },
+ "rules": [
+  {
+   "id": "xerox-printer:1",
+   "field": "header:server",
+   "match": "^Xerox_MicroServer",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:xerox-srv"
+   ]
+  },
+  {
+   "id": "xerox-printer:2",
+   "field": "title",
+   "match": "\\bXerox\\b|XEROX",
+   "confidence": 80,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-xerox"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "heap",
+ "name": "Heap",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://www.heap.io/",
+ "legacy": {
+  "geophone": "heap"
+ },
+ "rules": [
+  {
+   "id": "heap:1",
+   "field": "script",
+   "match": "//cdn\\.(?:us\\.)?heapanalytics\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

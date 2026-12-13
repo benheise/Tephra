@@ -1,0 +1,19 @@
+{
+ "id": "contentful",
+ "name": "Contentful",
+ "kind": "app",
+ "category": "CMS",
+ "website": "https://www.contentful.com/",
+ "legacy": {
+  "geophone": "contentful"
+ },
+ "rules": [
+  {
+   "id": "contentful:1",
+   "field": "body",
+   "match": "//images\\.ctfassets\\.net/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "name": "engine-condition-not",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "the negated condition's field is present, so the rule does not fire",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Set-Cookie",
+    "DELTASESS=abc"
+   ],
+   [
+    "X-Frame-Options",
+    "SAMEORIGIN"
+   ],
+   [
+    "X-Delta-Debug",
+    "1"
+   ]
+  ],
+  "body": ""
+ },
+ "require": {},
+ "absent": [
+  "delta"
+ ],
+ "extracted": {
+  "cookie": [
+   "DELTASESS"
+  ],
+  "cookie:deltasess": [
+   "abc"
+  ],
+  "header:set-cookie": [
+   "DELTASESS=abc"
+  ],
+  "header:x-delta-debug": [
+   "1"
+  ],
+  "header:x-frame-options": [
+   "SAMEORIGIN"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": []
+}

@@ -1,0 +1,56 @@
+{
+ "id": "synology-dsm",
+ "name": "Synology DSM",
+ "vendor": "Synology",
+ "kind": "app",
+ "category": "Storage appliance",
+ "roles": [
+  "storage"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:synology:diskstation_manager",
+  "cpe:2.3:o:synology:diskstation_manager"
+ ],
+ "website": "https://www.synology.com/dsm",
+ "legacy": {
+  "geophone": "synology-dsm",
+  "hinterland": [
+   "Synology DSM"
+  ]
+ },
+ "rules": [
+  {
+   "id": "synology-dsm:1",
+   "field": "body",
+   "match": "SYNO\\.SDS\\.",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "synology-dsm:2",
+   "field": "title",
+   "match": "\\bSynology\\b|DiskStation",
+   "confidence": 85,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-synology"
+   ]
+  },
+  {
+   "id": "synology-dsm:3",
+   "field": "cert.subject",
+   "match": "O=Synology Inc\\.",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:x-synology"
+   ]
+  }
+ ]
+}

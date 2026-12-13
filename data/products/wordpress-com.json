@@ -1,0 +1,27 @@
+{
+ "id": "wordpress-com",
+ "name": "WordPress.com",
+ "kind": "app",
+ "category": "Hosting",
+ "website": "https://wordpress.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wordpress-com"
+ },
+ "rules": [
+  {
+   "id": "wordpress-com:1",
+   "field": "header:host-header",
+   "match": "^WordPress\\.com$",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://wordpress.com/ answers host-header: WordPress.com",
+   "examples": [
+    {
+     "value": "WordPress.com"
+    }
+   ]
+  }
+ ]
+}

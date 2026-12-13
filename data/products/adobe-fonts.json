@@ -1,0 +1,26 @@
+{
+ "id": "adobe-fonts",
+ "name": "Adobe Fonts",
+ "kind": "app",
+ "category": "Fonts",
+ "website": "https://fonts.adobe.com/",
+ "legacy": {
+  "geophone": "adobe-fonts"
+ },
+ "rules": [
+  {
+   "id": "adobe-fonts:1",
+   "field": "body",
+   "match": "//use\\.typekit\\.net/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "adobe-fonts:2",
+   "field": "body",
+   "match": "//p\\.typekit\\.net/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

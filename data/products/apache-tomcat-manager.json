@@ -1,0 +1,51 @@
+{
+ "id": "apache-tomcat-manager",
+ "name": "Apache Tomcat Manager",
+ "kind": "app",
+ "category": "IT management",
+ "roles": [
+  "mgmt"
+ ],
+ "implies": [
+  "tomcat"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Apache Tomcat Manager"
+  ]
+ },
+ "rules": [
+  {
+   "id": "apache-tomcat-manager:1",
+   "field": "header:www-authenticate",
+   "match": "realm=\"Tomcat Manager Application\"",
+   "confidence": 100,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:a-tomcatmgr"
+   ]
+  },
+  {
+   "id": "apache-tomcat-manager:2",
+   "field": "path:/manager/html.header:www-authenticate",
+   "match": "realm=\"Tomcat Manager Application\"",
+   "confidence": 100,
+   "roles": [
+    "mgmt"
+   ],
+   "probe": {
+    "path": "/manager/html",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-tomcatmgr"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "id": "tomcat",
+ "name": "Apache Tomcat",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:apache:tomcat"
+ ],
+ "website": "https://tomcat.apache.org/",
+ "eol": "tomcat",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "tomcat",
+  "hinterland": [
+   "Apache Tomcat"
+  ],
+  "identify_paths": [
+   "tomcat-default-page",
+   "tomcat-default-page-debian",
+   "tomcat-host-manager"
+  ]
+ },
+ "rules": [
+  {
+   "id": "tomcat:1",
+   "field": "header:server",
+   "match": "(?i)^apache-coyote",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: tomcat:7 (tomcat@sha256:f7d37d248d0eacec1e5995736234c9c22155626fcb27ea3ead13b9db24e698f7): Server: Apache-Coyote/1.1 (Tomcat 8.5 and later send no Server header by default)",
+   "examples": [
+    {
+     "value": "Apache-Coyote/1.1"
+    }
+   ]
+  },
+  {
+   "id": "tomcat:2",
+   "field": "body",
+   "match": "<h3>Apache Tomcat/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "tomcat:3",
+   "field": "header:server",
+   "match": "^Apache-Coyote/",
+   "confidence": 80,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:coyote"
+   ]
+  },
+  {
+   "id": "tomcat:4",
+   "field": "title",
+   "match": "^Apache Tomcat(?:/(?P<v>[0-9.]+))?",
+   "confidence": 95,
+   "tags": [
+    "default-page"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "Apache Tomcat/9.0.65",
+     "version": "9.0.65"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:t-tomcat"
+   ]
+  },
+  {
+   "id": "tomcat:5",
+   "field": "body",
+   "match": "Apache Tomcat/(?P<v>[0-9.]+)",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "<h3>Apache Tomcat/9.0.65</h3>",
+     "version": "9.0.65"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:body-tomcat"
+   ]
+  },
+  {
+   "id": "tomcat:6",
+   "field": "path:/.body",
+   "match": "If you're seeing this, you've successfully installed Tomcat\\. Congratulations!",
+   "and": [
+    {
+     "field": "path:/.status",
+     "match": "^(?:200)$"
+    }
+   ],
+   "probe": {
+    "path": "/",
+    "when": "identify",
+    "ports_hint": [
+     8080,
+     8443
+    ]
+   },
+   "tags": [
+    "default-page"
+   ],
+   "basis": "source",
+   "evidence": "github.com/apache/tomcat at e32ac06851b9, webapps/ROOT/index.jsp:51: <h2>If you're seeing this, you've successfully installed Tomcat. Congratulations!</h2>",
+   "examples": [
+    {
+     "value": "<h2>If you're seeing this, you've successfully installed Tomcat. Congratulations!</h2>"
+    }
+   ],
+   "legacy": [
+    "identify-paths:tomcat-default-page"
+   ]
+  },
+  {
+   "id": "tomcat:7",
+   "field": "path:/.body",
+   "match": "It works !",
+   "and": [
+    {
+     "field": "path:/.body",
+     "match": "it means you've setup Tomcat successfully"
+    },
+    {
+     "field": "path:/.status",
+     "match": "^(?:200)$"
+    }
+   ],
+   "probe": {
+    "path": "/",
+    "when": "identify",
+    "ports_hint": [
+     8080,
+     8443
+    ]
+   },
+   "tags": [
+    "default-page"
+   ],
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://packages.debian.org/",
+   "legacy": [
+    "identify-paths:tomcat-default-page-debian"
+   ]
+  },
+  {
+   "id": "tomcat:8",
+   "field": "path:/host-manager/html.body",
+   "match": "(?i)not authorized to view this page",
+   "and": [
+    {
+     "field": "path:/host-manager/html.status",
+     "match": "^(?:403)$"
+    }
+   ],
+   "probe": {
+    "path": "/host-manager/html",
+    "when": "identify",
+    "ports_hint": [
+     8080,
+     8443
+    ]
+   },
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "lab",
+   "evidence": "docker tomcat:9.0 -> /host-manager/html 403; body \"Access Denied ... You are not authorized to view this page\" (default RemoteAddrValve blocks before auth, so 403 not 401) (2026-11-08); signal from https://tomcat.apache.org/tomcat-9.0-doc/host-manager-howto.html",
+   "legacy": [
+    "identify-paths:tomcat-host-manager"
+   ]
+  }
+ ]
+}

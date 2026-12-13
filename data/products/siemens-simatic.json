@@ -1,0 +1,31 @@
+{
+ "id": "siemens-simatic",
+ "name": "Siemens SIMATIC",
+ "kind": "app",
+ "category": "Building automation",
+ "roles": [
+  "embedded-device"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Siemens SIMATIC"
+  ]
+ },
+ "rules": [
+  {
+   "id": "siemens-simatic:1",
+   "field": "title",
+   "match": "\\bSIMATIC\\b",
+   "confidence": 85,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-simatic"
+   ]
+  }
+ ]
+}

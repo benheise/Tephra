@@ -1,0 +1,22 @@
+{
+ "id": "manageengine",
+ "name": "ManageEngine",
+ "kind": "app",
+ "category": "IT management",
+ "roles": [
+  "mgmt"
+ ],
+ "website": "https://www.manageengine.com/",
+ "legacy": {
+  "geophone": "manageengine"
+ },
+ "rules": [
+  {
+   "id": "manageengine:1",
+   "field": "body",
+   "match": "<title>ManageEngine ",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

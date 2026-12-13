@@ -1,0 +1,45 @@
+{
+ "id": "envoy",
+ "name": "Envoy",
+ "vendor": "Envoyproxy",
+ "kind": "app",
+ "category": "Reverse proxy",
+ "cpe": [
+  "cpe:2.3:a:envoyproxy:envoy"
+ ],
+ "website": "https://www.envoyproxy.io/",
+ "legacy": {
+  "geophone": "envoy",
+  "hinterland": [
+   "Envoy"
+  ]
+ },
+ "rules": [
+  {
+   "id": "envoy:2",
+   "field": "header:x-envoy-upstream-service-time",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:envoy-hdr"
+   ],
+   "confidence": 90
+  },
+  {
+   "id": "envoy:3",
+   "field": "header:server",
+   "match": "^envoy$",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "github.com/envoyproxy/envoy at 77f9af5b8953, source/common/http/default_server_string.h:15: static const std::string& get() { CONSTRUCT_ON_FIRST_USE(std::string, \"envoy\"); }",
+   "examples": [
+    {
+     "value": "envoy"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:envoy"
+   ]
+  }
+ ]
+}

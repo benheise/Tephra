@@ -1,0 +1,45 @@
+{
+ "id": "chosen",
+ "name": "Chosen",
+ "vendor": "Harvest",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:getharvest:chosen"
+ ],
+ "npm": "chosen-js",
+ "cdnjs": "chosen",
+ "legacy": {
+  "hinterland": [
+   "Chosen"
+  ]
+ },
+ "rules": [
+  {
+   "id": "chosen:1",
+   "field": "script",
+   "match": "/chosen\\.(?:jquery|proto)(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm chosen-js 1.8.7 (registry tarball https://registry.npmjs.org/chosen-js/-/chosen-js-1.8.7.tgz, pulled 2026-12-12): package/chosen.jquery.min.js is the distributed file; pages load it under that name",
+   "examples": [
+    {
+     "value": "/assets/chosen.jquery.min.js"
+    }
+   ]
+  },
+  {
+   "id": "chosen:2",
+   "field": "js",
+   "match": "Chosen v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\| \\(c\\) [0-9]{4}-[0-9]{4} by Harvest",
+   "confidence": 95,
+   "basis": "npm",
+   "evidence": "npm chosen-js 1.8.7 (registry tarball https://registry.npmjs.org/chosen-js/-/chosen-js-1.8.7.tgz, pulled 2026-12-12): package/chosen.jquery.min.js carries the banner '/* Chosen v1.8.7 | (c) 2011-2018 by Harvest | MIT License ... */'",
+   "examples": [
+    {
+     "value": "/* Chosen v1.8.7 | (c) 2011-2018 by Harvest | MIT License, https://github.com/harvesthq/chosen/blob/master/LICENSE.md */",
+     "version": "1.8.7"
+    }
+   ]
+  }
+ ]
+}

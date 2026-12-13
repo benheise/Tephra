@@ -1,0 +1,29 @@
+{
+ "id": "swagger-ui-cdn",
+ "name": "Swagger UI (CDN)",
+ "kind": "app",
+ "category": "API documentation",
+ "website": "https://swagger.io/tools/swagger-ui/",
+ "implies": [
+  "swagger-ui"
+ ],
+ "legacy": {
+  "geophone": "swagger-ui-cdn"
+ },
+ "rules": [
+  {
+   "id": "swagger-ui-cdn:1",
+   "field": "script",
+   "match": "//unpkg\\.com/swagger-ui-dist",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "swagger-ui-cdn:2",
+   "field": "script",
+   "match": "//cdn\\.jsdelivr\\.net/npm/swagger-ui-dist",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

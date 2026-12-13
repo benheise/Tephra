@@ -1,0 +1,50 @@
+{
+ "id": "crushftp",
+ "name": "CrushFTP",
+ "vendor": "Crushftp",
+ "kind": "app",
+ "category": "Managed file transfer",
+ "roles": [
+  "mft"
+ ],
+ "cpe": [
+  "cpe:2.3:a:crushftp:crushftp"
+ ],
+ "website": "https://www.crushftp.com/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "crushftp",
+  "hinterland": [
+   "CrushFTP"
+  ]
+ },
+ "rules": [
+  {
+   "id": "crushftp:1",
+   "field": "header:server",
+   "match": "^CrushFTP",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "crushftp:2",
+   "field": "cookie",
+   "match": "^CrushAuth$|^currentAuth$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "crushftp:3",
+   "field": "header:server",
+   "match": "CrushFTP",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:crushftp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "solarwinds-orion",
+ "name": "SolarWinds Orion",
+ "vendor": "Solarwinds",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:solarwinds:orion_platform"
+ ],
+ "website": "https://www.solarwinds.com/",
+ "implies": [
+  "aspnet"
+ ],
+ "legacy": {
+  "geophone": "solarwinds-orion",
+  "hinterland": [
+   "SolarWinds Orion"
+  ]
+ },
+ "rules": [
+  {
+   "id": "solarwinds-orion:1",
+   "field": "url",
+   "match": "/Orion/Login\\.aspx",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "solarwinds-orion:2",
+   "field": "body",
+   "match": "/Orion/js/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "solarwinds-orion:3",
+   "field": "title",
+   "match": "SolarWinds Orion|Orion Platform",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-orion"
+   ]
+  }
+ ]
+}

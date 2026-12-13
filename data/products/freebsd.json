@@ -1,0 +1,29 @@
+{
+ "id": "freebsd",
+ "name": "FreeBSD",
+ "kind": "os",
+ "category": "Operating system",
+ "legacy": {
+  "hinterland": [
+   "FreeBSD"
+  ]
+ },
+ "rules": [
+  {
+   "id": "freebsd:1",
+   "field": "header:server",
+   "match": "\\(FreeBSD\\)",
+   "confidence": 70,
+   "basis": "source",
+   "evidence": "github.com/freebsd/freebsd-ports at ad05879e4c62, www/apache24/Makefile:215: ${REINPLACE_CMD} -e 's,\" PLATFORM \",FreeBSD,' ${WRKSRC}/server/core.c (Apache's version component \"(\" PLATFORM \")\" becomes (FreeBSD); port version 2.4.72)",
+   "examples": [
+    {
+     "value": "Apache/2.4.72 (FreeBSD)"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:os-freebsd"
+   ]
+  }
+ ]
+}

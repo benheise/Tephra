@@ -1,0 +1,23 @@
+{
+ "id": "youtrack",
+ "name": "YouTrack",
+ "vendor": "Jetbrains",
+ "kind": "app",
+ "category": "Issue tracker",
+ "cpe": [
+  "cpe:2.3:a:jetbrains:youtrack"
+ ],
+ "website": "https://www.jetbrains.com/youtrack/",
+ "legacy": {
+  "geophone": "youtrack"
+ },
+ "rules": [
+  {
+   "id": "youtrack:1",
+   "field": "title",
+   "match": "^YouTrack$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

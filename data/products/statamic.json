@@ -1,0 +1,38 @@
+{
+ "id": "statamic",
+ "name": "Statamic",
+ "vendor": "Statamic",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:statamic:statamic"
+ ],
+ "website": "https://statamic.com/",
+ "implies": [
+  "laravel"
+ ],
+ "legacy": {
+  "geophone": "statamic"
+ },
+ "rules": [
+  {
+   "id": "statamic:1",
+   "field": "header:x-powered-by",
+   "match": "^Statamic",
+   "basis": "source",
+   "evidence": "github.com/statamic/cms at 871c5f7fce06, src/Http/Middleware/PoweredByHeader.php:21: $response->header('X-Powered-By', 'Statamic'); (when statamic.system.send_powered_by_header, on by default in config/system.php)",
+   "examples": [
+    {
+     "value": "Statamic"
+    }
+   ]
+  },
+  {
+   "id": "statamic:2",
+   "field": "cookie",
+   "match": "^statamic_session$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

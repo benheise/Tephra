@@ -1,0 +1,38 @@
+{
+ "id": "jboss-wildfly",
+ "name": "JBoss/WildFly",
+ "kind": "app",
+ "category": "Application server",
+ "legacy": {
+  "hinterland": [
+   "JBoss/WildFly"
+  ]
+ },
+ "rules": [
+  {
+   "id": "jboss-wildfly:1",
+   "field": "header:x-powered-by",
+   "match": "JBoss(?:-|AS-?)?(?P<v>[0-9.]+)?|WildFly/?([0-9]+)?",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:jboss-xpb"
+   ]
+  },
+  {
+   "id": "jboss-wildfly:2",
+   "field": "title",
+   "match": "^Welcome to (?:WildFly|JBoss)",
+   "confidence": 90,
+   "tags": [
+    "default-page"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-wildfly"
+   ]
+  }
+ ]
+}

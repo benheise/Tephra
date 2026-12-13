@@ -1,0 +1,25 @@
+{
+ "id": "hpe-proliant-server",
+ "name": "HPE ProLiant server",
+ "kind": "hw",
+ "category": "Server hardware",
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "HPE ProLiant server"
+  ]
+ },
+ "rules": [
+  {
+   "id": "hpe-proliant-server:1",
+   "field": "title",
+   "match": "\\biLO ?([0-9])?\\b|Integrated Lights-Out",
+   "confidence": 70,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-ilo"
+   ]
+  }
+ ]
+}

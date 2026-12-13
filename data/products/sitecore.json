@@ -1,0 +1,31 @@
+{
+ "id": "sitecore",
+ "name": "Sitecore",
+ "vendor": "Sitecore",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:sitecore:experience_platform"
+ ],
+ "website": "https://www.sitecore.com/",
+ "implies": [
+  "aspnet"
+ ],
+ "legacy": {
+  "geophone": "sitecore"
+ },
+ "rules": [
+  {
+   "id": "sitecore:1",
+   "field": "cookie",
+   "match": "^SC_ANALYTICS_GLOBAL_COOKIE$",
+   "basis": "docs",
+   "evidence": "Sitecore documentation, \"Cookies used by Sitecore\" (doc.sitecore.com/xp/en/developers/latest/platform-administration-and-architecture/cookies-used-by-sitecore.html): SC_ANALYTICS_GLOBAL_COOKIE is Sitecore's analytics cookie (sample value 26c532a61c5247719cc8b68b0c41f7e4|False)",
+   "examples": [
+    {
+     "value": "SC_ANALYTICS_GLOBAL_COOKIE"
+    }
+   ]
+  }
+ ]
+}

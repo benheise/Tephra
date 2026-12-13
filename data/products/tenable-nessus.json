@@ -1,0 +1,47 @@
+{
+ "id": "tenable-nessus",
+ "name": "Tenable Nessus",
+ "vendor": "Tenable",
+ "kind": "app",
+ "category": "Security",
+ "cpe": [
+  "cpe:2.3:a:tenable:nessus"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Tenable Nessus"
+  ]
+ },
+ "rules": [
+  {
+   "id": "tenable-nessus:1",
+   "field": "header:server",
+   "match": "^NessusWWW",
+   "confidence": 95,
+   "basis": "docs",
+   "evidence": "Tenable, Nessus XML-RPC Protocol Specification rev. 2, 2010 (static.tenable.com/documentation/nessus_XMLRPC_protocol_guide.pdf): example responses carry Server: NessusWWW",
+   "examples": [
+    {
+     "value": "NessusWWW"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:nessus-srv"
+   ]
+  },
+  {
+   "id": "tenable-nessus:3",
+   "field": "cert.subject",
+   "match": "O=Nessus Users United",
+   "confidence": 95,
+   "tags": [
+    "default-cert"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:x-nessus"
+   ]
+  }
+ ]
+}

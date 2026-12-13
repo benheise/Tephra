@@ -1,0 +1,25 @@
+{
+ "id": "fly-io",
+ "name": "Fly.io",
+ "kind": "app",
+ "category": "PaaS",
+ "website": "https://fly.io/",
+ "legacy": {
+  "geophone": "fly-io"
+ },
+ "rules": [
+  {
+   "id": "fly-io:1",
+   "field": "header:fly-request-id",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "fly-io:2",
+   "field": "header:server",
+   "match": "^Fly/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

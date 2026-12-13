@@ -1,0 +1,24 @@
+{
+ "id": "suse-linux",
+ "name": "SUSE Linux",
+ "kind": "os",
+ "category": "Operating system",
+ "legacy": {
+  "hinterland": [
+   "SUSE Linux"
+  ]
+ },
+ "rules": [
+  {
+   "id": "suse-linux:1",
+   "field": "header:server",
+   "match": "\\(Linux/SUSE\\)|\\(SUSE\\)",
+   "confidence": 70,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:os-suse"
+   ]
+  }
+ ]
+}

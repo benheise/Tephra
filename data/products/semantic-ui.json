@@ -1,0 +1,28 @@
+{
+ "id": "semantic-ui",
+ "name": "Semantic UI",
+ "kind": "app",
+ "category": "UI framework",
+ "website": "https://semantic-ui.com/",
+ "npm": "semantic-ui-css",
+ "cdnjs": "semantic-ui",
+ "legacy": {
+  "geophone": "semantic-ui"
+ },
+ "rules": [
+  {
+   "id": "semantic-ui:1",
+   "field": "js",
+   "match": "\\* # Semantic UI (?:- )?(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "semantic-ui:2",
+   "field": "css",
+   "match": "\\* # Semantic UI (?:- )?(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

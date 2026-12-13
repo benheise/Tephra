@@ -1,0 +1,39 @@
+{
+ "id": "red-hat-openshift",
+ "name": "Red Hat OpenShift",
+ "vendor": "Red Hat",
+ "kind": "app",
+ "category": "Container management",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:redhat:openshift"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Red Hat OpenShift"
+  ]
+ },
+ "rules": [
+  {
+   "id": "red-hat-openshift:1",
+   "field": "title",
+   "match": "OpenShift",
+   "confidence": 85,
+   "basis": "source",
+   "evidence": "OpenShift 4 login page: github.com/openshift/oauth-templates at 538e49d0443c, _includes/head.html:2-10: <title>{{ .Locale.LogIn }} · {{ collection.name }}</title>, eleventy.config.js:8-11: names Red Hat OpenShift Container Platform, Red Hat OpenShift, Red Hat OpenShift Dedicated, Red Hat OpenShift Service on AWS (OKD's does not match); OpenShift 3 console: github.com/openshift/origin-web-console at c37982397087, app/index.html:7: <title>OpenShift Web Console</title>",
+   "examples": [
+    {
+     "value": "Log in · Red Hat OpenShift Container Platform"
+    },
+    {
+     "value": "OpenShift Web Console"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:t-openshift"
+   ]
+  }
+ ]
+}

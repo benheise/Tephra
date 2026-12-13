@@ -1,0 +1,9 @@
+{
+ "id": "dell-poweredge-server",
+ "name": "Dell PowerEdge server",
+ "vendor": "Dell",
+ "kind": "hw",
+ "category": "Server hardware",
+ "appliance": true,
+ "rules": []
+}

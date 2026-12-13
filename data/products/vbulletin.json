@@ -1,0 +1,33 @@
+{
+ "id": "vbulletin",
+ "name": "vBulletin",
+ "vendor": "Vbulletin",
+ "kind": "app",
+ "category": "Forum",
+ "cpe": [
+  "cpe:2.3:a:vbulletin:vbulletin"
+ ],
+ "website": "https://www.vbulletin.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "vbulletin"
+ },
+ "rules": [
+  {
+   "id": "vbulletin:1",
+   "field": "meta:generator",
+   "match": "^vBulletin (?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "vbulletin:2",
+   "field": "cookie",
+   "match": "^bb(?:_)?(?:lastvisit|sessionhash)$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

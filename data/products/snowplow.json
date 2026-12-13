@@ -1,0 +1,42 @@
+{
+ "id": "snowplow",
+ "name": "Snowplow",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://snowplow.io/",
+ "legacy": {
+  "geophone": "snowplow"
+ },
+ "rules": [
+  {
+   "id": "snowplow:1",
+   "field": "script",
+   "match": "//cdn\\.jsdelivr\\.net/npm/@snowplow/",
+   "basis": "docs",
+   "evidence": "vendor installation snippet at https://docs.snowplow.io/docs/sources/trackers/javascript-trackers/web-tracker/tracker-setup/hosting-the-javascript-tracker/third-party-cdn-hosting/ (retrieved 2026-12-12)",
+   "examples": [
+    {
+     "value": "https://cdn.jsdelivr.net/npm/@snowplow/javascript-tracker@3.24.6/dist/sp.js"
+    }
+   ]
+  },
+  {
+   "id": "snowplow:2",
+   "field": "script",
+   "match": "//d1fc8wv8zag5ca\\.cloudfront\\.net/(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/sp\\.js",
+   "version": "{v}",
+   "basis": "docs",
+   "evidence": "Snowplow's wiki (github.com/snowplow/snowplow.wiki), setup-guide/common/Hosted-assets.md before commit 8fe271b3 (2020-09-30, 'Remove all references to Snowplow CDN'): the tracker is hosted at http(s)://d1fc8wv8zag5ca.cloudfront.net/2.10.2/sp.js against its full version; the host still answers (2026-12-12: /2.8.2/sp.js 301 to cdn.jsdelivr.net/gh/snowplow/sp-js-assets@2.8.2/sp.js). Version read from the path",
+   "examples": [
+    {
+     "value": "https://d1fc8wv8zag5ca.cloudfront.net/2.10.2/sp.js",
+     "version": "2.10.2"
+    },
+    {
+     "value": "//d1fc8wv8zag5ca.cloudfront.net/0.9.1/sp.js",
+     "version": "0.9.1"
+    }
+   ]
+  }
+ ]
+}

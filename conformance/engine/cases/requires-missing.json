@@ -1,0 +1,36 @@
+{
+ "name": "engine-requires-missing",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "zeta requires alpha, which is not detected",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<script src=\"/static/zeta.js\"></script>"
+ },
+ "require": {},
+ "absent": [
+  "zeta"
+ ],
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "script": [
+   "/static/zeta.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": []
+}

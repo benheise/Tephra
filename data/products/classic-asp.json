@@ -1,0 +1,29 @@
+{
+ "id": "classic-asp",
+ "name": "Classic ASP",
+ "kind": "app",
+ "category": "Web framework",
+ "legacy": {
+  "hinterland": [
+   "Classic ASP"
+  ]
+ },
+ "rules": [
+  {
+   "id": "classic-asp:1",
+   "field": "cookie",
+   "match": "(?i)^ASPSESSIONID",
+   "confidence": 90,
+   "basis": "docs",
+   "evidence": "Microsoft Learn, IIS 6.0 SDK, AspAllowSessionState: when session state is on, \"the ASPSessionID cookie is sent to the client\"; Maintaining Session State with Cookies: IIS uses a cookie that stores the ASP Session ID. Microsoft writes the name ASPSessionID, so the rule ignores case",
+   "examples": [
+    {
+     "value": "ASPSessionID"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:c-asp"
+   ]
+  }
+ ]
+}

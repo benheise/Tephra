@@ -1,0 +1,32 @@
+{
+ "id": "ember",
+ "name": "Ember.js",
+ "vendor": "Emberjs",
+ "kind": "app",
+ "category": "JavaScript framework",
+ "cpe": [
+  "cpe:2.3:a:emberjs:ember.js"
+ ],
+ "website": "https://emberjs.com/",
+ "npm": "ember-source",
+ "eol": "emberjs",
+ "legacy": {
+  "geophone": "ember"
+ },
+ "rules": [
+  {
+   "id": "ember:1",
+   "field": "body",
+   "match": "<meta name=\"[a-z0-9-]+/config/environment\" content=\"%7B",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "ember:2",
+   "field": "js",
+   "match": "@overview[\\t\\n\\f\\r ]+Ember - JavaScript Application Framework(?s:.){0,700}?@version[\\t\\n\\f\\r ]+(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

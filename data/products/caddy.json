@@ -1,0 +1,47 @@
+{
+ "id": "caddy",
+ "name": "Caddy",
+ "vendor": "Caddyserver",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:caddyserver:caddy"
+ ],
+ "website": "https://caddyserver.com/",
+ "legacy": {
+  "geophone": "caddy",
+  "hinterland": [
+   "Caddy"
+  ]
+ },
+ "rules": [
+  {
+   "id": "caddy:1",
+   "field": "header:server",
+   "match": "(?i)^caddy$",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/caddy@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-caddy.json)",
+   "examples": [
+    {
+     "value": "Caddy"
+    }
+   ]
+  },
+  {
+   "id": "caddy:2",
+   "field": "header:server",
+   "match": "^Caddy",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/caddy@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-caddy.json)",
+   "examples": [
+    {
+     "value": "Caddy"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:caddy"
+   ]
+  }
+ ]
+}

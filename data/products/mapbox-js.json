@@ -1,0 +1,18 @@
+{
+ "id": "mapbox-js",
+ "name": "Mapbox.js",
+ "vendor": "Mapbox",
+ "kind": "app",
+ "category": "Maps",
+ "cpe": [
+  "cpe:2.3:a:mapbox:mapbox.js"
+ ],
+ "npm": "mapbox.js",
+ "cdnjs": "mapbox.js",
+ "legacy": {
+  "hinterland": [
+   "Mapbox.js"
+  ]
+ },
+ "rules": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "exim",
+ "name": "Exim",
+ "vendor": "Exim",
+ "kind": "app",
+ "category": "Mail server",
+ "roles": [
+  "mail"
+ ],
+ "cpe": [
+  "cpe:2.3:a:exim:exim"
+ ],
+ "website": "https://www.exim.org/",
+ "legacy": {
+  "hinterland": [
+   "Exim"
+  ]
+ },
+ "rules": [
+  {
+   "id": "exim:1",
+   "field": "banner.smtp",
+   "match": "\\bESMTP Exim(?: (?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*))?",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: debian:stable@sha256:a32b8984739287d78c4783b0825bdaaad187d157b16a98e0c0c5e5f2675d81fa, package installed from deb.debian.org (trixie), daemon started with the packaged configuration, greeting read on connect: exim4-daemon-light 4.98.2-1+deb13u7 (dc_local_interfaces 127.0.0.1) greets '220 vm ESMTP Exim 4.98.2 Sat, 12 Dec 2026 21:00:22 +0000', the default smtp_banner ($smtp_active_hostname ESMTP Exim $version_number $tod_full)",
+   "examples": [
+    {
+     "value": "220 vm ESMTP Exim 4.98.2 Sat, 12 Dec 2026 21:00:22 +0000",
+     "version": "4.98.2"
+    }
+   ]
+  }
+ ]
+}

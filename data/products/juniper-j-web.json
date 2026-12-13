@@ -1,0 +1,50 @@
+{
+ "id": "juniper-j-web",
+ "name": "Juniper J-Web",
+ "vendor": "Juniper",
+ "kind": "app",
+ "category": "Network appliance",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:o:juniper:junos"
+ ],
+ "aliases": [
+  "Juniper Junos OS"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Juniper J-Web",
+   "Juniper Junos OS"
+  ]
+ },
+ "rules": [
+  {
+   "id": "juniper-j-web:1",
+   "field": "title",
+   "match": "J-Web|Juniper Networks Web Management",
+   "confidence": 90,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-jweb"
+   ]
+  },
+  {
+   "id": "juniper-j-web:2",
+   "field": "snmp.sysdescr",
+   "match": "Juniper Networks, Inc\\. [^\\t\\n\\f\\r ]+ .*JUNOS (?P<v>[0-9][0-9A-Za-z_.\\-]+)",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:snmp-junos"
+   ]
+  }
+ ]
+}

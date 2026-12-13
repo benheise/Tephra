@@ -1,0 +1,19 @@
+{
+ "id": "jsdelivr",
+ "name": "jsDelivr",
+ "kind": "app",
+ "category": "Script CDN",
+ "website": "https://www.jsdelivr.com/",
+ "legacy": {
+  "geophone": "jsdelivr"
+ },
+ "rules": [
+  {
+   "id": "jsdelivr:1",
+   "field": "script",
+   "match": "//cdn\\.jsdelivr\\.net/",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  }
+ ]
+}

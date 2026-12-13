@@ -1,0 +1,33 @@
+{
+ "id": "microsoft-application-request-routing",
+ "name": "Microsoft Application Request Routing",
+ "kind": "app",
+ "category": "Load balancer",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Microsoft Application Request Routing"
+  ]
+ },
+ "rules": [
+  {
+   "id": "microsoft-application-request-routing:1",
+   "field": "cookie",
+   "match": "^ARRAffinity",
+   "confidence": 85,
+   "basis": "docs",
+   "evidence": "Microsoft Tech Community, Apps on Azure Blog (Microsoft staff, 2021 and 2023): the ARRAffinity cookie is a built-in feature of Azure App Service (ARR) that keeps a client on one worker instance; Microsoft Q&A threads show Set-Cookie: ARRAffinity=...;Path=/;HttpOnly;Secure",
+   "examples": [
+    {
+     "value": "ARRAffinity"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:c-arr"
+   ]
+  }
+ ]
+}

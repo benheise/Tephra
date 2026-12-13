@@ -1,0 +1,24 @@
+{
+ "id": "codemirror",
+ "name": "CodeMirror",
+ "vendor": "Codemirror",
+ "kind": "app",
+ "category": "Rich text editor",
+ "cpe": [
+  "cpe:2.3:a:codemirror:codemirror"
+ ],
+ "website": "https://codemirror.net/",
+ "npm": "codemirror",
+ "legacy": {
+  "geophone": "codemirror"
+ },
+ "rules": [
+  {
+   "id": "codemirror:1",
+   "field": "js",
+   "match": "CodeMirror\\.version ?= ?\"(?P<v>5\\.[0-9]+\\.[0-9]+)\"",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

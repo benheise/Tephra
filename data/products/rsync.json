@@ -1,0 +1,27 @@
+{
+ "id": "rsync",
+ "name": "rsync",
+ "kind": "app",
+ "category": "Managed file transfer",
+ "roles": [
+  "mft"
+ ],
+ "legacy": {
+  "hinterland": [
+   "rsync"
+  ]
+ },
+ "rules": [
+  {
+   "id": "rsync:1",
+   "field": "banner",
+   "match": "(?m)^@RSYNCD: (?P<v>[0-9.]+)",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:bn-rsync"
+   ]
+  }
+ ]
+}

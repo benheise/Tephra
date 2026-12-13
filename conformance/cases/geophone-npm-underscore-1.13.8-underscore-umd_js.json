@@ -1,0 +1,51 @@
+{
+ "name": "geophone-npm-underscore-1.13.8-underscore-umd_js",
+ "source": "Geophone sidecar/fingerprints/corpus/npm/underscore-1.13.8-underscore-umd_js.json: npm:underscore@1.13.8 underscore-umd.js, captured 2026-12-11",
+ "notes": "Excerpt of a file published on npm; package licence: MIT.",
+ "options": {},
+ "http": {
+  "url": "https://static.example/underscore-umd.js",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "application/javascript"
+   ]
+  ],
+  "body": "(function (global, factory) {\n  typeof exports === 'object' && typeof module !== 'undefined' ? module.exports = factory() :\n  typeof define === 'function' && define.amd ? define('underscore', factory) :\n  (global = typeof globalThis !== 'undefined' ? globalThis : global || self, (function () {\n    var current = global._;\n    var exports = global._ = factory();\n    exports.noConflict = function () { global._ = current; return exports; };\n  }()));\n}(this, (function () {\n  //     Underscore.js 1.13.8\n  //     https://underscorejs.org\n  //     (c) 2009-2026 Jeremy Ashkenas, Julian Gonggrijp, and DocumentCloud and Investigative Reporters & Editors\n  //     Underscore may be freely distributed under the MIT license.\n\n  // Current version.\n  var VERSION = '1.13.8';\n\n  // Establish the root object, `window` (`self`) in the browser, `global`\n  // on the server, or `this` in some virtual machines. We use `self`\n  // instead of `window` for `WebWorker` support.\n  var root = (typeof self == 'object' && self.self === self && self) ||\n            (typeof global == 'object' && global.global === global && global) ||\n            Function('return this')() ||\n            {};\n\n  // Save bytes in the minified (but not gzipped) version:\n  var ArrayProto = Array.prototype, ObjProto = Object.prototype;\n  var SymbolProto = typeof Symbol !== 'undefined' ? Symbol.prototype : null;\n\n  // Create quick reference variables for speed access to core prototypes.\n  var push = ArrayProto.push,\n      slice = Arr"
+ },
+ "require": {
+  "underscore": "1.13.8"
+ },
+ "extracted": {
+  "header:content-type": [
+   "application/javascript"
+  ],
+  "script": [
+   "https://static.example/underscore-umd.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://static.example/underscore-umd.js"
+  ]
+ },
+ "expect": [
+  {
+   "product": "underscore",
+   "version": "1.13.8",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:underscorejs:underscore:1.13.8:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "underscore:1"
+   ]
+  }
+ ]
+}

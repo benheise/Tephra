@@ -1,0 +1,46 @@
+{
+ "id": "tridium-niagara",
+ "name": "Tridium Niagara",
+ "vendor": "Tridium",
+ "kind": "app",
+ "category": "Building automation",
+ "roles": [
+  "embedded-device"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:tridium:niagara"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Tridium Niagara"
+  ]
+ },
+ "rules": [
+  {
+   "id": "tridium-niagara:1",
+   "field": "header:server",
+   "match": "^Niagara Web Server(?:/(?P<v>[0-9.]+))?",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:niagara"
+   ]
+  },
+  {
+   "id": "tridium-niagara:2",
+   "field": "title",
+   "match": "\\bNiagara\\b",
+   "confidence": 75,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-niagara"
+   ]
+  }
+ ]
+}

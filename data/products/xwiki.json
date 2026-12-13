@@ -1,0 +1,46 @@
+{
+ "id": "xwiki",
+ "name": "XWiki",
+ "vendor": "Xwiki",
+ "kind": "app",
+ "category": "Wiki",
+ "cpe": [
+  "cpe:2.3:a:xwiki:xwiki"
+ ],
+ "website": "https://www.xwiki.org/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "xwiki",
+  "hinterland": [
+   "XWiki"
+  ]
+ },
+ "rules": [
+  {
+   "id": "xwiki:1",
+   "field": "body",
+   "match": "data-xwiki-reference=",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "xwiki:3",
+   "field": "body",
+   "match": "webjars\\\\?/wiki%3Axwiki\\\\?/xwiki-platform-[a-z-]+\\\\?/(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)\\\\?/",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "xwiki 16.10.19, 18.4.8 (postgres-tomcat): the pages load the platform webjars from /webjars/wiki:xwiki/xwiki-platform-<module>/<platform version>/ in the RequireJS config and script tags  (platform modules are released together; XWiki numbers some releases major.minor, e.g. 15.10). Recorded on the first-run distribution wizard, where the webappanalyzer XWiki rules do not fire (they read <meta name=wiki content=xwiki> of a configured wiki) (Hinterland v:xwiki-webjar)",
+   "examples": [
+    {
+     "value": "\"xwiki-bootstrap\":\"\\/webjars\\/wiki%3Axwiki\\/xwiki-platform-bootstrap\\/16.10.19\\/js\\/xwiki-bootstrap.min.js?r=1\"",
+     "version": "16.10.19"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:xwiki-webjar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "mod-wsgi",
+ "name": "mod_wsgi",
+ "vendor": "Modwsgi",
+ "kind": "app",
+ "category": "Library",
+ "cpe": [
+  "cpe:2.3:a:modwsgi:mod_wsgi"
+ ],
+ "website": "https://modwsgi.readthedocs.io/",
+ "implies": [
+  "apache-httpd",
+  "python"
+ ],
+ "legacy": {
+  "geophone": "mod-wsgi"
+ },
+ "rules": [
+  {
+   "id": "mod-wsgi:1",
+   "field": "header:server",
+   "match": "\\bmod_wsgi/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

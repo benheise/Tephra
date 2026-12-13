@@ -1,0 +1,30 @@
+{
+ "id": "cometd",
+ "name": "CometD",
+ "vendor": "Webtide",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:cometd:cometd"
+ ],
+ "npm": "cometd",
+ "legacy": {
+  "hinterland": [
+   "CometD"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cometd:1",
+   "field": "script",
+   "match": "/cometd(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm cometd 9.0.1 (registry tarball https://registry.npmjs.org/cometd/-/cometd-9.0.1.tgz, pulled 2026-12-12): package/cometd.js is the distributed file; pages load it under that name",
+   "examples": [
+    {
+     "value": "/assets/cometd.js"
+    }
+   ]
+  }
+ ]
+}

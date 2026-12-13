@@ -1,0 +1,63 @@
+{
+ "id": "cockpit",
+ "name": "Cockpit",
+ "vendor": "Cockpit-project",
+ "kind": "app",
+ "category": "IT management",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:cockpit-project:cockpit"
+ ],
+ "website": "https://cockpit-project.org/",
+ "legacy": {
+  "geophone": "cockpit",
+  "identify_paths": [
+   "cockpit"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cockpit:1",
+   "field": "cookie",
+   "match": "^cockpit$",
+   "basis": "source",
+   "evidence": "github.com/cockpit-project/cockpit at 8278fa5194fc, src/ws/cockpitauth.c:1697: val = g_strdup (\"cockpit\"); (the application name, used as the session cookie name, when no host or path is given)",
+   "examples": [
+    {
+     "value": "cockpit"
+    }
+   ]
+  },
+  {
+   "id": "cockpit:2",
+   "field": "path:/.body",
+   "match": "(?i)cockpit",
+   "and": [
+    {
+     "field": "path:/.status",
+     "match": "^(?:200)$"
+    }
+   ],
+   "probe": {
+    "path": "/",
+    "when": "identify",
+    "ports_hint": [
+     9090
+    ]
+   },
+   "unverified": true,
+   "basis": "source",
+   "evidence": "github.com/cockpit-project/cockpit at 8278fa5194fc, pkg/static/login.html:11-13: <script type=\"text/javascript\" src=\"cockpit/static/login.js\"></script> <link href=\"cockpit/static/login.css\" ...> (the login page served at /)",
+   "examples": [
+    {
+     "value": "<script type=\"text/javascript\" src=\"cockpit/static/login.js\"></script>"
+    }
+   ],
+   "legacy": [
+    "identify-paths:cockpit"
+   ]
+  }
+ ]
+}

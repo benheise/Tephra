@@ -1,0 +1,49 @@
+{
+ "id": "mikrotik-routeros",
+ "name": "MikroTik RouterOS",
+ "vendor": "Mikrotik",
+ "kind": "app",
+ "category": "Network appliance",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:o:mikrotik:routeros"
+ ],
+ "website": "https://mikrotik.com/",
+ "legacy": {
+  "geophone": "mikrotik-routeros",
+  "hinterland": [
+   "MikroTik RouterOS"
+  ]
+ },
+ "rules": [
+  {
+   "id": "mikrotik-routeros:1",
+   "field": "title",
+   "match": "^RouterOS(?: router configuration page)?$",
+   "basis": "lab",
+   "evidence": "Lab, MikroTik's chr-6.49.18.img.zip (download.mikrotik.com, sha256 35564cf6…) booted under QEMU: WebFig answers <title>RouterOS router configuration page</title>; observed 2026-12-12 on MikroTik's demo routers https://demo.mt.lv/ and https://demo2.mt.lv/ (RouterOS 7 WebFig): <title>RouterOS</title>",
+   "examples": [
+    {
+     "value": "RouterOS router configuration page"
+    },
+    {
+     "value": "RouterOS"
+    }
+   ]
+  },
+  {
+   "id": "mikrotik-routeros:2",
+   "field": "title",
+   "match": "RouterOS",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-routeros"
+   ]
+  }
+ ]
+}

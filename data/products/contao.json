@@ -1,0 +1,31 @@
+{
+ "id": "contao",
+ "name": "Contao",
+ "vendor": "Contao",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:contao:contao"
+ ],
+ "website": "https://contao.org/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "contao"
+ },
+ "rules": [
+  {
+   "id": "contao:1",
+   "field": "meta:generator",
+   "match": "^Contao Open Source CMS",
+   "basis": "source",
+   "evidence": "github.com/contao/contao at e80fd6bbd8bd, core-bundle/contao/templates/page/layout.html.twig:12: <meta name=\"generator\" content=\"Contao Open Source CMS\">",
+   "examples": [
+    {
+     "value": "Contao Open Source CMS"
+    }
+   ]
+  }
+ ]
+}

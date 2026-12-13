@@ -1,0 +1,34 @@
+{
+ "id": "uvicorn",
+ "name": "Uvicorn",
+ "vendor": "Encode",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:encode:uvicorn"
+ ],
+ "website": "https://www.uvicorn.org/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "uvicorn",
+  "hinterland": [
+   "Uvicorn"
+  ]
+ },
+ "rules": [
+  {
+   "id": "uvicorn:1",
+   "field": "header:server",
+   "match": "(?i)^uvicorn$",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: uvicorn 0.56.0 (PyPI) serving a minimal ASGI app answers with server: uvicorn; uvicorn/config.py:499 adds (b\"server\", b\"uvicorn\") to the default headers",
+   "examples": [
+    {
+     "value": "uvicorn"
+    }
+   ]
+  }
+ ]
+}

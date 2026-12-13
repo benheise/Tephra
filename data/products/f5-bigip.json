@@ -1,0 +1,117 @@
+{
+ "id": "f5-bigip",
+ "name": "F5 BIG-IP",
+ "vendor": "F5",
+ "kind": "app",
+ "category": "Application delivery",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:f5:big-ip_access_policy_manager",
+  "cpe:2.3:a:f5:big-ip_local_traffic_manager"
+ ],
+ "website": "https://www.f5.com/products/big-ip-services",
+ "aliases": [
+  "F5 BIG-IP APM"
+ ],
+ "legacy": {
+  "geophone": "f5-bigip",
+  "hinterland": [
+   "F5 BIG-IP",
+   "F5 BIG-IP APM"
+  ]
+ },
+ "rules": [
+  {
+   "id": "f5-bigip:1",
+   "field": "cookie",
+   "match": "^BIGipServer",
+   "basis": "docs",
+   "evidence": "F5 DevCentral (F5's own community), Persistence Cookie Logger and persistence-cookie iRule code shares referencing K6917 (Overview of BIG-IP persistence cookie encoding): the cookie insert profile's default cookie name is BIGipServer followed by the pool name (\"BIGipServer[getfield [LB::server pool] \\\"/\\\" 3]\")",
+   "examples": [
+    {
+     "value": "BIGipServerweb_pool"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:c-bigip"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "f5-bigip:3",
+   "field": "cookie",
+   "match": "^MRHSession$|^LastMRH_Session$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "f5-bigip:4",
+   "field": "url",
+   "match": "/tmui/login\\.jsp",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "f5-bigip:5",
+   "field": "url",
+   "match": "/my\\.policy",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "f5-bigip:6",
+   "field": "header:server",
+   "match": "(?i)^BIG-?IP",
+   "confidence": 90,
+   "basis": "docs",
+   "evidence": "F5 DevCentral posts by F5 staff (\"Historic F5 Account\", 2006-2015): responses that BIG-IP itself generates with HTTP::redirect or HTTP::respond carry Server: BigIP (earlier releases: Server: BIG-IP); from 9.4.2 the noserver keyword suppresses it",
+   "examples": [
+    {
+     "value": "BigIP"
+    },
+    {
+     "value": "BIG-IP"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:bigip-srv"
+   ]
+  },
+  {
+   "id": "f5-bigip:7",
+   "field": "title",
+   "match": "BIG-IP|F5 Networks",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-bigip"
+   ]
+  },
+  {
+   "id": "f5-bigip:9",
+   "field": "cookie",
+   "match": "^(?:MRHSession|LastMRH_Session|F5_ST|F5_fullWT)$",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-f5apm"
+   ]
+  },
+  {
+   "id": "f5-bigip:10",
+   "field": "location",
+   "match": "/my\\.policy|/my\\.logon\\.php",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:l-f5apm"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "raygun",
+ "name": "Raygun",
+ "kind": "app",
+ "category": "Error monitoring",
+ "website": "https://raygun.com/",
+ "legacy": {
+  "geophone": "raygun"
+ },
+ "rules": [
+  {
+   "id": "raygun:1",
+   "field": "script",
+   "match": "//cdn\\.raygun\\.io/raygun4js/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "cisco-unified-communications-manager",
+ "name": "Cisco Unified Communications Manager",
+ "vendor": "Cisco",
+ "kind": "app",
+ "category": "VoIP",
+ "roles": [
+  "embedded-device"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:cisco:unified_communications_manager"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Cisco Unified Communications Manager"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cisco-unified-communications-manager:1",
+   "field": "title",
+   "match": "Cisco Unified (?:Communications|CM)",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-cucm"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "wp-essential-addons",
+ "name": "Essential Addons for Elementor",
+ "vendor": "Wpdeveloper",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:wpdeveloper:essential_addons_for_elementor"
+ ],
+ "website": "https://wordpress.org/plugins/essential-addons-for-elementor-lite/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-essential-addons",
+  "hinterland": [
+   "Essential Addons for Elementor"
+  ]
+ },
+ "rules": [
+  {
+   "id": "wp-essential-addons:2",
+   "field": "body",
+   "match": "/wp-content/plugins/essential\\-addons\\-for\\-elementor\\-lite/",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: essential-addons-for-elementor-lite 6.8.12 (https://downloads.wordpress.org/plugin/essential-addons-for-elementor-lite.6.8.12.zip) unpacks to the top-level folder essential-addons-for-elementor-lite/, so WordPress serves its files from /wp-content/plugins/essential-addons-for-elementor-lite/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/essential-addons-for-elementor-lite/readme.txt"
+    }
+   ]
+  },
+  {
+   "id": "wp-essential-addons:3",
+   "field": "body",
+   "match": "/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/(?:css|js)/view/general\\.min\\.(?:css|js)\\?ver=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "version_only": true,
+   "basis": "source",
+   "evidence": "essential-addons-for-elementor-lite 6.8.12 from WordPress.org, includes/Classes/Asset_Builder.php:382-383: wp_register_script/style eael-general for assets/front-end/js/view/general.min.js and assets/front-end/css/view/general.min.css with EAEL_PLUGIN_VERSION",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/css/view/general.min.css?ver=6.8.12",
+     "version": "6.8.12"
+    },
+    {
+     "value": "/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/js/view/general.min.js?ver=6.8.12",
+     "version": "6.8.12"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:wp-essential-addons"
+   ]
+  }
+ ]
+}

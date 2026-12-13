@@ -1,0 +1,45 @@
+{
+ "id": "bootbox",
+ "name": "Bootbox.js",
+ "vendor": "Bootbox",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:bootboxjs:bootbox"
+ ],
+ "npm": "bootbox",
+ "cdnjs": "bootbox.js",
+ "legacy": {
+  "hinterland": [
+   "Bootbox.js"
+  ]
+ },
+ "rules": [
+  {
+   "id": "bootbox:1",
+   "field": "script",
+   "match": "/bootbox(?:\\.all)?(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm bootbox 6.0.4 (registry tarball https://registry.npmjs.org/bootbox/-/bootbox-6.0.4.tgz, pulled 2026-12-12): package/dist/bootbox.min.js is the distributed file; pages load it under that name",
+   "examples": [
+    {
+     "value": "/assets/bootbox.min.js"
+    }
+   ]
+  },
+  {
+   "id": "bootbox:2",
+   "field": "js",
+   "match": "Bootbox\\.js .{0,120}[\\t\\n\\f\\r ]+\\* @version: (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "confidence": 95,
+   "basis": "npm",
+   "evidence": "npm bootbox 6.0.4 (registry tarball https://registry.npmjs.org/bootbox/-/bootbox-6.0.4.tgz, pulled 2026-12-12): package/dist/bootbox.min.js carries the header ' * Bootbox.js — alert, confirm, prompt, and flexible dialogs for the Bootstrap framework\\n * @version: 6.0.4'",
+   "examples": [
+    {
+     "value": "/**\n * Bootbox.js — alert, confirm, prompt, and flexible dialogs for the Bootstrap framework\n * @version: 6.0.4\n * @project: https://github.com/bootboxjs/bootbox",
+     "version": "6.0.4"
+    }
+   ]
+  }
+ ]
+}

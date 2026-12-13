@@ -1,0 +1,57 @@
+{
+ "id": "minio",
+ "name": "MinIO",
+ "vendor": "Minio",
+ "kind": "app",
+ "category": "Object storage",
+ "roles": [
+  "data-store"
+ ],
+ "cpe": [
+  "cpe:2.3:a:minio:minio"
+ ],
+ "website": "https://min.io/",
+ "legacy": {
+  "geophone": "minio",
+  "hinterland": [
+   "MinIO"
+  ]
+ },
+ "rules": [
+  {
+   "id": "minio:1",
+   "field": "header:server",
+   "match": "^MinIO",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:minio"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "minio:2",
+   "field": "title",
+   "match": "^MinIO Console$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "minio:3",
+   "field": "header:x-minio-deployment-id",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "minio:5",
+   "field": "title",
+   "match": "MinIO Console|^MinIO$",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-minio"
+   ]
+  }
+ ]
+}

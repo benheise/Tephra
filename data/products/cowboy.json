@@ -1,0 +1,46 @@
+{
+ "id": "cowboy",
+ "name": "Cowboy",
+ "kind": "app",
+ "category": "Web server",
+ "website": "https://ninenines.eu/",
+ "implies": [
+  "erlang"
+ ],
+ "legacy": {
+  "geophone": "cowboy",
+  "hinterland": [
+   "Cowboy"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cowboy:1",
+   "field": "header:server",
+   "match": "^Cowboy$",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/rabbitmq@sha256:e9c134e8b52728c318298028ece105cee663df795de370155869843fcdd04a1a, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-rabbitmq.json)",
+   "examples": [
+    {
+     "value": "Cowboy"
+    }
+   ]
+  },
+  {
+   "id": "cowboy:2",
+   "field": "header:server",
+   "match": "^Cowboy",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/rabbitmq@sha256:e9c134e8b52728c318298028ece105cee663df795de370155869843fcdd04a1a, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-rabbitmq.json)",
+   "examples": [
+    {
+     "value": "Cowboy"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:cowboy"
+   ]
+  }
+ ]
+}

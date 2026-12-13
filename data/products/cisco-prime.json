@@ -1,0 +1,31 @@
+{
+ "id": "cisco-prime",
+ "name": "Cisco Prime",
+ "kind": "app",
+ "category": "Network appliance",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Cisco Prime"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cisco-prime:1",
+   "field": "title",
+   "match": "Cisco Prime",
+   "confidence": 90,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-ciscoprime"
+   ]
+  }
+ ]
+}

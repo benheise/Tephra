@@ -1,0 +1,13 @@
+{
+ "id": "script-aculo-us",
+ "name": "script.aculo.us",
+ "kind": "app",
+ "category": "Unclassified",
+ "cdnjs": "scriptaculous",
+ "legacy": {
+  "hinterland": [
+   "script.aculo.us"
+  ]
+ },
+ "rules": []
+}

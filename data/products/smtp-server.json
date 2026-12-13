@@ -1,0 +1,27 @@
+{
+ "id": "smtp-server",
+ "name": "SMTP server",
+ "kind": "app",
+ "category": "Mail server",
+ "roles": [
+  "mail"
+ ],
+ "legacy": {
+  "hinterland": [
+   "SMTP server"
+  ]
+ },
+ "rules": [
+  {
+   "id": "smtp-server:1",
+   "field": "banner.smtp",
+   "match": "E?SMTP",
+   "confidence": 45,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:bn-smtp"
+   ]
+  }
+ ]
+}

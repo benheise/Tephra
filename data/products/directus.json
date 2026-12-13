@@ -1,0 +1,32 @@
+{
+ "id": "directus",
+ "name": "Directus",
+ "vendor": "Monospace",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:monospace:directus"
+ ],
+ "website": "https://directus.io/",
+ "npm": "directus",
+ "implies": [
+  "nodejs"
+ ],
+ "legacy": {
+  "geophone": "directus"
+ },
+ "rules": [
+  {
+   "id": "directus:1",
+   "field": "header:x-powered-by",
+   "match": "^Directus",
+   "basis": "source",
+   "evidence": "github.com/directus/directus at d104ddba0400, api/src/app.ts:232: res.setHeader('X-Powered-By', 'Directus');",
+   "examples": [
+    {
+     "value": "Directus"
+    }
+   ]
+  }
+ ]
+}

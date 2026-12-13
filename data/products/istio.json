@@ -1,0 +1,39 @@
+{
+ "id": "istio",
+ "name": "Istio",
+ "vendor": "Istio",
+ "kind": "app",
+ "category": "Container management",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:istio:istio"
+ ],
+ "implies": [
+  "envoy"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Istio"
+  ]
+ },
+ "rules": [
+  {
+   "id": "istio:1",
+   "field": "header:server",
+   "match": "^istio-envoy",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "github.com/istio/istio at 709519dc793a, pilot/pkg/networking/core/accesslog.go:37: EnvoyServerName = \"istio-envoy\" (Istio sets this as the Envoy HTTP connection manager server_name)",
+   "examples": [
+    {
+     "value": "istio-envoy"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:istio"
+   ]
+  }
+ ]
+}

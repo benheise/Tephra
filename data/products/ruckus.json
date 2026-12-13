@@ -1,0 +1,28 @@
+{
+ "id": "ruckus",
+ "name": "Ruckus",
+ "kind": "app",
+ "category": "Network appliance",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Ruckus"
+  ]
+ },
+ "rules": [
+  {
+   "id": "ruckus:1",
+   "field": "title",
+   "match": "\\bRuckus\\b",
+   "confidence": 70,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-ruckus"
+   ]
+  }
+ ]
+}

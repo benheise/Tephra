@@ -1,0 +1,32 @@
+{
+ "id": "requirejs",
+ "name": "RequireJS",
+ "vendor": "Requirejs",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:requirejs:requirejs"
+ ],
+ "website": "https://requirejs.org/",
+ "npm": "requirejs",
+ "cdnjs": "require.js",
+ "legacy": {
+  "geophone": "requirejs"
+ },
+ "rules": [
+  {
+   "id": "requirejs:1",
+   "field": "js",
+   "match": "@license RequireJS (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "requirejs:2",
+   "field": "js",
+   "match": "\\* @license r\\.js (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

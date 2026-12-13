@@ -1,0 +1,45 @@
+{
+ "id": "datatables",
+ "name": "DataTables",
+ "vendor": "Datatables",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:datatables:datatables.net"
+ ],
+ "website": "https://datatables.net/",
+ "npm": "datatables.net",
+ "cdnjs": "datatables",
+ "legacy": {
+  "geophone": "datatables",
+  "hinterland": [
+   "DataTables"
+  ]
+ },
+ "rules": [
+  {
+   "id": "datatables:1",
+   "field": "js",
+   "match": "/\\*![\\t\\n\\f\\r ]*DataTables (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)[\\t\\n\\f\\r ]",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "datatables:2",
+   "field": "script",
+   "match": "^(?:https?:)?//cdn\\.datatables\\.net/(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
+   "version_only": true,
+   "basis": "docs",
+   "evidence": "DataTables CDN index https://cdn.datatables.net/ (retrieved 2026-12-12) lists cdn.datatables.net/3.1.8/js/dataTables.min.js; cdnjs, jsDelivr and unpkg URLs are read by the generated datatables:cdn rule (package names checked 2026-12-12: npm registry datatables.net (latest 3.1.8, repository git+https://github.com/DataTables/DataTablesSrc.git); cdnjs registry datatables (latest 2.3.7, repository https://github.com/DataTables/DataTables.git))",
+   "examples": [
+    {
+     "value": "https://cdn.datatables.net/3.1.8/js/dataTables.min.js",
+     "version": "3.1.8"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:cdn-datatables"
+   ]
+  }
+ ]
+}

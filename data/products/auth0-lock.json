@@ -1,0 +1,17 @@
+{
+ "id": "auth0-lock",
+ "name": "Auth0 Lock",
+ "vendor": "Auth0",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:auth0:lock"
+ ],
+ "npm": "auth0-lock",
+ "legacy": {
+  "hinterland": [
+   "Auth0 Lock"
+  ]
+ },
+ "rules": []
+}

@@ -1,0 +1,109 @@
+{
+ "id": "cisco-asa",
+ "name": "Cisco ASA",
+ "vendor": "Cisco",
+ "kind": "app",
+ "category": "Firewall",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:cisco:adaptive_security_appliance_software",
+  "cpe:2.3:o:cisco:adaptive_security_appliance_software"
+ ],
+ "website": "https://www.cisco.com/c/en/us/products/security/adaptive-security-appliance-asa-software/index.html",
+ "aliases": [
+  "Cisco ASA",
+  "Cisco ASA WebVPN"
+ ],
+ "legacy": {
+  "geophone": "cisco-asa",
+  "hinterland": [
+   "Cisco ASA"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cisco-asa:1",
+   "field": "url",
+   "match": "/\\+CSCOE\\+/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "roles": [
+    "vpn-portal"
+   ]
+  },
+  {
+   "id": "cisco-asa:2",
+   "field": "body",
+   "match": "/\\+CSCOE\\+/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "roles": [
+    "vpn-portal"
+   ],
+   "legacy": [
+    "hinterland:b:body-asa"
+   ],
+   "confidence": 90
+  },
+  {
+   "id": "cisco-asa:3",
+   "field": "cookie",
+   "match": "^webvpn(?:context|login)?$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "roles": [
+    "vpn-portal"
+   ]
+  },
+  {
+   "id": "cisco-asa:4",
+   "field": "title",
+   "match": "SSL VPN Service|Cisco ASDM",
+   "confidence": 75,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-asa"
+   ],
+   "roles": [
+    "mgmt",
+    "vpn-portal"
+   ]
+  },
+  {
+   "id": "cisco-asa:7",
+   "field": "location",
+   "match": "/\\+CSCOE\\+/",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:l-asa"
+   ],
+   "roles": [
+    "vpn-portal"
+   ]
+  },
+  {
+   "id": "cisco-asa:9",
+   "field": "path:/+CSCOE+/logon.html.body",
+   "match": "(?i)webvpn|SSL VPN Service",
+   "confidence": 90,
+   "probe": {
+    "path": "/+CSCOE+/logon.html",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded Narrowed 2026-12-12 after the side-by-side run: on catch-all applications that answer every path with a page naming the requested path (DokuWiki's 'topic does not exist' page, netdata's and Homepage's single-page apps in the lab), the alternative 'CSCOE' matched the probe path itself. Only that alternative was removed; the rest is the original rule.",
+   "legacy": [
+    "hinterland:b:p-asa"
+   ],
+   "roles": [
+    "vpn-portal"
+   ]
+  }
+ ]
+}

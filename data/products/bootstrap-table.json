@@ -1,0 +1,45 @@
+{
+ "id": "bootstrap-table",
+ "name": "Bootstrap Table",
+ "vendor": "Bootstrap-table",
+ "kind": "app",
+ "category": "Unclassified",
+ "cpe": [
+  "cpe:2.3:a:bootstrap-table:bootstrap_table"
+ ],
+ "npm": "bootstrap-table",
+ "cdnjs": "bootstrap-table",
+ "legacy": {
+  "hinterland": [
+   "Bootstrap Table"
+  ]
+ },
+ "rules": [
+  {
+   "id": "bootstrap-table:2",
+   "field": "script",
+   "match": "/bootstrap-table(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm bootstrap-table 1.28.0 (registry tarball https://registry.npmjs.org/bootstrap-table/-/bootstrap-table-1.28.0.tgz, pulled 2026-12-12): package/dist/bootstrap-table.min.js is the distributed file; pages load it under that name",
+   "examples": [
+    {
+     "value": "/assets/bootstrap-table.min.js"
+    }
+   ]
+  },
+  {
+   "id": "bootstrap-table:3",
+   "field": "js",
+   "match": "(?s)bootstrap-table - An extended table.{0,300}@version v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "confidence": 95,
+   "basis": "npm",
+   "evidence": "npm bootstrap-table 1.28.0 (registry tarball https://registry.npmjs.org/bootstrap-table/-/bootstrap-table-1.28.0.tgz, pulled 2026-12-12): package/dist/bootstrap-table.min.js carries the header ' * bootstrap-table - An extended table to integration with some of the most widely used CSS frameworks. ... * @version v1.28.0'",
+   "examples": [
+    {
+     "value": "/**\n * bootstrap-table - An extended table to integration with some of the most widely used CSS frameworks. (Supports Bootstrap, Semantic UI, Bulma, Material Design, Foundation)\n *\n * @version v1.28.0",
+     "version": "1.28.0"
+    }
+   ]
+  }
+ ]
+}

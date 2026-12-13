@@ -1,0 +1,34 @@
+{
+ "id": "servicenow",
+ "name": "ServiceNow",
+ "kind": "app",
+ "category": "IT management",
+ "roles": [
+  "mgmt"
+ ],
+ "website": "https://www.servicenow.com/",
+ "legacy": {
+  "geophone": "servicenow"
+ },
+ "rules": [
+  {
+   "id": "servicenow:1",
+   "field": "cookie",
+   "match": "^glide_user_route$|^glide_session_store$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "servicenow:2",
+   "field": "title",
+   "match": "^ServiceNow$",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://support.servicenow.com/login.do (ServiceNow's own instance) has <title>ServiceNow</title>",
+   "examples": [
+    {
+     "value": "ServiceNow"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "october-cms",
+ "name": "October CMS",
+ "vendor": "Octobercms",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:octobercms:october"
+ ],
+ "website": "https://octobercms.com/",
+ "implies": [
+  "laravel"
+ ],
+ "legacy": {
+  "geophone": "october-cms"
+ },
+ "rules": [
+  {
+   "id": "october-cms:1",
+   "field": "cookie",
+   "match": "^october_session$",
+   "basis": "source",
+   "evidence": "github.com/octobercms/october at 45ec398752bb, config/session.php:130: 'cookie' => env('SESSION_COOKIE', 'october_session'),",
+   "examples": [
+    {
+     "value": "october_session"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "okta",
+ "name": "Okta",
+ "kind": "app",
+ "category": "Identity provider",
+ "roles": [
+  "idp"
+ ],
+ "website": "https://www.okta.com/",
+ "legacy": {
+  "geophone": "okta"
+ },
+ "rules": [
+  {
+   "id": "okta:1",
+   "field": "script",
+   "match": "\\.oktacdn\\.com/|okta-sign-in(?:\\.min)?\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "fathom",
+ "name": "Fathom Analytics",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://usefathom.com/",
+ "legacy": {
+  "geophone": "fathom"
+ },
+ "rules": [
+  {
+   "id": "fathom:1",
+   "field": "script",
+   "match": "//cdn\\.usefathom\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

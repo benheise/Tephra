@@ -1,0 +1,28 @@
+{
+ "id": "foundation",
+ "name": "Foundation",
+ "kind": "app",
+ "category": "UI framework",
+ "website": "https://get.foundation/",
+ "npm": "foundation-sites",
+ "cdnjs": "foundation",
+ "legacy": {
+  "geophone": "foundation"
+ },
+ "rules": [
+  {
+   "id": "foundation:1",
+   "field": "js",
+   "match": "\\{version:\"(?P<v>6\\.[0-9]+\\.[0-9]+)\",_plugins:",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "foundation:2",
+   "field": "js",
+   "match": "\\{version:\"(?P<v>6\\.[0-9]+\\.[0-9]+)\",[\\t\\n\\f\\r ]*_plugins:",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

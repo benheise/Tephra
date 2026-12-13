@@ -1,0 +1,55 @@
+{
+ "id": "joomla",
+ "name": "Joomla!",
+ "vendor": "Joomla",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:joomla:joomla\\!"
+ ],
+ "website": "https://www.joomla.org/",
+ "eol": "joomla",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "joomla",
+  "hinterland": [
+   "Joomla"
+  ]
+ },
+ "rules": [
+  {
+   "id": "joomla:1",
+   "field": "meta:generator",
+   "match": "^Joomla!",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "joomla:2",
+   "field": "body",
+   "match": "/media/(?:jui|system)/js/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "joomla:3",
+   "field": "body",
+   "match": "<script type=\"application/json\" class=\"joomla-script-options",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "joomla:4",
+   "field": "meta:generator",
+   "match": "^Joomla!? ?(?P<v>[0-9.]+)?",
+   "confidence": 100,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:meta-joomla"
+   ]
+  }
+ ]
+}

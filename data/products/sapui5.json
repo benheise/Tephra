@@ -1,0 +1,26 @@
+{
+ "id": "sapui5",
+ "name": "SAPUI5 / OpenUI5",
+ "kind": "app",
+ "category": "JavaScript framework",
+ "website": "https://openui5.org/",
+ "legacy": {
+  "geophone": "sapui5"
+ },
+ "rules": [
+  {
+   "id": "sapui5:1",
+   "field": "script",
+   "match": "/sap-ui-core\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "sapui5:2",
+   "field": "js",
+   "match": "\\* OpenUI5[\\t\\n\\f\\r ]+\\* \\(c\\) Copyright",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "qnap-qts",
+ "name": "QNAP QTS",
+ "vendor": "Qnap",
+ "kind": "app",
+ "category": "Storage appliance",
+ "roles": [
+  "storage"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:qnap:qts",
+  "cpe:2.3:o:qnap:qts"
+ ],
+ "website": "https://www.qnap.com/qts/",
+ "legacy": {
+  "geophone": "qnap-qts",
+  "hinterland": [
+   "QNAP QTS"
+  ]
+ },
+ "rules": [
+  {
+   "id": "qnap-qts:1",
+   "field": "body",
+   "match": "<title>QTS</title>|<title>QNAP[^<]*</title>",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "qnap-qts:2",
+   "field": "url",
+   "match": "/cgi-bin/QTSLogin\\.html",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "qnap-qts:3",
+   "field": "title",
+   "match": "\\bQNAP\\b",
+   "confidence": 85,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-qnap"
+   ]
+  }
+ ]
+}

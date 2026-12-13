@@ -1,0 +1,62 @@
+{
+ "id": "argocd",
+ "name": "Argo CD",
+ "vendor": "Linuxfoundation",
+ "kind": "app",
+ "category": "CI/CD",
+ "roles": [
+  "devops"
+ ],
+ "cpe": [
+  "cpe:2.3:a:argoproj:argo_cd",
+  "cpe:2.3:a:linuxfoundation:argo-cd"
+ ],
+ "website": "https://argo-cd.readthedocs.io/",
+ "legacy": {
+  "geophone": "argocd",
+  "hinterland": [
+   "Argo CD"
+  ]
+ },
+ "rules": [
+  {
+   "id": "argocd:1",
+   "field": "title",
+   "match": "^Argo CD$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "argocd:2",
+   "field": "title",
+   "match": "^Argo CD",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-argocd"
+   ]
+  },
+  {
+   "id": "argocd:3",
+   "field": "path:/api/version.body",
+   "match": "\"Version\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\"v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\"",
+   "version_only": true,
+   "probe": {
+    "path": "/api/version",
+    "when": "version"
+   },
+   "basis": "source",
+   "evidence": "argo-cd server/version/version.go: a request that is not logged in gets {\"Version\": <version>} only; an official release reports its git tag (common/version.go GetVersion), development builds v<version>+<commit> are not matched (nuclei argocd-login reads .Version) (Hinterland v:argocd-version)",
+   "examples": [
+    {
+     "value": "{\"Version\":\"v3.1.5\"}",
+     "version": "3.1.5"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:argocd-version"
+   ]
+  }
+ ]
+}

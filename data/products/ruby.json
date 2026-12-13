@@ -1,0 +1,30 @@
+{
+ "id": "ruby",
+ "name": "Ruby",
+ "kind": "app",
+ "category": "Programming language",
+ "cpe": [
+  "cpe:2.3:a:ruby-lang:ruby"
+ ],
+ "website": "https://www.ruby-lang.org/",
+ "eol": "ruby",
+ "legacy": {
+  "geophone": "ruby"
+ },
+ "rules": [
+  {
+   "id": "ruby:1",
+   "field": "header:server",
+   "match": "^WEBrick/[0-9][0-9.]* \\(Ruby/(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
+   "confidence": 90,
+   "basis": "source",
+   "evidence": "ruby/webrick lib/webrick/config.rb:36-37 (commit 9f950f0, 2026-11-27): ServerSoftware is \"WEBrick/#{WEBrick::VERSION} (Ruby/#{RUBY_VERSION}/#{RUBY_RELEASE_DATE})\", sent as the Server header",
+   "examples": [
+    {
+     "value": "WEBrick/1.9.1 (Ruby/3.4.7/2025-10-08)",
+     "version": "3.4.7"
+    }
+   ]
+  }
+ ]
+}

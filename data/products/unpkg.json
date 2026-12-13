@@ -1,0 +1,19 @@
+{
+ "id": "unpkg",
+ "name": "unpkg",
+ "kind": "app",
+ "category": "Script CDN",
+ "website": "https://unpkg.com/",
+ "legacy": {
+  "geophone": "unpkg"
+ },
+ "rules": [
+  {
+   "id": "unpkg:1",
+   "field": "script",
+   "match": "//unpkg\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

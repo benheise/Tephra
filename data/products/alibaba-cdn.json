@@ -1,0 +1,21 @@
+{
+ "id": "alibaba-cdn",
+ "name": "Alibaba Cloud CDN",
+ "kind": "app",
+ "category": "CDN",
+ "roles": [
+  "cdn"
+ ],
+ "website": "https://www.alibabacloud.com/product/content-delivery-network",
+ "legacy": {
+  "geophone": "alibaba-cdn"
+ },
+ "rules": [
+  {
+   "id": "alibaba-cdn:1",
+   "field": "header:eagleid",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

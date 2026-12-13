@@ -1,0 +1,34 @@
+{
+ "id": "mlflow",
+ "name": "MLflow",
+ "vendor": "Lfprojects",
+ "kind": "app",
+ "category": "Data science",
+ "cpe": [
+  "cpe:2.3:a:lfprojects:mlflow"
+ ],
+ "website": "https://mlflow.org/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "mlflow",
+  "hinterland": [
+   "MLflow"
+  ]
+ },
+ "rules": [
+  {
+   "id": "mlflow:1",
+   "field": "title",
+   "match": "^MLflow$",
+   "basis": "source",
+   "evidence": "github.com/mlflow/mlflow at 89fa726fbc9c, mlflow/server/js/public/index.html:13: <title>MLflow</title>",
+   "examples": [
+    {
+     "value": "MLflow"
+    }
+   ]
+  }
+ ]
+}

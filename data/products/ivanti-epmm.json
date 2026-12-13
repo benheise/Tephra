@@ -1,0 +1,36 @@
+{
+ "id": "ivanti-epmm",
+ "name": "Ivanti EPMM (MobileIron Core)",
+ "vendor": "Ivanti",
+ "kind": "app",
+ "category": "IT management",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:ivanti:endpoint_manager_mobile"
+ ],
+ "website": "https://www.ivanti.com/products/endpoint-manager-mobile",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "ivanti-epmm"
+ },
+ "rules": [
+  {
+   "id": "ivanti-epmm:1",
+   "field": "url",
+   "match": "/mifs/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "ivanti-epmm:2",
+   "field": "body",
+   "match": "/mifs/(?:user|login|c/)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

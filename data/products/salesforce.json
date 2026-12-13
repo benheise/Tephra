@@ -1,0 +1,33 @@
+{
+ "id": "salesforce",
+ "name": "Salesforce Experience Cloud",
+ "kind": "app",
+ "category": "CRM",
+ "website": "https://www.salesforce.com/",
+ "legacy": {
+  "geophone": "salesforce"
+ },
+ "rules": [
+  {
+   "id": "salesforce:1",
+   "field": "body",
+   "match": "/s/sfsites/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "salesforce:2",
+   "field": "cookie",
+   "match": "^renderCtx$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "salesforce:3",
+   "field": "script",
+   "match": "/s/sfsites/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

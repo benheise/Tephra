@@ -1,0 +1,33 @@
+{
+ "id": "wikijs",
+ "name": "Wiki.js",
+ "vendor": "Requarks",
+ "kind": "app",
+ "category": "Wiki",
+ "cpe": [
+  "cpe:2.3:a:requarks:wiki.js"
+ ],
+ "website": "https://js.wiki/",
+ "implies": [
+  "nodejs"
+ ],
+ "legacy": {
+  "geophone": "wikijs"
+ },
+ "rules": [
+  {
+   "id": "wikijs:1",
+   "field": "meta:generator",
+   "match": "^Wiki\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wikijs:2",
+   "field": "title",
+   "match": "^.*\\| Wiki\\.js$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "kippo",
+ "name": "Kippo",
+ "kind": "app",
+ "category": "Honeypot",
+ "roles": [
+  "honeypot"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Kippo"
+  ]
+ },
+ "rules": [
+  {
+   "id": "kippo:1",
+   "field": "banner.ssh",
+   "match": "^OpenSSH_5\\.1p1 Debian-5$",
+   "confidence": 75,
+   "roles": [
+    "honeypot"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "OpenSSH_5.1p1 Debian-5"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:hp-kippo-ssh"
+   ]
+  }
+ ]
+}

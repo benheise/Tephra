@@ -1,0 +1,28 @@
+{
+ "id": "socketio",
+ "name": "Socket.IO",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://socket.io/",
+ "npm": "socket.io-client",
+ "cdnjs": "socket.io",
+ "legacy": {
+  "geophone": "socketio"
+ },
+ "rules": [
+  {
+   "id": "socketio:1",
+   "field": "js",
+   "match": "\\* Socket\\.IO v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "socketio:2",
+   "field": "script",
+   "match": "/socket\\.io/socket\\.io(?:\\.min)?\\.js",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

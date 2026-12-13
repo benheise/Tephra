@@ -1,0 +1,88 @@
+{
+ "id": "websphere",
+ "name": "IBM WebSphere Application Server",
+ "vendor": "IBM",
+ "kind": "app",
+ "category": "Application server",
+ "cpe": [
+  "cpe:2.3:a:ibm:websphere_application_server"
+ ],
+ "website": "https://www.ibm.com/products/websphere-application-server",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "websphere",
+  "hinterland": [
+   "IBM WebSphere Application Server"
+  ],
+  "identify_paths": [
+   "websphere-console-redirect"
+  ]
+ },
+ "rules": [
+  {
+   "id": "websphere:2",
+   "field": "cookie",
+   "match": "^WASReqURL$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "websphere:4",
+   "field": "path:/ibm/console.location",
+   "match": "(?i)/ibm/console/",
+   "and": [
+    {
+     "field": "path:/ibm/console.status",
+     "match": "^(?:302|303)$"
+    }
+   ],
+   "probe": {
+    "path": "/ibm/console",
+    "when": "identify",
+    "ports_hint": [
+     9060,
+     9043
+    ]
+   },
+   "roles": [
+    "mgmt"
+   ],
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://www.ibm.com/docs/en/SSEQTP_9.0.5/com.ibm.websphere.base.doc/ae/tcon_startstop.html",
+   "legacy": [
+    "identify-paths:websphere-console-redirect#1"
+   ]
+  },
+  {
+   "id": "websphere:5",
+   "field": "path:/ibm/console.title",
+   "match": "(?i)WebSphere Integrated Solutions Console",
+   "and": [
+    {
+     "field": "path:/ibm/console.status",
+     "match": "^(?:200)$"
+    }
+   ],
+   "probe": {
+    "path": "/ibm/console",
+    "when": "identify",
+    "ports_hint": [
+     9060,
+     9043
+    ]
+   },
+   "roles": [
+    "mgmt"
+   ],
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://www.ibm.com/docs/en/SSEQTP_9.0.5/com.ibm.websphere.base.doc/ae/tcon_startstop.html",
+   "legacy": [
+    "identify-paths:websphere-console-redirect#2"
+   ]
+  }
+ ]
+}

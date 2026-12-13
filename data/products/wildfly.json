@@ -1,0 +1,123 @@
+{
+ "id": "wildfly",
+ "name": "WildFly",
+ "vendor": "Red Hat",
+ "kind": "app",
+ "category": "Application server",
+ "cpe": [
+  "cpe:2.3:a:redhat:jboss_enterprise_application_platform",
+  "cpe:2.3:a:redhat:wildfly"
+ ],
+ "website": "https://www.wildfly.org/",
+ "implies": [
+  "java",
+  "undertow"
+ ],
+ "legacy": {
+  "geophone": "wildfly",
+  "hinterland": [
+   "WildFly"
+  ],
+  "identify_paths": [
+   "wildfly-welcome",
+   "wildfly-management-api"
+  ]
+ },
+ "rules": [
+  {
+   "id": "wildfly:1",
+   "field": "header:x-powered-by",
+   "match": "(?i)^WildFly(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "wildfly:2",
+   "field": "title",
+   "match": "^Welcome to WildFly$",
+   "basis": "lab",
+   "evidence": "lab capture of lab:quay.io/wildfly/wildfly@sha256:45c931977da6caa8737508b2dbd83df2c6011a08b0e3b9ae43b1e9b7e70d9ae7, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-wildfly.json)",
+   "examples": [
+    {
+     "value": "Welcome to WildFly"
+    }
+   ]
+  },
+  {
+   "id": "wildfly:3",
+   "field": "header:server",
+   "match": "^WildFly/(?P<v>[0-9]+)",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:wildfly-srv"
+   ]
+  },
+  {
+   "id": "wildfly:4",
+   "field": "path:/.body",
+   "match": "(?i)Welcome to WildFly",
+   "and": [
+    {
+     "field": "path:/.status",
+     "match": "^(?:200)$"
+    }
+   ],
+   "probe": {
+    "path": "/",
+    "when": "identify",
+    "ports_hint": [
+     8080
+    ]
+   },
+   "tags": [
+    "default-page"
+   ],
+   "unverified": true,
+   "basis": "source",
+   "evidence": "github.com/wildfly/wildfly at 32e2f32ca1c8, ee-feature-pack/galleon-shared/src/main/resources/content/welcome-content/index.html:14: <title>Welcome to WildFly</title> (the welcome page served at /)",
+   "examples": [
+    {
+     "value": "<title>Welcome to WildFly</title>"
+    }
+   ],
+   "legacy": [
+    "identify-paths:wildfly-welcome"
+   ]
+  },
+  {
+   "id": "wildfly:5",
+   "field": "path:/management.header:www-authenticate",
+   "match": "(?i)Digest",
+   "and": [
+    {
+     "field": "path:/management.status",
+     "match": "^(?:401)$"
+    }
+   ],
+   "probe": {
+    "path": "/management",
+    "when": "identify",
+    "ports_hint": [
+     9990,
+     9993
+    ]
+   },
+   "roles": [
+    "mgmt"
+   ],
+   "unverified": true,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: quay.io/wildfly/wildfly (sha256:45c931977da6caa8737508b2dbd83df2c6011a08b0e3b9ae43b1e9b7e70d9ae7): GET /management on port 9990 answers 401 with WWW-Authenticate: Digest realm=\"ManagementRealm\", ... algorithm=MD5, qop=auth",
+   "examples": [
+    {
+     "value": "Digest realm=\"ManagementRealm\", nonce=\"AAAA\", opaque=\"00000000000000000000000000000000\", algorithm=MD5, qop=auth"
+    }
+   ],
+   "legacy": [
+    "identify-paths:wildfly-management-api"
+   ]
+  }
+ ]
+}

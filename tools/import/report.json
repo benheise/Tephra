@@ -1,0 +1,533 @@
+{
+ "cpe_added_by_hinterland": [
+  {
+   "product": "uvicorn",
+   "cpe": "cpe:2.3:a:encode:uvicorn",
+   "rule": "b:uvicorn"
+  },
+  {
+   "product": "varnish",
+   "cpe": "cpe:2.3:a:varnish-software:varnish_cache",
+   "rule": "b:varnish-srv"
+  },
+  {
+   "product": "aspnet",
+   "cpe": "cpe:2.3:a:microsoft:asp.net",
+   "rule": "b:aspnet-xpb"
+  },
+  {
+   "product": "aspnet-mvc",
+   "cpe": "cpe:2.3:a:microsoft:asp.net_model_view_controller",
+   "rule": "b:aspnetmvc"
+  },
+  {
+   "product": "passenger",
+   "cpe": "cpe:2.3:a:phusionpassenger:phusion_passenger",
+   "rule": "b:passenger"
+  },
+  {
+   "product": "swagger-ui",
+   "cpe": "cpe:2.3:a:smartbear:swagger_ui",
+   "rule": "b:t-swagger"
+  },
+  {
+   "product": "uptime-kuma",
+   "cpe": "cpe:2.3:a:uptime.kuma:uptime_kuma",
+   "rule": "b:t-kuma"
+  },
+  {
+   "product": "synology-dsm",
+   "cpe": "cpe:2.3:o:synology:diskstation_manager",
+   "rule": "b:t-synology"
+  },
+  {
+   "product": "qnap-qts",
+   "cpe": "cpe:2.3:o:qnap:qts",
+   "rule": "b:t-qnap"
+  },
+  {
+   "product": "openwrt-luci",
+   "cpe": "cpe:2.3:a:openwrt:luci",
+   "rule": "b:t-luci"
+  },
+  {
+   "product": "angular",
+   "cpe": "cpe:2.3:a:angular:angular",
+   "rule": "b:body-angular"
+  },
+  {
+   "product": "hugo",
+   "cpe": "cpe:2.3:a:gohugo:hugo",
+   "rule": "b:meta-hugo"
+  },
+  {
+   "product": "jekyll",
+   "cpe": "cpe:2.3:a:jekyllrb:jekyll",
+   "rule": "b:meta-jekyll"
+  },
+  {
+   "product": "mkdocs",
+   "cpe": "cpe:2.3:a:mkdocs:mkdocs",
+   "rule": "b:meta-mkdocs"
+  },
+  {
+   "product": "aspnet-core",
+   "cpe": "cpe:2.3:a:microsoft:asp.net_core",
+   "rule": "b:c-aspnetcore"
+  },
+  {
+   "product": "laravel",
+   "cpe": "cpe:2.3:a:laravel:laravel",
+   "rule": "b:c-laravel"
+  },
+  {
+   "product": "barracuda-waf",
+   "cpe": "cpe:2.3:a:barracuda:web_application_firewall",
+   "rule": "b:c-barracuda"
+  },
+  {
+   "product": "wp-the-events-calendar",
+   "cpe": "cpe:2.3:a:stellarwp:the_events_calendar",
+   "rule": "v:wp-events-calendar"
+  },
+  {
+   "product": "swiper",
+   "cpe": "cpe:2.3:a:swiperjs:swiper",
+   "rule": "v:cdn-swiper"
+  },
+  {
+   "product": "backbone",
+   "cpe": "cpe:2.3:a:backbone_project:backbone",
+   "rule": "v:cdn-backbone"
+  },
+  {
+   "product": "d3",
+   "cpe": "cpe:2.3:a:d3.js_project:d3.js",
+   "rule": "v:cdn-d3"
+  }
+ ],
+ "cpe_added_by_identify": [
+  {
+   "product": "wildfly",
+   "cpe": "cpe:2.3:a:redhat:jboss_enterprise_application_platform",
+   "entry": "wildfly-welcome"
+  },
+  {
+   "product": "sap-netweaver",
+   "cpe": "cpe:2.3:a:sap:netweaver",
+   "entry": "sap-public-info"
+  }
+ ],
+ "cpe_successor_added": [
+  {
+   "product": "angular",
+   "deprecated": "cpe:2.3:a:angular:angular",
+   "added": "cpe:2.3:a:angularjs:angularjs"
+  },
+  {
+   "product": "angularjs",
+   "deprecated": "cpe:2.3:a:angularjs:angular.js",
+   "added": "cpe:2.3:a:angularjs:angularjs"
+  },
+  {
+   "product": "apache-httpd",
+   "deprecated": "cpe:2.3:a:apache:http_server",
+   "added": "cpe:2.3:a:oracle:http_server"
+  },
+  {
+   "product": "argocd",
+   "deprecated": "cpe:2.3:a:linuxfoundation:argo-cd",
+   "added": "cpe:2.3:a:argoproj:argo_cd"
+  },
+  {
+   "product": "express",
+   "deprecated": "cpe:2.3:a:expressjs:express",
+   "added": "cpe:2.3:a:openjsf:express"
+  },
+  {
+   "product": "fancybox",
+   "deprecated": "cpe:2.3:a:fancybox_project:fancybox",
+   "added": "cpe:2.3:a:colorlib:fancybox"
+  },
+  {
+   "product": "kemp-loadmaster",
+   "deprecated": "cpe:2.3:a:kemptechnologies:loadmaster",
+   "added": "cpe:2.3:o:progress:loadmaster"
+  },
+  {
+   "product": "modsecurity",
+   "deprecated": "cpe:2.3:a:trustwave:modsecurity",
+   "added": "cpe:2.3:a:owasp:modsecurity"
+  },
+  {
+   "product": "owncloud",
+   "deprecated": "cpe:2.3:a:owncloud:owncloud",
+   "added": "cpe:2.3:a:owncloud:owncloud_client"
+  },
+  {
+   "product": "owncloud",
+   "deprecated": "cpe:2.3:a:owncloud:owncloud",
+   "added": "cpe:2.3:a:owncloud:owncloud_server"
+  },
+  {
+   "product": "play-framework",
+   "deprecated": "cpe:2.3:a:playframework:play_framework",
+   "added": "cpe:2.3:a:lightbend:play_framework"
+  },
+  {
+   "product": "rabbitmq",
+   "deprecated": "cpe:2.3:a:vmware:rabbitmq",
+   "added": "cpe:2.3:a:broadcom:rabbitmq_server"
+  },
+  {
+   "product": "sap-netweaver",
+   "deprecated": "cpe:2.3:a:sap:netweaver",
+   "added": "cpe:2.3:a:sap:netweaver_application_server_java"
+  },
+  {
+   "product": "traefik",
+   "deprecated": "cpe:2.3:a:traefik:traefik",
+   "added": "cpe:2.3:a:traefik:traefik_enterprise"
+  },
+  {
+   "product": "twisted",
+   "deprecated": "cpe:2.3:a:twistedmatrix:twisted",
+   "added": "cpe:2.3:a:twisted:twisted"
+  },
+  {
+   "product": "wp-duplicator",
+   "deprecated": "cpe:2.3:a:snapcreek:duplicator",
+   "added": "cpe:2.3:a:awesomemotive:duplicator"
+  },
+  {
+   "product": "wp-file-manager",
+   "deprecated": "cpe:2.3:a:webdesi9:file_manager",
+   "added": "cpe:2.3:a:filemanagerpro:file_manager"
+  },
+  {
+   "product": "linux",
+   "deprecated": "cpe:2.3:o:linux:linux_kernel",
+   "added": "cpe:2.3:o:mcafee:endpoint_security_for_linux_threat_prevention"
+  }
+ ],
+ "duplicate_rule_merged": [
+  {
+   "kept": "akamai:2",
+   "dropped": "akamai:5"
+  },
+  {
+   "kept": "alertmanager:1",
+   "dropped": "alertmanager:2"
+  },
+  {
+   "kept": "artifactory:1",
+   "dropped": "artifactory:3"
+  },
+  {
+   "kept": "aspnet-core:1",
+   "dropped": "aspnet-core:2"
+  },
+  {
+   "kept": "azure-front-door:1",
+   "dropped": "azure-front-door:2"
+  },
+  {
+   "kept": "cisco-asa:2",
+   "dropped": "cisco-asa:5"
+  },
+  {
+   "kept": "cloudflare:1",
+   "dropped": "cloudflare:5"
+  },
+  {
+   "kept": "cloudfront:1",
+   "dropped": "cloudfront:3"
+  },
+  {
+   "kept": "codeigniter:1",
+   "dropped": "codeigniter:2"
+  },
+  {
+   "kept": "confluence:1",
+   "dropped": "confluence:4"
+  },
+  {
+   "kept": "django:2",
+   "dropped": "django:5"
+  },
+  {
+   "kept": "drupal:2",
+   "dropped": "drupal:8"
+  },
+  {
+   "kept": "envoy:2",
+   "dropped": "envoy:4"
+  },
+  {
+   "kept": "express:1",
+   "dropped": "express:2"
+  },
+  {
+   "kept": "f5-bigip:1",
+   "dropped": "f5-bigip:8"
+  },
+  {
+   "kept": "fastly:2",
+   "dropped": "fastly:3"
+  },
+  {
+   "kept": "gitea:1",
+   "dropped": "gitea:7"
+  },
+  {
+   "kept": "gitlab:1",
+   "dropped": "gitlab:7"
+  },
+  {
+   "kept": "gogs:1",
+   "dropped": "gogs:5"
+  },
+  {
+   "kept": "grafana:1",
+   "dropped": "grafana:6"
+  },
+  {
+   "kept": "graylog:1",
+   "dropped": "graylog:3"
+  },
+  {
+   "kept": "harbor:1",
+   "dropped": "harbor:2"
+  },
+  {
+   "kept": "imperva:1",
+   "dropped": "imperva:3"
+  },
+  {
+   "kept": "java:1",
+   "dropped": "java:2"
+  },
+  {
+   "kept": "jenkins:2",
+   "dropped": "jenkins:5"
+  },
+  {
+   "kept": "jira:1",
+   "dropped": "jira:5"
+  },
+  {
+   "kept": "kibana:1",
+   "dropped": "kibana:5"
+  },
+  {
+   "kept": "kong:4",
+   "dropped": "kong:6"
+  },
+  {
+   "kept": "laravel:1",
+   "dropped": "laravel:2"
+  },
+  {
+   "kept": "minio:1",
+   "dropped": "minio:4"
+  },
+  {
+   "kept": "moodle:1",
+   "dropped": "moodle:5"
+  },
+  {
+   "kept": "php:3",
+   "dropped": "php:6"
+  },
+  {
+   "kept": "plesk:1",
+   "dropped": "plesk:3"
+  },
+  {
+   "kept": "plex:1",
+   "dropped": "plex:3"
+  },
+  {
+   "kept": "rancher:1",
+   "dropped": "rancher:2"
+  },
+  {
+   "kept": "redmine:1",
+   "dropped": "redmine:5"
+  },
+  {
+   "kept": "roundcube:1",
+   "dropped": "roundcube:4"
+  },
+  {
+   "kept": "sharepoint:2",
+   "dropped": "sharepoint:4"
+  },
+  {
+   "kept": "sucuri:1",
+   "dropped": "sucuri:4"
+  },
+  {
+   "kept": "teamcity:1",
+   "dropped": "teamcity:4"
+  },
+  {
+   "kept": "varnish:1",
+   "dropped": "varnish:4"
+  },
+  {
+   "kept": "wordpress:3",
+   "dropped": "wordpress:8"
+  },
+  {
+   "kept": "fortigate:4",
+   "dropped": "fortigate:11"
+  }
+ ],
+ "geophone_patched": [
+  {
+   "product": "angularjs",
+   "from": "\\sng-app(?:=\"[^\"]*\")?(?:\\s+[\\w:-]+(?:=\"[^\"]*\")?)*\\s*/?>",
+   "to": "<[A-Za-z][^<>]*[\\t\\n\\f\\r ]ng-app(?:=(?:\\\"[^\\\"]*\\\"|'[^']*'))?[\\t\\n\\f\\r />]"
+  }
+ ],
+ "hinterland_manual": [
+  "b:t-apache-default",
+  "b:t-idrac",
+  "b:t-proxmox",
+  "b:t-manageengine",
+  "b:t-forti",
+  "b:bn-mysql",
+  "b:ntlm-windows",
+  "b:snmp-junos"
+ ],
+ "hinterland_split": [
+  "b:os-rocky"
+ ],
+ "merged": [
+  {
+   "from": "exchange-ecp",
+   "into": "owa"
+  },
+  {
+   "from": "fortinet-fortigate",
+   "into": "fortigate-sslvpn"
+  },
+  {
+   "from": "sonicwall-sonicos",
+   "into": "sonicwall"
+  },
+  {
+   "from": "atlassian-jira",
+   "into": "jira"
+  },
+  {
+   "from": "nuxt-js",
+   "into": "nuxt"
+  },
+  {
+   "from": "proxmox-2",
+   "into": "proxmox"
+  },
+  {
+   "from": "cisco-asa-2",
+   "into": "cisco-asa"
+  },
+  {
+   "from": "jboss-2",
+   "into": "jboss"
+  }
+ ],
+ "renamed": [
+  {
+   "from": "owa",
+   "to": "exchange-server"
+  },
+  {
+   "from": "fortigate-sslvpn",
+   "to": "fortigate"
+  }
+ ],
+ "version_rule_new_product": [
+  {
+   "rule": "v:spark",
+   "name": "Apache Spark"
+  },
+  {
+   "rule": "v:wp-bold-page-builder",
+   "name": "Bold Page Builder"
+  },
+  {
+   "rule": "v:wp-pixelyoursite",
+   "name": "PixelYourSite"
+  },
+  {
+   "rule": "v:wp-coblocks",
+   "name": "GoDaddy CoBlocks"
+  },
+  {
+   "rule": "v:wp-gutenberg",
+   "name": "Gutenberg"
+  },
+  {
+   "rule": "v:flink-config",
+   "name": "Apache Flink"
+  },
+  {
+   "rule": "v:weblate",
+   "name": "Weblate"
+  },
+  {
+   "rule": "v:jspwiki",
+   "name": "Apache JSPWiki"
+  },
+  {
+   "rule": "v:piwigo",
+   "name": "Piwigo"
+  },
+  {
+   "rule": "v:openfire",
+   "name": "Ignite Realtime OpenFire"
+  },
+  {
+   "rule": "v:cdn-jspdf",
+   "name": "jsPDF"
+  },
+  {
+   "rule": "v:cdn-yui",
+   "name": "YUI"
+  },
+  {
+   "rule": "v:cdn-mathjs",
+   "name": "math.js"
+  },
+  {
+   "rule": "v:cdn-bootstrap-table",
+   "name": "Bootstrap Table"
+  },
+  {
+   "rule": "v:cdn-jszip",
+   "name": "JSZip"
+  },
+  {
+   "rule": "v:cdn-revealjs",
+   "name": "Reveal.js"
+  },
+  {
+   "rule": "v:cdn-mootools",
+   "name": "MooTools"
+  },
+  {
+   "rule": "v:cdn-prettyphoto",
+   "name": "prettyPhoto"
+  },
+  {
+   "rule": "v:cdn-scriptaculous",
+   "name": "script.aculo.us"
+  },
+  {
+   "rule": "v:cdn-openui5",
+   "name": "OpenUI5"
+  }
+ ]
+}

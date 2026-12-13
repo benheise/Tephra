@@ -1,0 +1,37 @@
+{
+ "id": "cherrypy",
+ "name": "CherryPy",
+ "vendor": "Cherrypy",
+ "kind": "app",
+ "category": "Application server",
+ "cpe": [
+  "cpe:2.3:a:cherrypy:cherrypy"
+ ],
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "hinterland": [
+   "CherryPy"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cherrypy:1",
+   "field": "header:server",
+   "match": "^CherryPy/(?P<v>[0-9.]+)",
+   "confidence": 90,
+   "basis": "source",
+   "evidence": "github.com/cherrypy/cherrypy at 265dad8723b9, cherrypy/_cprequest.py:935: 'Server': 'CherryPy/' + cherrypy.__version__,",
+   "examples": [
+    {
+     "value": "CherryPy/18.10.0",
+     "version": "18.10.0"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:cherrypy"
+   ]
+  }
+ ]
+}

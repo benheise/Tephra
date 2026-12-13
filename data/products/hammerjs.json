@@ -1,0 +1,20 @@
+{
+ "id": "hammerjs",
+ "name": "Hammer.js",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://hammerjs.github.io/",
+ "npm": "hammerjs",
+ "legacy": {
+  "geophone": "hammerjs"
+ },
+ "rules": [
+  {
+   "id": "hammerjs:1",
+   "field": "js",
+   "match": "/\\*! Hammer\\.JS - v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) - ",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

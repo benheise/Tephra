@@ -1,0 +1,37 @@
+{
+ "id": "openssh",
+ "name": "OpenSSH",
+ "vendor": "Openbsd",
+ "kind": "app",
+ "category": "Remote access",
+ "roles": [
+  "remote-access"
+ ],
+ "cpe": [
+  "cpe:2.3:a:openbsd:openssh"
+ ],
+ "legacy": {
+  "hinterland": [
+   "OpenSSH"
+  ]
+ },
+ "rules": [
+  {
+   "id": "openssh:1",
+   "field": "banner.ssh",
+   "match": "^OpenSSH_(?P<v>[0-9A-Za-z_.]+)",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "OpenSSH_8.9p1 Ubuntu-3ubuntu0.6",
+     "version": "8.9p1"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:bn-openssh"
+   ]
+  }
+ ]
+}

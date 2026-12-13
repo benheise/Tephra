@@ -1,0 +1,45 @@
+{
+ "id": "showdown",
+ "name": "Showdown",
+ "vendor": "ShowdownJS",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:showdownjs:showdown"
+ ],
+ "npm": "showdown",
+ "cdnjs": "showdown",
+ "legacy": {
+  "hinterland": [
+   "Showdown"
+  ]
+ },
+ "rules": [
+  {
+   "id": "showdown:1",
+   "field": "script",
+   "match": "/showdown(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm showdown 2.1.0 (registry tarball https://registry.npmjs.org/showdown/-/showdown-2.1.0.tgz, pulled 2026-12-12): package/dist/showdown.min.js is the distributed file; pages load it under that name",
+   "examples": [
+    {
+     "value": "/assets/showdown.min.js"
+    }
+   ]
+  },
+  {
+   "id": "showdown:2",
+   "field": "js",
+   "match": "showdown v ?(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) - [0-9]",
+   "confidence": 95,
+   "basis": "npm",
+   "evidence": "npm showdown 2.1.0 (registry tarball https://registry.npmjs.org/showdown/-/showdown-2.1.0.tgz, pulled 2026-12-12): package/dist/showdown.min.js carries the banner '/*! showdown v 2.1.0 - 21-04-2022 */'",
+   "examples": [
+    {
+     "value": "/*! showdown v 2.1.0 - 21-04-2022 */",
+     "version": "2.1.0"
+    }
+   ]
+  }
+ ]
+}

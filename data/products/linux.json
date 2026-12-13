@@ -1,0 +1,35 @@
+{
+ "id": "linux",
+ "name": "Linux",
+ "vendor": "Linux",
+ "kind": "os",
+ "category": "Operating system",
+ "cpe": [
+  "cpe:2.3:o:linux:linux_kernel",
+  "cpe:2.3:o:mcafee:endpoint_security_for_linux_threat_prevention"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Linux"
+  ]
+ },
+ "rules": [
+  {
+   "id": "linux:1",
+   "field": "snmp.sysdescr",
+   "match": "(?m)^Linux [^\\t\\n\\f\\r ]+ (?P<v>[0-9]+\\.[0-9]+[0-9A-Za-z_.\\-+]*)",
+   "confidence": 80,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "Linux nas01 5.10.60+ #1 SMP Tue Jan 1 00:00:00 UTC 2024 x86_64",
+     "version": "5.10.60+"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:snmp-linux"
+   ]
+  }
+ ]
+}

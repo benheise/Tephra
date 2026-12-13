@@ -1,0 +1,19 @@
+{
+ "id": "heroku",
+ "name": "Heroku",
+ "kind": "app",
+ "category": "Hosting",
+ "website": "https://www.heroku.com/",
+ "legacy": {
+  "geophone": "heroku"
+ },
+ "rules": [
+  {
+   "id": "heroku:1",
+   "field": "header:via",
+   "match": "(?i)\\bvegur\\b",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

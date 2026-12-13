@@ -1,0 +1,45 @@
+{
+ "id": "graphql-playground",
+ "name": "GraphQL Playground",
+ "vendor": "Prisma",
+ "kind": "app",
+ "category": "API documentation",
+ "roles": [
+  "api-docs"
+ ],
+ "cpe": [
+  "cpe:2.3:a:prisma:graphql-playground-html"
+ ],
+ "website": "https://github.com/graphql/graphql-playground",
+ "notes": "The page is rendered by graphql-playground-html (the CPE); the script it loads is graphql-playground-react, whose version is not the html package's, so no version is read.",
+ "rules": [
+  {
+   "id": "graphql-playground:1",
+   "field": "title",
+   "match": "^GraphQL Playground$",
+   "basis": "source",
+   "evidence": "graphql/graphql-playground packages/graphql-playground-html/src/render-playground-page.ts:145 (commit 0586178, 2026-05-04): <title>${extendedOptions.title || 'GraphQL Playground'}</title>; minimal.html:7 the same",
+   "examples": [
+    {
+     "value": "GraphQL Playground"
+    }
+   ]
+  },
+  {
+   "id": "graphql-playground:2",
+   "field": "body",
+   "match": "/graphql-playground-react(?:@[0-9][0-9A-Za-z.-]*)?/build/static/js/middleware\\.js",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "graphql/graphql-playground packages/graphql-playground-html/src/render-playground-page.ts:95-105: getCdnMarkup loads ${cdnUrl}/graphql-playground-react[@version]/build/static/js/middleware.js (cdnUrl default //cdn.jsdelivr.net/npm)",
+   "examples": [
+    {
+     "value": "<script src=\"//cdn.jsdelivr.net/npm/graphql-playground-react/build/static/js/middleware.js\"></script>"
+    },
+    {
+     "value": "//cdn.jsdelivr.net/npm/graphql-playground-react@1.7.42/build/static/js/middleware.js"
+    }
+   ]
+  }
+ ]
+}

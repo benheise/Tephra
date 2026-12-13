@@ -1,0 +1,57 @@
+{
+ "id": "checkmk",
+ "name": "Checkmk",
+ "vendor": "Checkmk",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:checkmk:checkmk"
+ ],
+ "website": "https://checkmk.com/",
+ "legacy": {
+  "geophone": "checkmk",
+  "hinterland": [
+   "Checkmk"
+  ]
+ },
+ "rules": [
+  {
+   "id": "checkmk:1",
+   "field": "body",
+   "match": "<title>Checkmk Local site",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "checkmk:2",
+   "field": "title",
+   "match": "\\bCheckmk\\b|Check_MK",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-checkmk"
+   ]
+  },
+  {
+   "id": "checkmk:3",
+   "field": "script",
+   "match": "(?:^|/)js/main_min\\.js\\?v=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+(?:p[0-9]+)?)(?:\\.c[a-z]e)?$",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "checkmk/check-mk-raw 2.3.0p38, 2.4.0p39: / redirects to /<site>/, then check_mk/ and login.py (three same-host hops), which loads js/main_min.js?v=<version>; NVD numbers Checkmk as version 2.4.0 + update p39, which the vulnerability join compares as 2.4.0p39; betas (2.5.0b1) are not matched (Hinterland v:checkmk)",
+   "examples": [
+    {
+     "value": "js/main_min.js?v=2.4.0p39",
+     "version": "2.4.0p39"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:checkmk"
+   ]
+  }
+ ]
+}

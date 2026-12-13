@@ -1,0 +1,36 @@
+{
+ "id": "vercel-analytics",
+ "name": "Vercel Analytics",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://vercel.com/analytics",
+ "legacy": {
+  "geophone": "vercel-analytics"
+ },
+ "rules": [
+  {
+   "id": "vercel-analytics:1",
+   "field": "script",
+   "match": "/_vercel/insights/script\\.js",
+   "basis": "npm",
+   "evidence": "@vercel/analytics 2.0.1 (npm) dist/index.mjs loads \"/_vercel/insights/script.js\" (checked 2026-12-12)",
+   "examples": [
+    {
+     "value": "/_vercel/insights/script.js"
+    }
+   ]
+  },
+  {
+   "id": "vercel-analytics:2",
+   "field": "script",
+   "match": "/_vercel/speed-insights/script\\.js",
+   "basis": "npm",
+   "evidence": "@vercel/speed-insights 2.1.1 (npm) dist/index.mjs loads \"/_vercel/speed-insights/script.js\" (checked 2026-12-12)",
+   "examples": [
+    {
+     "value": "/_vercel/speed-insights/script.js"
+    }
+   ]
+  }
+ ]
+}

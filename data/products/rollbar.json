@@ -1,0 +1,26 @@
+{
+ "id": "rollbar",
+ "name": "Rollbar",
+ "kind": "app",
+ "category": "Error monitoring",
+ "website": "https://rollbar.com/",
+ "legacy": {
+  "geophone": "rollbar"
+ },
+ "rules": [
+  {
+   "id": "rollbar:1",
+   "field": "script",
+   "match": "//cdn\\.rollbar\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "rollbar:2",
+   "field": "body",
+   "match": "_rollbarConfig[\\t\\n\\f\\r ]*=",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

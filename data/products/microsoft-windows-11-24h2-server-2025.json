@@ -1,0 +1,29 @@
+{
+ "id": "microsoft-windows-11-24h2-server-2025",
+ "name": "Microsoft Windows 11 24H2 / Server 2025",
+ "kind": "os",
+ "category": "Operating system",
+ "legacy": {
+  "hinterland": [
+   "Microsoft Windows 11 24H2 / Server 2025"
+  ]
+ },
+ "rules": [
+  {
+   "id": "microsoft-windows-11-24h2-server-2025:1",
+   "field": "ntlm.version",
+   "match": "^10\\.0\\.26100$",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "10.0.26100"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:ntlm-10-0-26100"
+   ]
+  }
+ ]
+}

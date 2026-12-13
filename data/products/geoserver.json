@@ -1,0 +1,32 @@
+{
+ "id": "geoserver",
+ "name": "GeoServer",
+ "vendor": "OSGeo",
+ "kind": "app",
+ "category": "Maps",
+ "cpe": [
+  "cpe:2.3:a:osgeo:geoserver"
+ ],
+ "website": "https://geoserver.org/",
+ "implies": [
+  "java"
+ ],
+ "rules": [
+  {
+   "id": "geoserver:1",
+   "field": "title",
+   "match": "^GeoServer(?:: |$)",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "geoserver/geoserver src/web/core/src/main/java/org/geoserver/web/GeoServerBasePage.java:179,682-689 (commit 6b132c2, 2026-12-11): every web page's <title wicket:id=\"pageTitle\"> (GeoServerBasePage.html:8) is \"GeoServer: \" + the page title, or \"GeoServer\" when the page has none",
+   "examples": [
+    {
+     "value": "GeoServer: Welcome"
+    },
+    {
+     "value": "GeoServer"
+    }
+   ]
+  }
+ ]
+}

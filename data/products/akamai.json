@@ -1,0 +1,92 @@
+{
+ "id": "akamai",
+ "name": "Akamai",
+ "kind": "app",
+ "category": "CDN",
+ "roles": [
+  "cdn"
+ ],
+ "website": "https://www.akamai.com/",
+ "legacy": {
+  "geophone": "akamai",
+  "hinterland": [
+   "Akamai"
+  ]
+ },
+ "rules": [
+  {
+   "id": "akamai:2",
+   "field": "header:x-akamai-transformed",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:akamai-hdr"
+   ],
+   "confidence": 90
+  },
+  {
+   "id": "akamai:3",
+   "field": "cookie",
+   "match": "^ak_bmsc$|^bm_sv$|^_abck$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "akamai:4",
+   "field": "header:server",
+   "match": "^AkamaiGHost",
+   "confidence": 95,
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of https://www.adobe.com/ through Akamai's edge: a 403 generated at the edge with server: AkamaiGHost and Akamai server-timing headers (cdn-cache, ak_p). Akamai's own akamai.com sends no Server header",
+   "examples": [
+    {
+     "value": "AkamaiGHost"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:akamai"
+   ]
+  },
+  {
+   "id": "akamai:5",
+   "field": "header:akamai-grn",
+   "confidence": 95,
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://www.akamai.com/ answers Akamai-GRN: 0.b651c317.1797109343.4c4c68f",
+   "examples": [
+    {
+     "value": "0.b651c317.1797109343.4c4c68f"
+    }
+   ]
+  },
+  {
+   "id": "akamai:6",
+   "field": "body",
+   "match": "errors\\.edgesuite\\.net/[0-9]+\\.[0-9a-f]+\\.[0-9]+\\.[0-9a-f]+",
+   "confidence": 90,
+   "basis": "docs",
+   "evidence": "Microsoft Learn KB 4492050 'Access Denied when you visit a Microsoft website hosted on the Akamai CDN' shows the Akamai page 'Access Denied ... Reference #18.85c5d617.1549635923.277a7a1'; akamai.com's own Access Denied pages (as indexed 2026) end with https://errors.edgesuite.net/18.c192117.1713455433.15475e96, the reference as a URL",
+   "examples": [
+    {
+     "value": "https://errors.edgesuite.net/18.c192117.1713455433.15475e96"
+    }
+   ]
+  },
+  {
+   "id": "akamai:7",
+   "field": "body",
+   "match": "Reference(?: |&#32;)(?:#|&#35;)[0-9]+\\.[0-9a-f]+\\.[0-9]+\\.[0-9a-f]+",
+   "confidence": 85,
+   "basis": "docs",
+   "evidence": "Microsoft Learn KB 4492050: the Akamai Access Denied page reads 'You don't have permission to access http://www.microsoft.com on this server. Reference #18.85c5d617.1549635923.277a7a1'; the page source may write the space and # as &#32; and &#35;",
+   "examples": [
+    {
+     "value": "Reference #18.85c5d617.1549635923.277a7a1"
+    },
+    {
+     "value": "Reference&#32;&#35;18.85c5d617.1549635923.277a7a1"
+    }
+   ]
+  }
+ ]
+}

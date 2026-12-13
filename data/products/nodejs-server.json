@@ -1,0 +1,22 @@
+{
+ "id": "nodejs-server",
+ "name": "Node.js HTTP server",
+ "kind": "app",
+ "category": "Runtime",
+ "website": "https://nodejs.org/",
+ "implies": [
+  "nodejs"
+ ],
+ "legacy": {
+  "geophone": "nodejs-server"
+ },
+ "rules": [
+  {
+   "id": "nodejs-server:1",
+   "field": "header:x-powered-by",
+   "match": "^(?:Node\\.js|node\\.js)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

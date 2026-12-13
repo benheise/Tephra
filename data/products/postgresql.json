@@ -1,0 +1,36 @@
+{
+ "id": "postgresql",
+ "name": "PostgreSQL",
+ "vendor": "PostgreSQL",
+ "kind": "app",
+ "category": "Database",
+ "roles": [
+  "data-store"
+ ],
+ "cpe": [
+  "cpe:2.3:a:postgresql:postgresql"
+ ],
+ "legacy": {
+  "hinterland": [
+   "PostgreSQL"
+  ]
+ },
+ "rules": [
+  {
+   "id": "postgresql:1",
+   "field": "banner",
+   "match": "unsupported frontend protocol|SFATAL.{0,40}C0A000",
+   "confidence": 90,
+   "basis": "source",
+   "evidence": "github.com/postgres/postgres at 5338f870722f, src/backend/tcop/backend_startup.c:767-769: ereport(FATAL, (errcode(ERRCODE_FEATURE_NOT_SUPPORTED), errmsg(\"unsupported frontend protocol %u.%u: server supports %u.0 to %u.%u\", ... (ERRCODE_FEATURE_NOT_SUPPORTED is SQLSTATE 0A000, so the error response carries S FATAL and C 0A000)",
+   "examples": [
+    {
+     "value": "SFATAL\u0000VFATAL\u0000C0A000\u0000Munsupported frontend protocol 1234.5679: server supports 3.0 to 3.2"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:bn-postgres"
+   ]
+  }
+ ]
+}

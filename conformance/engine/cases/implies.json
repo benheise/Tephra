@@ -1,0 +1,81 @@
+{
+ "name": "engine-implies",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "alpha implies beta implies gamma; beta's version-only rule gives the implied product its version; implied products take alpha's confidence",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "Alpha/2.4 (Unix)"
+   ],
+   [
+    "X-Beta-Version",
+    "3.1"
+   ]
+  ],
+  "body": ""
+ },
+ "require": {
+  "alpha": "2.4",
+  "beta": "3.1",
+  "gamma": ""
+ },
+ "extracted": {
+  "header:server": [
+   "Alpha/2.4 (Unix)"
+  ],
+  "header:x-beta-version": [
+   "3.1"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "alpha",
+   "version": "2.4",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:example:alpha:2.4:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "alpha:1"
+   ]
+  },
+  {
+   "product": "beta",
+   "version": "3.1",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "beta:1"
+   ]
+  },
+  {
+   "product": "gamma",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  }
+ ]
+}

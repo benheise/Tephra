@@ -1,0 +1,40 @@
+{
+ "id": "barracuda-waf",
+ "name": "Barracuda WAF",
+ "vendor": "Barracuda",
+ "kind": "app",
+ "category": "WAF",
+ "roles": [
+  "waf"
+ ],
+ "cpe": [
+  "cpe:2.3:a:barracuda:web_application_firewall"
+ ],
+ "website": "https://www.barracuda.com/products/application-protection/web-application-firewall",
+ "legacy": {
+  "geophone": "barracuda-waf",
+  "hinterland": [
+   "Barracuda WAF"
+  ]
+ },
+ "rules": [
+  {
+   "id": "barracuda-waf:1",
+   "field": "cookie",
+   "match": "^barra_counter_session$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "barracuda-waf:2",
+   "field": "cookie",
+   "match": "^barra_counter_session",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-barracuda"
+   ]
+  }
+ ]
+}

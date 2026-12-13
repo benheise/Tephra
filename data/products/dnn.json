@@ -1,0 +1,33 @@
+{
+ "id": "dnn",
+ "name": "DNN Platform",
+ "vendor": "Dnnsoftware",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:dnnsoftware:dotnetnuke"
+ ],
+ "website": "https://www.dnnsoftware.com/",
+ "implies": [
+  "aspnet"
+ ],
+ "legacy": {
+  "geophone": "dnn"
+ },
+ "rules": [
+  {
+   "id": "dnn:1",
+   "field": "cookie",
+   "match": "^dnn_IsMobile$|^DotNetNukeAnonymous$|^\\.DOTNETNUKE$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "dnn:2",
+   "field": "body",
+   "match": "<!--\\*{20,}[\\t\\n\\f\\r ]+DNN Platform",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

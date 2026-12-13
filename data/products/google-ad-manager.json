@@ -1,0 +1,36 @@
+{
+ "id": "google-ad-manager",
+ "name": "Google Ad Manager",
+ "kind": "app",
+ "category": "Advertising",
+ "website": "https://admanager.google.com/",
+ "legacy": {
+  "geophone": "google-ad-manager"
+ },
+ "rules": [
+  {
+   "id": "google-ad-manager:1",
+   "field": "script",
+   "match": "//securepubads\\.g\\.doubleclick\\.net/tag/js/gpt\\.js",
+   "basis": "docs",
+   "evidence": "vendor installation snippet at https://developers.google.com/publisher-tag/guides/get-started (retrieved 2026-12-12)",
+   "examples": [
+    {
+     "value": "https://securepubads.g.doubleclick.net/tag/js/gpt.js"
+    }
+   ]
+  },
+  {
+   "id": "google-ad-manager:2",
+   "field": "script",
+   "match": "//www\\.googletagservices\\.com/tag/js/gpt\\.js",
+   "basis": "docs",
+   "evidence": "Google Publisher Tag developer guide, 'Avoiding Common Implementation Mistakes' (developers.google.com/publisher-tag/common_implementation_mistakes), scenario 2 sample loads GPT from (useSSL ? 'https:' : 'http:') + '//www.googletagservices.com/tag/js/gpt.js'; the URL still serves the GPT loader (2026-12-12: 200 text/javascript, begins with the googletag bootstrap)",
+   "examples": [
+    {
+     "value": "https://www.googletagservices.com/tag/js/gpt.js"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "paessler-prtg-network-monitor",
+ "name": "Paessler PRTG Network Monitor",
+ "vendor": "Paessler",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:paessler:prtg_network_monitor"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Paessler PRTG Network Monitor"
+  ]
+ },
+ "rules": [
+  {
+   "id": "paessler-prtg-network-monitor:1",
+   "field": "header:server",
+   "match": "^PRTG/(?P<v>[0-9.]+)",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:prtg"
+   ]
+  }
+ ]
+}

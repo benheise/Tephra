@@ -1,0 +1,60 @@
+{
+ "id": "openwrt-luci",
+ "name": "OpenWrt LuCI",
+ "vendor": "Openwrt",
+ "kind": "app",
+ "category": "Network appliance",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:openwrt:luci",
+  "cpe:2.3:o:openwrt:openwrt"
+ ],
+ "website": "https://openwrt.org/",
+ "legacy": {
+  "geophone": "openwrt-luci",
+  "hinterland": [
+   "OpenWrt LuCI"
+  ]
+ },
+ "rules": [
+  {
+   "id": "openwrt-luci:1",
+   "field": "body",
+   "match": "/luci-static/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "openwrt-luci:2",
+   "field": "url",
+   "match": "/cgi-bin/luci",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "openwrt-luci:3",
+   "field": "title",
+   "match": "\\bLuCI\\b|OpenWrt",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-luci"
+   ]
+  },
+  {
+   "id": "openwrt-luci:4",
+   "field": "location",
+   "match": "/cgi-bin/luci",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:l-luci"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "hostinger",
+ "name": "Hostinger",
+ "kind": "app",
+ "category": "Hosting",
+ "website": "https://www.hostinger.com/",
+ "legacy": {
+  "geophone": "hostinger"
+ },
+ "rules": [
+  {
+   "id": "hostinger:2",
+   "field": "header:panel",
+   "match": "^hpanel$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

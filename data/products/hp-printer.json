@@ -1,0 +1,39 @@
+{
+ "id": "hp-printer",
+ "name": "HP printer",
+ "kind": "hw",
+ "category": "Printing",
+ "roles": [
+  "embedded-device"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "HP printer"
+  ]
+ },
+ "rules": [
+  {
+   "id": "hp-printer:1",
+   "field": "header:server",
+   "match": "HP HTTP Server|HP-ChaiSOE|HP-ChaiServer",
+   "confidence": 80,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:hp-ews"
+   ]
+  },
+  {
+   "id": "hp-printer:2",
+   "field": "title",
+   "match": "LaserJet|OfficeJet|DesignJet|PageWide",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-hpprinter"
+   ]
+  }
+ ]
+}

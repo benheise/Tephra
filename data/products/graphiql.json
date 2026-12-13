@@ -1,0 +1,20 @@
+{
+ "id": "graphiql",
+ "name": "GraphiQL",
+ "kind": "app",
+ "category": "API documentation",
+ "website": "https://github.com/graphql/graphiql",
+ "npm": "graphiql",
+ "legacy": {
+  "geophone": "graphiql"
+ },
+ "rules": [
+  {
+   "id": "graphiql:1",
+   "field": "body",
+   "match": "<div id=\"graphiql\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

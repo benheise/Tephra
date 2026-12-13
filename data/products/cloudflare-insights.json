@@ -1,0 +1,24 @@
+{
+ "id": "cloudflare-insights",
+ "name": "Cloudflare Web Analytics",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://www.cloudflare.com/web-analytics/",
+ "legacy": {
+  "geophone": "cloudflare-insights"
+ },
+ "rules": [
+  {
+   "id": "cloudflare-insights:1",
+   "field": "script",
+   "match": "//static\\.cloudflareinsights\\.com/beacon\\.min\\.js",
+   "basis": "docs",
+   "evidence": "vendor installation snippet at https://developers.cloudflare.com/web-analytics/get-started/ (retrieved 2026-12-12)",
+   "examples": [
+    {
+     "value": "https://static.cloudflareinsights.com/beacon.min.js"
+    }
+   ]
+  }
+ ]
+}

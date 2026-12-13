@@ -1,0 +1,33 @@
+{
+ "id": "wp-astra-theme",
+ "name": "Astra",
+ "vendor": "Brainstormforce",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:brainstormforce:astra"
+ ],
+ "website": "https://wordpress.org/themes/astra/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-astra-theme"
+ },
+ "rules": [
+  {
+   "id": "wp-astra-theme:1",
+   "field": "body",
+   "match": "/wp-content/themes/astra/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-astra-theme:2",
+   "field": "body",
+   "match": "/wp-content/themes/astra/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

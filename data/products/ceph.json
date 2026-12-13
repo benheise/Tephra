@@ -1,0 +1,26 @@
+{
+ "id": "ceph",
+ "name": "Ceph",
+ "vendor": "Red Hat",
+ "kind": "app",
+ "category": "Object storage",
+ "roles": [
+  "data-store"
+ ],
+ "cpe": [
+  "cpe:2.3:a:redhat:ceph"
+ ],
+ "website": "https://ceph.io/",
+ "legacy": {
+  "geophone": "ceph"
+ },
+ "rules": [
+  {
+   "id": "ceph:1",
+   "field": "title",
+   "match": "^Ceph$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

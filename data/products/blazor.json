@@ -1,0 +1,29 @@
+{
+ "id": "blazor",
+ "name": "Blazor",
+ "kind": "app",
+ "category": "Web framework",
+ "website": "https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor",
+ "implies": [
+  "aspnet-core"
+ ],
+ "legacy": {
+  "geophone": "blazor"
+ },
+ "rules": [
+  {
+   "id": "blazor:1",
+   "field": "body",
+   "match": "_framework/blazor\\.(?:web|server|webassembly)\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "blazor:2",
+   "field": "script",
+   "match": "_framework/blazor\\.(?:web|server|webassembly)\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

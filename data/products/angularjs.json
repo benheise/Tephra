@@ -1,0 +1,62 @@
+{
+ "id": "angularjs",
+ "name": "AngularJS",
+ "vendor": "Angularjs",
+ "kind": "app",
+ "category": "JavaScript framework",
+ "cpe": [
+  "cpe:2.3:a:angularjs:angular.js",
+  "cpe:2.3:a:angularjs:angularjs"
+ ],
+ "website": "https://angularjs.org/",
+ "npm": "angular",
+ "cdnjs": "angular.js",
+ "eol": "angularjs",
+ "legacy": {
+  "geophone": "angularjs",
+  "hinterland": [
+   "AngularJS"
+  ]
+ },
+ "rules": [
+  {
+   "id": "angularjs:1",
+   "field": "js",
+   "match": "AngularJS v(?P<v>1\\.[0-9]+\\.[0-9]+)[\\t\\n\\f\\r ]+\\(c\\)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "angularjs:2",
+   "field": "js",
+   "match": "@license AngularJS v(?P<v>1\\.[0-9]+\\.[0-9]+)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "angularjs:3",
+   "field": "body",
+   "match": "<[A-Za-z][^<>]*[\\t\\n\\f\\r ]ng-app(?:=(?:\\\"[^\\\"]*\\\"|'[^']*'))?[\\t\\n\\f\\r />]",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "angularjs:4",
+   "field": "script",
+   "match": "/angular(?:js)?/(?P<v>1\\.[0-9]+\\.[0-9]+)/angular(?:\\.min)?\\.js",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "angularjs:5",
+   "field": "script",
+   "match": "angular(?:js)?/(?P<v>[0-9.]+)/angular(?:\\.min)?\\.js",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:js-angularjs"
+   ]
+  }
+ ]
+}

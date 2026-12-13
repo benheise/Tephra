@@ -1,0 +1,48 @@
+{
+ "id": "wp-elementor-pro",
+ "name": "Elementor Pro",
+ "vendor": "Elementor",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:elementor:elementor_pro"
+ ],
+ "website": "https://elementor.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-elementor-pro"
+ },
+ "rules": [
+  {
+   "id": "wp-elementor-pro:1",
+   "field": "body",
+   "match": "/wp-content/plugins/elementor-pro/assets/js/(?:frontend|elements-handlers)\\.min\\.js\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "observed",
+   "evidence": "elementor.com (observed 2026-12-12) loads /wp-content/plugins/elementor-pro/assets/js/frontend.min.js, elements-handlers.min.js and carousel-handler.min.js with ?ver=4.4.2, and Elementor's Pro changelog (elementor.com/pro/changelog/) lists 4.4.2 (2026-11-24); the same page loads assets/lib/lottie/lottie.min.js?ver=5.6.6, a library version, so the rule names the Pro scripts instead of any file under the folder",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.4.2",
+     "version": "4.4.2"
+    },
+    {
+     "value": "/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.4.2",
+     "version": "4.4.2"
+    }
+   ]
+  },
+  {
+   "id": "wp-elementor-pro:2",
+   "field": "body",
+   "match": "/wp-content/plugins/elementor\\-pro/",
+   "basis": "observed",
+   "evidence": "elementor.com (Elementor's own site, observed 2026-12-12) loads /wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.4.2 and other assets from /wp-content/plugins/elementor-pro/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.4.2"
+    }
+   ]
+  }
+ ]
+}

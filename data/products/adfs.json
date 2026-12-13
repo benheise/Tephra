@@ -1,0 +1,33 @@
+{
+ "id": "adfs",
+ "name": "AD FS",
+ "vendor": "Microsoft",
+ "kind": "app",
+ "category": "Identity provider",
+ "roles": [
+  "idp"
+ ],
+ "cpe": [
+  "cpe:2.3:a:microsoft:active_directory_federation_services"
+ ],
+ "website": "https://learn.microsoft.com/windows-server/identity/active-directory-federation-services",
+ "legacy": {
+  "geophone": "adfs"
+ },
+ "rules": [
+  {
+   "id": "adfs:1",
+   "field": "url",
+   "match": "(?i)/adfs/ls/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "adfs:2",
+   "field": "body",
+   "match": "/adfs/portal/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

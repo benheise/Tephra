@@ -1,0 +1,19 @@
+{
+ "id": "trustpilot",
+ "name": "Trustpilot",
+ "kind": "app",
+ "category": "Marketing",
+ "website": "https://www.trustpilot.com/",
+ "legacy": {
+  "geophone": "trustpilot"
+ },
+ "rules": [
+  {
+   "id": "trustpilot:1",
+   "field": "script",
+   "match": "//widget\\.trustpilot\\.com/bootstrap/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

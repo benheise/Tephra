@@ -1,0 +1,31 @@
+{
+ "name": "engine-cpe-escape",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "a version with parentheses, escaped in the CPE",
+ "options": {},
+ "observation": {
+  "snmp.sysdescr": [
+   "Mu Software, Version 15.2(7)E8, RELEASE SOFTWARE (fc2)\nCompiled Tue 01-Jan-26"
+  ]
+ },
+ "require": {
+  "mu": "15.2(7)E8"
+ },
+ "expect": [
+  {
+   "product": "mu",
+   "version": "15.2(7)E8",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:o:example:mu:15.2\\(7\\)E8:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "mu:1"
+   ]
+  }
+ ]
+}

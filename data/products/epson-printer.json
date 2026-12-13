@@ -1,0 +1,28 @@
+{
+ "id": "epson-printer",
+ "name": "Epson printer",
+ "kind": "hw",
+ "category": "Printing",
+ "roles": [
+  "embedded-device"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Epson printer"
+  ]
+ },
+ "rules": [
+  {
+   "id": "epson-printer:1",
+   "field": "title",
+   "match": "\\bEPSON\\b|\\bEpson\\b",
+   "confidence": 70,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-epson"
+   ]
+  }
+ ]
+}

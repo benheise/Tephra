@@ -1,0 +1,19 @@
+{
+ "id": "cisco-ise",
+ "name": "Cisco ISE",
+ "vendor": "Cisco",
+ "kind": "app",
+ "category": "Identity provider",
+ "roles": [
+  "idp"
+ ],
+ "cpe": [
+  "cpe:2.3:a:cisco:identity_services_engine"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Cisco ISE"
+  ]
+ },
+ "rules": []
+}

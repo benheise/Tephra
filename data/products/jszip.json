@@ -1,0 +1,18 @@
+{
+ "id": "jszip",
+ "name": "JSZip",
+ "vendor": "Jszip Project",
+ "kind": "app",
+ "category": "Unclassified",
+ "cpe": [
+  "cpe:2.3:a:jszip_project:jszip"
+ ],
+ "npm": "jszip",
+ "cdnjs": "jszip",
+ "legacy": {
+  "hinterland": [
+   "JSZip"
+  ]
+ },
+ "rules": []
+}

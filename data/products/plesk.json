@@ -1,0 +1,54 @@
+{
+ "id": "plesk",
+ "name": "Plesk",
+ "vendor": "Plesk",
+ "kind": "app",
+ "category": "Hosting panel",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:plesk:plesk"
+ ],
+ "website": "https://www.plesk.com/",
+ "legacy": {
+  "geophone": "plesk",
+  "hinterland": [
+   "Plesk"
+  ]
+ },
+ "rules": [
+  {
+   "id": "plesk:1",
+   "field": "header:x-powered-by",
+   "match": "^Plesk(?:Lin|Win)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:plesk-xpb"
+   ],
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ]
+  },
+  {
+   "id": "plesk:2",
+   "field": "cookie",
+   "match": "^PLESKSESSID$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "plesk:4",
+   "field": "cert.subject",
+   "match": "CN=Plesk",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:x-plesk"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "microsoft-ad-fs",
+ "name": "Microsoft AD FS",
+ "kind": "app",
+ "category": "Identity provider",
+ "roles": [
+  "idp"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Microsoft AD FS"
+  ]
+ },
+ "rules": [
+  {
+   "id": "microsoft-ad-fs:1",
+   "field": "cookie",
+   "match": "^MSIS",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-adfs"
+   ]
+  },
+  {
+   "id": "microsoft-ad-fs:2",
+   "field": "location",
+   "match": "(?i)/adfs/ls",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:l-adfs"
+   ]
+  },
+  {
+   "id": "microsoft-ad-fs:3",
+   "field": "path:/adfs/ls/idpinitiatedsignon.aspx.body",
+   "match": "(?i)/adfs/portal/|AD FS",
+   "confidence": 90,
+   "probe": {
+    "path": "/adfs/ls/idpinitiatedsignon.aspx",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded Narrowed 2026-12-12 after the side-by-side run: on catch-all applications that answer every path with a page naming the requested path (DokuWiki's 'topic does not exist' page, netdata's and Homepage's single-page apps in the lab), the alternative 'idpinitiatedsignon' matched the probe path itself. Only that alternative was removed; the rest is the original rule.",
+   "legacy": [
+    "hinterland:b:p-adfs"
+   ]
+  },
+  {
+   "id": "microsoft-ad-fs:4",
+   "field": "path:/.well-known/openid-configuration.body",
+   "match": "(?i)\"issuer\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\"[^\"]*/adfs",
+   "confidence": 95,
+   "probe": {
+    "path": "/.well-known/openid-configuration",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-oidc-adfs"
+   ]
+  }
+ ]
+}

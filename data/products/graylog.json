@@ -1,0 +1,48 @@
+{
+ "id": "graylog",
+ "name": "Graylog",
+ "vendor": "Graylog",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:graylog:graylog"
+ ],
+ "website": "https://graylog.org/",
+ "legacy": {
+  "geophone": "graylog",
+  "hinterland": [
+   "Graylog"
+  ]
+ },
+ "rules": [
+  {
+   "id": "graylog:1",
+   "field": "header:x-graylog-node-id",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:graylog-hdr"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "graylog:4",
+   "field": "title",
+   "match": "^Graylog",
+   "confidence": 90,
+   "basis": "source",
+   "evidence": "github.com/Graylog2/graylog2-server at 8ded7e8ac9d0, graylog2-web-interface/webpack.config.js:57: title: 'Graylog', (rendered by templates/index.html.template:6)",
+   "examples": [
+    {
+     "value": "Graylog"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:t-graylog"
+   ]
+  }
+ ]
+}

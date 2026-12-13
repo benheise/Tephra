@@ -1,0 +1,30 @@
+{
+ "id": "vercel",
+ "name": "Vercel",
+ "kind": "app",
+ "category": "Hosting",
+ "website": "https://vercel.com/",
+ "legacy": {
+  "geophone": "vercel"
+ },
+ "rules": [
+  {
+   "id": "vercel:1",
+   "field": "header:server",
+   "match": "(?i)^vercel$",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://vercel.com/ answers server: Vercel",
+   "examples": [
+    {
+     "value": "Vercel"
+    }
+   ]
+  },
+  {
+   "id": "vercel:2",
+   "field": "header:x-vercel-id",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

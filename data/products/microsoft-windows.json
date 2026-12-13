@@ -1,0 +1,69 @@
+{
+ "id": "microsoft-windows",
+ "name": "Microsoft Windows",
+ "kind": "os",
+ "category": "Operating system",
+ "legacy": {
+  "hinterland": [
+   "Microsoft Windows"
+  ]
+ },
+ "rules": [
+  {
+   "id": "microsoft-windows:1",
+   "field": "header:server",
+   "match": "^Microsoft-IIS/([0-9.]+)",
+   "confidence": 80,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "Microsoft-IIS/10.0"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:iis"
+   ]
+  },
+  {
+   "id": "microsoft-windows:2",
+   "field": "header:server",
+   "match": "^Microsoft-HTTPAPI/([0-9.]+)",
+   "confidence": 80,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:httpapi"
+   ]
+  },
+  {
+   "id": "microsoft-windows:3",
+   "field": "header:server",
+   "match": "\\(Win(?:32|64)\\)",
+   "confidence": 70,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:os-win"
+   ]
+  },
+  {
+   "id": "microsoft-windows:4",
+   "field": "ntlm.version",
+   "match": "^(?P<v>(?:5|6|10)\\.[0-9]\\.[0-9]{4,5})$",
+   "and": [
+    {
+     "field": "ntlm.version",
+     "match": "^(?:5\\.0\\.2195|5\\.1\\.2600|5\\.2\\.3790|6\\.0\\.6000|6\\.0\\.6001|6\\.0\\.6002|6\\.1\\.7600|6\\.1\\.7601|6\\.2\\.9200|6\\.3\\.9600|10\\.0\\.10240|10\\.0\\.10586|10\\.0\\.14393|10\\.0\\.15063|10\\.0\\.16299|10\\.0\\.17134|10\\.0\\.17763|10\\.0\\.18362|10\\.0\\.18363|10\\.0\\.19041|10\\.0\\.19042|10\\.0\\.19043|10\\.0\\.19044|10\\.0\\.19045|10\\.0\\.20348|10\\.0\\.22000|10\\.0\\.22621|10\\.0\\.22631|10\\.0\\.25398|10\\.0\\.26100|10\\.0\\.26200)$",
+     "not": true
+    }
+   ],
+   "confidence": 70,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:ntlm-windows"
+   ]
+  }
+ ]
+}

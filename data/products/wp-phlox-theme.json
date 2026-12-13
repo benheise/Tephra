@@ -1,0 +1,50 @@
+{
+ "id": "wp-phlox-theme",
+ "name": "Phlox",
+ "vendor": "averta",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:averta:phlox"
+ ],
+ "website": "https://wordpress.org/themes/phlox/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Phlox"
+  ]
+ },
+ "rules": [
+  {
+   "id": "wp-phlox-theme:1",
+   "field": "body",
+   "match": "/wp\\-content/themes/phlox/",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), the theme active, no plugins from its WordPress.org zip; front page, sample post and wp-login.php captured; phlox 2.17.23: the page references /wp-content/themes/phlox/ (e.g. /wp-content/themes/phlox/auxin/css/login.css?ver=2.17.23). WordPress.org theme directory: phlox 2.17.23 (https://downloads.wordpress.org/theme/phlox.2.17.23.zip) unpacks to the top-level folder phlox/, so WordPress serves its files from /wp-content/themes/phlox/",
+   "examples": [
+    {
+     "value": "/wp-content/themes/phlox/auxin/css/login.css?ver=2.17.23"
+    }
+   ]
+  },
+  {
+   "id": "wp-phlox-theme:2",
+   "field": "body",
+   "match": "/wp\\-content/themes/phlox/(?:auxin/css/login\\.css|css/auxin\\-icon\\.css|css/base\\.css)\\?ver=(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), the theme active, no plugins from its WordPress.org zip; front page, sample post and wp-login.php captured; phlox 2.17.23 loads auxin/css/login.css, css/auxin-icon.css, css/base.css with ?ver=2.17.23, the theme's own version (every reference to these files carries it)",
+   "examples": [
+    {
+     "value": "/wp-content/themes/phlox/auxin/css/login.css?ver=2.17.23",
+     "version": "2.17.23"
+    },
+    {
+     "value": "/wp-content/themes/phlox/css/auxin-icon.css?ver=2.17.23",
+     "version": "2.17.23"
+    }
+   ]
+  }
+ ]
+}

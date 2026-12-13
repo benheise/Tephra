@@ -1,0 +1,74 @@
+{
+ "id": "netdata",
+ "name": "Netdata",
+ "vendor": "Netdata",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:netdata:netdata"
+ ],
+ "website": "https://www.netdata.cloud/",
+ "legacy": {
+  "geophone": "netdata",
+  "hinterland": [
+   "Netdata"
+  ]
+ },
+ "rules": [
+  {
+   "id": "netdata:1",
+   "field": "body",
+   "match": "<title>Netdata",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "netdata:2",
+   "field": "header:server",
+   "match": "^Netdata Embedded HTTP Server(?: v?(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "source",
+   "evidence": "github.com/netdata/netdata at 29491c1c1870, src/web/server/web_client.c:995: \"Server: Netdata Embedded HTTP Server %s\\r\\n\"",
+   "examples": [
+    {
+     "value": "Netdata Embedded HTTP Server v2.7.1",
+     "version": "2.7.1"
+    }
+   ]
+  },
+  {
+   "id": "netdata:3",
+   "field": "title",
+   "match": "(?i)^netdata",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-netdata"
+   ]
+  },
+  {
+   "id": "netdata:5",
+   "field": "path:/api/v1/info.body",
+   "match": "\"version\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\"v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\"",
+   "version_only": true,
+   "probe": {
+    "path": "/api/v1/info",
+    "when": "version"
+   },
+   "basis": "lab",
+   "evidence": "netdata/netdata v1.47.5, v2.12.3: GET /api/v1/info (no login) starts with \"version\":\"v<version>\"; used when a proxy hides the Server header (Hinterland v:netdata-info)",
+   "examples": [
+    {
+     "value": "{\n    \"version\":\"v2.12.3\",\n    \"uid\":\"f44c1bd6-b99d-4ab3-af10-1e6e14b166f1\",",
+     "version": "2.12.3"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:netdata-info"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "opensearch-dashboards",
+ "name": "OpenSearch Dashboards",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "website": "https://opensearch.org/",
+ "legacy": {
+  "geophone": "opensearch-dashboards"
+ },
+ "rules": [
+  {
+   "id": "opensearch-dashboards:1",
+   "field": "header:osd-name",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "opensearch-dashboards:2",
+   "field": "header:osd-version",
+   "match": "(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

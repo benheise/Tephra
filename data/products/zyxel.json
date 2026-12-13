@@ -1,0 +1,37 @@
+{
+ "id": "zyxel",
+ "name": "Zyxel",
+ "kind": "app",
+ "category": "Network appliance",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "website": "https://www.zyxel.com/",
+ "legacy": {
+  "geophone": "zyxel",
+  "hinterland": [
+   "Zyxel"
+  ]
+ },
+ "rules": [
+  {
+   "id": "zyxel:1",
+   "field": "body",
+   "match": "<title>(?:USG FLEX|ZyWALL|Zyxel)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "zyxel:2",
+   "field": "title",
+   "match": "ZyWALL|\\bZyxel\\b|ZyXEL",
+   "confidence": 80,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-zyxel"
+   ]
+  }
+ ]
+}

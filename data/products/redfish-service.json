@@ -1,0 +1,69 @@
+{
+ "id": "redfish-service",
+ "name": "Redfish service (BMC)",
+ "kind": "app",
+ "category": "Out-of-band management",
+ "roles": [
+  "bmc",
+  "mgmt"
+ ],
+ "appliance": true,
+ "legacy": {
+  "identify_paths": [
+   "redfish-root",
+   "redfish-entry"
+  ]
+ },
+ "rules": [
+  {
+   "id": "redfish-service:1",
+   "field": "path:/redfish/v1/.body",
+   "match": "\"RedfishVersion\"",
+   "and": [
+    {
+     "field": "path:/redfish/v1/.body",
+     "match": "#ServiceRoot"
+    },
+    {
+     "field": "path:/redfish/v1/.status",
+     "match": "^(?:200)$"
+    }
+   ],
+   "probe": {
+    "path": "/redfish/v1/",
+    "when": "identify",
+    "ports_hint": [
+     443
+    ]
+   },
+   "basis": "lab",
+   "evidence": "docker dmtf/redfish-mockup-server -> /redfish/v1/ 200, body has \"RedfishVersion\" and \"#ServiceRoot\" (2026-11-08); signal from https://www.dmtf.org/sites/default/files/standards/documents/DSP0266_1.20.0.pdf",
+   "legacy": [
+    "identify-paths:redfish-root"
+   ]
+  },
+  {
+   "id": "redfish-service:2",
+   "field": "path:/redfish.body",
+   "match": "\"v1\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\"/redfish/v1/?\"",
+   "and": [
+    {
+     "field": "path:/redfish.status",
+     "match": "^(?:200)$"
+    }
+   ],
+   "probe": {
+    "path": "/redfish",
+    "when": "identify",
+    "ports_hint": [
+     443
+    ]
+   },
+   "basis": "lab",
+   "evidence": "docker dmtf/redfish-mockup-server -> /redfish 200, {\"v1\":\"/redfish/v1\"} (no trailing slash on mock; spec uses one, so regex allows both) (2026-11-08); signal from https://www.dmtf.org/sites/default/files/standards/documents/DSP0266_1.20.0.pdf",
+   "legacy": [
+    "identify-paths:redfish-entry"
+   ]
+  }
+ ]
+}

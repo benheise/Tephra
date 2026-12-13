@@ -1,0 +1,31 @@
+{
+ "id": "apache-nifi",
+ "name": "Apache NiFi",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "DevOps platform",
+ "roles": [
+  "devops"
+ ],
+ "cpe": [
+  "cpe:2.3:a:apache:nifi"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Apache NiFi"
+  ]
+ },
+ "rules": [
+  {
+   "id": "apache-nifi:1",
+   "field": "title",
+   "match": "^NiFi$",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-nifi"
+   ]
+  }
+ ]
+}

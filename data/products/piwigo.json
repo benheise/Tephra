@@ -1,0 +1,34 @@
+{
+ "id": "piwigo",
+ "name": "Piwigo",
+ "vendor": "Piwigo",
+ "kind": "app",
+ "category": "Unclassified",
+ "cpe": [
+  "cpe:2.3:a:piwigo:piwigo"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Piwigo"
+  ]
+ },
+ "rules": [
+  {
+   "id": "piwigo:1",
+   "field": "script",
+   "match": "themes/default/js/jquery\\.min\\.js\\?v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)$",
+   "version_only": true,
+   "basis": "source",
+   "evidence": "piwigo include/template.class.php: scripts without their own version get ?v . PHPWG_VERSION; the core jQuery is declared without one (combine_script id=jquery path=themes/default/js/jquery.min.js); beta builds are not matched (Hinterland v:piwigo)",
+   "examples": [
+    {
+     "value": "themes/default/js/jquery.min.js?v14.5.0",
+     "version": "14.5.0"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:piwigo"
+   ]
+  }
+ ]
+}

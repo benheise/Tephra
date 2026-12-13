@@ -1,0 +1,19 @@
+{
+ "id": "azure-app-service",
+ "name": "Azure App Service",
+ "kind": "app",
+ "category": "PaaS",
+ "website": "https://azure.microsoft.com/products/app-service",
+ "legacy": {
+  "geophone": "azure-app-service"
+ },
+ "rules": [
+  {
+   "id": "azure-app-service:1",
+   "field": "cookie",
+   "match": "^ARRAffinity(?:SameSite)?$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

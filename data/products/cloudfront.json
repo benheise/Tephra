@@ -1,0 +1,89 @@
+{
+ "id": "cloudfront",
+ "name": "Amazon CloudFront",
+ "kind": "app",
+ "category": "CDN",
+ "roles": [
+  "cdn"
+ ],
+ "website": "https://aws.amazon.com/cloudfront/",
+ "legacy": {
+  "geophone": "cloudfront",
+  "hinterland": [
+   "Amazon CloudFront"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cloudfront:1",
+   "field": "header:x-amz-cf-id",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:cloudfront"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "cloudfront:2",
+   "field": "header:via",
+   "match": "(?i)\\bcloudfront\\b",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "cloudfront:4",
+   "field": "header:via",
+   "match": "(?i)CloudFront",
+   "confidence": 90,
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://aws.amazon.com/ answers via: 1.1 46aa4050c20cbff002bd79bde024b1a2.cloudfront.net (CloudFront)",
+   "examples": [
+    {
+     "value": "1.1 46aa4050c20cbff002bd79bde024b1a2.cloudfront.net (CloudFront)"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:cloudfront-via"
+   ]
+  },
+  {
+   "id": "cloudfront:5",
+   "field": "header:x-amz-cf-pop",
+   "confidence": 95,
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://aws.amazon.com/ answers x-amz-cf-pop: ORD56-P14 beside x-amz-cf-id and via ... (CloudFront)",
+   "examples": [
+    {
+     "value": "ORD56-P14"
+    }
+   ]
+  },
+  {
+   "id": "cloudfront:6",
+   "field": "header:server",
+   "match": "^CloudFront$",
+   "confidence": 90,
+   "basis": "docs",
+   "evidence": "AWS Knowledge Center 'How do I troubleshoot CloudFront HTTP 403 errors?' and 'cloudflare-error-request-blocked' (fetched 2026-12-12): when AWS WAF on the distribution blocks a request the 403 error says 'Request blocked. We can't connect to the server for this app or website at this time.' and the Server response header contains CloudFront",
+   "examples": [
+    {
+     "value": "CloudFront"
+    }
+   ]
+  },
+  {
+   "id": "cloudfront:7",
+   "field": "body",
+   "match": "(?is)The request could not be satisfied\\..{0,600}Request blocked\\.",
+   "confidence": 85,
+   "basis": "docs",
+   "evidence": "AWS Knowledge Center 'How do I troubleshoot CloudFront HTTP 403 errors?' and 'cloudflare-error-request-blocked' (fetched 2026-12-12): the error message is '403 Error - The request could not be satisfied. Request Blocked.' with 'Request blocked. We can't connect to the server for this app or website at this time.'",
+   "examples": [
+    {
+     "value": "403 Error - The request could not be satisfied. Request Blocked."
+    }
+   ]
+  }
+ ]
+}

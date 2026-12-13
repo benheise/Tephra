@@ -1,0 +1,76 @@
+{
+ "id": "nginx",
+ "name": "nginx",
+ "vendor": "F5",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:f5:nginx",
+  "cpe:2.3:a:nginx:nginx"
+ ],
+ "website": "https://nginx.org/",
+ "eol": "nginx",
+ "legacy": {
+  "geophone": "nginx",
+  "hinterland": [
+   "nginx"
+  ]
+ },
+ "rules": [
+  {
+   "id": "nginx:1",
+   "field": "header:server",
+   "match": "(?i)^nginx(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "nginx:2",
+   "field": "header:server",
+   "match": "^nginx(?:/(?P<v>[0-9.]+))?",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/nginx@sha256:15306c4d74667b1bc983f3683fd35331b2eceb1325c860df6905b568b3a0ebbb, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-nginx.json)",
+   "examples": [
+    {
+     "value": "nginx/1.31.11",
+     "version": "1.31.11"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:nginx"
+   ]
+  },
+  {
+   "id": "nginx:3",
+   "field": "title",
+   "match": "^Welcome to nginx!?$",
+   "confidence": 90,
+   "tags": [
+    "default-page"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-nginx-default"
+   ]
+  },
+  {
+   "id": "nginx:4",
+   "field": "body",
+   "match": "<center>nginx/(?P<v>[0-9.]+)</center>",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "<hr><center>nginx/1.24.0</center>",
+     "version": "1.24.0"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:body-nginx-err"
+   ]
+  }
+ ]
+}

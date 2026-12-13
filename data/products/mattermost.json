@@ -1,0 +1,73 @@
+{
+ "id": "mattermost",
+ "name": "Mattermost",
+ "vendor": "Mattermost",
+ "kind": "app",
+ "category": "Collaboration",
+ "cpe": [
+  "cpe:2.3:a:mattermost:mattermost_server"
+ ],
+ "website": "https://mattermost.com/",
+ "legacy": {
+  "geophone": "mattermost",
+  "hinterland": [
+   "Mattermost"
+  ]
+ },
+ "rules": [
+  {
+   "id": "mattermost:1",
+   "field": "header:x-version-id",
+   "match": "^(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\\.",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "mattermost:2",
+   "field": "title",
+   "match": "^Mattermost$",
+   "basis": "source",
+   "evidence": "github.com/mattermost/mattermost at 99a6ff71429c, webapp/channels/src/root.html:10: <title>Mattermost</title>",
+   "examples": [
+    {
+     "value": "Mattermost"
+    }
+   ]
+  },
+  {
+   "id": "mattermost:3",
+   "field": "cookie",
+   "match": "^MMAUTHTOKEN$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "mattermost:4",
+   "field": "title",
+   "match": "\\bMattermost\\b",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-mattermost"
+   ]
+  },
+  {
+   "id": "mattermost:5",
+   "field": "header:x-version-id",
+   "match": "^(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\\.",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "mattermost/mattermost-preview 10.11.26, 12.1.0: X-Version-Id: <version>.<build>.<config hash>.<licensed> on GET / and every other response (server/channels/web/handlers.go); nuclei-templates mattermost-panel reads it from /login (Hinterland v:mattermost)",
+   "examples": [
+    {
+     "value": "10.11.26.41049445879.40550bdafb186783981245c23d63fd90.false",
+     "version": "10.11.26"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:mattermost"
+   ]
+  }
+ ]
+}

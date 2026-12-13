@@ -1,0 +1,51 @@
+{
+ "id": "sucuri",
+ "name": "Sucuri",
+ "kind": "app",
+ "category": "WAF",
+ "roles": [
+  "waf"
+ ],
+ "website": "https://sucuri.net/",
+ "legacy": {
+  "geophone": "sucuri",
+  "hinterland": [
+   "Sucuri"
+  ]
+ },
+ "rules": [
+  {
+   "id": "sucuri:1",
+   "field": "header:x-sucuri-id",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:sucuri-hdr"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "sucuri:2",
+   "field": "header:server",
+   "match": "(?i)^sucuri",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "sucuri:3",
+   "field": "header:server",
+   "match": "^Sucuri/Cloudproxy",
+   "confidence": 95,
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://sucuri.net/ answers server: Sucuri/Cloudproxy",
+   "examples": [
+    {
+     "value": "Sucuri/Cloudproxy"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:sucuri"
+   ]
+  }
+ ]
+}

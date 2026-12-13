@@ -1,0 +1,24 @@
+{
+ "id": "linkedin-insight",
+ "name": "LinkedIn Insight Tag",
+ "kind": "app",
+ "category": "Advertising",
+ "website": "https://business.linkedin.com/marketing-solutions/insight-tag",
+ "legacy": {
+  "geophone": "linkedin-insight"
+ },
+ "rules": [
+  {
+   "id": "linkedin-insight:1",
+   "field": "script",
+   "match": "//snap\\.licdn\\.com/[^?#]*insight\\.min\\.js",
+   "basis": "docs",
+   "evidence": "LinkedIn Help https://www.linkedin.com/help/lms/answer/a425696 (retrieved 2026-12-12) names snap.licdn.com as the Insight Tag's domain; LinkedIn Business https://business.linkedin.com/advertise/ads/insight-tag says the tag downloads insight.min.js. No LinkedIn page shows the full path, so the rule now asks for only those two facts",
+   "examples": [
+    {
+     "value": "https://snap.licdn.com/li.lms-analytics/insight.min.js"
+    }
+   ]
+  }
+ ]
+}

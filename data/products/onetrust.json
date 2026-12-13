@@ -1,0 +1,19 @@
+{
+ "id": "onetrust",
+ "name": "OneTrust",
+ "kind": "app",
+ "category": "Cookie consent",
+ "website": "https://www.onetrust.com/",
+ "legacy": {
+  "geophone": "onetrust"
+ },
+ "rules": [
+  {
+   "id": "onetrust:1",
+   "field": "script",
+   "match": "//cdn\\.cookielaw\\.org/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

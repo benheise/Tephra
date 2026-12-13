@@ -1,0 +1,19 @@
+{
+ "id": "substack",
+ "name": "Substack",
+ "kind": "app",
+ "category": "Blog",
+ "website": "https://substack.com/",
+ "legacy": {
+  "geophone": "substack"
+ },
+ "rules": [
+  {
+   "id": "substack:1",
+   "field": "body",
+   "match": "//substackcdn\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

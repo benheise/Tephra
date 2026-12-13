@@ -1,0 +1,81 @@
+{
+ "id": "aspnet",
+ "name": "ASP.NET",
+ "vendor": "Microsoft",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:microsoft:asp.net"
+ ],
+ "website": "https://dotnet.microsoft.com/apps/aspnet",
+ "legacy": {
+  "geophone": "aspnet",
+  "hinterland": [
+   "ASP.NET"
+  ]
+ },
+ "rules": [
+  {
+   "id": "aspnet:1",
+   "field": "header:x-aspnet-version",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "aspnet:4",
+   "field": "body",
+   "match": "<input[^>]+name=\"__VIEWSTATE\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "aspnet:5",
+   "field": "header:x-powered-by",
+   "match": "^ASP\\.NET",
+   "confidence": 90,
+   "basis": "docs",
+   "evidence": "Microsoft Learn, IIS configuration reference, <redirectHeaders> (learn.microsoft.com/en-us/iis/configuration/system.webServer/httpProtocol/redirectHeaders/): the default <httpProtocol> in ApplicationHost.config (IIS 7) has <customHeaders><clear /><add name=\"X-Powered-By\" value=\"ASP.NET\" />",
+   "examples": [
+    {
+     "value": "ASP.NET"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:aspnet-xpb"
+   ]
+  },
+  {
+   "id": "aspnet:6",
+   "field": "header:x-aspnet-version",
+   "match": "(?P<v>[0-9.]+)",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "github.com/microsoft/referencesource at ec9fa9ae770d, System.Web/Configuration/HttpRuntimeSection.cs:279: enableVersionHeader=\"[true|false]\" - outputs X-AspNet-Version header with each request (on by default; the value is the ASP.NET runtime version, e.g. 4.0.30319)",
+   "examples": [
+    {
+     "value": "4.0.30319",
+     "version": "4.0.30319"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:aspnet-ver"
+   ]
+  },
+  {
+   "id": "aspnet:7",
+   "field": "cookie",
+   "match": "^ASP\\.NET_SessionId$",
+   "confidence": 90,
+   "basis": "source",
+   "evidence": "github.com/microsoft/referencesource at ec9fa9ae770d, System.Web/State/SessionIDManager.cs:80: internal const String               SESSION_COOKIE_DEFAULT = \"ASP.NET_SessionId\";",
+   "examples": [
+    {
+     "value": "ASP.NET_SessionId"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:c-aspnet"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "mootools",
+ "name": "MooTools",
+ "vendor": "Mootools",
+ "kind": "app",
+ "category": "Unclassified",
+ "cpe": [
+  "cpe:2.3:a:mootools:mootools"
+ ],
+ "cdnjs": "mootools",
+ "legacy": {
+  "hinterland": [
+   "MooTools"
+  ]
+ },
+ "rules": []
+}

@@ -1,0 +1,28 @@
+{
+ "id": "stackpath",
+ "name": "StackPath",
+ "kind": "app",
+ "category": "CDN",
+ "roles": [
+  "cdn"
+ ],
+ "website": "https://www.stackpath.com/",
+ "legacy": {
+  "geophone": "stackpath"
+ },
+ "rules": [
+  {
+   "id": "stackpath:1",
+   "field": "header:x-hw",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "stackpath:2",
+   "field": "header:server",
+   "match": "^NetDNA-cache",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "hugo",
+ "name": "Hugo",
+ "vendor": "Gohugo",
+ "kind": "app",
+ "category": "Static site generator",
+ "cpe": [
+  "cpe:2.3:a:gohugo:hugo"
+ ],
+ "website": "https://gohugo.io/",
+ "legacy": {
+  "geophone": "hugo",
+  "hinterland": [
+   "Hugo"
+  ]
+ },
+ "rules": [
+  {
+   "id": "hugo:1",
+   "field": "meta:generator",
+   "match": "^Hugo (?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "hugo:2",
+   "field": "meta:generator",
+   "match": "^Hugo (?P<v>[0-9.]+)",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:meta-hugo"
+   ]
+  }
+ ]
+}

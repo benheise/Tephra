@@ -1,0 +1,31 @@
+{
+ "id": "openproject",
+ "name": "OpenProject",
+ "vendor": "Openproject",
+ "kind": "app",
+ "category": "Issue tracker",
+ "cpe": [
+  "cpe:2.3:a:openproject:openproject"
+ ],
+ "website": "https://www.openproject.org/",
+ "implies": [
+  "rails"
+ ],
+ "legacy": {
+  "geophone": "openproject"
+ },
+ "rules": [
+  {
+   "id": "openproject:1",
+   "field": "cookie",
+   "match": "^_open_project_session$",
+   "basis": "source",
+   "evidence": "github.com/opf/openproject at e8ea12895314, config/configuration.yml.example:227: # session_cookie_name: the name of the OpenProject cookie (default: _open_project_session) (the sample configuration documents the default session_cookie_name)",
+   "examples": [
+    {
+     "value": "_open_project_session"
+    }
+   ]
+  }
+ ]
+}

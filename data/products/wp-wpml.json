@@ -1,0 +1,38 @@
+{
+ "id": "wp-wpml",
+ "name": "WPML",
+ "vendor": "Wpml",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:wpml:wpml"
+ ],
+ "website": "https://wpml.org/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-wpml"
+ },
+ "rules": [
+  {
+   "id": "wp-wpml:2",
+   "field": "body",
+   "match": "/wp-content/plugins/sitepress\\-multilingual\\-cms/",
+   "basis": "source",
+   "evidence": "WordPress.org SVN keeps WPML's closed plugin as sitepress-multilingual-cms (trunk sitepress.php: 'Plugin Name: WPML Multilingual CMS', Version 2.0.4.1), so it installs to /wp-content/plugins/sitepress-multilingual-cms/; wpml.org support answers tell users to delete the 'sitepress-multilingual-cms' plugin folder",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/sitepress-multilingual-cms/readme.txt"
+    }
+   ]
+  },
+  {
+   "id": "wp-wpml:3",
+   "field": "meta:generator",
+   "match": "^WPML ver:(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

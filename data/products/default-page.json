@@ -1,0 +1,39 @@
+{
+ "id": "default-page",
+ "name": "Default installation page",
+ "kind": "condition",
+ "category": "Condition",
+ "rules": [
+  {
+   "id": "default-page:1",
+   "field": "title",
+   "match": "^(?:Test Page for the HTTP Server on (?:Red Hat Enterprise Linux|AlmaLinux|Fedora)|HTTP Server Test Page(?: powered by: Rocky Linux)?|Apache HTTP Server Test Page powered by CentOS)$",
+   "confidence": 80,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: the stock test page served by httpd and by nginx (both packages install the same page) has <title>Test Page for the HTTP Server on Red Hat Enterprise Linux</title> on registry.access.redhat.com/ubi9/ubi@sha256:b53a088876cc7b894a4facb45f9e9833bd13f33c017208932ad24d263314c7b9 (redhat-logos-httpd-90.6), \"Test Page for the HTTP Server on AlmaLinux\" on almalinux@sha256:02df05719ef287ebd0df0a1eedb9172a00bd70703aed7b25660e426b8e0d6047, \"Test Page for the HTTP Server on Fedora\" on fedora@sha256:a7d72ba2745b100a3351087472e5ee7b2450af7cf331e7673007e3817612839c, \"HTTP Server Test Page powered by: Rocky Linux\" on rockylinux@sha256:03303863808e9cd79f0c58c833db3e5f9cde9f2abe16804a267b05dc54af86e4, \"HTTP Server Test Page\" on quay.io/centos/centos@sha256:712c1f756bf584e0cdb32c8455040904dee860b4b06167aa6c8bebabd34a7b39 and \"Apache HTTP Server Test Page powered by CentOS\" on centos@sha256:be65f488b7764ad3638f236b7b515b3678369a5124c47b8d32916d6487418ea4. No distribution in the lab titles its page \"Welcome to ...\", so the rule now names the observed titles",
+   "examples": [
+    {
+     "value": "Test Page for the HTTP Server on Red Hat Enterprise Linux"
+    },
+    {
+     "value": "Test Page for the HTTP Server on AlmaLinux"
+    },
+    {
+     "value": "Test Page for the HTTP Server on Fedora"
+    },
+    {
+     "value": "HTTP Server Test Page powered by: Rocky Linux"
+    },
+    {
+     "value": "HTTP Server Test Page"
+    },
+    {
+     "value": "Apache HTTP Server Test Page powered by CentOS"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:t-distro-default"
+   ]
+  }
+ ]
+}

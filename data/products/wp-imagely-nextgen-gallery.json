@@ -1,0 +1,34 @@
+{
+ "id": "wp-imagely-nextgen-gallery",
+ "name": "Imagely NextGEN Gallery",
+ "vendor": "Syed Balkhi",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:imagely:nextgen_gallery"
+ ],
+ "website": "https://wordpress.org/plugins/nextgen-gallery/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Imagely NextGEN Gallery"
+  ]
+ },
+ "rules": [
+  {
+   "id": "wp-imagely-nextgen-gallery:1",
+   "field": "body",
+   "match": "/wp\\-content/plugins/nextgen\\-gallery/",
+   "confidence": 80,
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: nextgen-gallery 4.7.0 (https://downloads.wordpress.org/plugin/nextgen-gallery.4.7.0.zip) unpacks to the top-level folder nextgen-gallery/, so WordPress serves its files from /wp-content/plugins/nextgen-gallery/. In the lab (WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), the plugin alone active (theme Twenty Twenty-Five)) the front page, sample post and login page load nothing from it: its assets appear only where its blocks, shortcodes or widgets are used",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/nextgen-gallery/readme.txt"
+    }
+   ]
+  }
+ ]
+}

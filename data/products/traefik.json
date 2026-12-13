@@ -1,0 +1,55 @@
+{
+ "id": "traefik",
+ "name": "Traefik",
+ "vendor": "Traefik",
+ "kind": "app",
+ "category": "Reverse proxy",
+ "cpe": [
+  "cpe:2.3:a:traefik:traefik",
+  "cpe:2.3:a:traefik:traefik_enterprise"
+ ],
+ "website": "https://traefik.io/",
+ "eol": "traefik",
+ "legacy": {
+  "geophone": "traefik",
+  "hinterland": [
+   "Traefik"
+  ]
+ },
+ "rules": [
+  {
+   "id": "traefik:1",
+   "field": "title",
+   "match": "^Traefik(?: Proxy)?$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "traefik:2",
+   "field": "title",
+   "match": "^Traefik",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-traefik"
+   ]
+  },
+  {
+   "id": "traefik:3",
+   "field": "cert.subject",
+   "match": "CN=TRAEFIK DEFAULT CERT",
+   "confidence": 95,
+   "tags": [
+    "default-cert"
+   ],
+   "basis": "source",
+   "evidence": "traefik/traefik pkg/tls/generate/generate.go:17-18,83 (commit 6b49c6c, 2026-12-10): const DefaultDomain = \"TRAEFIK DEFAULT CERT\" is the CommonName of the generated default certificate (checked in pkg/tls/tlsmanager.go:362 and integration/https_test.go:914)",
+   "examples": [
+    {
+     "value": "CN=TRAEFIK DEFAULT CERT"
+    }
+   ]
+  }
+ ]
+}

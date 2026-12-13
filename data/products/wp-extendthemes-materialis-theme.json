@@ -1,0 +1,50 @@
+{
+ "id": "wp-extendthemes-materialis-theme",
+ "name": "ExtendThemes Materialis",
+ "vendor": "Extend Themes",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:extendthemes:materialis"
+ ],
+ "website": "https://wordpress.org/themes/materialis/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "hinterland": [
+   "ExtendThemes Materialis"
+  ]
+ },
+ "rules": [
+  {
+   "id": "wp-extendthemes-materialis-theme:1",
+   "field": "body",
+   "match": "/wp\\-content/themes/materialis/",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), the theme active, no plugins from its WordPress.org zip; front page, sample post and wp-login.php captured; materialis 1.1.75: the page references /wp-content/themes/materialis/ (e.g. /wp-content/themes/materialis/assets/css/material-icons.min.css?ver=1.1.75). WordPress.org theme directory: materialis 1.1.75 (https://downloads.wordpress.org/theme/materialis.1.1.75.zip) unpacks to the top-level folder materialis/, so WordPress serves its files from /wp-content/themes/materialis/",
+   "examples": [
+    {
+     "value": "/wp-content/themes/materialis/assets/css/material-icons.min.css?ver=1.1.75"
+    }
+   ]
+  },
+  {
+   "id": "wp-extendthemes-materialis-theme:2",
+   "field": "body",
+   "match": "/wp\\-content/themes/materialis/(?:assets/css/material\\-icons\\.min\\.css|assets/css/theme\\.bundle\\.min\\.css|assets/js/theme\\.bundle\\.min\\.js)\\?ver=(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), the theme active, no plugins from its WordPress.org zip; front page, sample post and wp-login.php captured; materialis 1.1.75 loads assets/css/material-icons.min.css, assets/css/theme.bundle.min.css, assets/js/theme.bundle.min.js with ?ver=1.1.75, the theme's own version (every reference to these files carries it)",
+   "examples": [
+    {
+     "value": "/wp-content/themes/materialis/assets/css/material-icons.min.css?ver=1.1.75",
+     "version": "1.1.75"
+    },
+    {
+     "value": "/wp-content/themes/materialis/assets/css/theme.bundle.min.css?ver=1.1.75",
+     "version": "1.1.75"
+    }
+   ]
+  }
+ ]
+}

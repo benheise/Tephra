@@ -1,0 +1,31 @@
+{
+ "id": "superset",
+ "name": "Apache Superset",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "Business intelligence",
+ "cpe": [
+  "cpe:2.3:a:apache:superset"
+ ],
+ "website": "https://superset.apache.org/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "superset"
+ },
+ "rules": [
+  {
+   "id": "superset:1",
+   "field": "title",
+   "match": "^Superset$",
+   "basis": "source",
+   "evidence": "github.com/apache/superset at 9275e26c793f, superset/config.py:526: APP_NAME = \"Superset\" (the page title is the Flask-AppBuilder app name)",
+   "examples": [
+    {
+     "value": "Superset"
+    }
+   ]
+  }
+ ]
+}

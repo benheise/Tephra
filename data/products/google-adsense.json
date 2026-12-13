@@ -1,0 +1,24 @@
+{
+ "id": "google-adsense",
+ "name": "Google AdSense",
+ "kind": "app",
+ "category": "Advertising",
+ "website": "https://adsense.google.com/",
+ "legacy": {
+  "geophone": "google-adsense"
+ },
+ "rules": [
+  {
+   "id": "google-adsense:1",
+   "field": "script",
+   "match": "//pagead2\\.googlesyndication\\.com/pagead/js/",
+   "basis": "docs",
+   "evidence": "AdSense help https://support.google.com/adsense/answer/9274516 (retrieved 2026-12-12): <script async src=\"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1234567890123456\">",
+   "examples": [
+    {
+     "value": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1234567890123456"
+    }
+   ]
+  }
+ ]
+}

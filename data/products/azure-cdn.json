@@ -1,0 +1,21 @@
+{
+ "id": "azure-cdn",
+ "name": "Azure CDN",
+ "kind": "app",
+ "category": "CDN",
+ "roles": [
+  "cdn"
+ ],
+ "website": "https://azure.microsoft.com/products/cdn",
+ "legacy": {
+  "geophone": "azure-cdn"
+ },
+ "rules": [
+  {
+   "id": "azure-cdn:1",
+   "field": "header:x-msedge-ref",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

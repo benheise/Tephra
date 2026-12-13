@@ -1,0 +1,239 @@
+{
+ "_note": "Hinterland version-only rules whose evidence came from published fingerprint databases (handoff rule 6). Not imported: only the rule id and product name are recorded here. Write a new Tephra rule from the product's own image or source, then remove the line.",
+ "queue": [
+  {
+   "hinterland_rule": "v:xwiki-footer",
+   "product": "XWiki",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:exchange2007-imap",
+   "product": "Microsoft Exchange 2007 Server",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:exchange2007-pop3",
+   "product": "Microsoft Exchange 2007 Server",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:prtg-server",
+   "product": "PRTG Network Monitor",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:prtg-css",
+   "product": "PRTG Network Monitor",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:zope",
+   "product": "Zope",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:wingftp",
+   "product": "Wing FTP Server",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:sawmill",
+   "product": "Sawmill",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:oam-footer",
+   "product": "Oracle Access Manager",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:lansweeper",
+   "product": "Lansweeper",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:chevereto",
+   "product": "Chevereto",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:a-blog",
+   "product": "a-blog cms",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:smartstore",
+   "product": "Smartstore biz",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:dokuwiki",
+   "product": "Dokuwiki",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:movabletype",
+   "product": "Movable Type",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:cmsms",
+   "product": "CMS Made Simple",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:rundeck",
+   "product": "Rundeck",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:moodle-footer",
+   "product": "Moodle",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:opencart-footer",
+   "product": "OpenCart",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:opencms-generator",
+   "product": "OpenCms",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:cubecart-footer",
+   "product": "CubeCart",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:dokeos-footer",
+   "product": "Dokeos",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:wolfcms-footer",
+   "product": "Wolf CMS",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:openx-generator",
+   "product": "OpenX",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:statusnet-footer",
+   "product": "status.net",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:luci-footer",
+   "product": "OpenWrt LuCI",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:splunk",
+   "product": "Splunk",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:wazuh",
+   "product": "Wazuh",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:superset",
+   "product": "Apache Superset",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:plesk-onyx",
+   "product": "Plesk",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:snews",
+   "product": "sNews",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:teamcity",
+   "product": "JetBrains TeamCity",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:citrix-hypervisor",
+   "product": "Citrix Hypervisor",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:play1",
+   "product": "Play",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:hotaru",
+   "product": "Hotaru CMS",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:ipb",
+   "product": "Invision Power Board",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:ipb-ips",
+   "product": "Invision Power Board",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:esyndicat-generator",
+   "product": "eSyndiCat",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:esyndicat-footer",
+   "product": "eSyndiCat",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:guppy",
+   "product": "GuppY",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:edirectory",
+   "product": "eDirectory",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:uportal",
+   "product": "uPortal",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:uportal-header",
+   "product": "uPortal",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  },
+  {
+   "hinterland_rule": "v:sitecore-versionxml",
+   "product": "Sitecore",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule"
+  }
+ ],
+ "resolved": [
+  {
+   "hinterland_rule": "v:fluxbb-footer",
+   "product": "FluxBB",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule",
+   "resolved": "re-verified 2026-12-12 from fluxbb/fluxbb footer.php:119: fluxbb:1"
+  },
+  {
+   "hinterland_rule": "v:mailman-listinfo",
+   "product": "Mailman",
+   "reason": "version evidence from a published sample (handoff rule 6): re-verify from the product's own image or source, then write a new rule",
+   "resolved": "re-verified 2026-12-12 from Mailman 2.1.39's own source: gnu-mailman:1 (footer 'Delivered by Mailman<br>version'), and Postorius 1.3.13 for Mailman 3 (postorius:1)"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "aspnet-webforms",
+ "name": "ASP.NET Web Forms",
+ "kind": "app",
+ "category": "Web framework",
+ "website": "https://learn.microsoft.com/aspnet/web-forms/",
+ "implies": [
+  "aspnet"
+ ],
+ "legacy": {
+  "geophone": "aspnet-webforms",
+  "hinterland": [
+   "ASP.NET Web Forms"
+  ]
+ },
+ "rules": [
+  {
+   "id": "aspnet-webforms:1",
+   "field": "body",
+   "match": "<input[^>]+name=\"__EVENTVALIDATION\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "aspnet-webforms:2",
+   "field": "script",
+   "match": "/WebResource\\.axd\\?d=",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "aspnet-webforms:3",
+   "field": "script",
+   "match": "/ScriptResource\\.axd\\?d=",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "aspnet-webforms:4",
+   "field": "body",
+   "match": "name=\"__VIEWSTATE\"",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-viewstate"
+   ]
+  }
+ ]
+}

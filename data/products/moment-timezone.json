@@ -1,0 +1,23 @@
+{
+ "id": "moment-timezone",
+ "name": "Moment Timezone",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://momentjs.com/timezone/",
+ "npm": "moment-timezone",
+ "implies": [
+  "moment"
+ ],
+ "legacy": {
+  "geophone": "moment-timezone"
+ },
+ "rules": [
+  {
+   "id": "moment-timezone:1",
+   "field": "js",
+   "match": "\\.version=\"(?P<v>0\\.[0-9]+\\.[0-9]+)\",[0-9A-Za-z_$]+\\.dataVersion=",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

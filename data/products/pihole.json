@@ -1,0 +1,32 @@
+{
+ "id": "pihole",
+ "name": "Pi-hole",
+ "vendor": "Pi-hole",
+ "kind": "app",
+ "category": "DNS filtering",
+ "cpe": [
+  "cpe:2.3:a:pi-hole:pi-hole"
+ ],
+ "website": "https://pi-hole.net/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "pihole"
+ },
+ "rules": [
+  {
+   "id": "pihole:1",
+   "field": "header:x-pi-hole",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "pihole:2",
+   "field": "title",
+   "match": "^Pi-hole(?:[\\t\\n\\f\\r ]|$)",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "ubuntu-linux",
+ "name": "Ubuntu Linux",
+ "vendor": "Canonical",
+ "kind": "os",
+ "category": "Operating system",
+ "cpe": [
+  "cpe:2.3:o:canonical:ubuntu_linux"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Ubuntu Linux"
+  ]
+ },
+ "rules": [
+  {
+   "id": "ubuntu-linux:1",
+   "field": "header:server",
+   "match": "\\(Ubuntu\\)",
+   "confidence": 70,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: ubuntu@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391 (ubuntu:24.04) with the apache2 package: Server: Apache/2.4.58 (Ubuntu)",
+   "examples": [
+    {
+     "value": "Apache/2.4.58 (Ubuntu)"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:os-ubuntu"
+   ]
+  },
+  {
+   "id": "ubuntu-linux:2",
+   "field": "title",
+   "match": "^Apache2 Ubuntu Default Page",
+   "confidence": 70,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: ubuntu@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391 (ubuntu:24.04) with the apache2 package: GET / has <title>Apache2 Ubuntu Default Page: It works</title>",
+   "examples": [
+    {
+     "value": "Apache2 Ubuntu Default Page: It works"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:t-apache-default"
+   ]
+  }
+ ]
+}

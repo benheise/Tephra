@@ -1,0 +1,51 @@
+{
+ "name": "geophone-npm-axios-1.22.0-axios_min_js",
+ "source": "Geophone sidecar/fingerprints/corpus/npm/axios-1.22.0-axios_min_js.json: npm:axios@1.22.0 dist/axios.min.js, captured 2026-12-11",
+ "notes": "Excerpt of a file published on npm; package licence: MIT.",
+ "options": {},
+ "http": {
+  "url": "https://static.example/axios.min.js",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "application/javascript"
+   ]
+  ],
+  "body": "/*! Axios v1.22.0 Copyright (c) 2026 Matt Zabriskie and contributors */\n!function(e,t){\"object\"==typeof exports&&\"undefined\"!=typeof module?module.exports=t():\"function\"==typeof define&&define.amd?define(t):(e=\"undefined\"!=typeof globalThis?globalThis:e||self).axios=t()}(this,function(){\"use strict\";function e(e,t){this.v=e,this.k=t}function t(e,t){(null==t||t>e.length)&&(t=e.length);for(var n=0,r=Array(t);n<t;n++)r[n]=e[n];return r}function n(t){var n={},r=!1;function o(n,o){return r=!0,o=new Promise(function(e){e(t[n](o))}),{done:!1,value:new e(o,1)}}return n[\"undefined\"!=typeof Symbol&&Symbol.iterator||\"@@iterator\"]=function(){return this},n.next=function(e){return r?(r=!1,e):o(\"next\",e)},\"function\"==typeof t.throw&&(n.throw=function(e){if(r)throw r=!1,e;return o(\"throw\",e)}),\"function\"==typeof t.return&&(n.return=function(e){return r?(r=!1,e):o(\"return\",e)}),n}function r(e){var t,n,r,i=2;for(\"undefined\"!=typeof Symbol&&(n=Symbol.asyncIterator,r=Symbol.iterator);i--;){if(n&&null!=(t=e[n]))return t.call(e);if(r&&null!=(t=e[r]))return new o(t.call(e));n=\"@@asyncIterator\",r=\"@@iterator\"}throw new TypeError(\"Object is not async iterable\")}function o(e){function t(e){if(Object(e)!==e)return Promise.reject(new TypeError(e+\" is not an object.\"));var t=e.done;return Promise.resolve(e.value).then(function(e){return{value:e,done:t}})}return o=function(e){this.s=e,this.n=e.next},o.prototype={s:null,n:null,next:function(){return t(this.n.apply(this.s,arguments))},return:function(e){va\n/* … */\n0;var r=e.indexOf(\",\");if(r<0)return 0;var o=e.slice(5,r),i=e.slice(r+1);if(n.test(o))return t(i);for(var a=0,u=0,s=i.length;u<s;u++){var c=i.charCodeAt(u);if(37===c&&yn(i,u,s))a+=1,u+=2;else if(c<128)a+=1;else if(c<2048)a+=2;else if(c>=55296&&c<=56319&&u+1<s){var f=i.charCodeAt(u+1);f>=56320&&f<=57343?(a+=4,u++):a+=3}else a+=3}return a}(-1===t?e:e.slice(0,t),wn,/; *base64[\\t\\n\\f\\r ]*$/i)}var En=\"1.22.0\",Sn={cache:\"default\",redirect:\"follow\",referrer:\"about:client\",referrerPolicy:\"\",mode:\"cors\",integrity:\"\",keepalive:!1,priority:\"auto\",window:null},Rn=Te.isFunction,_n=function(e){return encodeURIComponent(e).replace(/%([0-9A-F]{2})/gi,function(e,t){return String.fromCharCode(parseInt(t,16))})},Pn=function(e){if(!Te.isString(e))return e;try{return decodeURIComponent(e)}catch(t){return e}},An=func"
+ },
+ "require": {
+  "axios": "1.22.0"
+ },
+ "extracted": {
+  "header:content-type": [
+   "application/javascript"
+  ],
+  "script": [
+   "https://static.example/axios.min.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://static.example/axios.min.js"
+  ]
+ },
+ "expect": [
+  {
+   "product": "axios",
+   "version": "1.22.0",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:axios:axios:1.22.0:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "axios:1"
+   ]
+  }
+ ]
+}

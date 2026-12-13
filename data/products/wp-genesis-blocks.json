@@ -1,0 +1,33 @@
+{
+ "id": "wp-genesis-blocks",
+ "name": "Genesis blocks",
+ "vendor": "StudioPress",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:wpengine:genesis_blocks"
+ ],
+ "website": "https://wordpress.org/plugins/genesis-blocks/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Genesis blocks"
+  ]
+ },
+ "rules": [
+  {
+   "id": "wp-genesis-blocks:1",
+   "field": "body",
+   "match": "/wp\\-content/plugins/genesis\\-blocks/",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), the plugin alone active (theme Twenty Twenty-Five) from its WordPress.org zip; front page, sample post and wp-login.php captured; genesis-blocks 3.1.11: the page references /wp-content/plugins/genesis-blocks/ (e.g. /wp-content/plugins/genesis-blocks/dist/assets/js/dismiss.js?ver=1797109074). WordPress.org plugin directory: genesis-blocks 3.1.11 (https://downloads.wordpress.org/plugin/genesis-blocks.3.1.11.zip) unpacks to the top-level folder genesis-blocks/, so WordPress serves its files from /wp-content/plugins/genesis-blocks/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/genesis-blocks/dist/assets/js/dismiss.js?ver=1797109074"
+    }
+   ]
+  }
+ ]
+}

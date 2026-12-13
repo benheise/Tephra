@@ -1,0 +1,44 @@
+{
+ "id": "mysql",
+ "name": "MySQL",
+ "vendor": "Oracle",
+ "kind": "app",
+ "category": "Database",
+ "roles": [
+  "data-store"
+ ],
+ "cpe": [
+  "cpe:2.3:a:oracle:mysql"
+ ],
+ "legacy": {
+  "hinterland": [
+   "MySQL"
+  ]
+ },
+ "rules": [
+  {
+   "id": "mysql:1",
+   "field": "banner.mysql",
+   "match": "^(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "and": [
+    {
+     "field": "banner.mysql",
+     "match": "MariaDB",
+     "not": true
+    }
+   ],
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: mysql:8.4 (mysql@sha256:32e5836cf9530d670b55a27114f647c7d6bca27efacb87b47f83b41e7362c378): the protocol-10 handshake on port 3306 carries the server version string 8.4.13",
+   "examples": [
+    {
+     "value": "8.4.13",
+     "version": "8.4.13"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:bn-mysql"
+   ]
+  }
+ ]
+}

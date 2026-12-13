@@ -1,0 +1,33 @@
+{
+ "id": "umbraco",
+ "name": "Umbraco",
+ "vendor": "Umbraco",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:umbraco:umbraco_cms"
+ ],
+ "website": "https://umbraco.com/",
+ "implies": [
+  "aspnet"
+ ],
+ "legacy": {
+  "geophone": "umbraco"
+ },
+ "rules": [
+  {
+   "id": "umbraco:1",
+   "field": "body",
+   "match": "/umbraco/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "umbraco:2",
+   "field": "header:x-umbraco-version",
+   "match": "(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

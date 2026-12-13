@@ -1,0 +1,19 @@
+{
+ "id": "disqus",
+ "name": "Disqus",
+ "kind": "app",
+ "category": "Comments",
+ "website": "https://disqus.com/",
+ "legacy": {
+  "geophone": "disqus"
+ },
+ "rules": [
+  {
+   "id": "disqus:1",
+   "field": "script",
+   "match": "//[0-9A-Za-z_-]+\\.disqus\\.com/embed\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

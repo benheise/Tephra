@@ -1,0 +1,68 @@
+{
+ "id": "bugzilla",
+ "name": "Bugzilla",
+ "vendor": "Mozilla",
+ "kind": "app",
+ "category": "Issue tracker",
+ "cpe": [
+  "cpe:2.3:a:mozilla:bugzilla"
+ ],
+ "website": "https://www.bugzilla.org/",
+ "implies": [
+  "perl"
+ ],
+ "aliases": [
+  "Mozilla Bugzilla"
+ ],
+ "legacy": {
+  "geophone": "bugzilla",
+  "hinterland": [
+   "Bugzilla",
+   "Mozilla Bugzilla"
+  ]
+ },
+ "rules": [
+  {
+   "id": "bugzilla:1",
+   "field": "cookie",
+   "match": "^Bugzilla_",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "bugzilla:2",
+   "field": "title",
+   "match": "^.*Bugzilla Main Page$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "bugzilla:3",
+   "field": "title",
+   "match": "\\bBugzilla\\b",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-bugzilla"
+   ]
+  },
+  {
+   "id": "bugzilla:4",
+   "field": "body",
+   "match": "class=\"header_addl_info\">version (?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)<",
+   "version_only": true,
+   "basis": "source",
+   "evidence": "github.com/bugzilla/bugzilla at 35b7162b64c2, template/en/default/global/header.html.tmpl:239: <span id=\"information\" class=\"header_addl_info\">[% header_addl_info %]</span>; template/en/default/index.html.tmpl:16 sets header_addl_info = \"version $constants.BUGZILLA_VERSION\" on the front page",
+   "examples": [
+    {
+     "value": "<span id=\"information\" class=\"header_addl_info\">version 5.2</span>",
+     "version": "5.2"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:bugzilla"
+   ]
+  }
+ ]
+}

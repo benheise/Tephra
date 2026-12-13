@@ -1,0 +1,19 @@
+{
+ "id": "carrd",
+ "name": "Carrd",
+ "kind": "app",
+ "category": "Website builder",
+ "website": "https://carrd.co/",
+ "legacy": {
+  "geophone": "carrd"
+ },
+ "rules": [
+  {
+   "id": "carrd:1",
+   "field": "meta:generator",
+   "match": "^Carrd",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

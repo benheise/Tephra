@@ -1,0 +1,19 @@
+{
+ "id": "iubenda",
+ "name": "iubenda",
+ "kind": "app",
+ "category": "Cookie consent",
+ "website": "https://www.iubenda.com/",
+ "legacy": {
+  "geophone": "iubenda"
+ },
+ "rules": [
+  {
+   "id": "iubenda:1",
+   "field": "script",
+   "match": "//cdn\\.iubenda\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

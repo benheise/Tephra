@@ -1,0 +1,28 @@
+{
+ "id": "redash",
+ "name": "Redash",
+ "vendor": "Redash",
+ "kind": "app",
+ "category": "Business intelligence",
+ "cpe": [
+  "cpe:2.3:a:redash:redash"
+ ],
+ "website": "https://redash.io/",
+ "legacy": {
+  "geophone": "redash"
+ },
+ "rules": [
+  {
+   "id": "redash:1",
+   "field": "title",
+   "match": "^Redash$",
+   "basis": "source",
+   "evidence": "github.com/getredash/redash at 4b6a2fad4c30, webpack.config.js:39,112: const htmlTitle = CONFIG.title || \"Redash\"; ... title: htmlTitle (client/app/index.html:7 renders it as <title>)",
+   "examples": [
+    {
+     "value": "Redash"
+    }
+   ]
+  }
+ ]
+}

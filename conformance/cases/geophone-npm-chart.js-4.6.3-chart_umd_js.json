@@ -1,0 +1,51 @@
+{
+ "name": "geophone-npm-chart.js-4.6.3-chart_umd_js",
+ "source": "Geophone sidecar/fingerprints/corpus/npm/chart.js-4.6.3-chart_umd_js.json: npm:chart.js@4.6.3 dist/chart.umd.js, captured 2026-12-11",
+ "notes": "Excerpt of a file published on npm; package licence: MIT.",
+ "options": {},
+ "http": {
+  "url": "https://static.example/chart.umd.js",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "application/javascript"
+   ]
+  ],
+  "body": "/*!\n * Chart.js v4.6.3\n * https://www.chartjs.org\n * (c) 2026 Chart.js Contributors\n * Released under the MIT License\n */\n!function(t,e){\"object\"==typeof exports&&\"undefined\"!=typeof module?module.exports=e():\"function\"==typeof define&&define.amd?define(e):(t=\"undefined\"!=typeof globalThis?globalThis:t||self).Chart=e()}(this,function(){\"use strict\";var t=Object.freeze({__proto__:null,get Colors(){return La},get Decimation(){return Ra},get Filler(){return Za},get Legend(){return rr},get SubTitle(){return dr},get Title(){return hr},get Tooltip(){return Ar}});function e(){}const i=(()=>{let t=0;return()=>t++})();function s(t){return null==t}function n(t){if(Array.isArray&&Array.isArray(t))return!0;const e=Object.prototype.toString.call(t);return\"[object\"===e.slice(0,7)&&\"Array]\"===e.slice(-6)}function o(t){return null!==t&&\"[object Object]\"===Object.prototype.toString.call(t)}function a(t){return(\"number\"==typeof t||t instanceof Number)&&isFinite(+t)}function r(t,e){return a(t)?t:e}function l(t,e){return void 0===t?e:t}const h=(t,e)=>\"string\"==typeof t&&t.endsWith(\"%\")?parseFloat(t)/100:+t/e,c=(t,e)=>\"string\"==typeof t&&t.endsWith(\"%\")?parseFloat(t)/100*e:+t;function d(t,e,i){if(t&&\"function\"==typeof t.call)return t.apply(i,e)}function u(t,e,i,s){let a,r,l;if(n(t))if(r=t.length,s)for(a=r-1;a>=0;a--)e.call(i,t[a],a);else for(a=0;a<r;a++)e.call(i,t[a],a);else if(o(t))for(l=Object.keys(t),r=l.length,a=0;a<r;a++)e.call(i,t[l[a]],l[a])}function f(t,e){let i,s,n,o;if(!t||!e||t.length!\n/* … */\n=document.getElementById(t):t&&t.length&&(t=t[0]),t&&t.canvas&&(t=t.canvas),t}const eo={},io=t=>{const e=to(t);return Object.values(eo).filter(t=>t.canvas===e).pop()};function so(t,e,i){const s=Object.keys(t);for(const n of s){const s=+n;if(s>=e){const o=t[n];delete t[n],(i>0||s>e)&&(t[s+i]=o)}}}class no{static defaults=De;static instances=eo;static overrides=me;static registry=An;static version=\"4.6.3\";static getChart=io;static register(...t){An.add(...t),oo()}static unregister(...t){An.remove(...t),oo()}constructor(t,e){const s=this.config=new Yn(e),n=to(t),o=io(n);if(o)throw new Error(\"Canvas is already in use. Chart with ID '\"+o.id+\"' must be destroyed before the canvas with ID '\"+o.canvas.id+\"' can be reused.\");const a=s.createResolver(s.chartOptionScopes(),this.getContext());this.platform"
+ },
+ "require": {
+  "chartjs": "4.6.3"
+ },
+ "extracted": {
+  "header:content-type": [
+   "application/javascript"
+  ],
+  "script": [
+   "https://static.example/chart.umd.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://static.example/chart.umd.js"
+  ]
+ },
+ "expect": [
+  {
+   "product": "chartjs",
+   "version": "4.6.3",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:chartjs:chart.js:4.6.3:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "chartjs:1"
+   ]
+  }
+ ]
+}

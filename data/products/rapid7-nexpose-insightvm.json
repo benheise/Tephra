@@ -1,0 +1,39 @@
+{
+ "id": "rapid7-nexpose-insightvm",
+ "name": "Rapid7 Nexpose/InsightVM",
+ "vendor": "Rapid7",
+ "kind": "app",
+ "category": "Security",
+ "cpe": [
+  "cpe:2.3:a:rapid7:nexpose"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Rapid7 Nexpose/InsightVM"
+  ]
+ },
+ "rules": [
+  {
+   "id": "rapid7-nexpose-insightvm:1",
+   "field": "title",
+   "match": "Nexpose|InsightVM",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-nexpose"
+   ]
+  },
+  {
+   "id": "rapid7-nexpose-insightvm:2",
+   "field": "cookie",
+   "match": "^nexposeCCSessionID",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-nexpose"
+   ]
+  }
+ ]
+}

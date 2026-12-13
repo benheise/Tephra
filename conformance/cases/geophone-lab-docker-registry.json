@@ -1,0 +1,64 @@
+{
+ "name": "geophone-lab-docker-registry",
+ "source": "Geophone sidecar/fingerprints/corpus/lab/docker-registry.json: lab:registry@sha256:a3d8aaa63ed8681a604f1dea0aa03f100d5895b6a58ace528858a7b332415373, captured 2026-12-11",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:32772/v2/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "application/json; charset=utf-8"
+   ],
+   [
+    "Docker-Distribution-Api-Version",
+    "registry/2.0"
+   ],
+   [
+    "X-Content-Type-Options",
+    "nosniff"
+   ]
+  ],
+  "body": "{}"
+ },
+ "require": {
+  "docker-registry": ""
+ },
+ "extracted": {
+  "header:content-type": [
+   "application/json; charset=utf-8"
+  ],
+  "header:docker-distribution-api-version": [
+   "registry/2.0"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "http://127.0.0.1:32772/v2/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "docker-registry",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 100,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:docker:registry:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [
+    "devops"
+   ],
+   "tags": [],
+   "rules": [
+    "docker-registry:1",
+    "docker-registry:2"
+   ]
+  }
+ ]
+}

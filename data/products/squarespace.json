@@ -1,0 +1,31 @@
+{
+ "id": "squarespace",
+ "name": "Squarespace",
+ "kind": "app",
+ "category": "Website builder",
+ "website": "https://www.squarespace.com/",
+ "legacy": {
+  "geophone": "squarespace"
+ },
+ "rules": [
+  {
+   "id": "squarespace:1",
+   "field": "body",
+   "match": "static1\\.squarespace\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "squarespace:2",
+   "field": "header:server",
+   "match": "^Squarespace$",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://www.squarespace.com/ answers server: Squarespace",
+   "examples": [
+    {
+     "value": "Squarespace"
+    }
+   ]
+  }
+ ]
+}

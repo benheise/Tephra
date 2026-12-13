@@ -1,0 +1,27 @@
+{
+ "id": "twisted",
+ "name": "Twisted Web",
+ "vendor": "Twistedmatrix",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:twisted:twisted",
+  "cpe:2.3:a:twistedmatrix:twisted"
+ ],
+ "website": "https://twisted.org/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "twisted"
+ },
+ "rules": [
+  {
+   "id": "twisted:1",
+   "field": "header:server",
+   "match": "^TwistedWeb(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

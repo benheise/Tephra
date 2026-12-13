@@ -1,0 +1,20 @@
+{
+ "id": "svelte",
+ "name": "Svelte",
+ "kind": "app",
+ "category": "JavaScript framework",
+ "website": "https://svelte.dev/",
+ "npm": "svelte",
+ "legacy": {
+  "geophone": "svelte"
+ },
+ "rules": [
+  {
+   "id": "svelte:1",
+   "field": "body",
+   "match": "[\" ]svelte-[a-z0-9]{5,7}[\" ]",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "react-router",
+ "name": "React Router",
+ "vendor": "Shopify",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:shopify:react-router"
+ ],
+ "npm": "react-router",
+ "cdnjs": "react-router",
+ "legacy": {
+  "hinterland": [
+   "React Router"
+  ]
+ },
+ "rules": []
+}

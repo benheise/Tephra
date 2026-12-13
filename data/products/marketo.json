@@ -1,0 +1,19 @@
+{
+ "id": "marketo",
+ "name": "Marketo",
+ "kind": "app",
+ "category": "Marketing",
+ "website": "https://business.adobe.com/products/marketo/adobe-marketo.html",
+ "legacy": {
+  "geophone": "marketo"
+ },
+ "rules": [
+  {
+   "id": "marketo:1",
+   "field": "script",
+   "match": "//munchkin\\.marketo\\.net/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "ad-cs-web-enrollment",
+ "name": "AD CS Web Enrollment",
+ "kind": "app",
+ "category": "Identity provider",
+ "roles": [
+  "idp"
+ ],
+ "legacy": {
+  "hinterland": [
+   "AD CS Web Enrollment"
+  ]
+ },
+ "rules": [
+  {
+   "id": "ad-cs-web-enrollment:1",
+   "field": "title",
+   "match": "Microsoft Active Directory Certificate Services",
+   "confidence": 100,
+   "roles": [
+    "pki-enrollment"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-adcs"
+   ]
+  },
+  {
+   "id": "ad-cs-web-enrollment:2",
+   "field": "location",
+   "match": "(?i)/certsrv",
+   "confidence": 85,
+   "roles": [
+    "pki-enrollment"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:l-certsrv"
+   ]
+  },
+  {
+   "id": "ad-cs-web-enrollment:3",
+   "field": "path:/certsrv/.title",
+   "match": "Microsoft Active Directory Certificate Services",
+   "confidence": 100,
+   "roles": [
+    "pki-enrollment"
+   ],
+   "probe": {
+    "path": "/certsrv/",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-certsrv-t"
+   ]
+  },
+  {
+   "id": "ad-cs-web-enrollment:4",
+   "field": "path:/certsrv/.status",
+   "match": "^401$",
+   "and": [
+    {
+     "field": "status",
+     "match": "^401$",
+     "not": true
+    },
+    {
+     "field": "path:/certsrv/.header:www-authenticate",
+     "match": "^(?:NTLM|Negotiate)"
+    }
+   ],
+   "confidence": 85,
+   "roles": [
+    "pki-enrollment"
+   ],
+   "probe": {
+    "path": "/certsrv/",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-certsrv-401"
+   ]
+  }
+ ]
+}

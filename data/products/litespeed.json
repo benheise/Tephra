@@ -1,0 +1,52 @@
+{
+ "id": "litespeed",
+ "name": "LiteSpeed Web Server",
+ "vendor": "Litespeedtech",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:litespeedtech:litespeed_web_server"
+ ],
+ "website": "https://www.litespeedtech.com/",
+ "legacy": {
+  "geophone": "litespeed",
+  "hinterland": [
+   "LiteSpeed Web Server"
+  ]
+ },
+ "rules": [
+  {
+   "id": "litespeed:1",
+   "field": "header:server",
+   "match": "(?i)^litespeed",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: litespeedtech/openlitespeed (sha256:63d86d6d43ce7d05adb49d23c662636a0dc02b30e89fa55a6e761775e4ccb9bf): GET / on port 8088 answers server: LiteSpeed",
+   "examples": [
+    {
+     "value": "LiteSpeed"
+    }
+   ]
+  },
+  {
+   "id": "litespeed:2",
+   "field": "header:server",
+   "match": "^(?:Open)?LiteSpeed(?:/(?P<v>[0-9.]+))?",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:litespeed"
+   ]
+  },
+  {
+   "id": "litespeed:3",
+   "field": "header:x-litespeed-cache",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:litespeed-cache"
+   ]
+  }
+ ]
+}

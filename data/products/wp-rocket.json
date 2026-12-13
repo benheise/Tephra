@@ -1,0 +1,34 @@
+{
+ "id": "wp-rocket",
+ "name": "WP Rocket",
+ "kind": "app",
+ "category": "CMS",
+ "website": "https://wp-rocket.me/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-rocket"
+ },
+ "rules": [
+  {
+   "id": "wp-rocket:2",
+   "field": "body",
+   "match": "/wp-content/plugins/wp\\-rocket/",
+   "basis": "observed",
+   "evidence": "wp-rocket.me (WP Media's own site, observed 2026-12-12) loads /wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js; WP Media publishes the plugin source as github.com/wp-media/wp-rocket",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"
+    }
+   ]
+  },
+  {
+   "id": "wp-rocket:3",
+   "field": "body",
+   "match": "<!-- This website is like a Rocket, isn\\'t it\\?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

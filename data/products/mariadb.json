@@ -1,0 +1,37 @@
+{
+ "id": "mariadb",
+ "name": "MariaDB",
+ "vendor": "Mariadb",
+ "kind": "app",
+ "category": "Database",
+ "roles": [
+  "data-store"
+ ],
+ "cpe": [
+  "cpe:2.3:a:mariadb:mariadb"
+ ],
+ "legacy": {
+  "hinterland": [
+   "MariaDB"
+  ]
+ },
+ "rules": [
+  {
+   "id": "mariadb:1",
+   "field": "banner.mysql",
+   "match": "^(?:5\\.5\\.5-)?(?P<v>[0-9.]+)-MariaDB",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "5.5.5-10.6.12-MariaDB-0ubuntu0.22.04.1",
+     "version": "10.6.12"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:bn-mariadb"
+   ]
+  }
+ ]
+}

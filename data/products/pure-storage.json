@@ -1,0 +1,31 @@
+{
+ "id": "pure-storage",
+ "name": "Pure Storage",
+ "kind": "app",
+ "category": "Storage appliance",
+ "roles": [
+  "storage"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Pure Storage"
+  ]
+ },
+ "rules": [
+  {
+   "id": "pure-storage:1",
+   "field": "title",
+   "match": "Pure Storage",
+   "confidence": 85,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-pure"
+   ]
+  }
+ ]
+}

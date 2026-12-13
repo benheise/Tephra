@@ -1,0 +1,33 @@
+{
+ "id": "yii",
+ "name": "Yii",
+ "vendor": "Yiiframework",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:yiiframework:yii"
+ ],
+ "website": "https://www.yiiframework.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "yii"
+ },
+ "rules": [
+  {
+   "id": "yii:1",
+   "field": "cookie",
+   "match": "^YII_CSRF_TOKEN$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "yii:2",
+   "field": "body",
+   "match": "<meta name=\"csrf-param\" content=\"_csrf\">",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

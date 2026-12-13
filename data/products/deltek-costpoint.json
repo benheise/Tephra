@@ -1,0 +1,126 @@
+{
+ "id": "deltek-costpoint",
+ "name": "Deltek Costpoint",
+ "vendor": "Deltek",
+ "kind": "app",
+ "category": "ERP",
+ "legacy": {
+  "identify_paths": [
+   "costpoint-cpweb",
+   "costpoint-weblogic-root",
+   "costpoint-legacy",
+   "costpoint-mobile-te"
+  ]
+ },
+ "rules": [
+  {
+   "id": "deltek-costpoint:1",
+   "field": "path:/cpweb/.body",
+   "match": "Costpoint",
+   "and": [
+    {
+     "field": "path:/cpweb/.body",
+     "match": "Deltek"
+    },
+    {
+     "field": "path:/cpweb/.status",
+     "match": "^(?:200|302)$"
+    }
+   ],
+   "probe": {
+    "path": "/cpweb/",
+    "when": "identify",
+    "ports_hint": [
+     80,
+     443,
+     7009
+    ]
+   },
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://learning.deltek.com/bundle/Costpoint_8.2_New_Installation_for_Microsoft_SQL_Server/page/costpoint_8_2_initial_log_in_configuration.html",
+   "legacy": [
+    "identify-paths:costpoint-cpweb"
+   ]
+  },
+  {
+   "id": "deltek-costpoint:2",
+   "field": "path:/.body",
+   "match": "Costpoint",
+   "and": [
+    {
+     "field": "path:/.body",
+     "match": "Deltek"
+    },
+    {
+     "field": "path:/.status",
+     "match": "^(?:200|302)$"
+    }
+   ],
+   "probe": {
+    "path": "/",
+    "when": "identify",
+    "ports_hint": [
+     7009
+    ]
+   },
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://learning.deltek.com/bundle/Costpoint_8.2_New_Installation_for_Microsoft_SQL_Server/page/costpoint_8_2_initial_log_in_configuration.html",
+   "legacy": [
+    "identify-paths:costpoint-weblogic-root"
+   ]
+  },
+  {
+   "id": "deltek-costpoint:3",
+   "field": "path:/costpoint.htm.body",
+   "match": "Costpoint",
+   "and": [
+    {
+     "field": "path:/costpoint.htm.status",
+     "match": "^(?:200)$"
+    }
+   ],
+   "probe": {
+    "path": "/costpoint.htm",
+    "when": "identify",
+    "ports_hint": [
+     80,
+     443
+    ]
+   },
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://help.deltek.com/Products/Costpoint/6.1%20(SP2)/GA/Web/csba_docs/july_2005_login_screen.htm",
+   "legacy": [
+    "identify-paths:costpoint-legacy"
+   ]
+  },
+  {
+   "id": "deltek-costpoint:4",
+   "field": "path:/DeltekTouch/Costpoint/TE.body",
+   "match": "(?i)Deltek",
+   "and": [
+    {
+     "field": "path:/DeltekTouch/Costpoint/TE.status",
+     "match": "^(?:200|302)$"
+    }
+   ],
+   "probe": {
+    "path": "/DeltekTouch/Costpoint/TE",
+    "when": "identify",
+    "follow_redirects": 1,
+    "ports_hint": [
+     80,
+     443
+    ]
+   },
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://help.deltek.com/product/Costpoint/Mobile/TimeandExpenseUserGuideiOS/Log_Into_Costpoint_Mobile_TE.html Opt-in (unverified) since 2026-12-12: its pattern, Deltek, is part of the probe path, so a page that names the requested path matches it (side-by-side run, catch-all applications); it needs a product-specific marker from primary evidence before it runs by default.",
+   "legacy": [
+    "identify-paths:costpoint-mobile-te"
+   ]
+  }
+ ]
+}

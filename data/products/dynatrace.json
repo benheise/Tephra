@@ -1,0 +1,36 @@
+{
+ "id": "dynatrace",
+ "name": "Dynatrace",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "website": "https://www.dynatrace.com/",
+ "legacy": {
+  "geophone": "dynatrace"
+ },
+ "rules": [
+  {
+   "id": "dynatrace:1",
+   "field": "script",
+   "match": "//js-cdn\\.dynatrace\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "dynatrace:2",
+   "field": "script",
+   "match": "/ruxitagentjs_",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "dynatrace:3",
+   "field": "cookie",
+   "match": "^dtCookie$|^rxVisitor$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

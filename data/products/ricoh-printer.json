@@ -1,0 +1,28 @@
+{
+ "id": "ricoh-printer",
+ "name": "Ricoh printer",
+ "kind": "hw",
+ "category": "Printing",
+ "roles": [
+  "embedded-device"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Ricoh printer"
+  ]
+ },
+ "rules": [
+  {
+   "id": "ricoh-printer:1",
+   "field": "title",
+   "match": "Web Image Monitor",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-ricoh"
+   ]
+  }
+ ]
+}

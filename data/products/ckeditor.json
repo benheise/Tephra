@@ -1,0 +1,38 @@
+{
+ "id": "ckeditor",
+ "name": "CKEditor",
+ "vendor": "Ckeditor",
+ "kind": "app",
+ "category": "Rich text editor",
+ "cpe": [
+  "cpe:2.3:a:ckeditor:ckeditor"
+ ],
+ "website": "https://ckeditor.com/",
+ "npm": "ckeditor4",
+ "legacy": {
+  "geophone": "ckeditor"
+ },
+ "rules": [
+  {
+   "id": "ckeditor:1",
+   "field": "js",
+   "match": "CKEDITOR\\.version=\"(?P<v>4\\.[0-9]+\\.[0-9]+)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "ckeditor:2",
+   "field": "js",
+   "match": "version:\"(?P<v>4\\.[0-9]+\\.[0-9]+)(?:-lts)?(?: \\([^)]*\\))?\",revision:\"",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "ckeditor:3",
+   "field": "script",
+   "match": "/ckeditor(?:5)?(?:[./][^\"]*)?\\.js",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

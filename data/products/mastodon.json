@@ -1,0 +1,53 @@
+{
+ "id": "mastodon",
+ "name": "Mastodon",
+ "vendor": "Joinmastodon",
+ "kind": "app",
+ "category": "Collaboration",
+ "cpe": [
+  "cpe:2.3:a:joinmastodon:mastodon"
+ ],
+ "website": "https://joinmastodon.org/",
+ "implies": [
+  "rails"
+ ],
+ "legacy": {
+  "geophone": "mastodon",
+  "hinterland": [
+   "Mastodon"
+  ]
+ },
+ "rules": [
+  {
+   "id": "mastodon:1",
+   "field": "cookie",
+   "match": "^_mastodon_session$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "mastodon:2",
+   "field": "body",
+   "match": "<div id=\"mastodon\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "mastodon:3",
+   "field": "body",
+   "match": "<script id=\"initial-state\" type=\"application/json\">\\{\"meta\":\\{[^<]*?\"version\":\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)[\"+]",
+   "version_only": true,
+   "basis": "source",
+   "evidence": "mastodon app/helpers/application_helper.rb render_initial_state (<script id=\"initial-state\" type=\"application/json\">) with app/serializers/initial_state_serializer.rb meta.version = Mastodon::Version (pre-releases \"-beta.1\" are not matched, build metadata \"+...\" is) (Hinterland v:mastodon, lookahead rewritten for RE2)",
+   "examples": [
+    {
+     "value": "<script id=\"initial-state\" type=\"application/json\">{\"meta\":{\"access_token\":null,\"activity_api_enabled\":true,\"admin\":null,\"domain\":\"social.example.org\",\"trends_enabled\":true,\"version\":\"4.3.1\"}}</script>",
+     "version": "4.3.1"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:mastodon"
+   ]
+  }
+ ]
+}

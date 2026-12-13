@@ -1,0 +1,31 @@
+{
+ "id": "librenms",
+ "name": "LibreNMS",
+ "vendor": "Librenms",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:librenms:librenms"
+ ],
+ "legacy": {
+  "hinterland": [
+   "LibreNMS"
+  ]
+ },
+ "rules": [
+  {
+   "id": "librenms:1",
+   "field": "title",
+   "match": "\\bLibreNMS\\b",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-librenms"
+   ]
+  }
+ ]
+}

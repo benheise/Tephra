@@ -1,0 +1,84 @@
+{
+ "id": "php",
+ "name": "PHP",
+ "vendor": "PHP",
+ "kind": "app",
+ "category": "Programming language",
+ "cpe": [
+  "cpe:2.3:a:php:php"
+ ],
+ "website": "https://www.php.net/",
+ "eol": "php",
+ "legacy": {
+  "geophone": "php",
+  "hinterland": [
+   "PHP"
+  ]
+ },
+ "rules": [
+  {
+   "id": "php:1",
+   "field": "header:x-powered-by",
+   "match": "(?i)\\bPHP/?(?P<v>[0-9]+(?:\\.[0-9]+)+)?",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "php:2",
+   "field": "header:server",
+   "match": "(?i)\\bPHP/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "php:3",
+   "field": "cookie",
+   "match": "^PHPSESSID$",
+   "basis": "source",
+   "evidence": "github.com/php/php-src at e7ddd3495c7b, ext/session/session.c:1017: STD_PHP_INI_ENTRY(\"session.name\",                 \"PHPSESSID\", PHP_INI_ALL,    OnUpdateName,                 session_name,       php_ps_globals, ps_globals)",
+   "examples": [
+    {
+     "value": "PHPSESSID"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:c-php"
+   ],
+   "confidence": 85
+  },
+  {
+   "id": "php:4",
+   "field": "header:server",
+   "match": "PHP/(?P<v>[0-9.]+)",
+   "confidence": 85,
+   "basis": "source",
+   "evidence": "github.com/php/php-src at e7ddd3495c7b, sapi/apache2handler/sapi_apache2.c:444: ap_add_version_component(p, \"PHP/\" PHP_VERSION); (Apache appends the component to its Server header)",
+   "examples": [
+    {
+     "value": "Apache/2.4.71 (Debian) PHP/8.3.37",
+     "version": "8.3.37"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:php-comp"
+   ]
+  },
+  {
+   "id": "php:5",
+   "field": "header:x-powered-by",
+   "match": "PHP/(?P<v>[0-9.]+)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/adminer@sha256:ca19a3992ca910769482874ddea3420da330232d29b36586ee3a78e0766dbfa5, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-adminer.json)",
+   "examples": [
+    {
+     "value": "PHP/8.6.0",
+     "version": "8.6.0"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:php-xpb"
+   ]
+  }
+ ]
+}

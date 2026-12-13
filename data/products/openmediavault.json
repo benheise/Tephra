@@ -1,0 +1,27 @@
+{
+ "id": "openmediavault",
+ "name": "openmediavault",
+ "vendor": "Openmediavault",
+ "kind": "app",
+ "category": "Storage appliance",
+ "roles": [
+  "storage"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:openmediavault:openmediavault"
+ ],
+ "website": "https://www.openmediavault.org/",
+ "legacy": {
+  "geophone": "openmediavault"
+ },
+ "rules": [
+  {
+   "id": "openmediavault:1",
+   "field": "body",
+   "match": "<title>openmediavault",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

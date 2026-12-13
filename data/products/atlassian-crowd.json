@@ -1,0 +1,47 @@
+{
+ "id": "atlassian-crowd",
+ "name": "Atlassian Crowd",
+ "vendor": "Atlassian",
+ "kind": "app",
+ "category": "Identity provider",
+ "roles": [
+  "idp"
+ ],
+ "cpe": [
+  "cpe:2.3:a:atlassian:crowd"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Atlassian Crowd"
+  ]
+ },
+ "rules": [
+  {
+   "id": "atlassian-crowd:1",
+   "field": "path:/rest/applinks/1.0/manifest.body",
+   "match": "<version>(?P<v>[0-9.]+)</version>",
+   "and": [
+    {
+     "field": "path:/rest/applinks/1.0/manifest.body",
+     "match": "<typeId>crowd</typeId>"
+    }
+   ],
+   "confidence": 100,
+   "probe": {
+    "path": "/rest/applinks/1.0/manifest",
+    "when": "identify"
+   },
+   "basis": "lab",
+   "evidence": "Lab, atlassian/crowd@sha256:8929c91d3c1253e46ada31b84b0f21bfec651c30dea002c263dad795399fa320 (Crowd 8.0.0), product files (the endpoint answers 503 until a licensed setup, which the lab did not complete): crowd-server-8.0.0.jar (sha256 32d21b23…) CrowdHostApplication.getType() returns CrowdApplicationType, and applinks-plugin 12.0.6 defines CrowdApplicationTypeImpl TYPE_ID = new TypeId(\"crowd\"). The manifest format (<typeId>, then <version>) is the bundled applinks plugin's, seen live on Bitbucket 11.0.0 in the lab and on Atlassian's own Jira and Confluence",
+   "examples": [
+    {
+     "value": "<manifest><typeId>crowd</typeId><version>8.0.0</version></manifest>",
+     "version": "8.0.0"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:p-atl-crowd"
+   ]
+  }
+ ]
+}

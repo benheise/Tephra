@@ -1,0 +1,33 @@
+{
+ "id": "youtube-embed",
+ "name": "YouTube embed",
+ "kind": "app",
+ "category": "Video player",
+ "website": "https://developers.google.com/youtube/iframe_api_reference",
+ "legacy": {
+  "geophone": "youtube-embed"
+ },
+ "rules": [
+  {
+   "id": "youtube-embed:1",
+   "field": "script",
+   "match": "//www\\.youtube\\.com/iframe_api",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "youtube-embed:2",
+   "field": "script",
+   "match": "//www\\.youtube\\.com/player_api",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "youtube-embed:3",
+   "field": "body",
+   "match": "<iframe[^>]+src=\"https://www\\.youtube(?:-nocookie)?\\.com/embed/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

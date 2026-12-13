@@ -1,0 +1,31 @@
+{
+ "id": "dell-emc-unisphere",
+ "name": "Dell EMC Unisphere",
+ "kind": "app",
+ "category": "Storage appliance",
+ "roles": [
+  "storage"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Dell EMC Unisphere"
+  ]
+ },
+ "rules": [
+  {
+   "id": "dell-emc-unisphere:1",
+   "field": "title",
+   "match": "\\bUnisphere\\b",
+   "confidence": 85,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-unisphere"
+   ]
+  }
+ ]
+}

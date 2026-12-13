@@ -1,0 +1,62 @@
+{
+ "id": "aspnet-mvc",
+ "name": "ASP.NET MVC",
+ "vendor": "Microsoft",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:microsoft:asp.net_model_view_controller"
+ ],
+ "website": "https://dotnet.microsoft.com/apps/aspnet/mvc",
+ "implies": [
+  "aspnet"
+ ],
+ "legacy": {
+  "geophone": "aspnet-mvc",
+  "hinterland": [
+   "ASP.NET MVC"
+  ]
+ },
+ "rules": [
+  {
+   "id": "aspnet-mvc:1",
+   "field": "header:x-aspnetmvc-version",
+   "match": "(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "aspnet-mvc:2",
+   "field": "header:x-aspnetmvc-version",
+   "match": "(?P<v>[0-9.]+)",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "github.com/aspnet/AspNetWebStack at 6ecc0c49f3aa, src/System.Web.Mvc/MvcHandler.cs:22: public static readonly string MvcVersionHeaderName = \"X-AspNetMvc-Version\"; (MvcHandler adds the header with the MVC assembly version, e.g. 5.2)",
+   "examples": [
+    {
+     "value": "5.2",
+     "version": "5.2"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:aspnetmvc"
+   ]
+  },
+  {
+   "id": "aspnet-mvc:3",
+   "field": "body",
+   "match": "name=\"__RequestVerificationToken\"",
+   "confidence": 70,
+   "basis": "source",
+   "evidence": "github.com/aspnet/AspNetWebStack at 6ecc0c49f3aa, src/System.Web.WebPages/Helpers/AntiForgeryConfig.cs:14: internal const string AntiForgeryTokenFieldName = \"__RequestVerificationToken\";",
+   "examples": [
+    {
+     "value": "<input name=\"__RequestVerificationToken\" type=\"hidden\" value=\"abc\" />"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:body-reqtoken"
+   ]
+  }
+ ]
+}

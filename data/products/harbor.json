@@ -1,0 +1,33 @@
+{
+ "id": "harbor",
+ "name": "Harbor",
+ "vendor": "Linuxfoundation",
+ "kind": "app",
+ "category": "Artifact repository",
+ "roles": [
+  "devops"
+ ],
+ "cpe": [
+  "cpe:2.3:a:linuxfoundation:harbor"
+ ],
+ "website": "https://goharbor.io/",
+ "legacy": {
+  "geophone": "harbor",
+  "hinterland": [
+   "Harbor"
+  ]
+ },
+ "rules": [
+  {
+   "id": "harbor:1",
+   "field": "title",
+   "match": "^Harbor$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "legacy": [
+    "hinterland:b:t-harbor"
+   ],
+   "confidence": 90
+  }
+ ]
+}

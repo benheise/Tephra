@@ -1,0 +1,117 @@
+{
+ "id": "jira",
+ "name": "Jira",
+ "vendor": "Atlassian",
+ "kind": "app",
+ "category": "Issue tracker",
+ "cpe": [
+  "cpe:2.3:a:atlassian:jira",
+  "cpe:2.3:a:atlassian:jira_data_center",
+  "cpe:2.3:a:atlassian:jira_server"
+ ],
+ "website": "https://www.atlassian.com/software/jira",
+ "eol": "jira-software",
+ "implies": [
+  "java"
+ ],
+ "aliases": [
+  "Atlassian Jira"
+ ],
+ "legacy": {
+  "geophone": "jira",
+  "hinterland": [
+   "Atlassian Jira"
+  ]
+ },
+ "rules": [
+  {
+   "id": "jira:1",
+   "field": "meta:application-name",
+   "match": "^JIRA$",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://jira.atlassian.com/secure/Dashboard.jspa (Atlassian's public Jira 10.3.29) has <meta name=\"application-name\" content=\"JIRA\">",
+   "examples": [
+    {
+     "value": "JIRA"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:meta-appname-jira"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "jira:2",
+   "field": "meta:ajs-version-number",
+   "match": "^(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "version_only": true,
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "jira:3",
+   "field": "title",
+   "match": "\\b(?:JIRA|Jira)\\b",
+   "confidence": 75,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-jira"
+   ]
+  },
+  {
+   "id": "jira:4",
+   "field": "body",
+   "match": "data-name=\"jira\" data-version=\"(?P<v>[0-9.]+)\"",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-jira-ver"
+   ]
+  },
+  {
+   "id": "jira:6",
+   "field": "cookie",
+   "match": "^atlassian\\.xsrf\\.token$",
+   "confidence": 80,
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://jira.atlassian.com/ sets the cookie atlassian.xsrf.token=AKVY-YUFR-9LM7-97AB_...",
+   "examples": [
+    {
+     "value": "atlassian.xsrf.token"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:c-jira"
+   ]
+  },
+  {
+   "id": "jira:7",
+   "field": "path:/rest/applinks/1.0/manifest.body",
+   "match": "<version>(?P<v>[0-9.]+)</version>",
+   "and": [
+    {
+     "field": "path:/rest/applinks/1.0/manifest.body",
+     "match": "<typeId>jira</typeId>"
+    }
+   ],
+   "confidence": 100,
+   "probe": {
+    "path": "/rest/applinks/1.0/manifest",
+    "when": "identify"
+   },
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://jira.atlassian.com/rest/applinks/1.0/manifest answers <typeId>jira</typeId> <version>10.3.29</version>",
+   "examples": [
+    {
+     "value": "<manifest><typeId>jira</typeId><version>10.3.29</version></manifest>",
+     "version": "10.3.29"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:p-atl-jira"
+   ]
+  }
+ ]
+}

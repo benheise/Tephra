@@ -1,0 +1,29 @@
+{
+ "id": "greenbone-openvas",
+ "name": "Greenbone/OpenVAS",
+ "kind": "app",
+ "category": "Security",
+ "legacy": {
+  "hinterland": [
+   "Greenbone/OpenVAS"
+  ]
+ },
+ "rules": [
+  {
+   "id": "greenbone-openvas:1",
+   "field": "title",
+   "match": "(?i)^openvas$",
+   "confidence": 90,
+   "basis": "source",
+   "evidence": "github.com/greenbone/gsa at dbf36e93fc24, index.html:7: <title>OPENVAS</title> (the Vite page template); the old pattern's case-sensitive OpenVAS and 'Greenbone Security Assistant' do not match it",
+   "examples": [
+    {
+     "value": "OPENVAS"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:t-gsa"
+   ]
+  }
+ ]
+}

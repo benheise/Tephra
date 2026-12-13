@@ -1,0 +1,19 @@
+{
+ "id": "accessibe",
+ "name": "accessiBe",
+ "kind": "app",
+ "category": "Accessibility",
+ "website": "https://accessibe.com/",
+ "legacy": {
+  "geophone": "accessibe"
+ },
+ "rules": [
+  {
+   "id": "accessibe:1",
+   "field": "script",
+   "match": "//acsbapp\\.com/apps/app/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

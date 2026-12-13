@@ -1,0 +1,44 @@
+{
+ "id": "debian-linux",
+ "name": "Debian Linux",
+ "vendor": "Debian",
+ "kind": "os",
+ "category": "Operating system",
+ "cpe": [
+  "cpe:2.3:o:debian:debian_linux"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Debian Linux"
+  ]
+ },
+ "rules": [
+  {
+   "id": "debian-linux:1",
+   "field": "header:server",
+   "match": "\\(Debian\\)",
+   "confidence": 70,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:os-debian"
+   ]
+  },
+  {
+   "id": "debian-linux:2",
+   "field": "title",
+   "match": "^Apache2 Debian Default Page",
+   "confidence": 70,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: debian@sha256:a32b8984739287d78c4783b0825bdaaad187d157b16a98e0c0c5e5f2675d81fa (debian:stable) with the apache2 package (Apache/2.4.72 (Debian)): GET / has <title>Apache2 Debian Default Page: It works</title>",
+   "examples": [
+    {
+     "value": "Apache2 Debian Default Page: It works"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:t-apache-default"
+   ]
+  }
+ ]
+}

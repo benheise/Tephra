@@ -1,0 +1,60 @@
+{
+ "id": "openresty",
+ "name": "OpenResty",
+ "vendor": "Openresty",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:openresty:openresty"
+ ],
+ "website": "https://openresty.org/",
+ "implies": [
+  "nginx"
+ ],
+ "legacy": {
+  "geophone": "openresty",
+  "hinterland": [
+   "OpenResty"
+  ]
+ },
+ "rules": [
+  {
+   "id": "openresty:1",
+   "field": "header:server",
+   "match": "(?i)^openresty(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "openresty:2",
+   "field": "header:server",
+   "match": "^openresty(?:/(?P<v>[0-9.]+))?",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/openresty/openresty@sha256:8994aa2aaab5f52fe4de69264af620b4b5da47dfd418e862bbcd931e11a60e83, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-openresty.json)",
+   "examples": [
+    {
+     "value": "openresty/1.31.9.1",
+     "version": "1.31.9.1"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:openresty"
+   ]
+  },
+  {
+   "id": "openresty:3",
+   "field": "title",
+   "match": "^Welcome to OpenResty!?$",
+   "confidence": 90,
+   "tags": [
+    "default-page"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-openresty-default"
+   ]
+  }
+ ]
+}

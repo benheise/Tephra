@@ -1,0 +1,65 @@
+# The overlap check (CLEAN-ROOM.md, section 5), apart from authoring: it fetches the upstream fingerprint sets
+# and compares Tephra's patterns with them. Its log and report name Tephra rule IDs and upstream files only.
+# Authors read the result, never the upstream data.
+name: Overlap
+
+on:
+  pull_request:
+    paths: ['data/**', 'dist/**', 'tools/overlap/**']
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  # The commits of the first run (2026-12-12). Move a pin forward in its own pull request, so a change in the
+  # findings shows whether it came from Tephra or from upstream.
+  WEBAPPANALYZER_REF: 64231c071c49ece0314dfe2de86eea20befd00c2
+  RECOG_REF: f1191e24332c51d6a3d98457f64fba8dec340784
+  FINGERPRINTX_REF: 48019490954a735898405a4aa304067a18d8ee7b
+  NUCLEI_REF: b26700ffefd642a4934a70c309169b2db02bcd49
+  WHATWEB_REF: d279d93042d034f3fd29d5a893d44ccc0595d3f8
+
+jobs:
+  overlap:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Fetch the upstream sets (outside the workspace)
+        run: |
+          u="$RUNNER_TEMP/upstream"; mkdir -p "$u"
+          fetch() { git init -q "$u/$1" && git -C "$u/$1" fetch -q --depth 1 "https://github.com/$2" "$3" && git -C "$u/$1" checkout -q FETCH_HEAD; echo "$1 $2 $(git -C "$u/$1" rev-parse HEAD)"; }
+          fetch webappanalyzer enthec/webappanalyzer "$WEBAPPANALYZER_REF"
+          fetch recog rapid7/recog "$RECOG_REF"
+          fetch fingerprintx praetorian-inc/fingerprintx "$FINGERPRINTX_REF"
+          fetch nuclei projectdiscovery/nuclei-templates "$NUCLEI_REF"
+          fetch whatweb urbanadventurer/WhatWeb "$WHATWEB_REF"
+      - name: Compare
+        run: |
+          u="$RUNNER_TEMP/upstream"
+          python3 tools/overlap/check.py --library dist/tephra.json --json "$RUNNER_TEMP/overlap.json" \
+            --webappanalyzer "$u/webappanalyzer" --recog "$u/recog" --go-source "$u/fingerprintx" \
+            --nuclei "$u/nuclei" --whatweb "$u/whatweb"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: overlap-report
+          path: ${{ runner.temp }}/overlap.json
+      - name: Coverage checklist (names and categories only, CLEAN-ROOM.md section 1)
+        if: always()
+        run: |
+          u="$RUNNER_TEMP/upstream"
+          python3 tools/overlap/checklist.py --library dist/tephra.json --data data/products \
+            --webappanalyzer "$u/webappanalyzer" --recog "$u/recog" --fingerprintx "$u/fingerprintx" \
+            --nuclei "$u/nuclei" --whatweb "$u/whatweb" --json "$RUNNER_TEMP/checklist.json" --md "$RUNNER_TEMP/checklist.md"
+          cat "$RUNNER_TEMP/checklist.md" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: coverage-checklist
+          path: |
+            ${{ runner.temp }}/checklist.json
+            ${{ runner.temp }}/checklist.md

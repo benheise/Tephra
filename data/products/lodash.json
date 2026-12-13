@@ -1,0 +1,76 @@
+{
+ "id": "lodash",
+ "name": "Lodash",
+ "vendor": "Lodash",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:lodash:lodash"
+ ],
+ "website": "https://lodash.com/",
+ "npm": "lodash",
+ "cdnjs": "lodash.js",
+ "legacy": {
+  "geophone": "lodash",
+  "hinterland": [
+   "Lodash"
+  ]
+ },
+ "rules": [
+  {
+   "id": "lodash:1",
+   "field": "js",
+   "match": "@license[\\t\\n\\f\\r ]+\\*?[\\t\\n\\f\\r ]*Lodash",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "lodash:2",
+   "field": "js",
+   "match": "=\"(?P<v>4\\.[0-9]+\\.[0-9]+)\",[0-9A-Za-z_$]+=200,[0-9A-Za-z_$]+=\"Unsupported core-js use",
+   "version_only": true,
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "lodash:3",
+   "field": "js",
+   "match": "var VERSION = '(?P<v>4\\.[0-9]+\\.[0-9]+)';",
+   "version_only": true,
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "lodash:4",
+   "field": "js",
+   "match": "\\.VERSION=\"(?P<v>4\\.[0-9]+\\.[0-9]+)\",[0-9A-Za-z_$]+\\(\"bind bindKey curry",
+   "version_only": true,
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "lodash:5",
+   "field": "script",
+   "match": "/lodash(?:\\.js)?/(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/lodash(?:\\.min)?\\.js",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "lodash:7",
+   "field": "script",
+   "match": "(?i)(?:^|/)(?:lodash)[.-](?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:[.-]min)?\\.js(?:[?#]|$)",
+   "version_only": true,
+   "basis": "docs",
+   "evidence": "release in the library file name (lodash-x.y.z[.min].js) (Hinterland v:file-lodash)",
+   "examples": [
+    {
+     "value": "/static/js/lodash-4.17.20.min.js",
+     "version": "4.17.20"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:file-lodash"
+   ]
+  }
+ ]
+}

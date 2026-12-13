@@ -1,0 +1,46 @@
+{
+ "id": "node-red",
+ "name": "Node-RED",
+ "vendor": "Nodered",
+ "kind": "app",
+ "category": "Workflow automation",
+ "roles": [
+  "devops"
+ ],
+ "cpe": [
+  "cpe:2.3:a:nodered:node-red"
+ ],
+ "website": "https://nodered.org/",
+ "implies": [
+  "nodejs"
+ ],
+ "legacy": {
+  "geophone": "node-red",
+  "hinterland": [
+   "Node-RED"
+  ]
+ },
+ "rules": [
+  {
+   "id": "node-red:1",
+   "field": "title",
+   "match": "^Node-RED$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "node-red:2",
+   "field": "title",
+   "match": "^Node-RED",
+   "confidence": 90,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-nodered"
+   ]
+  }
+ ]
+}

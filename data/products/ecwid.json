@@ -1,0 +1,24 @@
+{
+ "id": "ecwid",
+ "name": "Ecwid",
+ "kind": "app",
+ "category": "E-commerce",
+ "website": "https://www.ecwid.com/",
+ "legacy": {
+  "geophone": "ecwid"
+ },
+ "rules": [
+  {
+   "id": "ecwid:1",
+   "field": "script",
+   "match": "//app\\.ecwid\\.com/script\\.js",
+   "basis": "docs",
+   "evidence": "Ecwid developer docs, 'Dynamic loading for storefront widget' (docs.ecwid.com/api-reference/rest-api/storefront-widget-details/dynamic-loading-for-storefront-widget): script.src = 'https://app.ecwid.com/script.js?1003' (1003 is the demo store ID)",
+   "examples": [
+    {
+     "value": "https://app.ecwid.com/script.js?1003"
+    }
+   ]
+  }
+ ]
+}

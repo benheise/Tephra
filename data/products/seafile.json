@@ -1,0 +1,33 @@
+{
+ "id": "seafile",
+ "name": "Seafile",
+ "vendor": "Seafile",
+ "kind": "app",
+ "category": "File sharing",
+ "roles": [
+  "file-sharing"
+ ],
+ "cpe": [
+  "cpe:2.3:a:seafile:seafile_server"
+ ],
+ "website": "https://www.seafile.com/",
+ "legacy": {
+  "geophone": "seafile"
+ },
+ "rules": [
+  {
+   "id": "seafile:1",
+   "field": "title",
+   "match": "^.*Seafile$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "seafile:2",
+   "field": "cookie",
+   "match": "^sfcsrftoken$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

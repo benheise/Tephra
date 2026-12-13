@@ -1,0 +1,22 @@
+{
+ "id": "perl-dancer",
+ "name": "Dancer",
+ "kind": "app",
+ "category": "Web framework",
+ "website": "https://perldancer.org/",
+ "implies": [
+  "perl"
+ ],
+ "legacy": {
+  "geophone": "perl-dancer"
+ },
+ "rules": [
+  {
+   "id": "perl-dancer:1",
+   "field": "header:x-powered-by",
+   "match": "^Perl Dancer(?:2)?(?: (?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

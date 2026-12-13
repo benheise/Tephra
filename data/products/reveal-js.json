@@ -1,0 +1,18 @@
+{
+ "id": "reveal-js",
+ "name": "Reveal.js",
+ "vendor": "Revealjs",
+ "kind": "app",
+ "category": "Unclassified",
+ "cpe": [
+  "cpe:2.3:a:revealjs:reveal.js"
+ ],
+ "npm": "reveal.js",
+ "cdnjs": "reveal.js",
+ "legacy": {
+  "hinterland": [
+   "Reveal.js"
+  ]
+ },
+ "rules": []
+}

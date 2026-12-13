@@ -1,0 +1,31 @@
+{
+ "id": "launchdarkly",
+ "name": "LaunchDarkly",
+ "kind": "app",
+ "category": "Feature flags",
+ "website": "https://launchdarkly.com/",
+ "legacy": {
+  "geophone": "launchdarkly"
+ },
+ "rules": [
+  {
+   "id": "launchdarkly:1",
+   "field": "script",
+   "match": "//unpkg\\.com/launchdarkly-js-client-sdk",
+   "basis": "docs",
+   "evidence": "LaunchDarkly docs, 'Using LaunchDarkly with Salesforce Lightning Web Components' (launchdarkly.com/docs/guides/sdk/lightning-web-components): download the SDK from https://unpkg.com/launchdarkly-js-client-sdk@<VERSION>/dist/ldclient.min.js; the JavaScript SDK reference names launchdarkly-js-client-sdk as the pre-4.x package and documents the script-tag method",
+   "examples": [
+    {
+     "value": "https://unpkg.com/launchdarkly-js-client-sdk@3.8.1/dist/ldclient.min.js"
+    }
+   ]
+  },
+  {
+   "id": "launchdarkly:2",
+   "field": "body",
+   "match": "//(?:app|clientsdk|events)\\.launchdarkly\\.com",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

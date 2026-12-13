@@ -1,0 +1,16 @@
+{
+ "id": "nodejs",
+ "name": "Node.js",
+ "vendor": "Node.js",
+ "kind": "app",
+ "category": "Runtime",
+ "cpe": [
+  "cpe:2.3:a:nodejs:node.js"
+ ],
+ "website": "https://nodejs.org/",
+ "eol": "nodejs",
+ "legacy": {
+  "geophone": "nodejs"
+ },
+ "rules": []
+}

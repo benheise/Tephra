@@ -1,0 +1,50 @@
+{
+ "name": "geophone-npm-foundation-sites-6.9.0-foundation_min_js",
+ "source": "Geophone sidecar/fingerprints/corpus/npm/foundation-sites-6.9.0-foundation_min_js.json: npm:foundation-sites@6.9.0 dist/js/foundation.min.js, captured 2026-12-11",
+ "notes": "Excerpt of a file published on npm; package licence: MIT.",
+ "options": {},
+ "http": {
+  "url": "https://static.example/foundation.min.js",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "application/javascript"
+   ]
+  ],
+  "body": "((t,e)=>{if(\"object\"==typeof exports&&\"object\"==typeof module)module.exports=e(require(\"jquery\"));else if(\"function\"==typeof define&&define.amd)define([\"jquery\"],e);else{var n,i=\"object\"==typeof exports?e(require(\"jquery\")):e(t.jQuery);for(n in i)(\"object\"==typeof exports?exports:t)[n]=i[n]}})(self,function(M){return D={\"./js/foundation.abide.js\":function(t,e,n){n.r(e),n.d(e,{Abide:function(){return i}});var e=n(\"jquery\"),c=n.n(e),e=n(\"./js/foundation.core.plugin.js\"),r=n(\"./js/foundation.core.utils.js\");function o(t){return(o=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&\"function\"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?\"symbol\":typeof t})(t)}function s(t,e){for(var n=0;n<e.length;n++){var i=e[n];i.enumerable=i.enumerable||!1,i.configurable=!0,\"value\"in i&&(i.writable=!0),Object.defineProperty(t,(t=>(t=((t,e)=>{if(\"object\"!=o(t)||!t)return t;var n=t[Symbol.toPrimitive];if(void 0===n)return(\"string\"===e?String:Number)(t);if(\"object\"!=o(n=n.call(t,e||\"default\")))return n;throw new TypeError(\"@@toPrimitive must return a primitive value.\")})(t,\"string\"),\"symbol\"==o(t)?t:t+\"\"))(i.key),i)}}function a(t,e,n){e=u(e);var i=t,e=l()?Reflect.construct(e,n||[],u(t).constructor):e.apply(t,n);if(!e||\"object\"!=o(e)&&\"function\"!=typeof e){if(void 0!==e)throw new TypeError(\"Derived constructors may only return object or undefined\");if(void 0===(e=i))throw new ReferenceError(\"this hasn't been initialised - s\n/* … */\n{n.r(e),n.d(e,{Foundation:function(){return l}});var e=n(\"jquery\"),r=n.n(e),i=n(\"./js/foundation.core.utils.js\"),s=n(\"./js/foundation.util.mediaQuery.js\");function a(t){return(a=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&\"function\"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?\"symbol\":typeof t})(t)}var l={version:\"6.9.0\",_plugins:{},_uuids:[],plugin:function(t,e){var e=e||f(t),n=h(e);this._plugins[n]=this[e]=t},registerPlugin:function(t,e){e=e?h(e):f(t.constructor).toLowerCase();t.uuid=(0,i.GetYoDigits)(6,e),t.$element.attr(\"data-\".concat(e))||t.$element.attr(\"data-\".concat(e),t.uuid),t.$element.data(\"zfPlugin\")||t.$element.data(\"zfPlugin\",t),t.$element.trigger(\"init.zf.\".concat(e)),this._uuids.push(t.uuid)},unr"
+ },
+ "require": {
+  "foundation": "6.9.0"
+ },
+ "extracted": {
+  "header:content-type": [
+   "application/javascript"
+  ],
+  "script": [
+   "https://static.example/foundation.min.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://static.example/foundation.min.js"
+  ]
+ },
+ "expect": [
+  {
+   "product": "foundation",
+   "version": "6.9.0",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "foundation:1",
+    "foundation:2"
+   ]
+  }
+ ]
+}

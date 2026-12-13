@@ -1,0 +1,28 @@
+{
+ "id": "marked",
+ "name": "Marked",
+ "vendor": "Marked Project",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:marked_project:marked"
+ ],
+ "website": "https://marked.js.org/",
+ "npm": "marked",
+ "cdnjs": "marked",
+ "legacy": {
+  "geophone": "marked",
+  "hinterland": [
+   "Marked"
+  ]
+ },
+ "rules": [
+  {
+   "id": "marked:1",
+   "field": "js",
+   "match": "\\* marked v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) - a markdown parser",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

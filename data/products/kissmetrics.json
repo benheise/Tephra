@@ -1,0 +1,19 @@
+{
+ "id": "kissmetrics",
+ "name": "Kissmetrics",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://www.kissmetrics.io/",
+ "legacy": {
+  "geophone": "kissmetrics"
+ },
+ "rules": [
+  {
+   "id": "kissmetrics:1",
+   "field": "script",
+   "match": "//(?:i|scripts)\\.kissmetrics\\.(?:com|io)/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

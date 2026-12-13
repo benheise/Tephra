@@ -1,0 +1,23 @@
+{
+ "id": "hhvm",
+ "name": "HHVM",
+ "vendor": "Facebook",
+ "kind": "app",
+ "category": "Runtime",
+ "cpe": [
+  "cpe:2.3:a:facebook:hhvm"
+ ],
+ "website": "https://hhvm.com/",
+ "legacy": {
+  "geophone": "hhvm"
+ },
+ "rules": [
+  {
+   "id": "hhvm:1",
+   "field": "header:x-powered-by",
+   "match": "^HHVM/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "crisp",
+ "name": "Crisp",
+ "kind": "app",
+ "category": "Live chat",
+ "website": "https://crisp.chat/",
+ "legacy": {
+  "geophone": "crisp"
+ },
+ "rules": [
+  {
+   "id": "crisp:1",
+   "field": "script",
+   "match": "//client\\.crisp\\.chat/l\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

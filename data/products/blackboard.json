@@ -1,0 +1,26 @@
+{
+ "id": "blackboard",
+ "name": "Blackboard Learn",
+ "kind": "app",
+ "category": "Learning management",
+ "website": "https://www.anthology.com/products/teaching-and-learning/learning-effectiveness/blackboard-learn",
+ "legacy": {
+  "geophone": "blackboard"
+ },
+ "rules": [
+  {
+   "id": "blackboard:1",
+   "field": "cookie",
+   "match": "^BbRouter$|^s_session_id$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "blackboard:2",
+   "field": "url",
+   "match": "/webapps/login/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

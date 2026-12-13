@@ -1,0 +1,51 @@
+[
+ {"id": "alpha", "name": "Alpha Server", "vendor": "Example", "kind": "app", "category": "Web server",
+  "cpe": ["cpe:2.3:a:example:alpha"], "implies": ["beta"], "rules": [
+  {"id": "alpha:1", "field": "header:server", "match": "^Alpha/(?P<v>[0-9]+(?:\\.[0-9]+)*)", "confidence": 90, "basis": "docs", "evidence": "engine test",
+   "examples": [{"value": "Alpha/2.4 (Unix)", "version": "2.4"}]},
+  {"id": "alpha:2", "field": "header:x-alpha", "basis": "docs", "evidence": "engine test"},
+  {"id": "alpha:3", "field": "body", "match": "(?m)^alpha-build (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)$", "version_only": true, "basis": "docs", "evidence": "engine test"},
+  {"id": "alpha:4", "field": "meta:generator", "match": "(?i)^alpha cms", "confidence": 70, "basis": "docs", "evidence": "engine test"}]},
+ {"id": "beta", "name": "Beta Runtime", "vendor": "Example", "kind": "app", "category": "Runtime", "implies": ["gamma"], "rules": [
+  {"id": "beta:1", "field": "header:x-beta-version", "match": "^(?P<v>[0-9]+\\.[0-9]+)$", "version_only": true, "basis": "docs", "evidence": "engine test"}]},
+ {"id": "gamma", "name": "Gamma OS", "vendor": "Example", "kind": "os", "category": "Operating system", "rules": [
+  {"id": "gamma:1", "field": "banner.ssh", "match": "Gamma", "confidence": 60, "basis": "docs", "evidence": "engine test"}]},
+ {"id": "delta", "name": "Delta Panel", "vendor": "Example", "kind": "app", "category": "Hosting panel", "roles": ["mgmt"], "excludes": ["epsilon"], "rules": [
+  {"id": "delta:1", "field": "title", "match": "^Delta Panel$", "tags": ["default-page"], "basis": "docs", "evidence": "engine test"},
+  {"id": "delta:2", "field": "cookie", "match": "^DELTASESS$", "roles": ["api-docs"], "basis": "docs", "evidence": "engine test",
+   "and": [{"field": "header:x-frame-options", "match": "(?i)^sameorigin$"}, {"field": "header:x-delta-debug", "not": true}]}]},
+ {"id": "epsilon", "name": "Epsilon", "vendor": "Example", "kind": "app", "category": "Web application", "rules": [
+  {"id": "epsilon:1", "field": "title", "match": "Panel", "confidence": 50, "basis": "docs", "evidence": "engine test"}]},
+ {"id": "zeta", "name": "Zeta Plugin", "vendor": "Example", "kind": "app", "category": "Library", "requires": ["alpha"], "rules": [
+  {"id": "zeta:1", "field": "script", "match": "/zeta\\.js$", "basis": "docs", "evidence": "engine test"}]},
+ {"id": "eta", "name": "Eta Daemon", "vendor": "Example", "kind": "app", "category": "Remote access", "rules": [
+  {"id": "eta:1", "field": "banner", "match": "^ETA ready", "ports": [2323], "basis": "docs", "evidence": "engine test"}]},
+ {"id": "theta", "name": "Theta Mail", "vendor": "Example", "kind": "app", "category": "Webmail", "rules": [
+  {"id": "theta:1", "field": "body", "match": "thetaver=(?P<a>[1-9][0-9]?)(?P<b>[0-9]{2})(?P<c>[0-9]{2})[^0-9]", "version": "{a}.{b|int}.{c|int}", "basis": "docs", "evidence": "engine test",
+   "examples": [{"value": "thetaver=10620;", "version": "1.6.20"}, {"value": "thetaver=20005x", "version": "2.0.5"}]}]},
+ {"id": "iota", "name": "Iota", "vendor": "Example", "kind": "app", "category": "Workflow automation", "rules": [
+  {"id": "iota:1", "field": "meta:iota-config", "decode": "base64", "match": "\"release\":\"iota@(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\"", "basis": "docs", "evidence": "engine test"}]},
+ {"id": "kappa", "name": "Kappa Console", "vendor": "Example", "kind": "app", "category": "IT management", "rules": [
+  {"id": "kappa:1", "field": "path:/kappa/status.body", "match": "\"kappa\":true", "unverified": true, "basis": "docs", "evidence": "engine test",
+   "and": [{"field": "path:/kappa/status.status", "match": "^200$"}], "probe": {"path": "/kappa/status", "when": "identify"}},
+  {"id": "kappa:2", "field": "path:/kappa/status.header:x-kappa-version", "match": "^(?P<v>[0-9.]+)$", "version_only": true, "unverified": true,
+   "basis": "docs", "evidence": "engine test", "probe": {"path": "/kappa/status", "when": "identify"}}]},
+ {"id": "lambda", "name": "Lambda", "vendor": "Example", "kind": "app", "category": "Application server", "rules": [
+  {"id": "lambda:1", "field": "header:x-lambda", "match": "^lambda/(?P<v>[0-9]+)$", "basis": "docs", "evidence": "engine test"},
+  {"id": "lambda:2", "field": "body", "match": "lambda-version: (?P<v>[0-9][0-9.]*)", "version_only": true, "basis": "docs", "evidence": "engine test"},
+  {"id": "lambda:3", "field": "favicon.md5", "match": "^0123456789abcdef0123456789abcdef$", "version": "2.0+", "basis": "docs", "evidence": "engine test"},
+  {"id": "lambda:4", "field": "header:x-lambda-alt", "match": "^lambda/(?P<v>[0-9.]+)$", "basis": "docs", "evidence": "engine test"}]},
+ {"id": "mu", "name": "Mu OS", "vendor": "Example", "kind": "os", "category": "Operating system", "cpe": ["cpe:2.3:o:example:mu"], "rules": [
+  {"id": "mu:1", "field": "snmp.sysdescr", "match": "Mu Software, Version (?P<v>[0-9]+\\.[0-9]+\\([0-9]+\\)[A-Z0-9]*)", "basis": "docs", "evidence": "engine test"}]},
+ {"id": "nu", "name": "Nu Server", "vendor": "Example", "kind": "app", "category": "Web server", "rules": [
+  {"id": "nu:1", "field": "body", "match": "(?i)\\bnuserver\\b", "basis": "docs", "evidence": "engine test"}]},
+ {"id": "omicron", "name": "Omicron", "vendor": "Example", "kind": "app", "category": "Web application", "rules": [
+  {"id": "omicron:1", "field": "header:x-omicron", "match": "^omicron (?P<v>.+)$", "basis": "docs", "evidence": "engine test"}]},
+ {"id": "pi", "name": "Directory listing", "kind": "condition", "category": "Condition", "rules": [
+  {"id": "pi:1", "field": "title", "match": "^Index of /", "basis": "docs", "evidence": "engine test"}]},
+ {"id": "rho", "name": "Rho", "vendor": "Example", "kind": "app", "category": "CSS framework", "rules": [
+  {"id": "rho:1", "field": "link", "match": "/rho/(?P<v>[0-9]+\\.[0-9]+)/rho\\.css$", "basis": "docs", "evidence": "engine test"},
+  {"id": "rho:2", "field": "cookie:rho_session", "match": "^r1\\.", "basis": "docs", "evidence": "engine test"}]},
+ {"id": "xi", "name": "Xi Library", "vendor": "Example", "kind": "app", "category": "JavaScript library", "npm": "xi-lib", "cpe": ["cpe:2.3:a:example:xi_lib"], "rules": [
+  {"id": "xi:1", "field": "js", "match": "/\\*! xi-lib v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)", "basis": "docs", "evidence": "engine test"}]}
+]

@@ -1,0 +1,19 @@
+{
+ "id": "helpscout",
+ "name": "Help Scout Beacon",
+ "kind": "app",
+ "category": "Customer support",
+ "website": "https://www.helpscout.com/",
+ "legacy": {
+  "geophone": "helpscout"
+ },
+ "rules": [
+  {
+   "id": "helpscout:1",
+   "field": "script",
+   "match": "//beacon-v2\\.helpscout\\.net",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

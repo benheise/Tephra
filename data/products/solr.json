@@ -1,0 +1,74 @@
+{
+ "id": "solr",
+ "name": "Apache Solr",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "Search engine",
+ "roles": [
+  "data-store"
+ ],
+ "cpe": [
+  "cpe:2.3:a:apache:solr"
+ ],
+ "website": "https://solr.apache.org/",
+ "eol": "solr",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "solr",
+  "hinterland": [
+   "Apache Solr"
+  ]
+ },
+ "rules": [
+  {
+   "id": "solr:1",
+   "field": "title",
+   "match": "^Solr Admin$",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/solr@sha256:fe67954f49b5441ad006d802bb96eef212ac4c0f7772efe2551d1c05947b0b38, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-solr.json)",
+   "examples": [
+    {
+     "value": "Solr Admin"
+    }
+   ]
+  },
+  {
+   "id": "solr:2",
+   "field": "title",
+   "match": "Solr Admin",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/solr@sha256:fe67954f49b5441ad006d802bb96eef212ac4c0f7772efe2551d1c05947b0b38, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-solr.json)",
+   "examples": [
+    {
+     "value": "Solr Admin"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:t-solr"
+   ]
+  },
+  {
+   "id": "solr:3",
+   "field": "script",
+   "match": "^libs/angular\\.min\\.js\\?_=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)$",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "solr 9.4.1, 10.1.0: / redirects to /solr/ (Admin UI); every script carries ?_=<solr version> (Hinterland v:solr)",
+   "examples": [
+    {
+     "value": "libs/angular.min.js?_=9.4.1",
+     "version": "9.4.1"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:solr"
+   ]
+  }
+ ]
+}

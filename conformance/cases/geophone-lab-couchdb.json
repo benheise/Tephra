@@ -1,0 +1,78 @@
+{
+ "name": "geophone-lab-couchdb",
+ "source": "Geophone sidecar/fingerprints/corpus/lab/couchdb.json: lab:mirror.gcr.io/library/couchdb@sha256:0ba6b4b8dd823232185fa2c7de04634b925be62f97c9b7cbece7dd9119470e17, captured 2026-12-11",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:32780/",
+  "status": 200,
+  "headers": [
+   [
+    "Cache-Control",
+    "must-revalidate"
+   ],
+   [
+    "Content-Type",
+    "application/json"
+   ],
+   [
+    "Server",
+    "CouchDB/3.5.3 (Erlang OTP/27)"
+   ],
+   [
+    "X-Couch-Request-Id",
+    "001a897ef2"
+   ],
+   [
+    "X-Couchdb-Body-Time",
+    "0"
+   ]
+  ],
+  "body": "{\"couchdb\":\"Welcome\",\"version\":\"3.5.3\",\"git_sha\":\"7a1f97558\",\"uuid\":\"45290b84a5717a107cdac1d5aa9eb351\",\"features\":[\"access-ready\",\"partitioned\",\"pluggable-storage-engines\",\"reshard\",\"scheduler\"],\"vendor\":{\"name\":\"The Apache Software Foundation\"}}\n"
+ },
+ "require": {
+  "couchdb": "3.5.3"
+ },
+ "extracted": {
+  "header:cache-control": [
+   "must-revalidate"
+  ],
+  "header:content-type": [
+   "application/json"
+  ],
+  "header:server": [
+   "CouchDB/3.5.3 (Erlang OTP/27)"
+  ],
+  "header:x-couch-request-id": [
+   "001a897ef2"
+  ],
+  "header:x-couchdb-body-time": [
+   "0"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "http://127.0.0.1:32780/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "couchdb",
+   "version": "3.5.3",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:apache:couchdb:3.5.3:*:*:*:*:*:*:*"
+   ],
+   "roles": [
+    "data-store"
+   ],
+   "tags": [],
+   "rules": [
+    "couchdb:1",
+    "couchdb:2"
+   ]
+  }
+ ]
+}

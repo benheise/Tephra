@@ -1,0 +1,36 @@
+{
+ "id": "ispconfig",
+ "name": "ISPConfig",
+ "vendor": "Ispconfig",
+ "kind": "app",
+ "category": "Hosting panel",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:ispconfig:ispconfig"
+ ],
+ "website": "https://www.ispconfig.org/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "ispconfig"
+ },
+ "rules": [
+  {
+   "id": "ispconfig:1",
+   "field": "title",
+   "match": "^ISPConfig$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "ispconfig:2",
+   "field": "cookie",
+   "match": "^ISPCSESS$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

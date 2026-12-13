@@ -1,0 +1,49 @@
+{
+ "id": "haproxy",
+ "name": "HAProxy",
+ "vendor": "Haproxy",
+ "kind": "app",
+ "category": "Load balancer",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:haproxy:haproxy"
+ ],
+ "website": "https://www.haproxy.org/",
+ "eol": "haproxy",
+ "legacy": {
+  "geophone": "haproxy"
+ },
+ "rules": [
+  {
+   "id": "haproxy:1",
+   "field": "title",
+   "match": "^Statistics Report for HAProxy",
+   "basis": "source",
+   "evidence": "github.com/haproxy/haproxy at 29047276728e, src/stats-html.c:64: \"<html lang=\\\"en\\\"><head><title>Statistics Report for \" PRODUCT_NAME \"%s%s</title>\\n\"; PRODUCT_NAME is HAProxy and the two %s add ' on <node>' when stats show-node is set, so the title is matched as a prefix",
+   "examples": [
+    {
+     "value": "Statistics Report for HAProxy"
+    },
+    {
+     "value": "Statistics Report for HAProxy on lb1"
+    }
+   ]
+  },
+  {
+   "id": "haproxy:2",
+   "field": "body",
+   "match": "style=\"text-decoration: none;\">HAProxy version (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "source",
+   "evidence": "github.com/haproxy/haproxy at 29047276728e, src/stats-html.c:275-276: \"<body><h1><a href=\\\"\" PRODUCT_URL \"\\\" style=\\\"text-decoration: none;\\\">\" PRODUCT_NAME \"%s</a></h1>\" (the %s is the version string, shown unless stats hide-version); include/haproxy/version.h:30,54 PRODUCT_NAME \"HAProxy\" and PRODUCT_URL \"http://www.haproxy.org/\" (build settings), include/haproxy/defaults.h:381 STATS_VERSION_STRING \" version \" HAPROXY_VERSION \", released \" HAPROXY_DATE. The URL is matched loosely because it is a build setting",
+   "examples": [
+    {
+     "value": "<body><h1><a href=\"http://www.haproxy.org/\" style=\"text-decoration: none;\">HAProxy version 3.2.4, released 2025/08/13</a></h1>",
+     "version": "3.2.4"
+    }
+   ]
+  }
+ ]
+}

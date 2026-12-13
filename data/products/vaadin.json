@@ -1,0 +1,26 @@
+{
+ "id": "vaadin",
+ "name": "Vaadin",
+ "vendor": "Vaadin",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:vaadin:vaadin"
+ ],
+ "website": "https://vaadin.com/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "vaadin"
+ },
+ "rules": [
+  {
+   "id": "vaadin:1",
+   "field": "body",
+   "match": "window\\.Vaadin\\b|vaadinBootstrap\\.js|/VAADIN/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "cacti",
+ "name": "Cacti",
+ "vendor": "Cacti",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:cacti:cacti"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Cacti"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cacti:1",
+   "field": "title",
+   "match": "^Login to Cacti",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "github.com/Cacti/cacti at 53ff51624ccb, auth_login.php:296-298: html_auth_header('login', __('Login to Cacti'), ...) (the page title argument)",
+   "examples": [
+    {
+     "value": "Login to Cacti"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:t-cacti"
+   ]
+  }
+ ]
+}

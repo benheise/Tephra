@@ -1,0 +1,50 @@
+{
+ "id": "cpanel",
+ "name": "cPanel",
+ "vendor": "Cpanel",
+ "kind": "app",
+ "category": "Hosting panel",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:cpanel:cpanel"
+ ],
+ "website": "https://cpanel.net/",
+ "legacy": {
+  "geophone": "cpanel",
+  "hinterland": [
+   "cPanel"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cpanel:1",
+   "field": "header:server",
+   "match": "^cpsrvd(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "cpanel:2",
+   "field": "cookie",
+   "match": "^cprelogin$|^cpsession$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "cpanel:3",
+   "field": "header:server",
+   "match": "^cpsrvd(?:/(?P<v>[0-9.]+))?",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:cpanel"
+   ]
+  }
+ ]
+}

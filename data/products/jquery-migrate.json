@@ -1,0 +1,30 @@
+{
+ "id": "jquery-migrate",
+ "name": "jQuery Migrate",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://github.com/jquery/jquery-migrate",
+ "npm": "jquery-migrate",
+ "implies": [
+  "jquery"
+ ],
+ "legacy": {
+  "geophone": "jquery-migrate"
+ },
+ "rules": [
+  {
+   "id": "jquery-migrate:1",
+   "field": "js",
+   "match": "/\\*! jQuery Migrate v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.]+)?)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "jquery-migrate:2",
+   "field": "script",
+   "match": "jquery-migrate[.-](?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:\\.min)?\\.js",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

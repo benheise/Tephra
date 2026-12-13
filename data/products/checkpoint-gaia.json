@@ -1,0 +1,30 @@
+{
+ "id": "checkpoint-gaia",
+ "name": "Check Point Gaia Portal",
+ "kind": "app",
+ "category": "Firewall",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "website": "https://www.checkpoint.com/",
+ "legacy": {
+  "geophone": "checkpoint-gaia"
+ },
+ "rules": [
+  {
+   "id": "checkpoint-gaia:1",
+   "field": "title",
+   "match": "^Gaia$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "checkpoint-gaia:2",
+   "field": "url",
+   "match": "/cgi-bin/home\\.tcl",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

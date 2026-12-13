@@ -1,0 +1,46 @@
+{
+ "id": "angular",
+ "name": "Angular",
+ "vendor": "Angular",
+ "kind": "app",
+ "category": "JavaScript framework",
+ "cpe": [
+  "cpe:2.3:a:angular:angular",
+  "cpe:2.3:a:angularjs:angularjs"
+ ],
+ "website": "https://angular.dev/",
+ "npm": "@angular/core",
+ "eol": "angular",
+ "legacy": {
+  "geophone": "angular",
+  "hinterland": [
+   "Angular"
+  ]
+ },
+ "rules": [
+  {
+   "id": "angular:1",
+   "field": "body",
+   "match": " ng-version=\"(?P<v>[0-9]+(?:\\.[0-9]+)+)\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "angular:2",
+   "field": "body",
+   "match": "ng-version=\"(?P<v>[0-9.]+)\"",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "github.com/angular/angular at 5dd2c450a1ca, packages/core/src/render3/component_ref.ts:464: ? ['ng-version', '0.0.0-PLACEHOLDER'] (the placeholder is replaced by the release version at build time; the attribute lands on each bootstrapped root component)",
+   "examples": [
+    {
+     "value": "<app-root ng-version=\"20.3.1\">",
+     "version": "20.3.1"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:body-angular"
+   ]
+  }
+ ]
+}

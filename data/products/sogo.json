@@ -1,0 +1,33 @@
+{
+ "id": "sogo",
+ "name": "SOGo",
+ "vendor": "Alinto",
+ "kind": "app",
+ "category": "Webmail",
+ "roles": [
+  "mail"
+ ],
+ "cpe": [
+  "cpe:2.3:a:alinto:sogo"
+ ],
+ "website": "https://www.sogo.nu/",
+ "legacy": {
+  "geophone": "sogo"
+ },
+ "rules": [
+  {
+   "id": "sogo:1",
+   "field": "title",
+   "match": "^SOGo$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "sogo:2",
+   "field": "url",
+   "match": "/SOGo/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

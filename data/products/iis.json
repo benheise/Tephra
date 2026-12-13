@@ -1,0 +1,73 @@
+{
+ "id": "iis",
+ "name": "Microsoft IIS",
+ "vendor": "Microsoft",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:microsoft:internet_information_services"
+ ],
+ "website": "https://www.iis.net/",
+ "legacy": {
+  "geophone": "iis",
+  "hinterland": [
+   "Microsoft IIS"
+  ]
+ },
+ "rules": [
+  {
+   "id": "iis:1",
+   "field": "header:server",
+   "match": "(?i)^microsoft-iis(?:/(?P<v>[0-9]+(?:\\.[0-9]+)*))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "iis:2",
+   "field": "header:server",
+   "match": "^Microsoft-IIS/(?P<v>[0-9.]+)",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "Microsoft-IIS/10.0",
+     "version": "10.0"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:iis"
+   ]
+  },
+  {
+   "id": "iis:3",
+   "field": "title",
+   "match": "^IIS Windows Server$",
+   "confidence": 90,
+   "tags": [
+    "default-page"
+   ],
+   "basis": "lab",
+   "evidence": "Lab, product files: mcr.microsoft.com/windows/servercore/iis:windowsservercore-ltsc2022 (manifest sha256:aaecd2cb1009530e029b3edcc4bc1a39108c717603c289bfccb2f621bc5661e6), IIS layer sha256:dea84bb8…, Files/inetpub/wwwroot/iisstart.htm (sha256 557b5e90…): <title>IIS Windows Server</title>. The other titles in the old pattern (IIS Windows, IIS7, IIS8, Microsoft Internet Information Services N) have no primary source and are dropped",
+   "examples": [
+    {
+     "value": "IIS Windows Server"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:t-iis-default"
+   ]
+  },
+  {
+   "id": "iis:4",
+   "field": "body",
+   "match": "IIS (?P<v>[0-9.]+) Detailed Error",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-iis-detail"
+   ]
+  }
+ ]
+}

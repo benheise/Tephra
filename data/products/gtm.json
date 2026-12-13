@@ -1,0 +1,36 @@
+{
+ "id": "gtm",
+ "name": "Google Tag Manager",
+ "kind": "app",
+ "category": "Tag manager",
+ "website": "https://tagmanager.google.com/",
+ "legacy": {
+  "geophone": "gtm"
+ },
+ "rules": [
+  {
+   "id": "gtm:1",
+   "field": "script",
+   "match": "//www\\.googletagmanager\\.com/gtm\\.js",
+   "basis": "docs",
+   "evidence": "Google Tag Manager help \"Get started with Tag Manager\" https://support.google.com/tagmanager/answer/14847097 (retrieved 2026-12-12): <script async src=\"https://www.googletagmanager.com/gtm.js?id=GTM-AB12CDE3\">",
+   "examples": [
+    {
+     "value": "https://www.googletagmanager.com/gtm.js?id=GTM-AB12CDE3"
+    }
+   ]
+  },
+  {
+   "id": "gtm:2",
+   "field": "body",
+   "match": "//www\\.googletagmanager\\.com/ns\\.html",
+   "basis": "docs",
+   "evidence": "Google Tag Manager Help, 2. Install a web container (support.google.com/tagmanager/answer/14847097), \"Previous code snippet\": the second part is a noscript <iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-ABCDEFGH\"> placed high in <body>",
+   "examples": [
+    {
+     "value": "<iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-ABCDEFGH\""
+    }
+   ]
+  }
+ ]
+}

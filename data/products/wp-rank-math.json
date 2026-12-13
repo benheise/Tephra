@@ -1,0 +1,46 @@
+{
+ "id": "wp-rank-math",
+ "name": "Rank Math SEO",
+ "vendor": "Rankmath",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:rankmath:seo"
+ ],
+ "website": "https://rankmath.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-rank-math"
+ },
+ "rules": [
+  {
+   "id": "wp-rank-math:2",
+   "field": "body",
+   "match": "/wp-content/plugins/seo\\-by\\-rank\\-math/",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: seo-by-rank-math 1.0.284 (https://downloads.wordpress.org/plugin/seo-by-rank-math.1.0.284.zip) unpacks to the top-level folder seo-by-rank-math/, so WordPress serves its files from /wp-content/plugins/seo-by-rank-math/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/seo-by-rank-math/readme.txt"
+    }
+   ]
+  },
+  {
+   "id": "wp-rank-math:3",
+   "field": "body",
+   "match": "<!-- Search Engine Optimization by Rank Math(?: PRO)? - https://rankmath\\.com/ -->",
+   "basis": "source",
+   "evidence": "seo-by-rank-math 1.0.284 from WordPress.org, includes/frontend/class-head.php:421-423: echo \"\\n<!-- \" . esc_html__( 'Search Engine Optimization by Rank Math - https://rankmath.com/' ) . \" -->\\n\" (the PRO build prints 'Rank Math PRO - https://rankmath.com/')",
+   "examples": [
+    {
+     "value": "<!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->"
+    },
+    {
+     "value": "<!-- Search Engine Optimization by Rank Math PRO - https://rankmath.com/ -->"
+    }
+   ]
+  }
+ ]
+}

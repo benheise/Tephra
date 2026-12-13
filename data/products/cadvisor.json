@@ -1,0 +1,27 @@
+{
+ "id": "cadvisor",
+ "name": "cAdvisor",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "legacy": {
+  "hinterland": [
+   "cAdvisor"
+  ]
+ },
+ "rules": [
+  {
+   "id": "cadvisor:1",
+   "field": "title",
+   "match": "^cAdvisor",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-cadvisor"
+   ]
+  }
+ ]
+}

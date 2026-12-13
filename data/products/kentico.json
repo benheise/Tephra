@@ -1,0 +1,26 @@
+{
+ "id": "kentico",
+ "name": "Kentico Xperience",
+ "vendor": "Kentico",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:kentico:xperience"
+ ],
+ "website": "https://www.kentico.com/",
+ "implies": [
+  "aspnet"
+ ],
+ "legacy": {
+  "geophone": "kentico"
+ },
+ "rules": [
+  {
+   "id": "kentico:1",
+   "field": "cookie",
+   "match": "^CMSPreferredCulture$|^CMSCsrfCookie$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

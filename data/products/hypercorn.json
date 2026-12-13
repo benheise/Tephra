@@ -1,0 +1,22 @@
+{
+ "id": "hypercorn",
+ "name": "Hypercorn",
+ "kind": "app",
+ "category": "Web server",
+ "website": "https://hypercorn.readthedocs.io/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "hypercorn"
+ },
+ "rules": [
+  {
+   "id": "hypercorn:1",
+   "field": "header:server",
+   "match": "^hypercorn-h(?:11|2|3)$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

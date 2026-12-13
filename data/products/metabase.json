@@ -1,0 +1,56 @@
+{
+ "id": "metabase",
+ "name": "Metabase",
+ "vendor": "Metabase",
+ "kind": "app",
+ "category": "Business intelligence",
+ "cpe": [
+  "cpe:2.3:a:metabase:metabase"
+ ],
+ "website": "https://www.metabase.com/",
+ "legacy": {
+  "geophone": "metabase",
+  "hinterland": [
+   "Metabase"
+  ]
+ },
+ "rules": [
+  {
+   "id": "metabase:1",
+   "field": "title",
+   "match": "^Metabase$",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/metabase/metabase@sha256:01a2ae58116243d53aec7989cc51f8d650582ea4c8a9104320f9e3ad2201a031, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-metabase.json)",
+   "examples": [
+    {
+     "value": "Metabase"
+    }
+   ]
+  },
+  {
+   "id": "metabase:2",
+   "field": "body",
+   "match": "\"version\":\\{\"date\":\"[0-9-]+\",\"tag\":\"v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "metabase:3",
+   "field": "body",
+   "match": "\"version\":\\{[^{}]{0,300}?\"tag\":\"v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)\"",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "metabase/metabase v0.58.39, v0.65.3: GET / (the app page, also before login) embeds the public settings as _metabaseBootstrap JSON with \"version\":{\"date\":...,\"tag\":\"v0.65.3\",...} (resources/frontend_client/index_template.html; the setting is :visibility :public); tag v0.x = OSS, v1.x = Enterprise, as NVD numbers them; the block sat 106 KB into the 0.58 page, inside the 128 KB a rule reads (Hinterland v:metabase)",
+   "examples": [
+    {
+     "value": "<script type=\"application/json\" id=\"_metabaseBootstrap\">\n      {\"version\":{\"date\":\"2023-11-01\",\"tag\":\"v0.47.6\",\"branch\":\"release-x.47.x\",\"hash\":\"c6b9de1\"},\"site-name\":\"Metabase\"}",
+     "version": "0.47.6"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:metabase"
+   ]
+  }
+ ]
+}

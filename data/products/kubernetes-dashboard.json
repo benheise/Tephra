@@ -1,0 +1,30 @@
+{
+ "id": "kubernetes-dashboard",
+ "name": "Kubernetes Dashboard",
+ "kind": "app",
+ "category": "Container management",
+ "roles": [
+  "mgmt"
+ ],
+ "website": "https://github.com/kubernetes/dashboard",
+ "legacy": {
+  "geophone": "kubernetes-dashboard",
+  "hinterland": [
+   "Kubernetes Dashboard"
+  ]
+ },
+ "rules": [
+  {
+   "id": "kubernetes-dashboard:1",
+   "field": "title",
+   "match": "^Kubernetes Dashboard$",
+   "basis": "source",
+   "evidence": "github.com/kubernetes/dashboard at 0ba796d9b85f, modules/web/src/index.html:21: <title>Kubernetes Dashboard</title>",
+   "examples": [
+    {
+     "value": "Kubernetes Dashboard"
+    }
+   ]
+  }
+ ]
+}

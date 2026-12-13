@@ -1,0 +1,120 @@
+{
+ "id": "weblogic",
+ "name": "Oracle WebLogic Server",
+ "vendor": "Oracle",
+ "kind": "app",
+ "category": "Application server",
+ "cpe": [
+  "cpe:2.3:a:oracle:weblogic_server"
+ ],
+ "website": "https://www.oracle.com/java/weblogic/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "weblogic",
+  "hinterland": [
+   "Oracle WebLogic Server"
+  ],
+  "identify_paths": [
+   "weblogic-console-redirect",
+   "weblogic-console-loginform"
+  ]
+ },
+ "rules": [
+  {
+   "id": "weblogic:1",
+   "field": "url",
+   "match": "/console/login/LoginForm\\.jsp",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "weblogic:2",
+   "field": "body",
+   "match": "<TITLE>Error 404--Not Found</TITLE>(?s:.){0,400}From RFC 2068",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "weblogic:3",
+   "field": "header:server",
+   "match": "WebLogic(?: Server)? ?(?P<v>[0-9.]+)?",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:weblogic-hdr"
+   ]
+  },
+  {
+   "id": "weblogic:4",
+   "field": "body",
+   "match": "<TITLE>Error 404--Not Found</TITLE>",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-weblogic"
+   ]
+  },
+  {
+   "id": "weblogic:5",
+   "field": "path:/console.location",
+   "match": "(?i)/console/login/LoginForm\\.jsp",
+   "and": [
+    {
+     "field": "path:/console.status",
+     "match": "^(?:302)$"
+    }
+   ],
+   "probe": {
+    "path": "/console",
+    "when": "identify",
+    "ports_hint": [
+     7001,
+     7002,
+     9002
+    ]
+   },
+   "roles": [
+    "mgmt"
+   ],
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://docs.oracle.com/cd/E60665_01/fmw122100/WLACH/taskhelp/console/StartTheConsole.html",
+   "legacy": [
+    "identify-paths:weblogic-console-redirect"
+   ]
+  },
+  {
+   "id": "weblogic:6",
+   "field": "path:/console/login/LoginForm.jsp.title",
+   "match": "(?i)WebLogic Server Administration Console",
+   "and": [
+    {
+     "field": "path:/console/login/LoginForm.jsp.status",
+     "match": "^(?:200)$"
+    }
+   ],
+   "probe": {
+    "path": "/console/login/LoginForm.jsp",
+    "when": "identify",
+    "ports_hint": [
+     7001,
+     7002,
+     9002
+    ]
+   },
+   "roles": [
+    "mgmt"
+   ],
+   "unverified": true,
+   "basis": "docs",
+   "evidence": "https://docs.oracle.com/cd/E60665_01/fmw122100/WLACH/taskhelp/console/StartTheConsole.html",
+   "legacy": [
+    "identify-paths:weblogic-console-loginform"
+   ]
+  }
+ ]
+}

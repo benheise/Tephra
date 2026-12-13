@@ -1,0 +1,49 @@
+{
+ "name": "engine-condition-kind",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "a condition is detected like a product",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<html><title>Index of /files</title></html>"
+ },
+ "require": {
+  "pi": ""
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Index of /files"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "pi",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "pi:1"
+   ]
+  }
+ ]
+}

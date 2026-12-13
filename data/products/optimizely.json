@@ -1,0 +1,19 @@
+{
+ "id": "optimizely",
+ "name": "Optimizely",
+ "kind": "app",
+ "category": "A/B testing",
+ "website": "https://www.optimizely.com/",
+ "legacy": {
+  "geophone": "optimizely"
+ },
+ "rules": [
+  {
+   "id": "optimizely:1",
+   "field": "script",
+   "match": "//cdn\\.optimizely\\.com/js/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "vuepress",
+ "name": "VuePress",
+ "kind": "app",
+ "category": "Static site generator",
+ "website": "https://vuepress.vuejs.org/",
+ "npm": "vuepress",
+ "implies": [
+  "vue"
+ ],
+ "legacy": {
+  "geophone": "vuepress"
+ },
+ "rules": [
+  {
+   "id": "vuepress:1",
+   "field": "meta:generator",
+   "match": "^VuePress (?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

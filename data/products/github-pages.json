@@ -1,0 +1,24 @@
+{
+ "id": "github-pages",
+ "name": "GitHub Pages",
+ "kind": "app",
+ "category": "Hosting",
+ "website": "https://pages.github.com/",
+ "legacy": {
+  "geophone": "github-pages"
+ },
+ "rules": [
+  {
+   "id": "github-pages:1",
+   "field": "header:server",
+   "match": "^GitHub\\.com$",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://pages.github.com/ answers server: GitHub.com",
+   "examples": [
+    {
+     "value": "GitHub.com"
+    }
+   ]
+  }
+ ]
+}

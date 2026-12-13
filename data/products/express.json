@@ -1,0 +1,51 @@
+{
+ "id": "express",
+ "name": "Express",
+ "vendor": "Expressjs",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:expressjs:express",
+  "cpe:2.3:a:openjsf:express"
+ ],
+ "website": "https://expressjs.com/",
+ "npm": "express",
+ "implies": [
+  "nodejs"
+ ],
+ "legacy": {
+  "geophone": "express",
+  "hinterland": [
+   "Express"
+  ]
+ },
+ "rules": [
+  {
+   "id": "express:1",
+   "field": "header:x-powered-by",
+   "match": "^Express$",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/ghost@sha256:a0506f3f05f5bdc6c950c5113cdcdb1e1f96fbf15f6dc0a39fc093c25348bdb5, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-ghost.json)",
+   "examples": [
+    {
+     "value": "Express"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:express"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "express:3",
+   "field": "cookie",
+   "match": "^connect\\.sid$",
+   "confidence": 75,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-connectsid"
+   ]
+  }
+ ]
+}

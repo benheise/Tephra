@@ -1,0 +1,49 @@
+{
+ "id": "jboss",
+ "name": "Red Hat JBoss (EAP, AS)",
+ "vendor": "Red Hat",
+ "kind": "app",
+ "category": "Application server",
+ "cpe": [
+  "cpe:2.3:a:redhat:jboss_enterprise_application_platform"
+ ],
+ "website": "https://www.redhat.com/en/technologies/jboss-middleware/application-platform",
+ "implies": [
+  "java"
+ ],
+ "aliases": [
+  "JBoss",
+  "JBoss EAP"
+ ],
+ "legacy": {
+  "geophone": "jboss",
+  "hinterland": [
+   "JBoss"
+  ]
+ },
+ "rules": [
+  {
+   "id": "jboss:1",
+   "field": "header:x-powered-by",
+   "match": "(?i)JBoss(?:-EAP)?(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "jboss:2",
+   "field": "header:server",
+   "match": "^JBoss",
+   "confidence": 85,
+   "basis": "docs",
+   "evidence": "Red Hat docs, JBoss EAP 7.0 How to Configure Server Security 2.2.14 and JBoss EAP 7.3/8.0 Migration Guides: before EAP 7.2 the default undertow subsystem appended Server: JBoss-EAP/7 to each response",
+   "examples": [
+    {
+     "value": "JBoss-EAP/7"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:jboss-srv"
+   ]
+  }
+ ]
+}

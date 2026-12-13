@@ -1,0 +1,45 @@
+{
+ "id": "jplayer",
+ "name": "jPlayer",
+ "vendor": "Happyworm",
+ "kind": "app",
+ "category": "Video player",
+ "cpe": [
+  "cpe:2.3:a:happyworm:jplayer"
+ ],
+ "npm": "jplayer",
+ "cdnjs": "jplayer",
+ "legacy": {
+  "hinterland": [
+   "jPlayer"
+  ]
+ },
+ "rules": [
+  {
+   "id": "jplayer:1",
+   "field": "script",
+   "match": "/jquery\\.jplayer(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm jplayer 2.9.2 (registry tarball https://registry.npmjs.org/jplayer/-/jplayer-2.9.2.tgz, pulled 2026-12-12): package/dist/jplayer/jquery.jplayer.min.js is the distributed file; pages load it under that name",
+   "examples": [
+    {
+     "value": "/assets/jquery.jplayer.min.js"
+    }
+   ]
+  },
+  {
+   "id": "jplayer:2",
+   "field": "js",
+   "match": "jPlayer (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) for jQuery",
+   "confidence": 95,
+   "basis": "npm",
+   "evidence": "npm jplayer 2.9.2 (registry tarball https://registry.npmjs.org/jplayer/-/jplayer-2.9.2.tgz, pulled 2026-12-12): package/dist/jplayer/jquery.jplayer.min.js carries the banner '/*! jPlayer 2.9.2 for jQuery ~ (c) 2009-2014 Happyworm Ltd ~ MIT License */'",
+   "examples": [
+    {
+     "value": "/*! jPlayer 2.9.2 for jQuery ~ (c) 2009-2014 Happyworm Ltd ~ MIT License */",
+     "version": "2.9.2"
+    }
+   ]
+  }
+ ]
+}

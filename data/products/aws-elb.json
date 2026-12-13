@@ -1,0 +1,60 @@
+{
+ "id": "aws-elb",
+ "name": "AWS Elastic Load Balancing",
+ "kind": "app",
+ "category": "Load balancer",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "website": "https://aws.amazon.com/elasticloadbalancing/",
+ "legacy": {
+  "geophone": "aws-elb",
+  "hinterland": [
+   "AWS Elastic Load Balancing"
+  ]
+ },
+ "rules": [
+  {
+   "id": "aws-elb:1",
+   "field": "header:server",
+   "match": "^awselb",
+   "basis": "docs",
+   "evidence": "AWS docs, \"HTTP header modification for your Application Load Balancer\" (docs.aws.amazon.com/elasticloadbalancing/latest/application/header-modification.html): the load balancer adds server:awselb/2.0 to responses unless routing.http.response.server.enabled is false",
+   "examples": [
+    {
+     "value": "awselb/2.0"
+    }
+   ]
+  },
+  {
+   "id": "aws-elb:2",
+   "field": "cookie",
+   "match": "^AWSALB(?:CORS)?$|^AWSELB$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "aws-elb:3",
+   "field": "header:server",
+   "match": "^awselb/([0-9.]+)",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:awselb"
+   ]
+  },
+  {
+   "id": "aws-elb:4",
+   "field": "cookie",
+   "match": "^AWSALB|^AWSELB",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-awselb"
+   ]
+  }
+ ]
+}

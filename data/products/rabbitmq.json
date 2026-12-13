@@ -1,0 +1,58 @@
+{
+ "id": "rabbitmq",
+ "name": "RabbitMQ",
+ "vendor": "VMware",
+ "kind": "app",
+ "category": "Message broker",
+ "roles": [
+  "data-store"
+ ],
+ "cpe": [
+  "cpe:2.3:a:broadcom:rabbitmq_server",
+  "cpe:2.3:a:vmware:rabbitmq"
+ ],
+ "website": "https://www.rabbitmq.com/",
+ "eol": "rabbitmq",
+ "implies": [
+  "erlang"
+ ],
+ "legacy": {
+  "geophone": "rabbitmq",
+  "hinterland": [
+   "RabbitMQ"
+  ]
+ },
+ "rules": [
+  {
+   "id": "rabbitmq:1",
+   "field": "title",
+   "match": "^RabbitMQ Management$",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/rabbitmq@sha256:e9c134e8b52728c318298028ece105cee663df795de370155869843fcdd04a1a, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-rabbitmq.json)",
+   "examples": [
+    {
+     "value": "RabbitMQ Management"
+    }
+   ]
+  },
+  {
+   "id": "rabbitmq:2",
+   "field": "title",
+   "match": "RabbitMQ Management",
+   "confidence": 95,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/library/rabbitmq@sha256:e9c134e8b52728c318298028ece105cee663df795de370155869843fcdd04a1a, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-rabbitmq.json)",
+   "examples": [
+    {
+     "value": "RabbitMQ Management"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:t-rabbitmq"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "vaultwarden",
+ "name": "Vaultwarden",
+ "vendor": "Dani-garcia",
+ "kind": "app",
+ "category": "Password manager",
+ "cpe": [
+  "cpe:2.3:a:dani-garcia:vaultwarden"
+ ],
+ "website": "https://github.com/dani-garcia/vaultwarden",
+ "legacy": {
+  "geophone": "vaultwarden",
+  "hinterland": [
+   "Vaultwarden"
+  ]
+ },
+ "rules": [
+  {
+   "id": "vaultwarden:1",
+   "field": "title",
+   "match": "^Vaultwarden Web$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "vaultwarden:2",
+   "field": "title",
+   "match": "^Vaultwarden Web(?: Vault)?$",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "Vaultwarden Web"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:t-vaultwarden"
+   ]
+  },
+  {
+   "id": "vaultwarden:3",
+   "field": "path:/api/version.body",
+   "match": "(?m)^\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\"[\\t\\n\\f\\r ]*$",
+   "version_only": true,
+   "probe": {
+    "path": "/api/version",
+    "when": "version"
+   },
+   "basis": "lab",
+   "evidence": "vaultwarden 1.35.8, 1.37.5: GET /api/version (no login) returns the server release as a JSON string (src/api/core/mod.rs: VW_VERSION); /api/config \"version\" is the Bitwarden API level instead (Hinterland v:vaultwarden-version)",
+   "examples": [
+    {
+     "value": "\"1.37.5\"",
+     "version": "1.37.5"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:vaultwarden-version"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "wp-akismet",
+ "name": "Akismet",
+ "vendor": "Automattic",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:automattic:akismet"
+ ],
+ "website": "https://akismet.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-akismet"
+ },
+ "rules": [
+  {
+   "id": "wp-akismet:2",
+   "field": "body",
+   "match": "/wp-content/plugins/akismet/",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: akismet 5.7.2 (https://downloads.wordpress.org/plugin/akismet.5.7.2.zip) unpacks to the top-level folder akismet/, so WordPress serves its files from /wp-content/plugins/akismet/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/akismet/readme.txt"
+    }
+   ]
+  }
+ ]
+}

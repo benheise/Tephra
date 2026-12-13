@@ -1,0 +1,44 @@
+{
+ "id": "craft-cms",
+ "name": "Craft CMS",
+ "vendor": "Craftcms",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:craftcms:craft_cms"
+ ],
+ "website": "https://craftcms.com/",
+ "eol": "craft-cms",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "craft-cms"
+ },
+ "rules": [
+  {
+   "id": "craft-cms:1",
+   "field": "header:x-powered-by",
+   "match": "^Craft CMS",
+   "basis": "source",
+   "evidence": "github.com/craftcms/cms at 5463ea783a42, src/web/Application.php:215-218: if ($generalConfig->sendPoweredByHeader) { ... $headers->set('X-Powered-By', $original . ($original ? ',' : '') . $this->name); }; src/config/app.php:5 'name' => 'Craft CMS'",
+   "examples": [
+    {
+     "value": "Craft CMS"
+    }
+   ]
+  },
+  {
+   "id": "craft-cms:2",
+   "field": "cookie",
+   "match": "^CraftSessionId$",
+   "basis": "source",
+   "evidence": "github.com/craftcms/cms at 5463ea783a42, src/config/GeneralConfig.php:2224: public string $phpSessionName = 'CraftSessionId';",
+   "examples": [
+    {
+     "value": "CraftSessionId"
+    }
+   ]
+  }
+ ]
+}

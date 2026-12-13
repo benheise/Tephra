@@ -1,0 +1,27 @@
+{
+ "id": "qwik",
+ "name": "Qwik",
+ "kind": "app",
+ "category": "JavaScript framework",
+ "website": "https://qwik.dev/",
+ "npm": "@builder.io/qwik",
+ "legacy": {
+  "geophone": "qwik"
+ },
+ "rules": [
+  {
+   "id": "qwik:1",
+   "field": "body",
+   "match": "\\bq:container=\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "qwik:2",
+   "field": "body",
+   "match": "<script[^>]+type=\"qwik/json\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

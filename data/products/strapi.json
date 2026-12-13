@@ -1,0 +1,32 @@
+{
+ "id": "strapi",
+ "name": "Strapi",
+ "vendor": "Strapi",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:strapi:strapi"
+ ],
+ "website": "https://strapi.io/",
+ "npm": "@strapi/strapi",
+ "implies": [
+  "nodejs"
+ ],
+ "legacy": {
+  "geophone": "strapi"
+ },
+ "rules": [
+  {
+   "id": "strapi:1",
+   "field": "header:x-powered-by",
+   "match": "^Strapi",
+   "basis": "source",
+   "evidence": "github.com/strapi/strapi at de396317f65d, packages/core/core/src/middlewares/powered-by.ts:8: poweredBy: 'Strapi <strapi.io>' (default X-Powered-By value)",
+   "examples": [
+    {
+     "value": "Strapi <strapi.io>"
+    }
+   ]
+  }
+ ]
+}

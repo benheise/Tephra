@@ -1,0 +1,42 @@
+{
+ "id": "goahead",
+ "name": "GoAhead",
+ "vendor": "Embedthis",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:embedthis:goahead"
+ ],
+ "website": "https://www.embedthis.com/goahead/",
+ "legacy": {
+  "geophone": "goahead",
+  "hinterland": [
+   "GoAhead"
+  ]
+ },
+ "rules": [
+  {
+   "id": "goahead:1",
+   "field": "header:server",
+   "match": "^GoAhead-(?:Webs|http)(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "goahead:2",
+   "field": "header:server",
+   "match": "^GoAhead",
+   "confidence": 90,
+   "basis": "source",
+   "evidence": "github.com/embedthis/goahead at 7f83c7855f74, src/http.c:3448: websWriteHeader(wp, \"Server\", \"GoAhead-http\");",
+   "examples": [
+    {
+     "value": "GoAhead-http"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:goahead"
+   ]
+  }
+ ]
+}

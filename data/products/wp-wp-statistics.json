@@ -1,0 +1,44 @@
+{
+ "id": "wp-wp-statistics",
+ "name": "WP Statistics",
+ "vendor": "Veronalabs",
+ "kind": "app",
+ "category": "Analytics",
+ "cpe": [
+  "cpe:2.3:a:veronalabs:wp_statistics"
+ ],
+ "website": "https://wordpress.org/plugins/wp-statistics/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-wp-statistics"
+ },
+ "rules": [
+  {
+   "id": "wp-wp-statistics:1",
+   "field": "body",
+   "match": "/wp-content/plugins/wp-statistics/assets/js/tracker\\.js\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; wp-statistics 14.17.2 loads assets/js/tracker.js with ?ver=14.17.2",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/wp-statistics/assets/js/tracker.js?ver=14.17.2",
+     "version": "14.17.2"
+    }
+   ]
+  },
+  {
+   "id": "wp-wp-statistics:2",
+   "field": "body",
+   "match": "/wp-content/plugins/wp\\-statistics/",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/wp-statistics/ (e.g. /wp-content/plugins/wp-statistics/assets/js/tracker.js?ver=14.17.2). WordPress.org plugin directory: wp-statistics 14.17.2 (https://downloads.wordpress.org/plugin/wp-statistics.14.17.2.zip) unpacks to the top-level folder wp-statistics/, so WordPress serves its files from /wp-content/plugins/wp-statistics/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/wp-statistics/assets/js/tracker.js?ver=14.17.2"
+    }
+   ]
+  }
+ ]
+}

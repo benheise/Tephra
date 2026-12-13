@@ -1,0 +1,31 @@
+{
+ "id": "pannellum",
+ "name": "Pannellum",
+ "vendor": "Matthew Petroff",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:pannellum:pannellum"
+ ],
+ "npm": "pannellum",
+ "cdnjs": "pannellum",
+ "legacy": {
+  "hinterland": [
+   "Pannellum"
+  ]
+ },
+ "rules": [
+  {
+   "id": "pannellum:1",
+   "field": "script",
+   "match": "/pannellum(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "npm",
+   "evidence": "npm pannellum 2.5.7 (registry tarball https://registry.npmjs.org/pannellum/-/pannellum-2.5.7.tgz, pulled 2026-12-12): package/build/pannellum.js is the distributed file; pages load it under that name",
+   "examples": [
+    {
+     "value": "/assets/pannellum.js"
+    }
+   ]
+  }
+ ]
+}

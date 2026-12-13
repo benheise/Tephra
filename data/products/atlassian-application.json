@@ -1,0 +1,23 @@
+{
+ "id": "atlassian-application",
+ "name": "Atlassian application",
+ "kind": "app",
+ "category": "Collaboration",
+ "legacy": {
+  "hinterland": [
+   "Atlassian application"
+  ]
+ },
+ "rules": [
+  {
+   "id": "atlassian-application:1",
+   "field": "header:x-arequestid",
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:atl-areq"
+   ]
+  }
+ ]
+}

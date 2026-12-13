@@ -1,0 +1,19 @@
+{
+ "id": "trackjs",
+ "name": "TrackJS",
+ "kind": "app",
+ "category": "Error monitoring",
+ "website": "https://trackjs.com/",
+ "legacy": {
+  "geophone": "trackjs"
+ },
+ "rules": [
+  {
+   "id": "trackjs:1",
+   "field": "script",
+   "match": "//cdn\\.trackjs\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

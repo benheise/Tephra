@@ -1,0 +1,24 @@
+{
+ "id": "knockout",
+ "name": "Knockout",
+ "vendor": "Knockoutjs",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:knockoutjs:knockout"
+ ],
+ "website": "https://knockoutjs.com/",
+ "npm": "knockout",
+ "legacy": {
+  "geophone": "knockout"
+ },
+ "rules": [
+  {
+   "id": "knockout:1",
+   "field": "js",
+   "match": "Knockout JavaScript library v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

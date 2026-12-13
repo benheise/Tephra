@@ -1,0 +1,44 @@
+{
+ "id": "f5-advanced-waf-asm",
+ "name": "F5 Advanced WAF (ASM)",
+ "vendor": "F5",
+ "kind": "app",
+ "category": "CDN",
+ "roles": [
+  "cdn"
+ ],
+ "cpe": [
+  "cpe:2.3:a:f5:big-ip_application_security_manager"
+ ],
+ "legacy": {
+  "hinterland": [
+   "F5 Advanced WAF (ASM)"
+  ]
+ },
+ "rules": [
+  {
+   "id": "f5-advanced-waf-asm:1",
+   "field": "cookie",
+   "match": "^TS[0-9a-f]{6,8}$",
+   "confidence": 70,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-f5asm"
+   ]
+  },
+  {
+   "id": "f5-advanced-waf-asm:2",
+   "field": "body",
+   "match": "The requested URL was rejected\\. Please consult with your administrator\\.",
+   "confidence": 95,
+   "basis": "docs",
+   "evidence": "F5 clouddocs 'Blocking Response Pages' (BIG-IP Next WAF, fetched 2026-12-12): the default blocking page body is 'The requested URL was rejected. Please consult with your administrator. <br><br>Your support ID is: <%TS.request.ID()%>'",
+   "examples": [
+    {
+     "value": "The requested URL was rejected. Please consult with your administrator. <br><br>Your support ID is: <%TS.request.ID()%><br><br> <a href='javascript:history.back();'>[Go Back]</a></body></html>"
+    }
+   ]
+  }
+ ]
+}

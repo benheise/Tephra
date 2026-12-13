@@ -1,0 +1,37 @@
+{
+ "id": "oracle-http-server",
+ "name": "Oracle HTTP Server",
+ "vendor": "Oracle",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:oracle:http_server"
+ ],
+ "website": "https://www.oracle.com/middleware/technologies/webtier.html",
+ "legacy": {
+  "geophone": "oracle-http-server",
+  "hinterland": [
+   "Oracle HTTP Server"
+  ]
+ },
+ "rules": [
+  {
+   "id": "oracle-http-server:1",
+   "field": "header:server",
+   "match": "^Oracle-HTTP-Server(?:-(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "oracle-http-server:2",
+   "field": "header:server",
+   "match": "^Oracle-HTTP-Server",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:ohs"
+   ]
+  }
+ ]
+}

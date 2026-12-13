@@ -1,0 +1,33 @@
+{
+ "id": "liferay",
+ "name": "Liferay",
+ "vendor": "Liferay",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:liferay:liferay_portal"
+ ],
+ "website": "https://www.liferay.com/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "liferay"
+ },
+ "rules": [
+  {
+   "id": "liferay:1",
+   "field": "header:liferay-portal",
+   "match": "(?i)Liferay.*?(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "liferay:2",
+   "field": "body",
+   "match": "Liferay\\.(?:ThemeDisplay|authToken)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

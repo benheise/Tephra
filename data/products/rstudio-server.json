@@ -1,0 +1,35 @@
+{
+ "id": "rstudio-server",
+ "name": "RStudio Server",
+ "kind": "app",
+ "category": "DevOps platform",
+ "roles": [
+  "devops"
+ ],
+ "legacy": {
+  "hinterland": [
+   "RStudio Server"
+  ]
+ },
+ "rules": [
+  {
+   "id": "rstudio-server:1",
+   "field": "title",
+   "match": "^RStudio",
+   "confidence": 90,
+   "basis": "source",
+   "evidence": "github.com/rstudio/rstudio at e07bc05196c8, src/gwt/www/templates/encrypted-sign-in.htm:22: <title>RStudio Sign In</title> (src/gwt/www/404.htm:7: <title>RStudio Server</title>)",
+   "examples": [
+    {
+     "value": "RStudio Sign In"
+    },
+    {
+     "value": "RStudio Server"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:t-rstudio"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "zabbix",
+ "name": "Zabbix",
+ "vendor": "Zabbix",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:zabbix:zabbix"
+ ],
+ "website": "https://www.zabbix.com/",
+ "eol": "zabbix",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "zabbix",
+  "hinterland": [
+   "Zabbix"
+  ]
+ },
+ "rules": [
+  {
+   "id": "zabbix:1",
+   "field": "title",
+   "match": "^.*Zabbix$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "zabbix:2",
+   "field": "cookie",
+   "match": "^zbx_session$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "zabbix:3",
+   "field": "cookie",
+   "match": "^zbx_sessionid$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "zabbix:4",
+   "field": "title",
+   "match": "\\bZabbix\\b",
+   "confidence": 85,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-zabbix"
+   ]
+  },
+  {
+   "id": "zabbix:5",
+   "field": "body",
+   "match": "content=\"Zabbix SIA\"",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-zabbix"
+   ]
+  },
+  {
+   "id": "zabbix:6",
+   "field": "cookie",
+   "match": "^zbx_session(?:id)?$",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-zabbix"
+   ]
+  }
+ ]
+}

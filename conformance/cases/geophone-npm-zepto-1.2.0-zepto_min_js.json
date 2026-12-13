@@ -1,0 +1,49 @@
+{
+ "name": "geophone-npm-zepto-1.2.0-zepto_min_js",
+ "source": "Geophone sidecar/fingerprints/corpus/npm/zepto-1.2.0-zepto_min_js.json: npm:zepto@1.2.0 dist/zepto.min.js, captured 2026-12-11",
+ "notes": "Excerpt of a file published on npm; package licence: MIT.",
+ "options": {},
+ "http": {
+  "url": "https://static.example/zepto.min.js",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "application/javascript"
+   ]
+  ],
+  "body": "/* Zepto v1.2.0 - zepto event ajax form ie - zeptojs.com/license */\n!function(t,e){\"function\"==typeof define&&define.amd?define(function(){return e(t)}):e(t)}(this,function(t){var e=function(){function $(t){return null==t?String(t):S[C.call(t)]||\"object\"}function F(t){return\"function\"==$(t)}function k(t){return null!=t&&t==t.window}function M(t){return null!=t&&t.nodeType==t.DOCUMENT_NODE}function R(t){return\"object\"==$(t)}function Z(t){return R(t)&&!k(t)&&Object.getPrototypeOf(t)==Object.prototype}function z(t){var e=!!t&&\"length\"in t&&t.length,n=r.type(t);return\"function\"!=n&&!k(t)&&(\"array\"==n||0===e||\"number\"==typeof e&&e>0&&e-1 in t)}function q(t){return a.call(t,function(t){return null!=t})}function H(t){return t.length>0?r.fn.concat.apply([],t):t}function I(t){return t.replace(/::/g,\"/\").replace(/([A-Z]+)([A-Z][a-z])/g,\"$1_$2\").replace(/([a-z\\d])([A-Z])/g,\"$1_$2\").replace(/_/g,\"-\").toLowerCase()}function V(t){return t in l?l[t]:l[t]=new RegExp(\"(^|\\\\s)\"+t+\"(\\\\s|$)\")}function _(t,e){return\"number\"!=typeof e||h[I(t)]?e:e+\"px\"}function B(t){var e,n;return c[t]||(e=f.createElement(t),f.body.appendChild(e),n=getComputedStyle(e,\"\").getPropertyValue(\"display\"),e.parentNode.removeChild(e),\"none\"==n&&(n=\"block\"),c[t]=n),c[t]}function U(t){return\"children\"in t?u.call(t.children):r.map(t.childNodes,function(t){return 1==t.nodeType?t:void 0})}function X(t,e){var n,r=t?t.length:0;for(n=0;r>n;n++)this[n]=t[n];this.length=r,this.selector=e||\"\"}function J(t,r,i){for(n in r)i&&(Z(r[n])"
+ },
+ "require": {
+  "zepto": "1.2.0"
+ },
+ "extracted": {
+  "header:content-type": [
+   "application/javascript"
+  ],
+  "script": [
+   "https://static.example/zepto.min.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://static.example/zepto.min.js"
+  ]
+ },
+ "expect": [
+  {
+   "product": "zepto",
+   "version": "1.2.0",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "zepto:1"
+   ]
+  }
+ ]
+}

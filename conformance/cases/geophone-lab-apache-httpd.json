@@ -1,0 +1,66 @@
+{
+ "name": "geophone-lab-apache-httpd",
+ "source": "Geophone sidecar/fingerprints/corpus/lab/apache-httpd.json: lab:httpd@sha256:a974601d1fc8ff8bb5e4e0dd5533b059d87ff42888ec95706638710958f61f8e, captured 2026-12-11",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:32768/",
+  "status": 200,
+  "headers": [
+   [
+    "Accept-Ranges",
+    "bytes"
+   ],
+   [
+    "Content-Type",
+    "text/html"
+   ],
+   [
+    "Server",
+    "Apache/2.4.72 (Unix)"
+   ]
+  ],
+  "body": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html>\n<head>\n<title>It works! Apache httpd</title>\n</head>\n<body>\n<p>It works!</p>\n</body>\n</html>\n"
+ },
+ "require": {
+  "apache-httpd": "2.4.72"
+ },
+ "extracted": {
+  "header:accept-ranges": [
+   "bytes"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:server": [
+   "Apache/2.4.72 (Unix)"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "It works! Apache httpd"
+  ],
+  "url": [
+   "http://127.0.0.1:32768/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "apache-httpd",
+   "version": "2.4.72",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:apache:http_server:2.4.72:*:*:*:*:*:*:*",
+    "cpe:2.3:a:oracle:http_server:2.4.72:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "apache-httpd:1",
+    "apache-httpd:2"
+   ]
+  }
+ ]
+}

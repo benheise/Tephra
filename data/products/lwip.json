@@ -1,0 +1,28 @@
+{
+ "id": "lwip",
+ "name": "lwIP",
+ "vendor": "Lwip Project",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:lwip_project:lwip"
+ ],
+ "legacy": {
+  "hinterland": [
+   "lwIP"
+  ]
+ },
+ "rules": [
+  {
+   "id": "lwip:1",
+   "field": "header:server",
+   "match": "^lwIP",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:lwip"
+   ]
+  }
+ ]
+}

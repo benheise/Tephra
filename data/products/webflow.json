@@ -1,0 +1,31 @@
+{
+ "id": "webflow",
+ "name": "Webflow",
+ "kind": "app",
+ "category": "Website builder",
+ "website": "https://webflow.com/",
+ "legacy": {
+  "geophone": "webflow"
+ },
+ "rules": [
+  {
+   "id": "webflow:1",
+   "field": "body",
+   "match": "<html[^>]+data-wf-page=",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "webflow:2",
+   "field": "meta:generator",
+   "match": "^Webflow",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://webflow.com/ (built with Webflow) has <meta content=\"Webflow\" name=\"generator\"/>",
+   "examples": [
+    {
+     "value": "Webflow"
+    }
+   ]
+  }
+ ]
+}

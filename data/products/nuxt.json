@@ -1,0 +1,62 @@
+{
+ "id": "nuxt",
+ "name": "Nuxt",
+ "vendor": "Nuxt",
+ "kind": "app",
+ "category": "JavaScript framework",
+ "cpe": [
+  "cpe:2.3:a:nuxt:nuxt"
+ ],
+ "website": "https://nuxt.com/",
+ "npm": "nuxt",
+ "eol": "nuxt",
+ "implies": [
+  "vue"
+ ],
+ "aliases": [
+  "Nuxt.js"
+ ],
+ "legacy": {
+  "geophone": "nuxt",
+  "hinterland": [
+   "Nuxt.js"
+  ]
+ },
+ "rules": [
+  {
+   "id": "nuxt:1",
+   "field": "body",
+   "match": "window\\.__NUXT__|<div id=\"__nuxt\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "nuxt:2",
+   "field": "script",
+   "match": "/_nuxt/",
+   "basis": "npm",
+   "evidence": "@nuxt/schema 4.7.1 (npm) dist/index.mjs line 132: buildAssetsDir defaults to \"/_nuxt/\" (checked 2026-12-12); nuxt.com itself serves /_nuxt/ assets",
+   "examples": [
+    {
+     "value": "/_nuxt/DgaDPVQX.js"
+    }
+   ]
+  },
+  {
+   "id": "nuxt:3",
+   "field": "body",
+   "match": "window\\.__NUXT__",
+   "confidence": 90,
+   "basis": "source",
+   "evidence": "github.com/nuxt/nuxt at 856d7349bf14, packages/nuxt/src/app/nuxt.ts:330: const __NUXT__ = multiApp ? window.__NUXT__?.[nuxtApp._id] : window.__NUXT__",
+   "examples": [
+    {
+     "value": "<script>window.__NUXT__={};window.__NUXT__.config={public:{}}</script>"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:body-nuxt"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "wp-beaver-builder",
+ "name": "Beaver Builder",
+ "vendor": "Fastlinemedia",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:fastlinemedia:beaver_builder"
+ ],
+ "website": "https://wordpress.org/plugins/beaver-builder-lite-version/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-beaver-builder"
+ },
+ "rules": [
+  {
+   "id": "wp-beaver-builder:1",
+   "field": "body",
+   "match": "/wp-content/plugins/beaver\\-builder\\-lite\\-version/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wp-beaver-builder:2",
+   "field": "body",
+   "match": "/wp-content/plugins/beaver\\-builder\\-lite\\-version/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

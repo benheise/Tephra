@@ -1,0 +1,16 @@
+{
+ "id": "spring-framework",
+ "name": "Spring Framework",
+ "vendor": "VMware",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:vmware:spring_framework"
+ ],
+ "website": "https://spring.io/projects/spring-framework",
+ "implies": [
+  "java"
+ ],
+ "notes": "Implied by Spring Boot, which is built on it; Outcrop's CPE table names it (spring_framework). No rule of its own yet.",
+ "rules": []
+}

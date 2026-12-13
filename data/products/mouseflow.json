@@ -1,0 +1,19 @@
+{
+ "id": "mouseflow",
+ "name": "Mouseflow",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://mouseflow.com/",
+ "legacy": {
+  "geophone": "mouseflow"
+ },
+ "rules": [
+  {
+   "id": "mouseflow:1",
+   "field": "script",
+   "match": "//cdn\\.mouseflow\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

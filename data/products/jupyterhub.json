@@ -1,0 +1,61 @@
+{
+ "id": "jupyterhub",
+ "name": "JupyterHub",
+ "vendor": "Jupyter",
+ "kind": "app",
+ "category": "Notebook server",
+ "roles": [
+  "devops"
+ ],
+ "cpe": [
+  "cpe:2.3:a:jupyter:jupyterhub"
+ ],
+ "website": "https://jupyter.org/hub",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "jupyterhub",
+  "hinterland": [
+   "JupyterHub"
+  ]
+ },
+ "rules": [
+  {
+   "id": "jupyterhub:1",
+   "field": "title",
+   "match": "^JupyterHub$",
+   "basis": "source",
+   "evidence": "github.com/jupyterhub/jupyterhub at 13ccd64dc984, share/jupyterhub/templates/page.html:34: <title> {% block title %}JupyterHub{% endblock %} </title> (lines 34-36) (the title block on the next line defaults to JupyterHub)",
+   "examples": [
+    {
+     "value": "JupyterHub"
+    }
+   ]
+  },
+  {
+   "id": "jupyterhub:2",
+   "field": "cookie",
+   "match": "^jupyterhub-session-id$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "jupyterhub:3",
+   "field": "header:x-jupyterhub-version",
+   "match": "^(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)$",
+   "version_only": true,
+   "basis": "source",
+   "evidence": "github.com/jupyterhub/jupyterhub at 13ccd64dc984, jupyterhub/user.py:1140: server_version = resp.headers.get('X-JupyterHub-Version')",
+   "examples": [
+    {
+     "value": "5.3.0",
+     "version": "5.3.0"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:jupyterhub"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "oracle-access-manager",
+ "name": "Oracle Access Manager",
+ "vendor": "Oracle",
+ "kind": "app",
+ "category": "Identity provider",
+ "roles": [
+  "idp"
+ ],
+ "cpe": [
+  "cpe:2.3:a:oracle:access_manager"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Oracle Access Manager"
+  ]
+ },
+ "rules": [
+  {
+   "id": "oracle-access-manager:1",
+   "field": "cookie",
+   "match": "^(?:ObSSOCookie|OAMAuthnCookie)",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-oam"
+   ]
+  }
+ ]
+}

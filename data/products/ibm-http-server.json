@@ -1,0 +1,46 @@
+{
+ "id": "ibm-http-server",
+ "name": "IBM HTTP Server",
+ "vendor": "IBM",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:ibm:http_server"
+ ],
+ "website": "https://www.ibm.com/docs/en/ibm-http-server",
+ "legacy": {
+  "geophone": "ibm-http-server",
+  "hinterland": [
+   "IBM HTTP Server"
+  ]
+ },
+ "rules": [
+  {
+   "id": "ibm-http-server:1",
+   "field": "header:server",
+   "match": "^IBM_HTTP_Server(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "ibm-http-server:2",
+   "field": "header:server",
+   "match": "^IBM_HTTP_Server(?:/(?P<v>[0-9.]+))?",
+   "confidence": 90,
+   "basis": "docs",
+   "evidence": "IBM APAR PM77980 (ibm.com/support/pages/apar/PM77980): IHS adds the Server header with a value of IBM_HTTP_Server to all responses by default; IBM docs (Checking your IBM HTTP Server version) show Server version: IBM_HTTP_Server/7.0.0.0 (Unix)",
+   "examples": [
+    {
+     "value": "IBM_HTTP_Server"
+    },
+    {
+     "value": "IBM_HTTP_Server/7.0.0.0 (Unix)",
+     "version": "7.0.0.0"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:ibmhttp"
+   ]
+  }
+ ]
+}

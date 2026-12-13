@@ -1,0 +1,36 @@
+{
+ "name": "engine-base64-invalid",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "a value that is not base64 is skipped",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<meta name=\"iota-config\" content=\"not base64!\">"
+ },
+ "require": {},
+ "absent": [
+  "iota"
+ ],
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "meta:iota-config": [
+   "not base64!"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": []
+}

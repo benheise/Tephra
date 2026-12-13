@@ -1,0 +1,31 @@
+{
+ "id": "java",
+ "name": "Java",
+ "kind": "app",
+ "category": "Programming language",
+ "website": "https://www.java.com/",
+ "legacy": {
+  "geophone": "java",
+  "hinterland": [
+   "Java"
+  ]
+ },
+ "rules": [
+  {
+   "id": "java:1",
+   "field": "cookie",
+   "match": "^JSESSIONID$",
+   "basis": "source",
+   "evidence": "github.com/apache/tomcat at e32ac06851b9, java/org/apache/catalina/util/SessionConfig.java:28: private static final String DEFAULT_SESSION_COOKIE_NAME = \"JSESSIONID\";",
+   "examples": [
+    {
+     "value": "JSESSIONID"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:c-java"
+   ],
+   "confidence": 70
+  }
+ ]
+}

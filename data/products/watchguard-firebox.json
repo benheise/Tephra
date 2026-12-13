@@ -1,0 +1,32 @@
+{
+ "id": "watchguard-firebox",
+ "name": "WatchGuard Firebox",
+ "vendor": "Watchguard",
+ "kind": "app",
+ "category": "Firewall",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:o:watchguard:fireware"
+ ],
+ "legacy": {
+  "hinterland": [
+   "WatchGuard Firebox"
+  ]
+ },
+ "rules": [
+  {
+   "id": "watchguard-firebox:1",
+   "field": "title",
+   "match": "Fireware XTM|WatchGuard",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-watchguard"
+   ]
+  }
+ ]
+}

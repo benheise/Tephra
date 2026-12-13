@@ -1,0 +1,45 @@
+{
+ "id": "owncloud",
+ "name": "ownCloud",
+ "vendor": "Owncloud",
+ "kind": "app",
+ "category": "File sharing",
+ "roles": [
+  "file-sharing"
+ ],
+ "cpe": [
+  "cpe:2.3:a:owncloud:owncloud",
+  "cpe:2.3:a:owncloud:owncloud_client",
+  "cpe:2.3:a:owncloud:owncloud_server"
+ ],
+ "website": "https://owncloud.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "owncloud",
+  "hinterland": [
+   "ownCloud"
+  ]
+ },
+ "rules": [
+  {
+   "id": "owncloud:1",
+   "field": "title",
+   "match": "^.*ownCloud$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "owncloud:2",
+   "field": "title",
+   "match": "\\bownCloud\\b",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-owncloud"
+   ]
+  }
+ ]
+}

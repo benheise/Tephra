@@ -1,0 +1,43 @@
+{
+ "id": "java-servlet",
+ "name": "Java Servlet",
+ "kind": "app",
+ "category": "Web framework",
+ "website": "https://jakarta.ee/specifications/servlet/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "java-servlet",
+  "hinterland": [
+   "Java Servlet"
+  ]
+ },
+ "rules": [
+  {
+   "id": "java-servlet:1",
+   "field": "header:x-powered-by",
+   "match": "\\bServlet/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "java-servlet:2",
+   "field": "header:x-powered-by",
+   "match": "\\bJSP/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "java-servlet:3",
+   "field": "header:x-powered-by",
+   "match": "Servlet/(?P<v>[0-9.]+)",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:servlet"
+   ]
+  }
+ ]
+}

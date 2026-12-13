@@ -1,0 +1,27 @@
+{
+ "id": "bunnycdn",
+ "name": "Bunny CDN",
+ "kind": "app",
+ "category": "CDN",
+ "roles": [
+  "cdn"
+ ],
+ "website": "https://bunny.net/",
+ "legacy": {
+  "geophone": "bunnycdn"
+ },
+ "rules": [
+  {
+   "id": "bunnycdn:1",
+   "field": "header:server",
+   "match": "(?i)^BunnyCDN",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://bunny.net/ answers server: BunnyCDN-IL1-940",
+   "examples": [
+    {
+     "value": "BunnyCDN-IL1-940"
+    }
+   ]
+  }
+ ]
+}

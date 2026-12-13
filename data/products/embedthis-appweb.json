@@ -1,0 +1,28 @@
+{
+ "id": "embedthis-appweb",
+ "name": "Embedthis Appweb",
+ "vendor": "Embedthis",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:embedthis:appweb"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Embedthis Appweb"
+  ]
+ },
+ "rules": [
+  {
+   "id": "embedthis-appweb:1",
+   "field": "header:server",
+   "match": "^(?:Mbedthis|Embedthis)-(?:Appweb|http)(?:/(?P<v>[0-9.]+))?",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:appweb"
+   ]
+  }
+ ]
+}

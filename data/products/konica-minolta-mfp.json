@@ -1,0 +1,16 @@
+{
+ "id": "konica-minolta-mfp",
+ "name": "Konica Minolta MFP",
+ "kind": "hw",
+ "category": "Printing",
+ "roles": [
+  "embedded-device"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Konica Minolta MFP"
+  ]
+ },
+ "rules": []
+}

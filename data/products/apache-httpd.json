@@ -1,0 +1,84 @@
+{
+ "id": "apache-httpd",
+ "name": "Apache HTTP Server",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "Web server",
+ "cpe": [
+  "cpe:2.3:a:apache:http_server",
+  "cpe:2.3:a:oracle:http_server"
+ ],
+ "website": "https://httpd.apache.org/",
+ "eol": "apache-http-server",
+ "legacy": {
+  "geophone": "apache-httpd",
+  "hinterland": [
+   "Apache HTTP Server"
+  ]
+ },
+ "rules": [
+  {
+   "id": "apache-httpd:1",
+   "field": "header:server",
+   "match": "(?i)^apache(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?(?:[\\t\\n\\f\\r ]|$)",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "apache-httpd:2",
+   "field": "header:server",
+   "match": "^Apache(?:/(?P<v>[0-9.]+))?(?:[\\t\\n\\f\\r ]|$)",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "Apache/2.4.41 (Ubuntu)",
+     "version": "2.4.41"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:apache"
+   ]
+  },
+  {
+   "id": "apache-httpd:3",
+   "field": "title",
+   "match": "^Apache2 (?:Ubuntu|Debian) Default Page",
+   "confidence": 90,
+   "tags": [
+    "default-page"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-apache-default"
+   ]
+  },
+  {
+   "id": "apache-httpd:4",
+   "field": "title",
+   "match": "^(?:Test Page for the (?:Apache )?HTTP Server|HTTP Server Test Page)",
+   "confidence": 85,
+   "tags": [
+    "default-page"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-apache-test"
+   ]
+  },
+  {
+   "id": "apache-httpd:5",
+   "field": "body",
+   "match": "<address>Apache/(?P<v>[0-9.]+)[^<]*Server at",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-apache-addr"
+   ]
+  }
+ ]
+}

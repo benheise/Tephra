@@ -1,0 +1,28 @@
+{
+ "id": "d3",
+ "name": "D3",
+ "vendor": "D3.js Project",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:d3.js_project:d3.js"
+ ],
+ "website": "https://d3js.org/",
+ "npm": "d3",
+ "cdnjs": "d3",
+ "legacy": {
+  "geophone": "d3",
+  "hinterland": [
+   "D3"
+  ]
+ },
+ "rules": [
+  {
+   "id": "d3:1",
+   "field": "js",
+   "match": "// https://d3js\\.org v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) Copyright",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

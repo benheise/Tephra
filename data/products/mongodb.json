@@ -1,0 +1,36 @@
+{
+ "id": "mongodb",
+ "name": "MongoDB",
+ "vendor": "MongoDB",
+ "kind": "app",
+ "category": "Database",
+ "roles": [
+  "data-store"
+ ],
+ "cpe": [
+  "cpe:2.3:a:mongodb:mongodb"
+ ],
+ "legacy": {
+  "hinterland": [
+   "MongoDB"
+  ]
+ },
+ "rules": [
+  {
+   "id": "mongodb:1",
+   "field": "body",
+   "match": "trying to access MongoDB over HTTP on the native driver port",
+   "confidence": 100,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: an HTTP GET to the driver port 27017 answers \"It looks like you are trying to access MongoDB over HTTP on the native driver port.\" on mongo:7.0 (mongo@sha256:3210401160ca092340cc794e2c26a428032b9b7b17cefc96a7e347d894bb1e02), mongo:6.0 (mongo@sha256:8b6d8f5bbedb25cb73517b65cf99f13aeb75ad5b157a56c479287a840bbad3ac) and mongo:4.4 (mongo@sha256:4be76f674fc4b27859816811b8baa3c51830eb1dbf4ca81a51e26b79edd662ef); mongo:8 closes the connection without it",
+   "examples": [
+    {
+     "value": "It looks like you are trying to access MongoDB over HTTP on the native driver port."
+    }
+   ],
+   "legacy": [
+    "hinterland:b:body-mongo"
+   ]
+  }
+ ]
+}

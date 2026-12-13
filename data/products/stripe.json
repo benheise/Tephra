@@ -1,0 +1,19 @@
+{
+ "id": "stripe",
+ "name": "Stripe",
+ "kind": "app",
+ "category": "Payments",
+ "website": "https://stripe.com/",
+ "legacy": {
+  "geophone": "stripe"
+ },
+ "rules": [
+  {
+   "id": "stripe:1",
+   "field": "script",
+   "match": "//js\\.stripe\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "utterances",
+ "name": "utterances",
+ "kind": "app",
+ "category": "Comments",
+ "website": "https://utteranc.es/",
+ "legacy": {
+  "geophone": "utterances"
+ },
+ "rules": [
+  {
+   "id": "utterances:1",
+   "field": "script",
+   "match": "//utteranc\\.es/client\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

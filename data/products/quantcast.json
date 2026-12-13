@@ -1,0 +1,27 @@
+{
+ "id": "quantcast",
+ "name": "Quantcast Measure",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://www.quantcast.com/",
+ "legacy": {
+  "geophone": "quantcast"
+ },
+ "rules": [
+  {
+   "id": "quantcast:1",
+   "field": "script",
+   "match": "//(?:secure|edge)\\.quantserve\\.com/quant\\.js",
+   "basis": "docs",
+   "evidence": "Quantcast Help Center, 'Installing Live Tag' (help.quantcast.com/docs/installing-q-pixel): elem.src = (document.location.protocol == 'https:' ? 'https://secure' : 'http://edge') + '.quantserve.com/quant.js'",
+   "examples": [
+    {
+     "value": "https://secure.quantserve.com/quant.js"
+    },
+    {
+     "value": "http://edge.quantserve.com/quant.js"
+    }
+   ]
+  }
+ ]
+}

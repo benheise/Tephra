@@ -1,0 +1,26 @@
+{
+ "id": "silverstripe",
+ "name": "Silverstripe CMS",
+ "vendor": "Silverstripe",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:silverstripe:silverstripe"
+ ],
+ "website": "https://www.silverstripe.org/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "silverstripe"
+ },
+ "rules": [
+  {
+   "id": "silverstripe:1",
+   "field": "meta:generator",
+   "match": "^Silver[Ss]tripe",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

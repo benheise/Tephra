@@ -1,0 +1,21 @@
+{
+ "id": "clipboardjs",
+ "name": "clipboard.js",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://clipboardjs.com/",
+ "npm": "clipboard",
+ "cdnjs": "clipboard.js",
+ "legacy": {
+  "geophone": "clipboardjs"
+ },
+ "rules": [
+  {
+   "id": "clipboardjs:1",
+   "field": "js",
+   "match": "\\* clipboard\\.js v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "kestrel",
+ "name": "Kestrel",
+ "kind": "app",
+ "category": "Web server",
+ "website": "https://learn.microsoft.com/aspnet/core/fundamentals/servers/kestrel",
+ "implies": [
+  "aspnet-core"
+ ],
+ "legacy": {
+  "geophone": "kestrel",
+  "hinterland": [
+   "Kestrel"
+  ]
+ },
+ "rules": [
+  {
+   "id": "kestrel:1",
+   "field": "header:server",
+   "match": "(?i)^kestrel$",
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/jellyfin/jellyfin@sha256:fea863d0cd9ec445985d9c75fc6ed64e38a1d2766cf0c250a33d553f4fc1b771, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-jellyfin.json)",
+   "examples": [
+    {
+     "value": "Kestrel"
+    }
+   ]
+  },
+  {
+   "id": "kestrel:2",
+   "field": "header:server",
+   "match": "^Kestrel",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "lab capture of lab:mirror.gcr.io/jellyfin/jellyfin@sha256:fea863d0cd9ec445985d9c75fc6ed64e38a1d2766cf0c250a33d553f4fc1b771, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-jellyfin.json)",
+   "examples": [
+    {
+     "value": "Kestrel"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:kestrel"
+   ]
+  }
+ ]
+}

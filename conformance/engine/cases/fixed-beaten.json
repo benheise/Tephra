@@ -1,0 +1,33 @@
+{
+ "name": "engine-fixed-beaten",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "a captured version beats one written into the rule",
+ "options": {},
+ "observation": {
+  "favicon.md5": [
+   "0123456789abcdef0123456789abcdef"
+  ],
+  "header:x-lambda": [
+   "lambda/7"
+  ]
+ },
+ "require": {
+  "lambda": "7"
+ },
+ "expect": [
+  {
+   "product": "lambda",
+   "version": "7",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "lambda:1",
+    "lambda:3"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "jsf",
+ "name": "Jakarta Faces",
+ "kind": "app",
+ "category": "Web framework",
+ "website": "https://jakarta.ee/specifications/faces/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "jsf"
+ },
+ "rules": [
+  {
+   "id": "jsf:1",
+   "field": "header:x-powered-by",
+   "match": "\\bJSF/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "jsf:2",
+   "field": "body",
+   "match": "<input[^>]+name=\"(?:javax|jakarta)\\.faces\\.ViewState\"",
+   "basis": "source",
+   "evidence": "github.com/eclipse-ee4j/mojarra at e30cb0a11ed1, impl/src/main/java/jakarta/faces/render/ResponseStateManager.java:60: VIEW_STATE_PARAM = \"jakarta.faces.ViewState\"; github.com/eclipse-ee4j/mojarra at 2.3 (adf0de352ad7), impl/src/main/java/javax/faces/render/ResponseStateManager.java:77: VIEW_STATE_PARAM = \"javax.faces.ViewState\". Jakarta Faces 3+ renamed the field, so the rule takes both prefixes",
+   "examples": [
+    {
+     "value": "<input type=\"hidden\" name=\"jakarta.faces.ViewState\" id=\"j_id1:jakarta.faces.ViewState:0\" value=\"abc\" />"
+    },
+    {
+     "value": "<input type=\"hidden\" name=\"javax.faces.ViewState\" id=\"j_id1:javax.faces.ViewState:0\" value=\"abc\" />"
+    }
+   ]
+  },
+  {
+   "id": "jsf:3",
+   "field": "body",
+   "match": "<input[^>]+name=\"jakarta\\.faces\\.ViewState\"",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

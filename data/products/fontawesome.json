@@ -1,0 +1,42 @@
+{
+ "id": "fontawesome",
+ "name": "Font Awesome",
+ "kind": "app",
+ "category": "Font library",
+ "website": "https://fontawesome.com/",
+ "npm": "@fortawesome/fontawesome-free",
+ "cdnjs": "font-awesome",
+ "legacy": {
+  "geophone": "fontawesome"
+ },
+ "rules": [
+  {
+   "id": "fontawesome:1",
+   "field": "css",
+   "match": "\\* Font Awesome (?:Free|Pro) (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) by @fontawesome",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "fontawesome:2",
+   "field": "js",
+   "match": "\\* Font Awesome (?:Free|Pro) (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) by @fontawesome",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "fontawesome:3",
+   "field": "css",
+   "match": "\\*  Font Awesome (?P<v>4\\.[0-9]+\\.[0-9]+) by @davegandy",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "fontawesome:4",
+   "field": "script",
+   "match": "//kit\\.fontawesome\\.com/",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

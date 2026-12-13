@@ -1,0 +1,28 @@
+{
+ "id": "kemp-loadmaster",
+ "name": "Kemp LoadMaster",
+ "vendor": "Kemptechnologies",
+ "kind": "app",
+ "category": "Load balancer",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:kemptechnologies:loadmaster",
+  "cpe:2.3:o:progress:loadmaster"
+ ],
+ "website": "https://kemptechnologies.com/",
+ "legacy": {
+  "geophone": "kemp-loadmaster"
+ },
+ "rules": [
+  {
+   "id": "kemp-loadmaster:1",
+   "field": "body",
+   "match": "<title>[^<]*LoadMaster",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "publii",
+ "name": "Publii",
+ "kind": "app",
+ "category": "Static site generator",
+ "website": "https://getpublii.com/",
+ "legacy": {
+  "geophone": "publii"
+ },
+ "rules": [
+  {
+   "id": "publii:1",
+   "field": "meta:generator",
+   "match": "^Publii Open-Source CMS",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

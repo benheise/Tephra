@@ -1,0 +1,60 @@
+{
+ "id": "laravel",
+ "name": "Laravel",
+ "vendor": "Laravel",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:laravel:framework",
+  "cpe:2.3:a:laravel:laravel"
+ ],
+ "website": "https://laravel.com/",
+ "eol": "laravel",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "laravel",
+  "hinterland": [
+   "Laravel"
+  ]
+ },
+ "rules": [
+  {
+   "id": "laravel:1",
+   "field": "cookie",
+   "match": "^laravel[_-]session$",
+   "basis": "source",
+   "evidence": "github.com/laravel/laravel at 10.x (7effeb99ec15), config/session.php:131: Str::slug(env('APP_NAME', 'laravel'), '_').'_session'; github.com/laravel/laravel at 9a374465724e, config/session.php:130-132: 'cookie' => env('SESSION_COOKIE', Str::slug((string) env('APP_NAME', 'laravel')).'-session'). The default cookie is laravel_session up to Laravel 10 and laravel-session in the current skeleton",
+   "examples": [
+    {
+     "value": "laravel_session"
+    },
+    {
+     "value": "laravel-session"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:c-laravel"
+   ],
+   "confidence": 95
+  },
+  {
+   "id": "laravel:3",
+   "field": "body",
+   "match": ">[\\t\\n\\f\\r ]*Laravel v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\(PHP v[0-9]",
+   "version_only": true,
+   "basis": "source",
+   "evidence": "laravel/laravel 10.x and 11.x resources/views/welcome.blade.php (the default home page): Laravel v{{ Application::VERSION }} (PHP v{{ PHP_VERSION }}) (Hinterland v:laravel)",
+   "examples": [
+    {
+     "value": "<div class=\"ml-4 text-center text-sm text-gray-500 sm:text-right sm:ml-0\">\n                        Laravel v10.48.2 (PHP v8.2.15)",
+     "version": "10.48.2"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:laravel"
+   ]
+  }
+ ]
+}

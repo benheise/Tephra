@@ -1,0 +1,19 @@
+{
+ "id": "tidio",
+ "name": "Tidio",
+ "kind": "app",
+ "category": "Live chat",
+ "website": "https://www.tidio.com/",
+ "legacy": {
+  "geophone": "tidio"
+ },
+ "rules": [
+  {
+   "id": "tidio:1",
+   "field": "script",
+   "match": "//code\\.tidio\\.co/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

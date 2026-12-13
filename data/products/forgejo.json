@@ -1,0 +1,113 @@
+{
+ "id": "forgejo",
+ "name": "Forgejo",
+ "vendor": "Forgejo",
+ "kind": "app",
+ "category": "Source control",
+ "roles": [
+  "devops"
+ ],
+ "cpe": [
+  "cpe:2.3:a:forgejo:forgejo"
+ ],
+ "website": "https://forgejo.org/",
+ "excludes": [
+  "gitea"
+ ],
+ "legacy": {
+  "geophone": "forgejo",
+  "hinterland": [
+   "Forgejo"
+  ]
+ },
+ "rules": [
+  {
+   "id": "forgejo:1",
+   "field": "body",
+   "match": "Powered by Forgejo",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "forgejo:2",
+   "field": "meta:author",
+   "match": "^Forgejo",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "forgejo:3",
+   "field": "body",
+   "match": ">Powered by Forgejo</a>[\\t\\n\\f\\r ]*<span>[\\t\\n\\f\\r ]*Version:[\\t\\n\\f\\r ]*(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)",
+   "version_only": true,
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "forgejo:4",
+   "field": "meta:keywords",
+   "match": "(?i)(?:^|,)[\\t\\n\\f\\r ]*forgejo[\\t\\n\\f\\r ]*(?:,|$)",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "git,forge,forgejo"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:m-forgejo"
+   ]
+  },
+  {
+   "id": "forgejo:5",
+   "field": "body",
+   "match": "<html\\b[^>]*\\bdata-theme=\"forgejo-",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "<html lang=\"en-US\" data-theme=\"forgejo-auto\">"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:b-forgejo"
+   ]
+  },
+  {
+   "id": "forgejo:6",
+   "field": "script",
+   "match": "(?:^|/)assets/js/(?:index|webcomponents)\\.js\\?v=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9]+)?)(?:~gitea-[0-9]+(?:\\.[0-9]+)*)?$",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "codeberg.org/forgejo/forgejo 9.0.3, 17.0.1: every page loads /assets/js/index.js?v=<AssetVersion> (AppVer with + as ~); the footer shows it too unless SHOW_FOOTER_VERSION = false, the asset URL always (Hinterland v:forgejo)",
+   "examples": [
+    {
+     "value": "/assets/js/index.js?v=9.0.3~gitea-1.22.0",
+     "version": "9.0.3"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:forgejo"
+   ]
+  },
+  {
+   "id": "forgejo:7",
+   "field": "body",
+   "match": ">Powered by Forgejo</a>[\\t\\n\\f\\r ]*Version:[\\t\\n\\f\\r ]*(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9]+)?)(?:&#43;gitea-[0-9.]+)?[\\t\\n\\f\\r ]",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "codeberg.org/forgejo/forgejo 9.0.3, 17.0.1: page footer \"Powered by Forgejo ... Version: <AppVer>\" (default SHOW_FOOTER_VERSION = true) (Hinterland v:forgejo-footer)",
+   "examples": [
+    {
+     "value": "<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://forgejo.org\">Powered by Forgejo</a>\n\t\t\n\t\t\n\t\t\tVersion:\n\t\t\t\n\t\t\t\t9.0.3&#43;gitea-1.22.0\n\t\t\t\n",
+     "version": "9.0.3"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:forgejo-footer"
+   ]
+  }
+ ]
+}

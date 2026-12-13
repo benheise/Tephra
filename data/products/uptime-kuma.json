@@ -1,0 +1,41 @@
+{
+ "id": "uptime-kuma",
+ "name": "Uptime Kuma",
+ "vendor": "Uptime-kuma Project",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:uptime-kuma_project:uptime-kuma",
+  "cpe:2.3:a:uptime.kuma:uptime_kuma"
+ ],
+ "website": "https://uptime.kuma.pet/",
+ "legacy": {
+  "geophone": "uptime-kuma",
+  "hinterland": [
+   "Uptime Kuma"
+  ]
+ },
+ "rules": [
+  {
+   "id": "uptime-kuma:1",
+   "field": "title",
+   "match": "^Uptime Kuma$",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "uptime-kuma:2",
+   "field": "title",
+   "match": "^Uptime Kuma",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-kuma"
+   ]
+  }
+ ]
+}

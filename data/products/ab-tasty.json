@@ -1,0 +1,19 @@
+{
+ "id": "ab-tasty",
+ "name": "AB Tasty",
+ "kind": "app",
+ "category": "A/B testing",
+ "website": "https://www.abtasty.com/",
+ "legacy": {
+  "geophone": "ab-tasty"
+ },
+ "rules": [
+  {
+   "id": "ab-tasty:1",
+   "field": "script",
+   "match": "//try\\.abtasty\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

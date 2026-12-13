@@ -1,0 +1,35 @@
+{
+ "id": "dionaea",
+ "name": "Dionaea",
+ "kind": "app",
+ "category": "Honeypot",
+ "roles": [
+  "honeypot"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Dionaea"
+  ]
+ },
+ "rules": [
+  {
+   "id": "dionaea:1",
+   "field": "cert.issuer",
+   "match": "(?:^|,)O=dionaea\\.carnivore\\.it(?:,|$)|(?:^|,)CN=Nepenthes Development Team(?:,|$)",
+   "confidence": 95,
+   "roles": [
+    "honeypot"
+   ],
+   "basis": "source",
+   "evidence": "github.com/DinoTools/dionaea at 4e459f1b672a, src/ssl.c:331,339: default certificate CN g_strdup(\"Nepenthes Development Team\"), O g_strdup(\"dionaea.carnivore.it\")",
+   "examples": [
+    {
+     "value": "C=DE,CN=Nepenthes Development Team,O=dionaea.carnivore.it"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:hp-dionaea-cert"
+   ]
+  }
+ ]
+}

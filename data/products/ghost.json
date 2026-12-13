@@ -1,0 +1,48 @@
+{
+ "id": "ghost",
+ "name": "Ghost",
+ "vendor": "Ghost",
+ "kind": "app",
+ "category": "Blog",
+ "cpe": [
+  "cpe:2.3:a:ghost:ghost"
+ ],
+ "website": "https://ghost.org/",
+ "npm": "ghost",
+ "implies": [
+  "nodejs"
+ ],
+ "legacy": {
+  "geophone": "ghost",
+  "hinterland": [
+   "Ghost"
+  ]
+ },
+ "rules": [
+  {
+   "id": "ghost:1",
+   "field": "meta:generator",
+   "match": "^Ghost (?P<v>[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "ghost:2",
+   "field": "cookie",
+   "match": "^ghost-members-ssr",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  },
+  {
+   "id": "ghost:3",
+   "field": "meta:generator",
+   "match": "^Ghost (?P<v>[0-9.]+)",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:meta-ghost"
+   ]
+  }
+ ]
+}

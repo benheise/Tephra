@@ -1,0 +1,19 @@
+{
+ "id": "outbrain",
+ "name": "Outbrain",
+ "kind": "app",
+ "category": "Advertising",
+ "website": "https://www.outbrain.com/",
+ "legacy": {
+  "geophone": "outbrain"
+ },
+ "rules": [
+  {
+   "id": "outbrain:1",
+   "field": "script",
+   "match": "//widgets\\.outbrain\\.com/outbrain\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

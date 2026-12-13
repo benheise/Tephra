@@ -1,0 +1,72 @@
+{
+ "id": "wp-the-events-calendar",
+ "name": "The Events Calendar",
+ "vendor": "Stellarwp",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:stellarwp:the_events_calendar"
+ ],
+ "website": "https://wordpress.org/plugins/the-events-calendar/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-the-events-calendar",
+  "hinterland": [
+   "The Events Calendar"
+  ]
+ },
+ "rules": [
+  {
+   "id": "wp-the-events-calendar:1",
+   "field": "body",
+   "match": "/wp-content/plugins/the-events-calendar/build/css/views-(?:full|skeleton|print)\\.css\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the events archive (?post_type=tribe_events) loads build/css/views-full.css, views-skeleton.css and views-print.css with ?ver=6.18.6 (the plugin version), while its JavaScript carries content hashes and common/ assets carry the common library's 6.14.3",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/the-events-calendar/build/css/views-full.css?ver=6.18.6",
+     "version": "6.18.6"
+    },
+    {
+     "value": "/wp-content/plugins/the-events-calendar/build/css/views-skeleton.css?ver=6.18.6",
+     "version": "6.18.6"
+    }
+   ]
+  },
+  {
+   "id": "wp-the-events-calendar:2",
+   "field": "body",
+   "match": "/wp-content/plugins/the\\-events\\-calendar/",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; the page references /wp-content/plugins/the-events-calendar/ (e.g. /wp-content/plugins/the-events-calendar/common/build/js/user-agent.js?ver=da75d0bdea6dde3898df). WordPress.org plugin directory: the-events-calendar 6.18.6 (https://downloads.wordpress.org/plugin/the-events-calendar.6.18.6.zip) unpacks to the top-level folder the-events-calendar/, so WordPress serves its files from /wp-content/plugins/the-events-calendar/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/the-events-calendar/common/build/js/user-agent.js?ver=da75d0bdea6dde3898df"
+    }
+   ]
+  },
+  {
+   "id": "wp-the-events-calendar:3",
+   "field": "body",
+   "match": "/wp-content/plugins/the-events-calendar/build/css/tribe-events-[0-9A-Za-z_-]+\\.css\\?ver=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-12: WordPress 7.2 (wordpress:php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b, MariaDB 11.4), theme Twenty Twenty-Five, the plugin alone active from its WordPress.org zip; front page, sample post and wp-login.php captured; a single event page loads build/css/tribe-events-single-skeleton.css and tribe-events-single-full.css with ?ver=6.18.6",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/the-events-calendar/build/css/tribe-events-single-skeleton.css?ver=6.18.6",
+     "version": "6.18.6"
+    },
+    {
+     "value": "/wp-content/plugins/the-events-calendar/build/css/tribe-events-single-full.css?ver=6.18.6",
+     "version": "6.18.6"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:wp-events-calendar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "math-js",
+ "name": "math.js",
+ "vendor": "Mathjs",
+ "kind": "app",
+ "category": "Unclassified",
+ "cpe": [
+  "cpe:2.3:a:mathjs:mathjs"
+ ],
+ "npm": "mathjs",
+ "cdnjs": "mathjs",
+ "legacy": {
+  "hinterland": [
+   "math.js"
+  ]
+ },
+ "rules": []
+}

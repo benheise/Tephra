@@ -1,0 +1,38 @@
+{
+ "id": "mojolicious",
+ "name": "Mojolicious",
+ "vendor": "Mojolicious",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:mojolicious:mojolicious"
+ ],
+ "website": "https://mojolicious.org/",
+ "implies": [
+  "perl"
+ ],
+ "legacy": {
+  "geophone": "mojolicious"
+ },
+ "rules": [
+  {
+   "id": "mojolicious:1",
+   "field": "header:server",
+   "match": "^Mojolicious \\(Perl\\)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "mojolicious:2",
+   "field": "cookie",
+   "match": "^mojolicious$",
+   "basis": "source",
+   "evidence": "github.com/mojolicious/mojo at 89ca62a64af9, lib/Mojolicious/Sessions.pm:8: has cookie_name        => 'mojolicious';",
+   "examples": [
+    {
+     "value": "mojolicious"
+    }
+   ]
+  }
+ ]
+}

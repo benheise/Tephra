@@ -1,0 +1,19 @@
+{
+ "id": "snap-pixel",
+ "name": "Snap Pixel",
+ "kind": "app",
+ "category": "Advertising",
+ "website": "https://forbusiness.snapchat.com/",
+ "legacy": {
+  "geophone": "snap-pixel"
+ },
+ "rules": [
+  {
+   "id": "snap-pixel:1",
+   "field": "script",
+   "match": "//sc-static\\.net/scevent\\.min\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

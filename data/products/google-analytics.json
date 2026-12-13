@@ -1,0 +1,27 @@
+{
+ "id": "google-analytics",
+ "name": "Google Analytics",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://marketingplatform.google.com/about/analytics/",
+ "legacy": {
+  "geophone": "google-analytics"
+ },
+ "rules": [
+  {
+   "id": "google-analytics:1",
+   "field": "script",
+   "match": "//www\\.google-analytics\\.com/analytics\\.js|//www\\.googletagmanager\\.com/gtag/js",
+   "basis": "docs",
+   "evidence": "Google Tag Platform docs https://developers.google.com/tag-platform/devguides/existing (retrieved 2026-12-12): https://www.googletagmanager.com/gtag/js?id=TAG_ID; Google's googleanalytics/autotrack README (github.com/googleanalytics/autotrack): https://www.google-analytics.com/analytics.js. The legacy ga.js branch was dropped: no Google source documents it any more",
+   "examples": [
+    {
+     "value": "https://www.googletagmanager.com/gtag/js?id=TAG_ID"
+    },
+    {
+     "value": "https://www.google-analytics.com/analytics.js"
+    }
+   ]
+  }
+ ]
+}

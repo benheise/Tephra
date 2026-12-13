@@ -1,0 +1,35 @@
+{
+ "id": "johnson-controls-metasys",
+ "name": "Johnson Controls Metasys",
+ "vendor": "Johnsoncontrols",
+ "kind": "app",
+ "category": "Building automation",
+ "roles": [
+  "embedded-device"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:johnsoncontrols:metasys"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Johnson Controls Metasys"
+  ]
+ },
+ "rules": [
+  {
+   "id": "johnson-controls-metasys:1",
+   "field": "title",
+   "match": "\\bMetasys\\b",
+   "confidence": 90,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-metasys"
+   ]
+  }
+ ]
+}

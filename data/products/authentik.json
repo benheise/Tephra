@@ -1,0 +1,33 @@
+{
+ "id": "authentik",
+ "name": "authentik",
+ "vendor": "Goauthentik",
+ "kind": "app",
+ "category": "Identity provider",
+ "roles": [
+  "idp"
+ ],
+ "cpe": [
+  "cpe:2.3:a:goauthentik:authentik"
+ ],
+ "website": "https://goauthentik.io/",
+ "legacy": {
+  "geophone": "authentik"
+ },
+ "rules": [
+  {
+   "id": "authentik:1",
+   "field": "title",
+   "match": "^.*authentik$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "authentik:2",
+   "field": "cookie",
+   "match": "^authentik_session$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

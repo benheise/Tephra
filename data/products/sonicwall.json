@@ -1,0 +1,58 @@
+{
+ "id": "sonicwall",
+ "name": "SonicWall SonicOS",
+ "vendor": "SonicWall",
+ "kind": "app",
+ "category": "Firewall",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:o:sonicwall:sonicos"
+ ],
+ "website": "https://www.sonicwall.com/",
+ "aliases": [
+  "SonicWall",
+  "SonicWall SonicOS"
+ ],
+ "legacy": {
+  "geophone": "sonicwall",
+  "hinterland": [
+   "SonicWall SonicOS"
+  ]
+ },
+ "rules": [
+  {
+   "id": "sonicwall:2",
+   "field": "url",
+   "match": "/cgi-bin/welcome",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "roles": [
+    "vpn-portal"
+   ]
+  },
+  {
+   "id": "sonicwall:3",
+   "field": "title",
+   "match": "^SonicWall - Virtual Office$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "roles": [
+    "vpn-portal"
+   ]
+  },
+  {
+   "id": "sonicwall:5",
+   "field": "title",
+   "match": "SonicWall|SonicWALL",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-sonicwall"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "segment",
+ "name": "Segment",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://segment.com/",
+ "legacy": {
+  "geophone": "segment"
+ },
+ "rules": [
+  {
+   "id": "segment:1",
+   "field": "script",
+   "match": "//cdn\\.segment\\.com/analytics\\.js/",
+   "basis": "docs",
+   "evidence": "vendor installation snippet at https://segment.com/docs/connections/sources/catalog/libraries/website/javascript/quickstart/ (retrieved 2026-12-12)",
+   "examples": [
+    {
+     "value": "https://cdn.segment.com/analytics.js/v1/WRITE_KEY/analytics.min.js"
+    }
+   ]
+  }
+ ]
+}

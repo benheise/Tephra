@@ -1,0 +1,16 @@
+{
+ "id": "polycom-phone",
+ "name": "Polycom phone",
+ "kind": "hw",
+ "category": "VoIP",
+ "roles": [
+  "embedded-device"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Polycom phone"
+  ]
+ },
+ "rules": []
+}

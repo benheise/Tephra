@@ -1,0 +1,31 @@
+{
+ "id": "nodebb",
+ "name": "NodeBB",
+ "vendor": "Nodebb",
+ "kind": "app",
+ "category": "Forum",
+ "cpe": [
+  "cpe:2.3:a:nodebb:nodebb"
+ ],
+ "website": "https://nodebb.org/",
+ "implies": [
+  "nodejs"
+ ],
+ "legacy": {
+  "geophone": "nodebb"
+ },
+ "rules": [
+  {
+   "id": "nodebb:1",
+   "field": "header:x-powered-by",
+   "match": "^NodeBB",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://community.nodebb.org/ (NodeBB's own forum) answers x-powered-by: NodeBB",
+   "examples": [
+    {
+     "value": "NodeBB"
+    }
+   ]
+  }
+ ]
+}

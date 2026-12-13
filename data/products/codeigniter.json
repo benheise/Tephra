@@ -1,0 +1,38 @@
+{
+ "id": "codeigniter",
+ "name": "CodeIgniter",
+ "vendor": "Codeigniter",
+ "kind": "app",
+ "category": "Web framework",
+ "cpe": [
+  "cpe:2.3:a:codeigniter:codeigniter"
+ ],
+ "website": "https://codeigniter.com/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "geophone": "codeigniter",
+  "hinterland": [
+   "CodeIgniter"
+  ]
+ },
+ "rules": [
+  {
+   "id": "codeigniter:1",
+   "field": "cookie",
+   "match": "^ci_session$",
+   "basis": "source",
+   "evidence": "github.com/codeigniter4/CodeIgniter4 at 5250f9e41f66, app/Config/Session.php:34: public string $cookieName = 'ci_session';",
+   "examples": [
+    {
+     "value": "ci_session"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:c-codeigniter"
+   ],
+   "confidence": 90
+  }
+ ]
+}

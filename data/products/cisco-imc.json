@@ -1,0 +1,21 @@
+{
+ "id": "cisco-imc",
+ "name": "Cisco IMC",
+ "vendor": "Cisco",
+ "kind": "app",
+ "category": "Out-of-band management",
+ "roles": [
+  "bmc",
+  "mgmt"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:a:cisco:integrated_management_controller"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Cisco IMC"
+  ]
+ },
+ "rules": []
+}

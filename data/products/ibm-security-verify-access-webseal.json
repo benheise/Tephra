@@ -1,0 +1,42 @@
+{
+ "id": "ibm-security-verify-access-webseal",
+ "name": "IBM Security Verify Access (WebSEAL)",
+ "vendor": "IBM",
+ "kind": "app",
+ "category": "Identity provider",
+ "roles": [
+  "idp"
+ ],
+ "cpe": [
+  "cpe:2.3:a:ibm:security_verify_access"
+ ],
+ "legacy": {
+  "hinterland": [
+   "IBM Security Verify Access (WebSEAL)"
+  ]
+ },
+ "rules": [
+  {
+   "id": "ibm-security-verify-access-webseal:1",
+   "field": "header:server",
+   "match": "^WebSEAL/(?P<v>[0-9.]+)",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:webseal"
+   ]
+  },
+  {
+   "id": "ibm-security-verify-access-webseal:2",
+   "field": "cookie",
+   "match": "^PD-[SH]-SESSION-ID$",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-webseal"
+   ]
+  }
+ ]
+}

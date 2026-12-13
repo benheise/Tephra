@@ -1,0 +1,31 @@
+{
+ "id": "wazuh",
+ "name": "Wazuh",
+ "vendor": "Wazuh",
+ "kind": "app",
+ "category": "SIEM",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:wazuh:wazuh"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Wazuh"
+  ]
+ },
+ "rules": [
+  {
+   "id": "wazuh:1",
+   "field": "title",
+   "match": "\\bWazuh\\b",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-wazuh"
+   ]
+  }
+ ]
+}

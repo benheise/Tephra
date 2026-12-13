@@ -1,0 +1,21 @@
+{
+ "id": "kinsta",
+ "name": "Kinsta",
+ "kind": "app",
+ "category": "Hosting",
+ "website": "https://kinsta.com/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "kinsta"
+ },
+ "rules": [
+  {
+   "id": "kinsta:1",
+   "field": "header:x-kinsta-cache",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

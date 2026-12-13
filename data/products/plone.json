@@ -1,0 +1,52 @@
+{
+ "id": "plone",
+ "name": "Plone",
+ "vendor": "Plone",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:plone:plone"
+ ],
+ "website": "https://plone.org/",
+ "implies": [
+  "python"
+ ],
+ "legacy": {
+  "geophone": "plone",
+  "hinterland": [
+   "Plone"
+  ]
+ },
+ "rules": [
+  {
+   "id": "plone:1",
+   "field": "meta:generator",
+   "match": "^Plone - https?://plone\\.(?:com|org)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "plone:2",
+   "field": "header:x-powered-by",
+   "match": "^Zope \\(www\\.zope\\.org\\), Python",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "plone:3",
+   "field": "meta:generator",
+   "match": "^Plone",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "github.com/plone/Products.CMFPlone at d0ce1d6703ea, src/Products/CMFPlone/browser/templates/main_template.pt:41: <meta name=\"generator\" content=\"Plone - https://plone.org/\" />",
+   "examples": [
+    {
+     "value": "Plone - https://plone.org/"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:meta-plone"
+   ]
+  }
+ ]
+}

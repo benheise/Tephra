@@ -1,0 +1,49 @@
+{
+ "name": "engine-base64",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "a base64 value (padding dropped) is decoded before matching",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<meta name=\"iota-config\" content=\"eyJlbnYiOiJwcm9kIiwicmVsZWFzZSI6ImlvdGFAMS4yLjMifQ\">"
+ },
+ "require": {
+  "iota": "1.2.3"
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "meta:iota-config": [
+   "eyJlbnYiOiJwcm9kIiwicmVsZWFzZSI6ImlvdGFAMS4yLjMifQ"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "iota",
+   "version": "1.2.3",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "iota:1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "drift",
+ "name": "Drift",
+ "kind": "app",
+ "category": "Live chat",
+ "website": "https://www.salesloft.com/platform/drift",
+ "legacy": {
+  "geophone": "drift"
+ },
+ "rules": [
+  {
+   "id": "drift:1",
+   "field": "script",
+   "match": "//js\\.driftt\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

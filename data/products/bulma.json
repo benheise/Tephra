@@ -1,0 +1,20 @@
+{
+ "id": "bulma",
+ "name": "Bulma",
+ "kind": "app",
+ "category": "CSS framework",
+ "website": "https://bulma.io/",
+ "npm": "bulma",
+ "legacy": {
+  "geophone": "bulma"
+ },
+ "rules": [
+  {
+   "id": "bulma:1",
+   "field": "css",
+   "match": "/\\*! bulma\\.io v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\| MIT License",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

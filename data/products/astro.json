@@ -1,0 +1,27 @@
+{
+ "id": "astro",
+ "name": "Astro",
+ "kind": "app",
+ "category": "Static site generator",
+ "website": "https://astro.build/",
+ "npm": "astro",
+ "legacy": {
+  "geophone": "astro"
+ },
+ "rules": [
+  {
+   "id": "astro:1",
+   "field": "meta:generator",
+   "match": "^Astro v(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "astro:2",
+   "field": "body",
+   "match": "<astro-island",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

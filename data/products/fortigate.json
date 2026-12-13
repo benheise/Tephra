@@ -1,0 +1,151 @@
+{
+ "id": "fortigate",
+ "name": "Fortinet FortiGate (FortiOS)",
+ "vendor": "Fortinet",
+ "kind": "app",
+ "category": "Firewall",
+ "roles": [
+  "edge-appliance"
+ ],
+ "appliance": true,
+ "cpe": [
+  "cpe:2.3:o:fortinet:fortios"
+ ],
+ "website": "https://www.fortinet.com/products/next-generation-firewall",
+ "aliases": [
+  "FortiGate",
+  "FortiGate SSL VPN",
+  "Fortinet FortiGate",
+  "Fortinet FortiOS"
+ ],
+ "legacy": {
+  "geophone": "fortigate-sslvpn",
+  "hinterland": [
+   "Fortinet FortiOS",
+   "FortiGate",
+   "Fortinet FortiGate"
+  ]
+ },
+ "rules": [
+  {
+   "id": "fortigate:1",
+   "field": "cookie",
+   "match": "^SVPNCOOKIE$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "roles": [
+    "vpn-portal"
+   ]
+  },
+  {
+   "id": "fortigate:2",
+   "field": "url",
+   "match": "/remote/login(?:\\?|$)",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "roles": [
+    "vpn-portal"
+   ]
+  },
+  {
+   "id": "fortigate:3",
+   "field": "body",
+   "match": "/remote/login\\?lang=|ftnt-fortinet-grid",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "roles": [
+    "vpn-portal"
+   ]
+  },
+  {
+   "id": "fortigate:5",
+   "field": "title",
+   "match": "\\bFortiGate\\b",
+   "confidence": 90,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-forti"
+   ]
+  },
+  {
+   "id": "fortigate:6",
+   "field": "body",
+   "match": "/remote/login|/remote/logincheck|ftnt-fortinet",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:body-fortivpn"
+   ],
+   "roles": [
+    "vpn-portal"
+   ]
+  },
+  {
+   "id": "fortigate:7",
+   "field": "cookie",
+   "match": "^(?:SVPNCOOKIE|SVPNNETWORKCOOKIE)$",
+   "confidence": 95,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:c-fortivpn"
+   ],
+   "roles": [
+    "vpn-portal"
+   ]
+  },
+  {
+   "id": "fortigate:8",
+   "field": "location",
+   "match": "/remote/login",
+   "confidence": 90,
+   "basis": "docs",
+   "evidence": "Fortinet docs, FortiOS 6.0 Handbook SSL VPN (docs.fortinet.com/document/fortigate/6.0.0/handbook/493780 and /890621): the web portal is at https://<FortiGate_IP_address>:443/remote/login, and HTTP is redirected to it when the redirect option is on",
+   "examples": [
+    {
+     "value": "https://203.0.113.10:443/remote/login"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:l-fortivpn"
+   ],
+   "roles": [
+    "vpn-portal"
+   ]
+  },
+  {
+   "id": "fortigate:9",
+   "field": "cert.subject",
+   "match": "O=Fortinet",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:x-fortinet"
+   ]
+  },
+  {
+   "id": "fortigate:10",
+   "field": "path:/remote/login.body",
+   "match": "(?i)fgt_lang|ftnt|/remote/logincheck|FortiToken",
+   "confidence": 90,
+   "probe": {
+    "path": "/remote/login",
+    "when": "identify"
+   },
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:p-fortivpn"
+   ],
+   "roles": [
+    "vpn-portal"
+   ]
+  }
+ ]
+}

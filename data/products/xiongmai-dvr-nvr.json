@@ -1,0 +1,28 @@
+{
+ "id": "xiongmai-dvr-nvr",
+ "name": "Xiongmai DVR/NVR",
+ "kind": "hw",
+ "category": "IoT device",
+ "roles": [
+  "embedded-device"
+ ],
+ "appliance": true,
+ "legacy": {
+  "hinterland": [
+   "Xiongmai DVR/NVR"
+  ]
+ },
+ "rules": [
+  {
+   "id": "xiongmai-dvr-nvr:1",
+   "field": "header:server",
+   "match": "^uc-httpd",
+   "confidence": 85,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:xiongmai"
+   ]
+  }
+ ]
+}

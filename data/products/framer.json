@@ -1,0 +1,26 @@
+{
+ "id": "framer",
+ "name": "Framer",
+ "kind": "app",
+ "category": "Website builder",
+ "website": "https://www.framer.com/",
+ "legacy": {
+  "geophone": "framer"
+ },
+ "rules": [
+  {
+   "id": "framer:1",
+   "field": "meta:generator",
+   "match": "^Framer",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "framer:2",
+   "field": "body",
+   "match": "//framerusercontent\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

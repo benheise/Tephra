@@ -1,0 +1,19 @@
+{
+ "id": "tumblr",
+ "name": "Tumblr",
+ "kind": "app",
+ "category": "Blog",
+ "website": "https://www.tumblr.com/",
+ "legacy": {
+  "geophone": "tumblr"
+ },
+ "rules": [
+  {
+   "id": "tumblr:1",
+   "field": "body",
+   "match": "//assets\\.tumblr\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

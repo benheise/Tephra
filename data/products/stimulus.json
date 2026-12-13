@@ -1,0 +1,20 @@
+{
+ "id": "stimulus",
+ "name": "Stimulus",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://stimulus.hotwired.dev/",
+ "npm": "@hotwired/stimulus",
+ "legacy": {
+  "geophone": "stimulus"
+ },
+ "rules": [
+  {
+   "id": "stimulus:1",
+   "field": "js",
+   "match": "Stimulus [0-9]+\\.[0-9]+\\.[0-9]+[\\t\\n\\f\\r ]+Copyright \\xA9 [0-9]{4} Basecamp",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

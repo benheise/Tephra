@@ -1,0 +1,32 @@
+{
+ "id": "ingress-nginx",
+ "name": "Ingress-NGINX Controller",
+ "vendor": "Kubernetes",
+ "kind": "app",
+ "category": "Reverse proxy",
+ "cpe": [
+  "cpe:2.3:a:kubernetes:ingress-nginx"
+ ],
+ "website": "https://kubernetes.github.io/ingress-nginx/",
+ "implies": [
+  "nginx"
+ ],
+ "rules": [
+  {
+   "id": "ingress-nginx:1",
+   "field": "cert.subject",
+   "match": "CN=Kubernetes Ingress Controller Fake Certificate",
+   "confidence": 95,
+   "tags": [
+    "default-cert"
+   ],
+   "basis": "source",
+   "evidence": "kubernetes/ingress-nginx internal/net/ssl/ssl.go:417-422 (commit dbb11b9, 2026-03-20): the controller's self-signed default certificate has Subject O=Acme Co, CN=Kubernetes Ingress Controller Fake Certificate (asserted in ssl_test.go:154)",
+   "examples": [
+    {
+     "value": "CN=Kubernetes Ingress Controller Fake Certificate,O=Acme Co"
+    }
+   ]
+  }
+ ]
+}

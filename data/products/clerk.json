@@ -1,0 +1,22 @@
+{
+ "id": "clerk",
+ "name": "Clerk",
+ "kind": "app",
+ "category": "Identity provider",
+ "roles": [
+  "idp"
+ ],
+ "website": "https://clerk.com/",
+ "legacy": {
+  "geophone": "clerk"
+ },
+ "rules": [
+  {
+   "id": "clerk:1",
+   "field": "script",
+   "match": "//[0-9A-Za-z_.-]+/npm/@clerk/clerk-js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

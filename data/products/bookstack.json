@@ -1,0 +1,46 @@
+{
+ "id": "bookstack",
+ "name": "BookStack",
+ "vendor": "Bookstackapp",
+ "kind": "app",
+ "category": "Wiki",
+ "cpe": [
+  "cpe:2.3:a:bookstackapp:bookstack"
+ ],
+ "website": "https://www.bookstackapp.com/",
+ "implies": [
+  "laravel"
+ ],
+ "legacy": {
+  "geophone": "bookstack",
+  "hinterland": [
+   "BookStack"
+  ]
+ },
+ "rules": [
+  {
+   "id": "bookstack:1",
+   "field": "cookie",
+   "match": "^bookstack_session$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "bookstack:2",
+   "field": "body",
+   "match": "/(?:dist/)?(?:app\\.js|styles\\.css|print-styles\\.css)\\?version=v(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)[\"\\']",
+   "version_only": true,
+   "basis": "source",
+   "evidence": "bookstack app/App/helpers.php versioned_asset(): ?version= + AppVersion (the release tag, e.g. v24.02.3); development installs append a hash and are not matched (Hinterland v:bookstack)",
+   "examples": [
+    {
+     "value": "<link rel=\"stylesheet\" href=\"https://wiki.example.org/dist/styles.css?version=v24.02.3\">",
+     "version": "24.02.3"
+    }
+   ],
+   "legacy": [
+    "hinterland:v:bookstack"
+   ]
+  }
+ ]
+}

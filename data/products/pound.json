@@ -1,0 +1,19 @@
+{
+ "id": "pound",
+ "name": "Pound",
+ "kind": "app",
+ "category": "Reverse proxy",
+ "website": "https://github.com/graygnuorg/pound",
+ "legacy": {
+  "geophone": "pound"
+ },
+ "rules": [
+  {
+   "id": "pound:1",
+   "field": "header:server",
+   "match": "^pound(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

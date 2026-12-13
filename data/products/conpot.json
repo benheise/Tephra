@@ -1,0 +1,85 @@
+{
+ "id": "conpot",
+ "name": "Conpot",
+ "kind": "app",
+ "category": "Honeypot",
+ "roles": [
+  "honeypot"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Conpot"
+  ]
+ },
+ "rules": [
+  {
+   "id": "conpot:1",
+   "field": "title",
+   "match": "^Overview - Siemens, SIMATIC, S7-200$",
+   "and": [
+    {
+     "field": "body",
+     "match": "<h2>Technodrome</h2>"
+    }
+   ],
+   "confidence": 95,
+   "roles": [
+    "honeypot"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "Overview - Siemens, SIMATIC, S7-200"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:hp-conpot-http"
+   ]
+  },
+  {
+   "id": "conpot:2",
+   "field": "header:last-modified",
+   "match": "^Tue, 19 May 1993 09:00:00 GMT$",
+   "confidence": 80,
+   "roles": [
+    "honeypot"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "Tue, 19 May 1993 09:00:00 GMT"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:hp-conpot-lastmod"
+   ]
+  },
+  {
+   "id": "conpot:3",
+   "field": "snmp.sysdescr",
+   "match": "(?m)^Siemens, SIMATIC, S7-200$",
+   "and": [
+    {
+     "field": "snmp.syslocation",
+     "match": "^Venus$"
+    }
+   ],
+   "confidence": 95,
+   "roles": [
+    "honeypot"
+   ],
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "Siemens, SIMATIC, S7-200"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:hp-conpot-snmp"
+   ]
+  }
+ ]
+}

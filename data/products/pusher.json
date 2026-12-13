@@ -1,0 +1,23 @@
+{
+ "id": "pusher",
+ "name": "Pusher",
+ "kind": "app",
+ "category": "Message broker",
+ "roles": [
+  "data-store"
+ ],
+ "website": "https://pusher.com/",
+ "npm": "pusher-js",
+ "legacy": {
+  "geophone": "pusher"
+ },
+ "rules": [
+  {
+   "id": "pusher:1",
+   "field": "script",
+   "match": "//js\\.pusher\\.com/(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)/pusher(?:\\.min)?\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "friendly-captcha",
+ "name": "Friendly Captcha",
+ "kind": "app",
+ "category": "Security",
+ "website": "https://friendlycaptcha.com/",
+ "legacy": {
+  "geophone": "friendly-captcha"
+ },
+ "rules": [
+  {
+   "id": "friendly-captcha:1",
+   "field": "script",
+   "match": "//cdn\\.jsdelivr\\.net/npm/friendly-challenge",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "friendly-captcha:2",
+   "field": "script",
+   "match": "//unpkg\\.com/friendly-challenge",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

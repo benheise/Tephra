@@ -1,0 +1,30 @@
+{
+ "id": "wix",
+ "name": "Wix",
+ "kind": "app",
+ "category": "Website builder",
+ "website": "https://www.wix.com/",
+ "legacy": {
+  "geophone": "wix"
+ },
+ "rules": [
+  {
+   "id": "wix:1",
+   "field": "header:x-wix-request-id",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "wix:2",
+   "field": "meta:generator",
+   "match": "^Wix\\.com Website Builder",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://www.wix.com/ has <meta name=\"generator\" content=\"Wix.com Website Builder\">",
+   "examples": [
+    {
+     "value": "Wix.com Website Builder"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "gnu-mailman",
+ "name": "GNU Mailman",
+ "vendor": "GNU",
+ "kind": "app",
+ "category": "Mail server",
+ "roles": [
+  "mail"
+ ],
+ "cpe": [
+  "cpe:2.3:a:gnu:mailman"
+ ],
+ "website": "https://list.org/",
+ "aliases": [
+  "Mailman"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Mailman"
+  ]
+ },
+ "rules": [
+  {
+   "id": "gnu-mailman:1",
+   "field": "body",
+   "match": "Delivered by Mailman(?:\\\" border=0>)?<br>version (?P<v>2\\.[0-9]+(?:\\.[0-9]+)?)",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "Mailman 2.1.39 (launchpad.net/mailman/2.1/2.1.39 tarball) Mailman/htmlformat.py:654-679 MailmanLogo(): with IMAGE_LOGOS (default '/icons/', Defaults.py.in:57) '<img src=\"/icons/mailman.jpg\" alt=\"Delivered by Mailman\" border=0><br>version %s', else the link text 'Delivered by Mailman<br>version %(version)s'",
+   "examples": [
+    {
+     "value": "<img src=\"/icons/mailman.jpg\" alt=\"Delivered by Mailman\" border=0><br>version 2.1.39",
+     "version": "2.1.39"
+    },
+    {
+     "value": "<a href=\"http://www.gnu.org/software/mailman/index.html\">Delivered by Mailman<br>version 2.1.39</a>",
+     "version": "2.1.39"
+    }
+   ]
+  },
+  {
+   "id": "gnu-mailman:2",
+   "field": "body",
+   "match": "/postorius/img/mailman_logo_small_trans\\.png",
+   "confidence": 90,
+   "basis": "source",
+   "evidence": "Postorius 1.3.13 (PyPI sdist) src/postorius/templates/postorius/base.html:28: the navbar shows {% static 'postorius/img/mailman_logo_small_trans.png' %} with 'Postorius'; Postorius is Mailman 3's web interface",
+   "examples": [
+    {
+     "value": "<img src=\"/static/postorius/img/mailman_logo_small_trans.png\" alt=\"Mailman logo\"/> Postorius"
+    }
+   ]
+  }
+ ]
+}

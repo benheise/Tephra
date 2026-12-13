@@ -1,0 +1,19 @@
+{
+ "id": "yandex-metrica",
+ "name": "Yandex Metrica",
+ "kind": "app",
+ "category": "Analytics",
+ "website": "https://metrica.yandex.com/",
+ "legacy": {
+  "geophone": "yandex-metrica"
+ },
+ "rules": [
+  {
+   "id": "yandex-metrica:1",
+   "field": "script",
+   "match": "//mc\\.yandex\\.ru/metrika/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

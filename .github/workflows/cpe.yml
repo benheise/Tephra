@@ -1,0 +1,28 @@
+# Weekly: every product CPE is still in the NVD CPE dictionary. Fails, and the log says which, when NVD has
+# removed or renamed one; fix the product and run `tephra verify-cpe` in a pull request.
+name: CPE dictionary
+
+on:
+  schedule:
+    - cron: '41 5 * * 2'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        with:
+          go-version-file: go.mod
+      - name: Verify against the current dictionary feed
+        run: |
+          d="$RUNNER_TEMP/nvd"; mkdir -p "$d"
+          curl -sSfL -o "$d/nvdcpe.tar.gz" https://nvd.nist.gov/feeds/json/cpe/2.0/nvdcpe-2.0.tar.gz
+          tar xzf "$d/nvdcpe.tar.gz" -C "$d"
+          go run ./cmd/tephra verify-cpe -feed "$d/nvdcpe-2.0-chunks"
+          git diff --stat -- data/verified-cpe.json

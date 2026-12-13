@@ -1,0 +1,30 @@
+{
+ "id": "passbolt",
+ "name": "Passbolt",
+ "vendor": "Passbolt",
+ "kind": "app",
+ "category": "Password manager",
+ "cpe": [
+  "cpe:2.3:a:passbolt:passbolt_api"
+ ],
+ "website": "https://www.passbolt.com/",
+ "legacy": {
+  "geophone": "passbolt"
+ },
+ "rules": [
+  {
+   "id": "passbolt:1",
+   "field": "body",
+   "match": "<title>Passbolt",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "passbolt:2",
+   "field": "cookie",
+   "match": "^passbolt_session$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

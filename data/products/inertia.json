@@ -1,0 +1,25 @@
+{
+ "id": "inertia",
+ "name": "Inertia.js",
+ "kind": "app",
+ "category": "JavaScript framework",
+ "website": "https://inertiajs.com/",
+ "legacy": {
+  "geophone": "inertia"
+ },
+ "rules": [
+  {
+   "id": "inertia:1",
+   "field": "body",
+   "match": "<div id=\"app\" data-page=\"\\{&quot;component&quot;",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "inertia:2",
+   "field": "header:x-inertia",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

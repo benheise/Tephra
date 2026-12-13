@@ -1,0 +1,29 @@
+{
+ "id": "vmware-horizon",
+ "name": "VMware Horizon",
+ "vendor": "VMware",
+ "kind": "app",
+ "category": "Virtualization",
+ "roles": [
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:vmware:horizon"
+ ],
+ "website": "https://www.omnissa.com/products/horizon-8/",
+ "legacy": {
+  "geophone": "vmware-horizon",
+  "hinterland": [
+   "VMware Horizon"
+  ]
+ },
+ "rules": [
+  {
+   "id": "vmware-horizon:1",
+   "field": "url",
+   "match": "/portal/webclient/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

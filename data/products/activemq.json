@@ -1,0 +1,44 @@
+{
+ "id": "activemq",
+ "name": "Apache ActiveMQ",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "Message broker",
+ "roles": [
+  "data-store"
+ ],
+ "cpe": [
+  "cpe:2.3:a:apache:activemq"
+ ],
+ "website": "https://activemq.apache.org/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "activemq",
+  "hinterland": [
+   "Apache ActiveMQ"
+  ]
+ },
+ "rules": [
+  {
+   "id": "activemq:1",
+   "field": "title",
+   "match": "^Apache ActiveMQ$",
+   "basis": "source",
+   "evidence": "github.com/apache/activemq at eb4a5d97af7f, assembly/src/release/webapps/index.html:29: <title>Apache ActiveMQ</title>",
+   "examples": [
+    {
+     "value": "Apache ActiveMQ"
+    }
+   ]
+  },
+  {
+   "id": "activemq:2",
+   "field": "header:www-authenticate",
+   "match": "(?i)realm=\"ActiveMQRealm\"",
+   "basis": "lab",
+   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+  }
+ ]
+}

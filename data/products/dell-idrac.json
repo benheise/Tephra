@@ -1,0 +1,40 @@
+{
+ "id": "dell-idrac",
+ "name": "Dell iDRAC",
+ "kind": "app",
+ "category": "Out-of-band management",
+ "roles": [
+  "bmc",
+  "mgmt"
+ ],
+ "appliance": true,
+ "implies": [
+  "dell-poweredge-server"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Dell iDRAC"
+  ]
+ },
+ "rules": [
+  {
+   "id": "dell-idrac:2",
+   "field": "cert.subject",
+   "match": "OU=Remote Access Group,O=Dell Inc\\.",
+   "confidence": 90,
+   "roles": [
+    "mgmt"
+   ],
+   "basis": "docs",
+   "evidence": "Dell, iDRAC9 RACADM CLI Guide, sslcertview (dell.com/support/manuals): the default certificate's subject and issuer are C=US, S=Texas, L=Round Rock, O=Dell Inc., OU=Remote Access Group, CN=iDRAC Default certificate (iDRAC6 and iDRAC7/8 guides show the same O and OU)",
+   "examples": [
+    {
+     "value": "CN=iDRAC Default certificate,OU=Remote Access Group,O=Dell Inc.,L=Round Rock,ST=Texas,C=US"
+    }
+   ],
+   "legacy": [
+    "hinterland:b:x-idrac"
+   ]
+  }
+ ]
+}

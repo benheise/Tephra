@@ -1,0 +1,38 @@
+{
+ "id": "wp-litespeed-cache",
+ "name": "LiteSpeed Cache",
+ "vendor": "Litespeedtech",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:litespeedtech:litespeed_cache"
+ ],
+ "website": "https://www.litespeedtech.com/products/cache-plugins/wordpress-acceleration",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-litespeed-cache"
+ },
+ "rules": [
+  {
+   "id": "wp-litespeed-cache:2",
+   "field": "body",
+   "match": "/wp-content/plugins/litespeed\\-cache/",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: litespeed-cache 7.9.5 (https://downloads.wordpress.org/plugin/litespeed-cache.7.9.5.zip) unpacks to the top-level folder litespeed-cache/, so WordPress serves its files from /wp-content/plugins/litespeed-cache/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/litespeed-cache/readme.txt"
+    }
+   ]
+  },
+  {
+   "id": "wp-litespeed-cache:3",
+   "field": "body",
+   "match": "<!-- Page optimized by LiteSpeed Cache",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

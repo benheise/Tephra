@@ -1,0 +1,88 @@
+{
+ "id": "sonarqube",
+ "name": "SonarQube",
+ "vendor": "SonarSource",
+ "kind": "app",
+ "category": "Code quality",
+ "cpe": [
+  "cpe:2.3:a:sonarsource:sonarqube"
+ ],
+ "website": "https://www.sonarsource.com/products/sonarqube/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "geophone": "sonarqube",
+  "hinterland": [
+   "SonarQube"
+  ],
+  "identify_paths": [
+   "sonarqube-version"
+  ]
+ },
+ "rules": [
+  {
+   "id": "sonarqube:1",
+   "field": "title",
+   "match": "^SonarQube$",
+   "basis": "source",
+   "evidence": "github.com/SonarSource/sonarqube-webapp at 21c37021655c, apps/sq-server/index.html:11: <title>%INSTANCE%</title>; github.com/SonarSource/sonarqube at 3ebf986349e2, server/sonar-webserver/src/main/java/org/sonar/server/platform/web/WebPagesCache.java:40: SONARQUBE_INSTANCE_VALUE = \"SonarQube\", :94 replaces %INSTANCE% with it",
+   "examples": [
+    {
+     "value": "SonarQube"
+    }
+   ]
+  },
+  {
+   "id": "sonarqube:2",
+   "field": "body",
+   "match": "window\\.serverStatus[\\t\\n\\f\\r ]*=[\\t\\n\\f\\r ]*[\\'\"]",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "sonarqube:3",
+   "field": "title",
+   "match": "\\bSonarQube\\b",
+   "confidence": 90,
+   "basis": "unrecorded",
+   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "legacy": [
+    "hinterland:b:t-sonarqube"
+   ]
+  },
+  {
+   "id": "sonarqube:4",
+   "field": "path:/api/server/version.body",
+   "match": "(?m)^[0-9]+(\\.[0-9]+){2,3}[\\t\\n\\f\\r ]*$",
+   "and": [
+    {
+     "field": "path:/api/server/version.header:content-type",
+     "match": "(?i)text/plain"
+    },
+    {
+     "field": "path:/api/server/version.status",
+     "match": "^(?:200)$"
+    }
+   ],
+   "probe": {
+    "path": "/api/server/version",
+    "when": "identify",
+    "ports_hint": [
+     9000
+    ]
+   },
+   "unverified": true,
+   "basis": "source",
+   "evidence": "github.com/SonarSource/sonarqube at 3ebf986349e2, server/sonar-webserver-webapi/src/main/java/org/sonar/server/platform/ws/ServerWs.java:45-57: action \"version\" (\"Version of SonarQube in plain text\") sets MediaTypes.TXT and writes server.getVersion(); response example example-server-version.txt: 6.3.0.1234",
+   "examples": [
+    {
+     "value": "6.3.0.1234\n"
+    }
+   ],
+   "legacy": [
+    "identify-paths:sonarqube-version"
+   ]
+  }
+ ]
+}

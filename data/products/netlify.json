@@ -1,0 +1,30 @@
+{
+ "id": "netlify",
+ "name": "Netlify",
+ "kind": "app",
+ "category": "Hosting",
+ "website": "https://www.netlify.com/",
+ "legacy": {
+  "geophone": "netlify"
+ },
+ "rules": [
+  {
+   "id": "netlify:1",
+   "field": "header:server",
+   "match": "(?i)^netlify$",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://www.netlify.com/ answers server: Netlify",
+   "examples": [
+    {
+     "value": "Netlify"
+    }
+   ]
+  },
+  {
+   "id": "netlify:2",
+   "field": "header:x-nf-request-id",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "cdn77",
+ "name": "CDN77",
+ "kind": "app",
+ "category": "CDN",
+ "roles": [
+  "cdn"
+ ],
+ "website": "https://www.cdn77.com/",
+ "legacy": {
+  "geophone": "cdn77"
+ },
+ "rules": [
+  {
+   "id": "cdn77:1",
+   "field": "header:server",
+   "match": "^CDN77-Turbo",
+   "basis": "observed",
+   "evidence": "Observed 2026-12-12 on the vendor's own site, plain GET of the home page: https://www.cdn77.com/ answers server: CDN77-Turbo",
+   "examples": [
+    {
+     "value": "CDN77-Turbo"
+    }
+   ]
+  },
+  {
+   "id": "cdn77:2",
+   "field": "header:x-77-cache",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

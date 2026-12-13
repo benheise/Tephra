@@ -1,0 +1,32 @@
+{
+ "id": "wp-duplicator",
+ "name": "Duplicator",
+ "vendor": "Snapcreek",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:awesomemotive:duplicator",
+  "cpe:2.3:a:snapcreek:duplicator"
+ ],
+ "website": "https://wordpress.org/plugins/duplicator/",
+ "implies": [
+  "wordpress"
+ ],
+ "legacy": {
+  "geophone": "wp-duplicator"
+ },
+ "rules": [
+  {
+   "id": "wp-duplicator:2",
+   "field": "body",
+   "match": "/wp-content/plugins/duplicator/",
+   "basis": "source",
+   "evidence": "WordPress.org plugin directory: duplicator 5.3.0 (https://downloads.wordpress.org/plugin/duplicator.5.3.0.zip) unpacks to the top-level folder duplicator/, so WordPress serves its files from /wp-content/plugins/duplicator/",
+   "examples": [
+    {
+     "value": "/wp-content/plugins/duplicator/readme.txt"
+    }
+   ]
+  }
+ ]
+}

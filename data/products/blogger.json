@@ -1,0 +1,19 @@
+{
+ "id": "blogger",
+ "name": "Blogger",
+ "kind": "app",
+ "category": "Blog",
+ "website": "https://www.blogger.com/",
+ "legacy": {
+  "geophone": "blogger"
+ },
+ "rules": [
+  {
+   "id": "blogger:1",
+   "field": "meta:generator",
+   "match": "^[Bb]logger$",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

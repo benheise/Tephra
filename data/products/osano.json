@@ -1,0 +1,19 @@
+{
+ "id": "osano",
+ "name": "Osano",
+ "kind": "app",
+ "category": "Cookie consent",
+ "website": "https://www.osano.com/",
+ "legacy": {
+  "geophone": "osano"
+ },
+ "rules": [
+  {
+   "id": "osano:1",
+   "field": "script",
+   "match": "//cmp\\.osano\\.com/",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

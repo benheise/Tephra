@@ -1,0 +1,20 @@
+{
+ "id": "imagesloaded",
+ "name": "imagesLoaded",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://imagesloaded.desandro.com/",
+ "npm": "imagesloaded",
+ "legacy": {
+  "geophone": "imagesloaded"
+ },
+ "rules": [
+  {
+   "id": "imagesloaded:1",
+   "field": "js",
+   "match": "\\* imagesLoaded (?:PACKAGED )?v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "basis": "npm",
+   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  }
+ ]
+}

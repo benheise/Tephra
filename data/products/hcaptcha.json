@@ -1,0 +1,19 @@
+{
+ "id": "hcaptcha",
+ "name": "hCaptcha",
+ "kind": "app",
+ "category": "Security",
+ "website": "https://www.hcaptcha.com/",
+ "legacy": {
+  "geophone": "hcaptcha"
+ },
+ "rules": [
+  {
+   "id": "hcaptcha:1",
+   "field": "script",
+   "match": "//(?:js\\.)?hcaptcha\\.com/1/api\\.js",
+   "basis": "docs",
+   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  }
+ ]
+}

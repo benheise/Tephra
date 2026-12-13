@@ -138,6 +138,32 @@
      "value": "/s/x/_/download/batch/com.atlassian.plugins.jquery:jquery-lib/com.atlassian.plugins.jquery:jquery-lib.js"
     }
    ]
+  },
+  {
+   "id": "jquery:11",
+   "field": "script",
+   "match": "/lib/exe/jquery\\.php(?:[?#]|$)",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: dokuwiki/dokuwiki@sha256:d040067307f5f672c8f1ae0bc141775ee7538210d1c05bfe3b14ec6e696b9168, plain GET of /: DokuWiki serves its bundled jQuery from /lib/exe/jquery.php?tseed=<hash>",
+   "examples": [
+    {
+     "value": "/lib/exe/jquery.php?tseed=8faf3dc90234d51a499f4f428a0eae43"
+    }
+   ]
+  },
+  {
+   "id": "jquery:12",
+   "field": "script",
+   "match": "(?:^|/)jquery-[0-9a-f]{32}\\.js(?:[?#]|$)",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: rundeck/rundeck@sha256:8aebd86c96f21ec11f96c648f682d872cc3894077a6c64f1ede286aec4fb7c54, the login page loads /assets/vendor/jquery-1741ec920ceb9e3cd38092c5cbb8d233.js: jQuery under the asset pipeline's digested name",
+   "examples": [
+    {
+     "value": "/assets/vendor/jquery-1741ec920ceb9e3cd38092c5cbb8d233.js"
+    }
+   ]
   }
  ]
 }

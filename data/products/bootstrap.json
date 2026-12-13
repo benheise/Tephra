@@ -66,6 +66,32 @@
      "value": "/wp-content/themes/shapely/assets/css/bootstrap.min.css?ver=3.4.1-1"
     }
    ]
+  },
+  {
+   "id": "bootstrap:6",
+   "field": "script",
+   "match": "(?:^|/)bootstrap-(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:\\.min)?\\.js(?:[?#]|$)",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mailhog/mailhog@sha256:8d76a3d4ffa32a3661311944007a415332c4bb855657f4f6c57996405c009bea (conformance case lab-2026-12-13-mailhog) loads js/bootstrap-3.3.2.min.js and css/bootstrap-3.3.2.min.css, Bootstrap's file names with its version",
+   "examples": [
+    {
+     "value": "js/bootstrap-3.3.2.min.js",
+     "version": "3.3.2"
+    }
+   ]
+  },
+  {
+   "id": "bootstrap:7",
+   "field": "link",
+   "match": "(?:^|/)bootstrap-(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:\\.min)?\\.css(?:[?#]|$)",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mailhog/mailhog@sha256:8d76a3d4ffa32a3661311944007a415332c4bb855657f4f6c57996405c009bea loads css/bootstrap-3.3.2.min.css",
+   "examples": [
+    {
+     "value": "css/bootstrap-3.3.2.min.css",
+     "version": "3.3.2"
+    }
+   ]
   }
  ]
 }

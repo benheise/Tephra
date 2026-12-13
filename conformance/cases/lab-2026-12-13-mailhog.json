@@ -86,6 +86,22 @@
    ]
   },
   {
+   "product": "bootstrap",
+   "version": "3.3.2",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:getbootstrap:bootstrap:3.3.2:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "bootstrap:6",
+    "bootstrap:7"
+   ]
+  },
+  {
    "product": "jquery",
    "version": "1.11.0",
    "version_conflict": false,

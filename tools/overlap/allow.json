@@ -1358,6 +1358,26 @@
    "evidence": "github.com/haproxy/haproxy at 29047276728e, src/stats-html.c:275-276: \"<body><h1><a href=\\\"\" PRODUCT_URL \"\\\" style=\\\"text-decoration: none;\\\">\" PRODUCT_NAME \"%s</a></h1>\" (the %s is the version string, shown unless stats hide-version); include/haproxy/version.h:30,54 PRODUCT_NAME \"HAProxy\" and PRODUCT_URL \"http://www.haproxy.org/\" (build settings), include/haproxy/defaults.h:381 STATS_VERSION_STRING \" version \" HAPROXY_VERSION \", released \" HAPROXY_DATE. The URL is matched loosely because it is a build setting",
    "reviewed": "2026-12-12"
   },
+  "heimdall-dashboard:1": {
+   "patterns_sha256": "5322ad531d6dc88addb9bf9793688ded66d2b9d3c386a99fda574bf21d9adb17",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is Heimdall's page title, as captured from its image in the lab. Rule evidence: Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/heimdall@sha256:05814ef2ee0ad03643050133f447983b31a9f9ac87cfed1bff8ec8e21415ac88 (image version 2.8.5) run with its defaults, plain GET on loopback: / has <title>Heimdall</title>",
+   "reviewed": "2026-12-13"
+  },
+  "heimdall-dashboard:3": {
+   "patterns_sha256": "26d46aeb7d21b8c4265692fe204c3c13cbf94228f281b9882ab1b7f1ba0394d1",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is Heimdall's page title (the rule's title condition), as captured from its image in the lab. Rule evidence: Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/heimdall@sha256:05814ef2ee0ad03643050133f447983b31a9f9ac87cfed1bff8ec8e21415ac88 (image version 2.8.5) run with its defaults, plain GET on loopback: / loads css/all.min.css?v=2.8.5; resources/views/layouts/app.blade.php:29 in the image builds it ",
+   "reviewed": "2026-12-13"
+  },
   "hotjar:1": {
    "patterns_sha256": "3207380ed8d73b6669da5ba92c6833d0796699c338ac996fcd844342ffa73ee5",
    "kinds": [
@@ -1468,6 +1488,26 @@
    "basis": "docs",
    "evidence": "Ivanti knowledge base, User Access Log: What do \"Unauthenticated request\" logs mean (hub.ivanti.com): the server answers with the landing page https://<VPN>/dana-na/auth/url_default/welcome.cgi; KB45091 shows https://172.16.17.7/dana-na/auth/url_default/welcome.cgi?p=failed",
    "reviewed": "2026-12-12"
+  },
+  "jackett:1": {
+   "patterns_sha256": "dd8dad9f5d27e41372ee765d321b46c88ffaca275a5d164923d2b31a89f118a8",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is the Server value Kestrel, the rule's condition beside the /UI/Dashboard redirect, as captured from Jackett's image in the lab. Rule evidence: Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/jackett@sha256:11d754e4f0ef311d69f5c9ace212a5762426307f2942445f70f32fa77d0b92eb (image version 0.25.143) run with its defaults, plain GET on loopback: / answers 301 with Location: /UI/Dashboard and Server: Kestrel",
+   "reviewed": "2026-12-13"
+  },
+  "jackett:3": {
+   "patterns_sha256": "40e88426d08e8f0e897c7272a27f98971f8d3731b4189a42b1560df42817d9ff",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is Jackett's dashboard title, as captured from its image in the lab. Rule evidence: Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/jackett@sha256:11d754e4f0ef311d69f5c9ace212a5762426307f2942445f70f32fa77d0b92eb (image version 0.25.143) run with its defaults, plain GET on loopback: the dashboard (/UI/Dashboard, after the TestCookie step) has <title>Jackett</title> and <link r",
+   "reviewed": "2026-12-13"
   },
   "java:1": {
    "patterns_sha256": "dc5ab67f81ad04cf912266f02ffda6a19a719b4ca908aaf80e505c5d747c96bf",
@@ -1927,6 +1967,26 @@
    "evidence": "The overlapping text is the favicon link in the NATS monitoring page, as captured from its image in the lab. Rule evidence: Lab 2026-12-13: mirror.gcr.io/library/nats@sha256:6d7d130826bfe0aab94096ad635de3475b963b128e0a5788ba84fe9f76c51961 run with its defaults, plain GET on loopback: the monitoring endpoint (port 8222) answers an HTML index whose head is <link rel=\"shortcut icon\" href=\"https://nats.io/favicon.ico\">",
    "reviewed": "2026-12-13"
   },
+  "navidrome:1": {
+   "patterns_sha256": "d9fbd00be55e013deedb9e91f79711fb5c078ff8793045d7e5f3104723f5e4c9",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is Navidrome's meta description, which names the product and its version, as captured from its image in the lab. Rule evidence: Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/navidrome/navidrome@sha256:9e53a54af883627d7c4ca54a7a11c804e4b89844544eb715656fa93badce0ce4 (image version 0.65.0) run with its defaults, plain GET on loopback: / redirects to /app/, whose page has <meta name=\"description\" content=\"Navidrome Music Server - v",
+   "reviewed": "2026-12-13"
+  },
+  "navidrome:2": {
+   "patterns_sha256": "7078b2024cd53dbc2b39a586fea7bd83db218ebe0fe71dc9c05e53f67863d4eb",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is Navidrome's page title, as captured from its image in the lab. Rule evidence: Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/navidrome/navidrome@sha256:9e53a54af883627d7c4ca54a7a11c804e4b89844544eb715656fa93badce0ce4 (image version 0.65.0) run with its defaults, plain GET on loopback: /app/ has <title>Navidrome</title>",
+   "reviewed": "2026-12-13"
+  },
   "netdata:2": {
    "patterns_sha256": "bea7e29d4dce7c3d757278fa8dd1d4fcc86d110e5a2a319d0bc76f96aff42b2e",
    "kinds": [
@@ -2298,6 +2358,16 @@
    "basis": "source",
    "evidence": "github.com/proxmox/pve-cluster at c19303618e70, src/PVE/Cluster/Setup.pm:462: \"/CN=Proxmox Virtual Environment/OU=$uuid_str/O=PVE Cluster Manager CA/\",",
    "reviewed": "2026-12-12"
+  },
+  "qbittorrent:2": {
+   "patterns_sha256": "c90fd3f2ce9ffd14b347bceeef8f153026d817b73a0d5db8ef26e204bb1c4242",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is qBittorrent's 401 response (the Unauthorized body and its Content-Security-Policy), as captured from its image in the lab. Rule evidence: Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/qbittorrent@sha256:f9ce3b344bcbb2b5921392879a2a8347fe03b52ee4c66fbe35ef5bc526545a5c (image version 5.3.1) run with its defaults, plain GET on loopback: behind a port mapping (Host header port differs from the WebUI's), / answers 401 with the text",
+   "reviewed": "2026-12-13"
   },
   "quantcast:1": {
    "patterns_sha256": "6a17be31292f1e64d467345df74c05b3bcccd4de2ee1f83ea423316633160c72",
@@ -2781,6 +2851,26 @@
    "basis": "source",
    "evidence": "traefik/traefik pkg/tls/generate/generate.go:18 (6b49c6c): const DefaultDomain = \"TRAEFIK DEFAULT CERT\", the default certificate's CommonName; the identical pattern is that name.",
    "reviewed": "2026-12-12"
+  },
+  "transmission:1": {
+   "patterns_sha256": "d8053d9bf070abfcea34315cd49435b7ca2ae5b1bbf41de9dadffe0a100d3180",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is the Server value Transmission sends, as captured from its image in the lab. Rule evidence: Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/transmission@sha256:54d90761b75cac1c2af6901ce6edaac037cbd77ce8624236321e33154602f76a (image version 4.1.4) run with its defaults, plain GET on loopback: / answers 301 to /transmission/web/ with Server: Transmission",
+   "reviewed": "2026-12-13"
+  },
+  "transmission:2": {
+   "patterns_sha256": "ae2e9755502bf0c2a9e0aae9978cd89f93595a367cb2ff359cae73775f91febb",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is the Transmission web interface's title, as captured from its image in the lab. Rule evidence: Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/transmission@sha256:54d90761b75cac1c2af6901ce6edaac037cbd77ce8624236321e33154602f76a (image version 4.1.4) run with its defaults, plain GET on loopback: /transmission/web/ has <title>Transmission Web Interface</title>",
+   "reviewed": "2026-12-13"
   },
   "typo3:1": {
    "patterns_sha256": "052f9a652dd67595d034f8a437a1f579dd75b8dba34316d90ea8390fcb6be468",

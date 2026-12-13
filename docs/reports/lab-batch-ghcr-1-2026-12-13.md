@@ -68,6 +68,14 @@ captured in the lab.
 
 These 18 are now training data. They count toward coverage, not toward a fair measure.
 
+**Name checklist** (Overlap run on 5c3a2c2, against the run on a67cd87): webappanalyzer 654 → 655, Recog 277 → 283 (of
+1,947 vendor and product names), nuclei-templates 191 → 194, WhatWeb 165 → 168. These products are rarer in the
+upstream web sets than in Recog.
+
+**Overlap:** the 9 findings on the new rules (`overlap-review-6-2026-12-13.md`) were each checked against the lab
+capture and confirmed: titles, the Server values of Transmission and Kestrel, Navidrome's meta description and
+qBittorrent's 401 response.
+
 ## Harness and lab notes
 
 - **Scanner fix.** `tools/sidebyside/tephra_scan.py` now passes the Location values and headers of the redirects it

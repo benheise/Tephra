@@ -566,6 +566,26 @@
    "evidence": "CookieYes documentation, 'How to Add Cookie Banner on Gatsby Website' (cookieyes.com/documentation/cookie-banner-on-gatsby/): the installation script tag is src='https://cdn-cookieyes.com/client_data/XXXXXXXX/script.js', XXXXXXXX being the website key",
    "reviewed": "2026-12-12"
   },
+  "couchbase-server:1": {
+   "patterns_sha256": "11a17b1e3688c97878282272d4f995880f4832bd718a35d068feb6e57f6f9d1a",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is the Server value Couchbase Server sends, as captured from its image in the lab. Rule evidence: Lab 2026-12-13 (hold-out run): mirror.gcr.io/library/couchbase@sha256:41fa862e1cf0fd6614a72bdffdc5b3afeab2d56378edadc3d4bfccc2287a8bb1 run with its defaults, node not yet initialised, plain GET on loopback: the admin port (8091) answers every request, including the 301 from / to /ui/index.html, with",
+   "reviewed": "2026-12-13"
+  },
+  "couchbase-server:2": {
+   "patterns_sha256": "6d40307faeae7d000283457f427e79c1dba58d395d51de1e5ce431df01db7d0b",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is Couchbase Server's application-name meta value on its UI page, as captured from its image in the lab (the same product name as its Server value). Rule evidence: Lab 2026-12-13 (hold-out run): mirror.gcr.io/library/couchbase@sha256:41fa862e1cf0fd6614a72bdffdc5b3afeab2d56378edadc3d4bfccc2287a8bb1 run with its defaults, node not yet initialised, plain GET on loopback: /ui/index.html has <meta name=\"application-name\" content=\"Couchbase Server\">",
+   "reviewed": "2026-12-13"
+  },
   "couchdb:2": {
    "patterns_sha256": "776cdef61a52c5882414c4bc89834c80bd414edbee8e2305f72961d7c63e6c0c",
    "kinds": [
@@ -1183,6 +1203,26 @@
    "basis": "docs",
    "evidence": "Google Cloud docs, \"External Application Load Balancer overview\" (docs.cloud.google.com/load-balancing/docs/https): the global external and classic Application Load Balancer proxies set Via: 1.1 google on requests and responses",
    "reviewed": "2026-12-12"
+  },
+  "google-hosted-libraries:1": {
+   "patterns_sha256": "d6876a748cc276f684a80ce7da4c3cd99669d0f9770e99bf9bc3305809eff098",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "The overlapping text is the CDN's own URL prefix, ajax.googleapis.com/ajax/libs/, as Google's Hosted Libraries page documents it. Rule evidence: Google for Developers, 'Hosted Libraries' (developers.google.com/speed/libraries): every library snippet loads from https://ajax.googleapis.com/ajax/libs/<library>/<version>/..., for example <script src=\"https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js\"></script> and <link rel=\"style",
+   "reviewed": "2026-12-13"
+  },
+  "google-hosted-libraries:2": {
+   "patterns_sha256": "b84653fcfb91c39f64558968a6f6ca039283c934b0c813844b7e6bcdfadce2e2",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "docs",
+   "evidence": "The overlapping text is the CDN's own URL prefix, ajax.googleapis.com/ajax/libs/, as Google's Hosted Libraries page documents it. Rule evidence: Google for Developers, 'Hosted Libraries' (developers.google.com/speed/libraries): every library snippet loads from https://ajax.googleapis.com/ajax/libs/<library>/<version>/..., for example <script src=\"https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js\"></script> and <link rel=\"style",
+   "reviewed": "2026-12-13"
   },
   "google-recaptcha-enterprise:1": {
    "patterns_sha256": "a86d75e0c5f0dd7817e7aa3825fca74964ada315dcf80469e51a7f1117068c73",
@@ -2379,6 +2419,26 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "The overlapping text is the MD5 of Redmine's own favicon as served by its image in the lab; any list hashing the same file gets the same value. Rule evidence: Lab 2026-12-13: mirror.gcr.io/library/redmine@sha256:fe0cf9a87d286d1a213298e2e592903b20724dd573b39622570b315853b0fd4a run with its defaults, plain GET on loopback: GET /assets/favicon-0e291875.ico returns the product's own icon (7886 bytes, MD5 d316e1622c58825727e7e4e6c954d289, SHA-256 5210ac65f1413",
+   "reviewed": "2026-12-13"
+  },
+  "rethinkdb:1": {
+   "patterns_sha256": "979e8517b9f85087780c3fad9e73ad3734c0dcf0dba1d45eaa8a305cc84bbbff",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is RethinkDB's console title, as captured from its image in the lab. Rule evidence: Lab 2026-12-13 (hold-out run 2): mirror.gcr.io/library/rethinkdb@sha256:2a19a4d4a7351fba859bdd02fb3d8e0ec942104c618fe4585707ddaf4470e6a7 (image RETHINKDB_PACKAGE_VERSION=2.4.4~0bookworm), plain GET on loopback: the web console (port 8080) has <title>RethinkDB Administration Console</title>",
+   "reviewed": "2026-12-13"
+  },
+  "rethinkdb:2": {
+   "patterns_sha256": "b2000cf41795e9bdb6b01b6eaa704011feabe284e3bd9fb8213a5951c785d67d",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is RethinkDB's console title (the rule's title condition), as captured from its image in the lab. Rule evidence: Lab 2026-12-13 (hold-out run 2): mirror.gcr.io/library/rethinkdb@sha256:2a19a4d4a7351fba859bdd02fb3d8e0ec942104c618fe4585707ddaf4470e6a7 (image RETHINKDB_PACKAGE_VERSION=2.4.4~0bookworm), plain GET on loopback: the console loads its own cluster-min.js?v=2.4.4 and cluster.css?v=2.4.4, tagged with the",
    "reviewed": "2026-12-13"
   },
   "rstudio-server:1": {
@@ -4649,6 +4709,16 @@
    "basis": "docs",
    "evidence": "X Business help \"Conversion tracking for websites\" https://business.x.com/help/conversion-tracking-for-websites: base code sets u.src='https://static.ads-twitter.com/uwt.js' (the site refuses automated fetches; text read from the search index, 2026-12-12)",
    "reviewed": "2026-12-12"
+  },
+  "yourls:2": {
+   "patterns_sha256": "111aaa980ede0983aa20b9a6987f473450d4c749302491ce386016e04dc912cd",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is YOURLS's generator meta tag on its admin page, as captured from its image in the lab. Rule evidence: Lab 2026-12-13 (hold-out run 2): mirror.gcr.io/library/yourls@sha256:4cba895921644f6d45cc9c84f062ffb65894aa3cc070c6fe0d2c244c38062dc5 (image YOURLS_VERSION=1.10.6), plain GET on loopback: / answers 403 (YOURLS has no public index by default); after install, GET /admin/ returns the login page with <m",
+   "reviewed": "2026-12-13"
   },
   "yui:1": {
    "patterns_sha256": "12021d99463fc4fc473e67a8ba9ecf97c91d199cef1bef4b094356df4c53e867",

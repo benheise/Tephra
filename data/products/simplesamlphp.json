@@ -1,0 +1,29 @@
+{
+ "id": "simplesamlphp",
+ "name": "SimpleSAMLphp",
+ "vendor": "SimpleSAMLphp",
+ "kind": "app",
+ "category": "Identity provider",
+ "cpe": [
+  "cpe:2.3:a:simplesamlphp:simplesamlphp"
+ ],
+ "website": "https://simplesamlphp.org/",
+ "implies": [
+  "php"
+ ],
+ "rules": [
+  {
+   "id": "simplesamlphp:1",
+   "field": "body",
+   "match": "<a href=\\\"https://simplesamlphp\\.org/\\\">SimpleSAMLphp</a>",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "simplesamlphp/simplesamlphp templates/_footer.twig:3 (commit 84d2af4, 2026-12-08): every page's footer reads &copy; 2007-{{ year }} <a href=\"https://simplesamlphp.org/\">SimpleSAMLphp</a>",
+   "examples": [
+    {
+     "value": "&copy; 2007-2026 <a href=\"https://simplesamlphp.org/\">SimpleSAMLphp</a>"
+    }
+   ]
+  }
+ ]
+}

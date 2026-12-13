@@ -780,6 +780,10 @@
    "checked": "2026-12-13",
    "names": 39
   },
+  "cpe:2.3:a:flyspray:flyspray": {
+   "checked": "2026-12-13",
+   "names": 11
+  },
   "cpe:2.3:a:forgejo:forgejo": {
    "checked": "2026-12-13",
    "names": 1
@@ -863,6 +867,10 @@
   "cpe:2.3:a:givewp:givewp": {
    "checked": "2026-12-13",
    "names": 283
+  },
+  "cpe:2.3:a:glpi-project:glpi": {
+   "checked": "2026-12-13",
+   "names": 225
   },
   "cpe:2.3:a:gnu:mailman": {
    "checked": "2026-12-13",
@@ -1994,6 +2002,10 @@
    "checked": "2026-12-13",
    "names": 100
   },
+  "cpe:2.3:a:simplesamlphp:simplesamlphp": {
+   "checked": "2026-12-13",
+   "names": 199
+  },
   "cpe:2.3:a:sitecore:experience_platform": {
    "checked": "2026-12-13",
    "names": 52
@@ -2430,6 +2442,10 @@
   "cpe:2.3:a:zabbix:zabbix": {
    "checked": "2026-12-13",
    "names": 1184
+  },
+  "cpe:2.3:a:zammad:zammad": {
+   "checked": "2026-12-13",
+   "names": 110
   },
   "cpe:2.3:a:zen-cart:zen_cart": {
    "checked": "2026-12-13",

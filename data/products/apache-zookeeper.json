@@ -1,0 +1,60 @@
+{
+ "id": "apache-zookeeper",
+ "name": "Apache ZooKeeper",
+ "vendor": "Apache Software Foundation",
+ "kind": "app",
+ "category": "Service discovery",
+ "cpe": [
+  "cpe:2.3:a:apache:zookeeper"
+ ],
+ "website": "https://zookeeper.apache.org/",
+ "implies": [
+  "java"
+ ],
+ "rules": [
+  {
+   "id": "apache-zookeeper:1",
+   "field": "path:/commands.body",
+   "match": "href=\\\"/commands/is_read_only\\\"",
+   "and": [
+    {
+     "field": "path:/commands.body",
+     "match": "href=\\\"/commands/last_snapshot\\\""
+    }
+   ],
+   "confidence": 95,
+   "probe": {
+    "path": "/commands",
+    "when": "identify",
+    "ports_hint": [
+     8080
+    ]
+   },
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (hold-out run 2): mirror.gcr.io/library/zookeeper@sha256:43d5d54d5298aa5a3cc045395c0018cfe7f889492f7483db6f350f3297ff11b7 run with its defaults, plain GET on loopback: the AdminServer (port 8080) answers / with Jetty's 404, and /commands with a list of command links such as /commands/is_read_only and /commands/last_snapshot",
+   "examples": [
+    {
+     "value": "<a href=\"/commands/is_read_only\">is_read_only</a><br/><a href=\"/commands/last_snapshot\">last_snapshot</a>"
+    }
+   ]
+  },
+  {
+   "id": "apache-zookeeper:2",
+   "field": "path:/commands/server_stats.body",
+   "match": "\\\"version\\\" : \\\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)-[0-9a-f]+, built on ",
+   "version_only": true,
+   "probe": {
+    "path": "/commands/server_stats",
+    "when": "version"
+   },
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (hold-out run 2): mirror.gcr.io/library/zookeeper@sha256:43d5d54d5298aa5a3cc045395c0018cfe7f889492f7483db6f350f3297ff11b7 run with its defaults, plain GET on loopback: GET /commands/server_stats returns JSON starting {\"version\" : \"3.10.0-9d27023d8673c990d4a39bd42756f621c0695ae8, built on 2026-11-10 17:00 UTC\", \"read_only\" : false, ...}",
+   "examples": [
+    {
+     "value": "{\n  \"version\" : \"3.10.0-9d27023d8673c990d4a39bd42756f621c0695ae8, built on 2026-11-10 17:00 UTC\",",
+     "version": "3.10.0"
+    }
+   ]
+  }
+ ]
+}

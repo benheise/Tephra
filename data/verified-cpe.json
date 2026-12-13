@@ -173,6 +173,10 @@
    "checked": "2026-12-13",
    "names": 231
   },
+  "cpe:2.3:a:apache:zookeeper": {
+   "checked": "2026-12-13",
+   "names": 167
+  },
   "cpe:2.3:a:apple:cups": {
    "checked": "2026-12-13",
    "names": 140
@@ -287,6 +291,10 @@
   "cpe:2.3:a:backbone_project:backbone": {
    "checked": "2026-12-13",
    "names": 30
+  },
+  "cpe:2.3:a:backdropcms:backdrop_cms": {
+   "checked": "2026-12-13",
+   "names": 205
   },
   "cpe:2.3:a:barracuda:web_application_firewall": {
    "checked": "2026-12-13",
@@ -515,6 +523,10 @@
   "cpe:2.3:a:craftcms:craft_cms": {
    "checked": "2026-12-13",
    "names": 1609
+  },
+  "cpe:2.3:a:cratedb:cratedb": {
+   "checked": "2026-12-13",
+   "names": 498
   },
   "cpe:2.3:a:creativethemes:blocksy": {
    "checked": "2026-12-13",
@@ -2495,6 +2507,10 @@
    "checked": "2026-12-13",
    "names": 388
   },
+  "cpe:2.3:a:yourls:yourls": {
+   "checked": "2026-12-13",
+   "names": 21
+  },
   "cpe:2.3:a:zabbix:zabbix": {
    "checked": "2026-12-13",
    "names": 1184
@@ -2506,6 +2522,10 @@
   "cpe:2.3:a:zen-cart:zen_cart": {
    "checked": "2026-12-13",
    "names": 51
+  },
+  "cpe:2.3:a:zeroclipboard_project:zeroclipboard": {
+   "checked": "2026-12-13",
+   "names": 17
   },
   "cpe:2.3:a:zimbra:collaboration": {
    "checked": "2026-12-13",

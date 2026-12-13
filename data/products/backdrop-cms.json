@@ -1,0 +1,56 @@
+{
+ "id": "backdrop-cms",
+ "name": "Backdrop CMS",
+ "vendor": "Backdrop CMS",
+ "kind": "app",
+ "category": "CMS",
+ "cpe": [
+  "cpe:2.3:a:backdropcms:backdrop_cms"
+ ],
+ "website": "https://backdropcms.org/",
+ "implies": [
+  "php"
+ ],
+ "rules": [
+  {
+   "id": "backdrop-cms:1",
+   "field": "header:x-generator",
+   "match": "^Backdrop CMS [0-9]+ \\(https://backdropcms\\.org\\)$",
+   "confidence": 100,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (hold-out run 2): mirror.gcr.io/library/backdrop@sha256:3ee05de5fecb526a2457394fcfc6ba6b8ea117960475897910ce1d0520faa4fa (image BACKDROP_VERSION=1.34.2), plain GET on loopback: every page, including the installer, carries X-Generator: Backdrop CMS 1 (https://backdropcms.org)",
+   "examples": [
+    {
+     "value": "Backdrop CMS 1 (https://backdropcms.org)"
+    }
+   ]
+  },
+  {
+   "id": "backdrop-cms:2",
+   "field": "meta:generator",
+   "match": "^Backdrop CMS [0-9]+ \\(https://backdropcms\\.org\\)$",
+   "confidence": 100,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (hold-out run 2): mirror.gcr.io/library/backdrop@sha256:3ee05de5fecb526a2457394fcfc6ba6b8ea117960475897910ce1d0520faa4fa (image BACKDROP_VERSION=1.34.2), plain GET on loopback: pages carry <meta name=\"Generator\" content=\"Backdrop CMS 1 (https://backdropcms.org)\">",
+   "examples": [
+    {
+     "value": "Backdrop CMS 1 (https://backdropcms.org)"
+    }
+   ]
+  },
+  {
+   "id": "backdrop-cms:3",
+   "field": "script",
+   "match": "/core/misc/backdrop\\.js\\?v=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:[&#]|$)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (hold-out run 2): mirror.gcr.io/library/backdrop@sha256:3ee05de5fecb526a2457394fcfc6ba6b8ea117960475897910ce1d0520faa4fa (image BACKDROP_VERSION=1.34.2), plain GET on loopback: core JavaScript is tagged with the core version: /core/misc/backdrop.js?v=1.34.2 and /core/misc/form.js?v=1.34.2",
+   "examples": [
+    {
+     "value": "http://127.0.0.1:23107/core/misc/backdrop.js?v=1.34.2",
+     "version": "1.34.2"
+    }
+   ]
+  }
+ ]
+}

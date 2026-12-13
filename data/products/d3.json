@@ -35,6 +35,19 @@
      "value": "libs/d3.js?_=9.11.0"
     }
    ]
+  },
+  {
+   "id": "d3:4",
+   "field": "script",
+   "match": "(?:^|/)d3\\.v[0-9]+(?:\\.min)?\\.js(?:[?#]|$)",
+   "confidence": 90,
+   "basis": "npm",
+   "evidence": "npm d3 2.10.3 ships d3.v2.js and d3.v2.min.js at the package root (d3 2.x and 3.x named their builds d3.v<major>); seen on the RethinkDB 2.4.4 console in the lab 2026-12-13 (mirror.gcr.io/library/rethinkdb@sha256:2a19a4d4a7351fba859bdd02fb3d8e0ec942104c618fe4585707ddaf4470e6a7) as js/d3.v2.min.js?v=2.4.4",
+   "examples": [
+    {
+     "value": "js/d3.v2.min.js?v=2.4.4"
+    }
+   ]
   }
  ]
 }

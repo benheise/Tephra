@@ -1,0 +1,27 @@
+{
+ "id": "purecss",
+ "name": "Pure.css",
+ "vendor": "Pure",
+ "kind": "app",
+ "category": "CSS framework",
+ "website": "https://purecss.io/",
+ "npm": "purecss",
+ "rules": [
+  {
+   "id": "purecss:1",
+   "field": "body",
+   "match": "class=\\\"(?:[^\\\"<>]* )?pure-(?:g|u|u-[0-9]+-[0-9]+)[ \\\"]",
+   "confidence": 80,
+   "basis": "npm",
+   "evidence": "npm purecss 3.0.0, build/grids-core.css:9 defines .pure-g and build/grids-units.css:7-9 .pure-u-1, .pure-u-1-2 and the other grid units; seen in use on the ArangoDB 3.12.14 web UI in the lab 2026-12-13 (mirror.gcr.io/library/arangodb@sha256:c9e1107262f21ebc3b09ac9b3b3dcf70ad99a29f65a3b88ec087bd5d886a2cec): class=\"pure-u\", class=\"pure-u-1-4\"",
+   "examples": [
+    {
+     "value": "<div class=\"pure-u-1-2 offline-window\">"
+    },
+    {
+     "value": "<div class=\"pure-u\">"
+    }
+   ]
+  }
+ ]
+}

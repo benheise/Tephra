@@ -177,6 +177,10 @@
    "checked": "2026-12-13",
    "names": 140
   },
+  "cpe:2.3:a:arangodb:arangodb": {
+   "checked": "2026-12-13",
+   "names": 531
+  },
   "cpe:2.3:a:argoproj:argo_cd": {
    "checked": "2026-12-13",
    "names": 585
@@ -499,6 +503,10 @@
   "cpe:2.3:a:contentviewspro:content_views": {
    "checked": "2026-12-13",
    "names": 78
+  },
+  "cpe:2.3:a:couchbase:couchbase_server": {
+   "checked": "2026-12-13",
+   "names": 70
   },
   "cpe:2.3:a:cpanel:cpanel": {
    "checked": "2026-12-13",
@@ -1612,6 +1620,10 @@
    "checked": "2026-12-13",
    "names": 141
   },
+  "cpe:2.3:a:orientdb:orientdb": {
+   "checked": "2026-12-13",
+   "names": 64
+  },
   "cpe:2.3:a:oscommerce:oscommerce": {
    "checked": "2026-12-13",
    "names": 60
@@ -1997,6 +2009,10 @@
   "cpe:2.3:a:sap:openui5": {
    "checked": "2026-12-13",
    "names": 390
+  },
+  "cpe:2.3:a:sap:orientdb": {
+   "checked": "2026-12-13",
+   "names": 1
   },
   "cpe:2.3:a:seafile:seafile_server": {
    "checked": "2026-12-13",

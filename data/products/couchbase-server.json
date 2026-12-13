@@ -1,0 +1,60 @@
+{
+ "id": "couchbase-server",
+ "name": "Couchbase Server",
+ "vendor": "Couchbase",
+ "kind": "app",
+ "category": "Database",
+ "roles": [
+  "data-store"
+ ],
+ "cpe": [
+  "cpe:2.3:a:couchbase:couchbase_server"
+ ],
+ "website": "https://www.couchbase.com/",
+ "rules": [
+  {
+   "id": "couchbase-server:1",
+   "field": "header:server",
+   "match": "^Couchbase Server$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (hold-out run): mirror.gcr.io/library/couchbase@sha256:41fa862e1cf0fd6614a72bdffdc5b3afeab2d56378edadc3d4bfccc2287a8bb1 run with its defaults, node not yet initialised, plain GET on loopback: the admin port (8091) answers every request, including the 301 from / to /ui/index.html, with Server: Couchbase Server",
+   "examples": [
+    {
+     "value": "Couchbase Server"
+    }
+   ]
+  },
+  {
+   "id": "couchbase-server:2",
+   "field": "meta:application-name",
+   "match": "^Couchbase Server$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (hold-out run): mirror.gcr.io/library/couchbase@sha256:41fa862e1cf0fd6614a72bdffdc5b3afeab2d56378edadc3d4bfccc2287a8bb1 run with its defaults, node not yet initialised, plain GET on loopback: /ui/index.html has <meta name=\"application-name\" content=\"Couchbase Server\">",
+   "examples": [
+    {
+     "value": "Couchbase Server"
+    }
+   ]
+  },
+  {
+   "id": "couchbase-server:3",
+   "field": "path:/pools.body",
+   "match": "\\\"implementationVersion\\\":\\\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "version_only": true,
+   "probe": {
+    "path": "/pools",
+    "when": "version"
+   },
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (hold-out run): mirror.gcr.io/library/couchbase@sha256:41fa862e1cf0fd6614a72bdffdc5b3afeab2d56378edadc3d4bfccc2287a8bb1 run with its defaults, node not yet initialised, plain GET on loopback: GET /pools returns JSON with \"prodName\":\"Couchbase Server\" and \"implementationVersion\":\"8.0.4-6414-enterprise\"",
+   "examples": [
+    {
+     "value": "{\"prod\":\"server\",\"prodName\":\"Couchbase Server\",\"implementationVersion\":\"8.0.4-6414-enterprise\"}",
+     "version": "8.0.4"
+    }
+   ]
+  }
+ ]
+}

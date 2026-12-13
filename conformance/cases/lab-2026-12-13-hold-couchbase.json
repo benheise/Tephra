@@ -1,0 +1,208 @@
+{
+ "name": "lab-2026-12-13-hold-couchbase",
+ "source": "Tephra lab 2026-12-13 (hold-out run): mirror.gcr.io/library/couchbase@sha256:41fa862e1cf0fd6614a72bdffdc5b3afeab2d56378edadc3d4bfccc2287a8bb1, plain GET of /ui/index.html on loopback; probe GET /pools",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:23003/ui/index.html",
+  "status": 200,
+  "headers": [
+   [
+    "Cache-Control",
+    "max-age=10"
+   ],
+   [
+    "Content-Type",
+    "text/html"
+   ],
+   [
+    "Date",
+    "Sun, 13 Dec 2026 02:02:06 GMT"
+   ],
+   [
+    "last-modified",
+    "Tue, 30 Mar 2010 19:20:21 GMT"
+   ],
+   [
+    "Server",
+    "Couchbase Server"
+   ],
+   [
+    "X-Content-Type-Options",
+    "nosniff"
+   ],
+   [
+    "X-Frame-Options",
+    "DENY"
+   ],
+   [
+    "X-Permitted-Cross-Domain-Policies",
+    "none"
+   ],
+   [
+    "X-XSS-Protection",
+    "1; mode=block"
+   ]
+  ],
+  "body": "<!--\n     Copyright 2015-Present Couchbase, Inc.\n\n     Use of this software is governed by the Business Source License included\n     in the file licenses/BSL-Couchbase.txt.  As of the Change Date specified\n     in that file, in accordance with the Business Source License, use of this\n     software will be governed by the Apache License, Version 2.0, included in\n     the file licenses/APL2.txt.\n-->\n\n<!doctype html>\n<html>\n  <head>\n    <title ng-bind=\"mnTitle\">Couchbase Server</title>\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\">\n    <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"../apple-touch-icon.png\">\n    <link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"../favicon-32x32.png\">\n    <link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"../favicon-16x16.png\">\n    <link rel=\"manifest\" href=\"../manifest.json\">\n    <link rel=\"mask-icon\" href=\"../safari-pinned-tab.svg\" color=\"#4287d6\">\n    <meta name=\"apple-mobile-web-app-title\" content=\"Couchbase Server\">\n    <meta name=\"application-name\" content=\"Couchbase Server\">\n    <meta name=\"theme-color\" content=\"#fff\">\n\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"../cssout/index.css\">\n\n    <script id=\"uib/template/modal/backdrop.html\" type=\"text/ng-template\">\n      <div\n         class=\"modal-backdrop in\"\n         ng-class=\"{in: animate}\"\n         ng-style=\"{'z-index': 1040 + (index && 1 || 0) + index*10}\">\n      </div>\n    </script>\n    <script id=\"uib/template/modal/window.html\" type=\"text/ng-template\">\n      <div\n         tabindex=\"-1\"\n         role=\"dialog\"\n         class=\"row flex-center items-top dialog_main_wrapper\"\n         ng-class=\"windowTopClass\"\n         ng-style=\"{'z-index': 1050 + index*10}\">\n        <div class=\"panel dialog\">\n          <a\n             class=\"ui-dialog-titlebar-close modal-close\"\n             ng-click=\"$parent.$dismiss('X')\">\n            X\n          </a>\n          <div ng-transclude></div>\n        </div>\n      </div>\n    </script>\n    <script id=\"uib/template/tooltip/tooltip-popup.html\" type=\"text/ng-template\">\n      <div class=\"tooltip\"\n         tooltip-animation-class=\"fade\"\n         uib-tooltip-classes\n         ng-class=\"{ in: isOpen() }\">\n        <div class=\"tooltip-arrow\"></div>\n        <div class=\"tooltip-inner\" ng-bind=\"content\"></div>\n      </div>\n    </script>\n    <script id=\"uib/template/tooltip/tooltip-template-popup.html\" type=\"text/ng-template\">\n      <div class=\"tooltip\"\n         tooltip-animation-class=\"fade\"\n         uib-tooltip-classes\n         ng-class=\"{ in: isOpen() }\">\n        <div class=\"tooltip-arrow\"></div>\n        <div class=\"tooltip-inner\"\n           uib-tooltip-template-transclude=\"contentExp()\"\n           tooltip-template-transclude-scope=\"originScope()\"></div>\n      </div>\n    </script>\n    <script id=\"uib/template/tooltip/tooltip-html-popup.html\" type=\"text/ng-template\">\n      <div class=\"tooltip\"\n         tooltip-animation-class=\"fade\"\n         uib-tooltip-classes\n         ng-class=\"{ in: isOpen() }\">\n        <div class=\"tooltip-arrow\"></div>\n        <div class=\"tooltip-inner\" ng-bind-html=\"contentExp()\"></div>\n      </div>\n    </script>\n\n    <script src=\"libs/reflect-metadata.js\"></script>\n    <script src=\"libs/zone.js\"></script>\n\n    <script src=\"../jsout/main.js\" type=\"module\"></script>\n\n    <script>\n      /**\n       * does nothing but break the bfcache.\n       * see https://issues.couchbase.com/browse/MB-58506\n       * and https://review.couchbase.org/c/ns_server/+/196970\n       */\n      window.onunload = (event) => {};\n    </script>\n  </head>\n  <body ui-view=\"\"></body>\n</html>\n"
+ },
+ "probes": {
+  "/pools": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "Cache-Control",
+     "no-cache,no-store,must-revalidate"
+    ],
+    [
+     "Content-Type",
+     "application/json"
+    ],
+    [
+     "Expires",
+     "Thu, 01 Jan 1970 00:00:00 GMT"
+    ],
+    [
+     "Pragma",
+     "no-cache"
+    ],
+    [
+     "Server",
+     "Couchbase Server"
+    ],
+    [
+     "X-Content-Type-Options",
+     "nosniff"
+    ],
+    [
+     "X-Frame-Options",
+     "DENY"
+    ],
+    [
+     "X-Permitted-Cross-Domain-Policies",
+     "none"
+    ],
+    [
+     "X-XSS-Protection",
+     "1; mode=block"
+    ]
+   ],
+   "body": "{\"isAdminCreds\":true,\"isROAdminCreds\":false,\"isEnterprise\":true,\"prod\":\"server\",\"prodName\":\"Couchbase Server\",\"configProfile\":\"default\",\"allowedServices\":[\"kv\",\"n1ql\",\"index\",\"fts\",\"cbas\",\"eventing\",\"backup\"],\"isDeveloperPreview\":false,\"packageVariant\":\"linux/docker\",\"pools\":[],\"settings\":[],\"uuid\":[],\"implementationVersion\":\"8.0.4-6414-enterprise\",\"componentsVersion\":{\"inets\":\"9.6.2.4\",\"asn1\":\"5.4.3.1\",\"ale\":\"0.0.0\",\"chronicle\":\"0.0.1\",\"esaml\":\"4.6.0\",\"kernel\":\"10.6.3.4\",\"public_key\":\"1.20.3.6\",\"stdlib\":\"7.3.0.3\",\"ns_server\":\"8.0.4-6414-enterprise\",\"ns_common\":\"0.0.0\",\"sasl\":\"4.3.2\",\"os_mon\":\"2.11.2\",\"ssl\":\"11.6.0.7\",\"lhttpc\":\"1.3.0\",\"crypto\":\"5.8.3.3\",\"xmerl\":\"2.1.9\"}}"
+  }
+ },
+ "require": {
+  "couchbase-server": "8.0.4"
+ },
+ "extracted": {
+  "header:cache-control": [
+   "max-age=10"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:date": [
+   "Sun, 13 Dec 2026 02:02:06 GMT"
+  ],
+  "header:last-modified": [
+   "Tue, 30 Mar 2010 19:20:21 GMT"
+  ],
+  "header:server": [
+   "Couchbase Server"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "header:x-frame-options": [
+   "DENY"
+  ],
+  "header:x-permitted-cross-domain-policies": [
+   "none"
+  ],
+  "header:x-xss-protection": [
+   "1; mode=block"
+  ],
+  "link": [
+   "../cssout/index.css"
+  ],
+  "meta:apple-mobile-web-app-title": [
+   "Couchbase Server"
+  ],
+  "meta:application-name": [
+   "Couchbase Server"
+  ],
+  "meta:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "meta:theme-color": [
+   "#fff"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"
+  ],
+  "path:/pools.header:cache-control": [
+   "no-cache,no-store,must-revalidate"
+  ],
+  "path:/pools.header:content-type": [
+   "application/json"
+  ],
+  "path:/pools.header:expires": [
+   "Thu, 01 Jan 1970 00:00:00 GMT"
+  ],
+  "path:/pools.header:pragma": [
+   "no-cache"
+  ],
+  "path:/pools.header:server": [
+   "Couchbase Server"
+  ],
+  "path:/pools.header:x-content-type-options": [
+   "nosniff"
+  ],
+  "path:/pools.header:x-frame-options": [
+   "DENY"
+  ],
+  "path:/pools.header:x-permitted-cross-domain-policies": [
+   "none"
+  ],
+  "path:/pools.header:x-xss-protection": [
+   "1; mode=block"
+  ],
+  "path:/pools.status": [
+   "200"
+  ],
+  "script": [
+   "libs/reflect-metadata.js",
+   "libs/zone.js",
+   "../jsout/main.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Couchbase Server"
+  ],
+  "url": [
+   "http://127.0.0.1:23003/ui/index.html"
+  ]
+ },
+ "expect": [
+  {
+   "product": "couchbase-server",
+   "version": "8.0.4",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:couchbase:couchbase_server:8.0.4:*:*:*:*:*:*:*"
+   ],
+   "roles": [
+    "data-store"
+   ],
+   "tags": [],
+   "rules": [
+    "couchbase-server:1",
+    "couchbase-server:2",
+    "couchbase-server:3"
+   ]
+  }
+ ]
+}

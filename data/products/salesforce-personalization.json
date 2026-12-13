@@ -1,0 +1,41 @@
+{
+ "id": "salesforce-personalization",
+ "name": "Salesforce Marketing Cloud Personalization",
+ "vendor": "Salesforce",
+ "kind": "app",
+ "category": "Marketing",
+ "website": "https://www.salesforce.com/marketing/personalization/",
+ "aliases": [
+  "Salesforce Interaction Studio",
+  "Evergage"
+ ],
+ "notes": "Formerly Evergage, then Interaction Studio. A third-party service the page loads, not software on the host.",
+ "rules": [
+  {
+   "id": "salesforce-personalization:1",
+   "field": "script",
+   "match": "^(?:https?:)?//cdn\\.evgnet\\.com/beacon/[^/]+/[^/]+/scripts/evergage(?:\\.min)?\\.js",
+   "confidence": 95,
+   "basis": "docs",
+   "evidence": "Salesforce Developers, Marketing Cloud Personalization guide, 'Integrate the JavaScript Beacon' (developer.salesforce.com/docs/marketing/personalization/guide/integrate-javascript-beacon.html) and 'Validate JavaScript Beacon Deployment' (.../validate-javascript-beacon-deployment.html): the beacon is loaded from //cdn.evgnet.com/beacon/<account>/<dataset>/scripts/evergage.min.js, as a script src (synchronous) or a URL built in an inline script (asynchronous)",
+   "examples": [
+    {
+     "value": "//cdn.evgnet.com/beacon/myaccount/mydataset/scripts/evergage.min.js"
+    }
+   ]
+  },
+  {
+   "id": "salesforce-personalization:2",
+   "field": "body",
+   "match": "//cdn\\.evgnet\\.com/beacon/[^/\\\"'<>]+/[^/\\\"'<>]+/scripts/evergage\\.min\\.js",
+   "confidence": 90,
+   "basis": "docs",
+   "evidence": "Salesforce Developers, Marketing Cloud Personalization guide, 'Integrate the JavaScript Beacon' (developer.salesforce.com/docs/marketing/personalization/guide/integrate-javascript-beacon.html) and 'Validate JavaScript Beacon Deployment' (.../validate-javascript-beacon-deployment.html): the beacon is loaded from //cdn.evgnet.com/beacon/<account>/<dataset>/scripts/evergage.min.js, as a script src (synchronous) or a URL built in an inline script (asynchronous); the body rule covers the asynchronous snippet, where the URL is a string in an inline script",
+   "examples": [
+    {
+     "value": "g.src = document.location.protocol + \"//cdn.evgnet.com/beacon/myaccount/mydataset/scripts/evergage.min.js\";"
+    }
+   ]
+  }
+ ]
+}

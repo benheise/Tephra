@@ -1,0 +1,103 @@
+{
+ "name": "lab-2026-12-13-xwiki",
+ "source": "Tephra lab 2026-12-13: mirror.gcr.io/library/xwiki@sha256:83fce37f7d8a115b4e7c0738e502a3c2bc035b440fdcb31affda336aeb8d27a1, plain GET of /bin/view/Main/ on loopback",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1/bin/view/Main/",
+  "status": 202,
+  "headers": [
+   [
+    "Content-Script-Type",
+    "text/javascript"
+   ],
+   [
+    "Set-Cookie",
+    "JSESSIONID=DA3124FBDD8FBE43D62B2CE57DCF0808; Path=/; HttpOnly"
+   ],
+   [
+    "Content-Type",
+    "text/html;charset=UTF-8"
+   ],
+   [
+    "Transfer-Encoding",
+    "chunked"
+   ],
+   [
+    "Date",
+    "Sun, 13 Dec 2026 01:20:58 GMT"
+   ]
+  ],
+  "body": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <meta http-equiv=\"Content-type\" content=\"text/html; charset=UTF-8\" />\n                              <title>XWiki is initializing (12%)...</title>\n            <meta http-equiv=\"refresh\" content=\"1\"/>\n    \n    <style type=\"text/css\">\n      body{\n        background-color: gray;\n        font-family: sans-serif;\n        font-size: 87.5%;\n      }\n      #content{\n        margin: 1em auto;\n        width: 80%;\n        color: #4D4D4D;\n        border: 1px solid #E8E8E8;\n        background-color: #FFF;\n        border-radius: 7px;\n        box-shadow: 0px 0px 7px #E8E8E8;\n        padding: 1em;\n      }\n    </style>\n  </head>\n  <body>\n    <div id=\"content\">\n                        <p>XWiki is initializing (12%)...</p>\n                  </div>\n  </body>\n</html>"
+ },
+ "require": {
+  "xwiki": ""
+ },
+ "extracted": {
+  "cookie": [
+   "JSESSIONID"
+  ],
+  "cookie:jsessionid": [
+   "DA3124FBDD8FBE43D62B2CE57DCF0808"
+  ],
+  "header:content-script-type": [
+   "text/javascript"
+  ],
+  "header:content-type": [
+   "text/html;charset=UTF-8"
+  ],
+  "header:date": [
+   "Sun, 13 Dec 2026 01:20:58 GMT"
+  ],
+  "header:set-cookie": [
+   "JSESSIONID=DA3124FBDD8FBE43D62B2CE57DCF0808; Path=/; HttpOnly"
+  ],
+  "header:transfer-encoding": [
+   "chunked"
+  ],
+  "meta:content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "meta:refresh": [
+   "1"
+  ],
+  "status": [
+   "202"
+  ],
+  "title": [
+   "XWiki is initializing (12%)..."
+  ],
+  "url": [
+   "http://127.0.0.1/bin/view/Main/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 70,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "java:1"
+   ]
+  },
+  {
+   "product": "xwiki",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:xwiki:xwiki:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "xwiki:4"
+   ]
+  }
+ ]
+}

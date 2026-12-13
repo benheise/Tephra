@@ -1,0 +1,30 @@
+{
+ "id": "neo4j",
+ "name": "Neo4j",
+ "vendor": "Neo4j",
+ "kind": "app",
+ "category": "Database",
+ "cpe": [
+  "cpe:2.3:a:neo4j:neo4j"
+ ],
+ "website": "https://neo4j.com/",
+ "implies": [
+  "java"
+ ],
+ "rules": [
+  {
+   "id": "neo4j:1",
+   "field": "body",
+   "match": "\\\"neo4j_version\\\":\\\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\\\"",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/neo4j@sha256:c105b85158dc45022ad53f976d59feb00502d128292f1b75fe61aaa13b4847a2 run with its defaults, plain GET on loopback: the HTTP endpoint (port 7474) answers a discovery document with \"bolt_routing\":\"neo4j://...\", \"neo4j_version\":\"2026.11.0\" and \"neo4j_edition\":\"community\"",
+   "examples": [
+    {
+     "value": "{\"bolt_direct\":\"bolt://127.0.0.1:7687\",\"neo4j_version\":\"2026.11.0\",\"neo4j_edition\":\"community\"}",
+     "version": "2026.11.0"
+    }
+   ]
+  }
+ ]
+}

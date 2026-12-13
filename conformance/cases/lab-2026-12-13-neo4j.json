@@ -1,0 +1,86 @@
+{
+ "name": "lab-2026-12-13-neo4j",
+ "source": "Tephra lab 2026-12-13: mirror.gcr.io/library/neo4j@sha256:c105b85158dc45022ad53f976d59feb00502d128292f1b75fe61aaa13b4847a2, plain GET of / on loopback",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1/",
+  "status": 200,
+  "headers": [
+   [
+    "Date",
+    "Sun, 13 Dec 2026 01:08:31 GMT"
+   ],
+   [
+    "Access-Control-Allow-Origin",
+    "*"
+   ],
+   [
+    "Content-Type",
+    "application/json"
+   ],
+   [
+    "Vary",
+    "Accept"
+   ],
+   [
+    "Content-Length",
+    "369"
+   ]
+  ],
+  "body": "{\"query_api\":\"http://127.0.0.1:24020/db/{databaseName}/query/v{queryApiMajorVersion}\",\"bolt_routing\":\"neo4j://127.0.0.1:7687\",\"query\":\"http://127.0.0.1:24020/db/{databaseName}/query/v2\",\"transaction\":\"http://127.0.0.1:24020/db/{databaseName}/tx\",\"bolt_direct\":\"bolt://127.0.0.1:7687\",\"neo4j_version\":\"2026.11.0\",\"neo4j_edition\":\"community\",\"query_api_versions\":[\"2.1\"]}"
+ },
+ "require": {
+  "neo4j": "2026.11.0"
+ },
+ "extracted": {
+  "header:access-control-allow-origin": [
+   "*"
+  ],
+  "header:content-length": [
+   "369"
+  ],
+  "header:content-type": [
+   "application/json"
+  ],
+  "header:date": [
+   "Sun, 13 Dec 2026 01:08:31 GMT"
+  ],
+  "header:vary": [
+   "Accept"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "http://127.0.0.1/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "neo4j",
+   "version": "2026.11.0",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:neo4j:neo4j:2026.11.0:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "neo4j:1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "name": "lab-2026-12-13-tomee",
+ "source": "Tephra lab 2026-12-13: mirror.gcr.io/library/tomee@sha256:abd8b1e63c24e31d59ce8bd9fa81855fc200060a375bf79c0f1588fcccac28dd, plain GET of / on loopback",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html;charset=UTF-8"
+   ],
+   [
+    "Transfer-Encoding",
+    "chunked"
+   ],
+   [
+    "Date",
+    "Sun, 13 Dec 2026 01:16:27 GMT"
+   ],
+   [
+    "Server",
+    "Apache TomEE"
+   ]
+  ],
+  "body": "\r\n\r\n\r\n<!DOCTYPE html>\r\n<html lang=\"en\">\r\n    <head>\r\n        <meta charset=\"UTF-8\" />\r\n        <title>Apache Tomcat (TomEE)/10.1.61 (10.3.0)</title>\r\n        <link href=\"favicon.ico\" rel=\"icon\" type=\"image/x-icon\" />\r\n        <link href=\"tomcat.css\" rel=\"stylesheet\" type=\"text/css\" />\r\n    </head>\r\n\r\n    <body>\r\n        <div id=\"wrapper\">\r\n            <div id=\"navigation\" class=\"curved container\">\r\n                <span id=\"nav-home\"><a href=\"https://tomcat.apache.org/\">Home</a></span>\r\n                <span id=\"nav-hosts\"><a href=\"/docs/\">Documentation</a></span>\r\n                <span id=\"nav-config\"><a href=\"/docs/config/\">Configuration</a></span>\r\n                <span id=\"nav-examples\"><a href=\"/examples/\">Examples</a></span>\r\n                <span id=\"nav-wiki\"><a href=\"https://cwiki.apache.org/confluence/display/TOMCAT/\">Wiki</a></span>\r\n                <span id=\"nav-lists\"><a href=\"https://tomcat.apache.org/lists.html\">Mailing Lists</a></span>\r\n                <span id=\"nav-help\"><a href=\"https://tomcat.apache.org/findhelp.html\">Find Help</a></span>\r\n                <br class=\"separator\" />\r\n            </div>\r\n            <div id=\"asf-box\">\r\n                <h1>Apache Tomcat (TomEE)/10.1.61 (10.3.0)</h1>\r\n            </div>\r\n            <div id=\"upper\" class=\"curved container\">\r\n                <div id=\"congrats\" class=\"curved container\">\r\n                    <h2>If you're seeing this, you've successfully installed Tomcat. Congratulations!</h2>\r\n                </div>\r\n                <div id=\"notice\">\r\n                    <img id=\"tomcat-logo\" src=\"tomcat.svg\" alt=\"[tomcat logo]\" />\r\n                    <div id=\"tasks\">\r\n                        <h3>Recommended Reading:</h3>\r\n                        <h4><a href=\"/docs/security-howto.html\">Security Considerations How-To</a></h4>\r\n                        <h4><a href=\"/docs/manager-howto.html\">Manager Application How-To</a></h4>\r\n                        <h4><a href=\"/docs/cluster-howto.html\">Clustering/Session Replication How-To</a></h4>\r\n                    </div>\r\n                </div>\r\n                <div id=\"actions\">\r\n                    <div class=\"button\">\r\n                        <a class=\"container shadow\" href=\"/manager/status\"><span>Server Status</span></a>\r\n                    </div>\r\n                    <div class=\"button\">\r\n                        <a class=\"container shadow\" href=\"/manager/html\"><span>Manager App</span></a>\r\n                    </div>\r\n                    <div class=\"button\">\r\n                        <a class=\"container shadow\" href=\"/host-manager/html\"><span>Host Manager</span></a>\r\n                    </div>\r\n                </div>\r\n                <br class=\"separator\" />\r\n            </div>\r\n            <div id=\"middle\" class=\"curved container\">\r\n                <h3>Developer Quick Start</h3>\r\n                <div class=\"col25\">\r\n                    <div class=\"container\">\r\n                        <p><a href=\"/docs/setup.html\">Tomcat Setup</a></p>\r\n                        <p><a href=\"/docs/appdev/\">First Web Application</a></p>\r\n                    </div>\r\n                </div>\r\n                <div class=\"col25\">\r\n                    <div class=\"container\">\r\n                        <p><a href=\"/docs/realm-howto.html\">Realms &amp; AAA</a></p>\r\n                        <p><a href=\"/docs/jndi-datasource-examples-howto.html\">JDBC DataSources</a></p>\r\n                    </div>\r\n                </div>\r\n                <div class=\"col25\">\r\n                    <div class=\"container\">\r\n                        <p><a href=\"/examples/\">Examples</a></p>\r\n                    </div>\r\n                </div>\r\n                <div class=\"col25\">\r\n                    <div class=\"container\">\r\n                        <p><a href=\"https://cwiki.apache.org/confluence/display/TOMCAT/Specifications\">Servlet Specifications</a></p>\r\n                        <p><a href=\"https://cwiki.apache.org/confluence/display/TOMCAT/Tomcat+Versions\">Tomcat Versions</a></p>\r\n                    </div>\r\n                </div>\r\n                <br class=\"separator\" />\r\n            </div>\r\n            <div id=\"lower\">\r\n                <div id=\"low-manage\" class=\"\">\r\n                    <div class=\"curved container\">\r\n                        <h3>Managing Tomcat</h3>\r\n                        <p>For security, access to the <a href=\"/manager/html\">manager webapp</a> is restricted.\r\n                        Users are defined in:</p>\r\n                        <pre>$CATALINA_HOME/conf/tomcat-users.xml</pre>\r\n                        <p>In Tomcat 10.1 access to the manager application is split between\r\n                           different users. &nbsp; <a href=\"/docs/manager-howto.html\">Read more...</a></p>\r\n                        <br />\r\n                        <h4><a href=\"/docs/RELEASE-NOTES.txt\">Release Notes</a></h4>\r\n                        <h4><a href=\"/docs/changelog.html\">Changelog</a></h4>\r\n                        <h4><a href=\"https://tomcat.apache.org/migration.html\">Migration Guide</a></h4>\r\n                        <h4><a href=\"https://tomcat.apache.org/security.html\">Security Notices</a></h4>\r\n                    </div>\r\n                </div>\r\n                <div id=\"low-docs\" class=\"\">\r\n                    <div class=\"curved container\">\r\n                        <h3>Documentation</h3>\r\n                        <h4><a href=\"/docs/\">Tomcat 10.1 Documentation</a></h4>\r\n                        <h4><a href=\"/docs/config/\">Tomcat 10.1 Configuration</a></h4>\r\n                        <h4><a href=\"https://cwiki.apache.org/confluence/display/TOMCAT/\">Tomcat Wiki</a></h4>\r\n                        <p>Find additional important configuration information in:</p>\r\n                        <pre>$CATALINA_HOME/RUNNING.txt</pre>\r\n                        <p>Developers may be interested in:</p>\r\n                        <ul>\r\n                            <li><a href=\"https://tomcat.apache.org/bugreport.html\">Tomcat 10.1 Bug Database</a></li>\r\n                            <li><a href=\"/docs/api/index.html\">Tomcat 10.1 JavaDocs</a></li>\r\n                            <li><a href=\"https://github.com/apache/tomcat/tree/10.1.x\">Tomcat 10.1 Git Repository at GitHub</a></li>\r\n                        </ul>\r\n                    </div>\r\n                </div>\r\n                <div id=\"low-help\" class=\"\">\r\n                    <div class=\"curved container\">\r\n                        <h3>Getting Help</h3>\r\n                        <h4><a href=\"https://tomcat.apache.org/faq/\">FAQ</a> and <a href=\"https://tomcat.apache.org/lists.html\">Mailing Lists</a></h4>\r\n                        <p>The following mailing lists are available:</p>\r\n                        <ul>\r\n                            <li id=\"list-announce\"><strong><a href=\"https://tomcat.apache.org/lists.html#tomcat-announce\">tomcat-announce</a><br />\r\n                                Important announcements, releases, security vulnerability notifications. (Low volume).</strong>\r\n                            </li>\r\n                            <li><a href=\"https://tomcat.apache.org/lists.html#tomcat-users\">tomcat-users</a><br />\r\n                                User support and discussion\r\n                            </li>\r\n                            <li><a href=\"https://tomcat.apache.org/lists.html#taglibs-user\">taglibs-user</a><br />\r\n                                User support and discussion for <a href=\"https://tomcat.apache.org/taglibs/\">Apache Taglibs</a>\r\n                            </li>\r\n                            <li><a href=\"https://tomcat.apache.org/lists.html#tomcat-dev\">tomcat-dev</a><br />\r\n                                Development mailing list, including commit messages\r\n                            </li>\r\n                        </ul>\r\n                    </div>\r\n                </div>\r\n                <br class=\"separator\" />\r\n            </div>\r\n            <div id=\"footer\" class=\"curved container\">\r\n                <div class=\"col20\">\r\n                    <div class=\"container\">\r\n                        <h4>Other Downloads</h4>\r\n                        <ul>\r\n                            <li><a href=\"https://tomcat.apache.org/download-connectors.cgi\">Tomcat Connectors</a></li>\r\n                            <li><a href=\"https://tomcat.apache.org/download-native.cgi\">Tomcat Native</a></li>\r\n                            <li><a href=\"https://tomcat.apache.org/taglibs/\">Taglibs</a></li>\r\n                            <li><a href=\"/docs/deployer-howto.html\">Deployer</a></li>\r\n                        </ul>\r\n                    </div>\r\n                </div>\r\n                <div class=\"col20\">\r\n                    <div class=\"container\">\r\n                        <h4>Other Documentation</h4>\r\n                        <ul>\r\n                            <li><a href=\"https://tomcat.apache.org/connectors-doc/\">Tomcat Connectors</a></li>\r\n                            <li><a href=\"https://tomcat.apache.org/connectors-doc/\">mod_jk Documentation</a></li>\r\n                            <li><a href=\"https://tomcat.apache.org/native-doc/\">Tomcat Native</a></li>\r\n                            <li><a href=\"/docs/deployer-howto.html\">Deployer</a></li>\r\n                        </ul>\r\n                    </div>\r\n                </div>\r\n                <div class=\"col20\">\r\n                    <div class=\"container\">\r\n                        <h4>Get Involved</h4>\r\n                        <ul>\r\n                            <li><a href=\"https://tomcat.apache.org/getinvolved.html\">Overview</a></li>\r\n                            <li><a href=\"https://tomcat.apache.org/source.html\">Source Repositories</a></li>\r\n                            <li><a href=\"https://tomcat.apache.org/lists.html\">Mailing Lists</a></li>\r\n                            <li><a href=\"https://cwiki.apache.org/confluence/display/TOMCAT/\">Wiki</a></li>\r\n                        </ul>\r\n                    </div>\r\n                </div>\r\n                <div class=\"col20\">\r\n                    <div class=\"container\">\r\n                        <h4>Miscellaneous</h4>\r\n                        <ul>\r\n                            <li><a href=\"https://tomcat.apache.org/contact.html\">Contact</a></li>\r\n                            <li><a href=\"https://tomcat.apache.org/legal.html\">Legal</a></li>\r\n                            <li><a href=\"https://www.apache.org/foundation/sponsorship.html\">Sponsorship</a></li>\r\n                            <li><a href=\"https://www.apache.org/foundation/thanks.html\">Thanks</a></li>\r\n                        </ul>\r\n                    </div>\r\n                </div>\r\n                <div class=\"col20\">\r\n                    <div class=\"container\">\r\n                        <h4>Apache Software Foundation</h4>\r\n                        <ul>\r\n                            <li><a href=\"https://tomcat.apache.org/whoweare.html\">Who We Are</a></li>\r\n                            <li><a href=\"https://tomcat.apache.org/heritage.html\">Heritage</a></li>\r\n                            <li><a href=\"https://www.apache.org\">Apache Home</a></li>\r\n                            <li><a href=\"https://tomcat.apache.org/resources.html\">Resources</a></li>\r\n                        </ul>\r\n                    </div>\r\n                </div>\r\n                <br class=\"separator\" />\r\n            </div>\r\n            <p class=\"copyright\">Copyright &copy;1999-2026 Apache Software Foundation.  All Rights Reserved</p>\r\n        </div>\r\n    </body>\r\n\r\n</html>\r\n"
+ },
+ "require": {
+  "tomee": "10.3.0"
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html;charset=UTF-8"
+  ],
+  "header:date": [
+   "Sun, 13 Dec 2026 01:16:27 GMT"
+  ],
+  "header:server": [
+   "Apache TomEE"
+  ],
+  "header:transfer-encoding": [
+   "chunked"
+  ],
+  "link": [
+   "tomcat.css"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Apache Tomcat (TomEE)/10.1.61 (10.3.0)"
+  ],
+  "url": [
+   "http://127.0.0.1/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "tomcat",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:apache:tomcat:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [
+    "default-page"
+   ],
+   "rules": [
+    "tomcat:4"
+   ]
+  },
+  {
+   "product": "tomee",
+   "version": "10.3.0",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:apache:tomee:10.3.0:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "tomee:1",
+    "tomee:2"
+   ]
+  }
+ ]
+}

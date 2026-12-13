@@ -21,6 +21,19 @@
    "match": "^Zope/\\(?(?P<v>[0-9]+(?:\\.[0-9]+)+)?",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "zope:2",
+   "field": "header:x-powered-by",
+   "match": "^Zope \\(www\\.zope\\.(?:org|dev)\\)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/plone@sha256:e73ae6e9864e43d4d49169f9fda09012d48c7720e8e204a8b0304b764600923b run with its defaults, plain GET on loopback: Plone 6's image answers X-Powered-By: Zope (www.zope.dev), Python (www.python.org) with Server: waitress",
+   "examples": [
+    {
+     "value": "Zope (www.zope.dev), Python (www.python.org)"
+    }
+   ]
   }
  ]
 }

@@ -56,6 +56,19 @@
    "legacy": [
     "hinterland:b:t-pma"
    ]
+  },
+  {
+   "id": "phpmyadmin:5",
+   "field": "favicon.md5",
+   "match": "^531b63a51234bb06c9d77f219eb25553$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/phpmyadmin@sha256:fdc649bd0f1aeef696807e6fe26fb727ccb82aea8505cf2740719b0132ab4fcd run with its defaults, plain GET on loopback: GET /favicon.ico returns the product's own icon (22486 bytes, MD5 531b63a51234bb06c9d77f219eb25553, SHA-256 e2905705920b2636309d785c2df3f155d6379b0aa9a44dc7831524505fa2defd)",
+   "examples": [
+    {
+     "value": "531b63a51234bb06c9d77f219eb25553"
+    }
+   ]
   }
  ]
 }

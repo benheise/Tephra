@@ -1,0 +1,47 @@
+{
+ "id": "tomee",
+ "name": "Apache TomEE",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "Application server",
+ "cpe": [
+  "cpe:2.3:a:apache:tomee"
+ ],
+ "website": "https://tomee.apache.org/",
+ "implies": [
+  "java",
+  "tomcat"
+ ],
+ "excludes": [
+  "apache-httpd"
+ ],
+ "rules": [
+  {
+   "id": "tomee:1",
+   "field": "header:server",
+   "match": "^Apache TomEE$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/tomee@sha256:abd8b1e63c24e31d59ce8bd9fa81855fc200060a375bf79c0f1588fcccac28dd run with its defaults, plain GET on loopback: Server: Apache TomEE",
+   "examples": [
+    {
+     "value": "Apache TomEE"
+    }
+   ]
+  },
+  {
+   "id": "tomee:2",
+   "field": "title",
+   "match": "^Apache Tomcat \\(TomEE\\)/[0-9.]+ \\((?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\\)$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/tomee@sha256:abd8b1e63c24e31d59ce8bd9fa81855fc200060a375bf79c0f1588fcccac28dd run with its defaults, plain GET on loopback: the default page's title is 'Apache Tomcat (TomEE)/10.1.61 (10.3.0)': Tomcat 10.1.61 inside TomEE 10.3.0",
+   "examples": [
+    {
+     "value": "Apache Tomcat (TomEE)/10.1.61 (10.3.0)",
+     "version": "10.3.0"
+    }
+   ]
+  }
+ ]
+}

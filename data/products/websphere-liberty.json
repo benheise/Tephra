@@ -1,0 +1,30 @@
+{
+ "id": "websphere-liberty",
+ "name": "WebSphere Liberty",
+ "vendor": "IBM",
+ "kind": "app",
+ "category": "Application server",
+ "cpe": [
+  "cpe:2.3:a:ibm:websphere_application_server_liberty"
+ ],
+ "website": "https://www.ibm.com/products/websphere-liberty",
+ "implies": [
+  "java"
+ ],
+ "rules": [
+  {
+   "id": "websphere-liberty:1",
+   "field": "title",
+   "match": "^WebSphere Liberty (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+\\.[0-9]+)$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/websphere-liberty@sha256:4be0de404383d5600c4b915cb5738d1a31598adec6ebd8c73331e710956e988d run with its defaults, plain GET on loopback: the default welcome page (port 9080) has <title>WebSphere Liberty 26.0.0.11</title>",
+   "examples": [
+    {
+     "value": "WebSphere Liberty 26.0.0.11",
+     "version": "26.0.0.11"
+    }
+   ]
+  }
+ ]
+}

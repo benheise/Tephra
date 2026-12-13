@@ -1,0 +1,29 @@
+{
+ "id": "emqx",
+ "name": "EMQX",
+ "vendor": "EMQ Technologies",
+ "kind": "app",
+ "category": "Message broker",
+ "cpe": [
+  "cpe:2.3:a:emqx:emqx"
+ ],
+ "website": "https://www.emqx.com/",
+ "implies": [
+  "erlang"
+ ],
+ "rules": [
+  {
+   "id": "emqx:1",
+   "field": "title",
+   "match": "^EMQX Dashboard$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/emqx@sha256:4337e8705d960d3b7d86506ef23332dab256b6bd165e664f3aad568b81d0826b run with its defaults, plain GET on loopback: the dashboard (port 18083) has <title>EMQX Dashboard</title>, served with Server: Cowboy",
+   "examples": [
+    {
+     "value": "EMQX Dashboard"
+    }
+   ]
+  }
+ ]
+}

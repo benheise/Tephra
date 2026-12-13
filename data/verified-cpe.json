@@ -165,6 +165,10 @@
    "checked": "2026-12-13",
    "names": 16
   },
+  "cpe:2.3:a:apache:tomee": {
+   "checked": "2026-12-13",
+   "names": 53
+  },
   "cpe:2.3:a:apache:traffic_server": {
    "checked": "2026-12-13",
    "names": 231
@@ -680,6 +684,10 @@
    "checked": "2026-12-13",
    "names": 384
   },
+  "cpe:2.3:a:emqx:emqx": {
+   "checked": "2026-12-13",
+   "names": 770
+  },
   "cpe:2.3:a:encode:uvicorn": {
    "checked": "2026-12-13",
    "names": 117
@@ -840,6 +848,10 @@
    "checked": "2026-12-13",
    "names": 35
   },
+  "cpe:2.3:a:friendica:friendica": {
+   "checked": "2026-12-13",
+   "names": 66
+  },
   "cpe:2.3:a:generatepress:generatepress": {
    "checked": "2026-12-13",
    "names": 254
@@ -996,6 +1008,10 @@
    "checked": "2026-12-13",
    "names": 92
   },
+  "cpe:2.3:a:ibm:open_liberty": {
+   "checked": "2026-12-13",
+   "names": 73
+  },
   "cpe:2.3:a:ibm:security_verify_access": {
    "checked": "2026-12-13",
    "names": 30
@@ -1003,6 +1019,10 @@
   "cpe:2.3:a:ibm:websphere_application_server": {
    "checked": "2026-12-13",
    "names": 483
+  },
+  "cpe:2.3:a:ibm:websphere_application_server_liberty": {
+   "checked": "2026-12-13",
+   "names": 3
   },
   "cpe:2.3:a:icegram:icegram_engage": {
    "checked": "2026-12-13",
@@ -1228,6 +1248,10 @@
    "checked": "2026-12-13",
    "names": 34
   },
+  "cpe:2.3:a:linuxfoundation:nats-server": {
+   "checked": "2026-12-13",
+   "names": 288
+  },
   "cpe:2.3:a:litellm:litellm": {
    "checked": "2026-12-13",
    "names": 1531
@@ -1427,6 +1451,10 @@
   "cpe:2.3:a:nagios:nagios": {
    "checked": "2026-12-13",
    "names": 70
+  },
+  "cpe:2.3:a:neo4j:neo4j": {
+   "checked": "2026-12-13",
+   "names": 582
   },
   "cpe:2.3:a:netapp:ontap": {
    "checked": "2026-12-13",

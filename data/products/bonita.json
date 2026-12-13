@@ -1,0 +1,39 @@
+{
+ "id": "bonita",
+ "name": "Bonita",
+ "vendor": "Bonitasoft",
+ "kind": "app",
+ "category": "Workflow automation",
+ "website": "https://www.bonitasoft.com/",
+ "implies": [
+  "java"
+ ],
+ "rules": [
+  {
+   "id": "bonita:1",
+   "field": "body",
+   "match": "window\\.location = \\\"apps/appDirectoryBonita\\\"",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/bonita@sha256:f04f8ec13ac64bacedde4714ce9cf40fbca9c4944d95ba7d5bca87b7b66a61a9 run with its defaults, plain GET on loopback: / redirects to /bonita/, whose page sets window.location = \"apps/appDirectoryBonita\" + window.location.search ...",
+   "examples": [
+    {
+     "value": "window.location = \"apps/appDirectoryBonita\" + window.location.search"
+    }
+   ]
+  },
+  {
+   "id": "bonita:2",
+   "field": "favicon.md5",
+   "match": "^891b4c0ea51ff6f2752914de199717f8$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: mirror.gcr.io/library/bonita@sha256:f04f8ec13ac64bacedde4714ce9cf40fbca9c4944d95ba7d5bca87b7b66a61a9 run with its defaults, plain GET on loopback: GET /favicon.ico returns the product's own icon (2862 bytes, MD5 891b4c0ea51ff6f2752914de199717f8, SHA-256 3ae0fa5f912fd2b632181749dbe04f99403cd1fac8e48f8c97e92489bc754162)",
+   "examples": [
+    {
+     "value": "891b4c0ea51ff6f2752914de199717f8"
+    }
+   ]
+  }
+ ]
+}

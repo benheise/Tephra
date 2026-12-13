@@ -1,0 +1,26 @@
+{
+ "id": "gotify",
+ "name": "Gotify",
+ "vendor": "Gotify",
+ "kind": "app",
+ "category": "Web application",
+ "cpe": [
+  "cpe:2.3:a:gotify:server"
+ ],
+ "website": "https://gotify.net/",
+ "rules": [
+  {
+   "id": "gotify:1",
+   "field": "meta:application-name",
+   "match": "^Gotify$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: gotify/server@sha256:0d136716127ca81f2ffd451b9aaf98c3e9e335e50c0c16d5a49180b5a40468eb run with its defaults, plain GET on loopback: the UI page has <meta name=\"application-name\" content=\"Gotify\"/> and the title Gotify",
+   "examples": [
+    {
+     "value": "Gotify"
+    }
+   ]
+  }
+ ]
+}

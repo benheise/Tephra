@@ -1,0 +1,34 @@
+{
+ "id": "kanboard",
+ "name": "Kanboard",
+ "vendor": "Kanboard",
+ "kind": "app",
+ "category": "Issue tracker",
+ "cpe": [
+  "cpe:2.3:a:kanboard:kanboard"
+ ],
+ "website": "https://kanboard.org/",
+ "implies": [
+  "php"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Kanboard"
+  ]
+ },
+ "rules": [
+  {
+   "id": "kanboard:1",
+   "field": "cookie",
+   "match": "^KB_SID$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: kanboard/kanboard@sha256:51a912ecd3b6df0cca2cfb521edb2cb92462c59fff427a4938465178b1f54d19 run with its defaults, plain GET on loopback: / redirects to /login and sets the session cookie KB_SID (the login page itself never names Kanboard)",
+   "examples": [
+    {
+     "value": "KB_SID"
+    }
+   ]
+  }
+ ]
+}

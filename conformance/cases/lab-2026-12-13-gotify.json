@@ -1,0 +1,97 @@
+{
+ "name": "lab-2026-12-13-gotify",
+ "source": "Tephra lab 2026-12-13: gotify/server@sha256:0d136716127ca81f2ffd451b9aaf98c3e9e335e50c0c16d5a49180b5a40468eb, plain GET of / on loopback",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:23005/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html"
+   ],
+   [
+    "Date",
+    "Sun, 13 Dec 2026 00:18:42 GMT"
+   ],
+   [
+    "Transfer-Encoding",
+    "chunked"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\n    <meta name=\"theme-color\" content=\"#3f51b5\">\n    <link rel=\"manifest\" href=\"manifest.json\">\n    <title>Gotify</title>\n\n    <link rel=\"apple-touch-icon-precomposed\" sizes=\"57x57\" href=\"static/apple-touch-icon-57x57.png\" />\n    <link rel=\"apple-touch-icon-precomposed\" sizes=\"114x114\" href=\"static/apple-touch-icon-114x114.png\" />\n    <link rel=\"apple-touch-icon-precomposed\" sizes=\"72x72\" href=\"static/apple-touch-icon-72x72.png\" />\n    <link rel=\"apple-touch-icon-precomposed\" sizes=\"144x144\" href=\"static/apple-touch-icon-144x144.png\" />\n    <link rel=\"apple-touch-icon-precomposed\" sizes=\"60x60\" href=\"static/apple-touch-icon-60x60.png\" />\n    <link rel=\"apple-touch-icon-precomposed\" sizes=\"120x120\" href=\"static/apple-touch-icon-120x120.png\" />\n    <link rel=\"apple-touch-icon-precomposed\" sizes=\"76x76\" href=\"static/apple-touch-icon-76x76.png\" />\n    <link rel=\"apple-touch-icon-precomposed\" sizes=\"152x152\" href=\"static/apple-touch-icon-152x152.png\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"static/favicon-196x196.png\" sizes=\"196x196\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"static/favicon-96x96.png\" sizes=\"96x96\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"static/favicon-32x32.png\" sizes=\"32x32\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"static/favicon-16x16.png\" sizes=\"16x16\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"static/favicon-128.png\" sizes=\"128x128\" />\n    <link rel=\"icon\" href=\"static/favicon.ico\">\n    <meta name=\"application-name\" content=\"Gotify\"/>\n    <meta name=\"msapplication-TileColor\" content=\"#FFFFFF\" />\n    <meta name=\"msapplication-TileImage\" content=\"static/mstile-144x144.png\" />\n    <meta name=\"msapplication-square70x70logo\" content=\"static/mstile-70x70.png\" />\n    <meta name=\"msapplication-square150x150logo\" content=\"static/mstile-150x150.png\" />\n    <meta name=\"msapplication-wide310x150logo\" content=\"static/mstile-310x150.png\" />\n    <meta name=\"msapplication-square310x310logo\" content=\"static/mstile-310x310.png\" />\n\n  <script type=\"module\" crossorigin src=\"./static/index-CfGqDZHF.js\"></script>\n  <link rel=\"stylesheet\" crossorigin href=\"./static/index-DteRpzhn.css\">\n</head>\n<body>\n<noscript>\n    Gotify requires JavaScript.\n</noscript>\n<div id=\"root\"></div>\n<script>window.config = {\"register\":false,\"version\":{\"version\":\"3.2.0\",\"commit\":\"f9b1bc6572545ab1aaec99c5d928d7708711233b\",\"buildDate\":\"2026-12-04-20:41:00\"},\"localAuth\":true,\"oidc\":false,\"oidcIdpName\":\"OIDC\",\"oidcAutoRedirect\":false};</script>\n</body>\n</html>\n"
+ },
+ "require": {
+  "gotify": ""
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:date": [
+   "Sun, 13 Dec 2026 00:18:42 GMT"
+  ],
+  "header:transfer-encoding": [
+   "chunked"
+  ],
+  "link": [
+   "./static/index-DteRpzhn.css"
+  ],
+  "meta:application-name": [
+   "Gotify"
+  ],
+  "meta:msapplication-square150x150logo": [
+   "static/mstile-150x150.png"
+  ],
+  "meta:msapplication-square310x310logo": [
+   "static/mstile-310x310.png"
+  ],
+  "meta:msapplication-square70x70logo": [
+   "static/mstile-70x70.png"
+  ],
+  "meta:msapplication-tilecolor": [
+   "#FFFFFF"
+  ],
+  "meta:msapplication-tileimage": [
+   "static/mstile-144x144.png"
+  ],
+  "meta:msapplication-wide310x150logo": [
+   "static/mstile-310x150.png"
+  ],
+  "meta:theme-color": [
+   "#3f51b5"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1, shrink-to-fit=no"
+  ],
+  "script": [
+   "./static/index-CfGqDZHF.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Gotify"
+  ],
+  "url": [
+   "http://127.0.0.1:23005/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "gotify",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:gotify:server:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "gotify:1"
+   ]
+  }
+ ]
+}

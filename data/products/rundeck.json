@@ -1,0 +1,47 @@
+{
+ "id": "rundeck",
+ "name": "Rundeck",
+ "vendor": "PagerDuty",
+ "kind": "app",
+ "category": "Workflow automation",
+ "cpe": [
+  "cpe:2.3:a:pagerduty:rundeck"
+ ],
+ "website": "https://www.rundeck.com/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Rundeck"
+  ]
+ },
+ "rules": [
+  {
+   "id": "rundeck:1",
+   "field": "title",
+   "match": "^Rundeck - Login$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: rundeck/rundeck@sha256:8aebd86c96f21ec11f96c648f682d872cc3894077a6c64f1ede286aec4fb7c54 run with its defaults, plain GET on loopback: / redirects to /user/login, whose title is 'Rundeck - Login' (with the Rundeck logo /assets/static/img/rundeck-combination-*.svg)",
+   "examples": [
+    {
+     "value": "Rundeck - Login"
+    }
+   ]
+  },
+  {
+   "id": "rundeck:2",
+   "field": "body",
+   "match": "docs\\.rundeck\\.com/(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/about/getting-help\\.html",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: rundeck/rundeck@sha256:8aebd86c96f21ec11f96c648f682d872cc3894077a6c64f1ede286aec4fb7c54 run with its defaults, plain GET on loopback: the login page links its own help as https://docs.rundeck.com/5.8.0/about/getting-help.html?utm_source=rundeckapp&utm_medium=5.8.0-..., the running version",
+   "examples": [
+    {
+     "value": "<a href=\"https://docs.rundeck.com/5.8.0/about/getting-help.html?utm_source=rundeckapp&amp;utm_medium=5.8.0-20251119\"",
+     "version": "5.8.0"
+    }
+   ]
+  }
+ ]
+}

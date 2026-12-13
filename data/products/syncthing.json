@@ -1,0 +1,47 @@
+{
+ "id": "syncthing",
+ "name": "Syncthing",
+ "vendor": "Syncthing",
+ "kind": "app",
+ "category": "File sharing",
+ "roles": [
+  "file-sharing"
+ ],
+ "cpe": [
+  "cpe:2.3:a:syncthing:syncthing"
+ ],
+ "website": "https://syncthing.net/",
+ "legacy": {
+  "hinterland": [
+   "Syncthing"
+  ]
+ },
+ "rules": [
+  {
+   "id": "syncthing:1",
+   "field": "header:x-syncthing-version",
+   "match": "^v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: syncthing/syncthing@sha256:49a99e4b6c1304ecd7b726a0fc04c6481a51aa47b5b1cecfb7b595f2ef4f9078 run with its defaults, plain GET on loopback: the GUI (port 8384) answers with X-Syncthing-Version: v2.2.0 and X-Syncthing-Id: <device ID>",
+   "examples": [
+    {
+     "value": "v2.2.0",
+     "version": "2.2.0"
+    }
+   ]
+  },
+  {
+   "id": "syncthing:2",
+   "field": "header:x-syncthing-id",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: syncthing/syncthing@sha256:49a99e4b6c1304ecd7b726a0fc04c6481a51aa47b5b1cecfb7b595f2ef4f9078 run with its defaults, plain GET on loopback: X-Syncthing-Id: 4TM4TVU-HZYBPR6-7Q54Y2P-...",
+   "examples": [
+    {
+     "value": "4TM4TVU-HZYBPR6-7Q54Y2P-CY4VLGI-NNB2P5A-QOIY7AD-I5QJS64-DWFY5QH"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "name": "lab-2026-12-13-tomcat7",
+ "source": "Tephra lab 2026-12-13: tomcat@sha256:f7d37d248d0eacec1e5995736234c9c22155626fcb27ea3ead13b9db24e698f7, plain GET of / on loopback",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:23002/",
+  "status": 404,
+  "headers": [
+   [
+    "Server",
+    "Apache-Coyote/1.1"
+   ],
+   [
+    "Content-Length",
+    "0"
+   ],
+   [
+    "Date",
+    "Sun, 13 Dec 2026 00:18:42 GMT"
+   ]
+  ],
+  "body": ""
+ },
+ "require": {
+  "apache-coyote": ""
+ },
+ "extracted": {
+  "header:content-length": [
+   "0"
+  ],
+  "header:date": [
+   "Sun, 13 Dec 2026 00:18:42 GMT"
+  ],
+  "header:server": [
+   "Apache-Coyote/1.1"
+  ],
+  "status": [
+   "404"
+  ],
+  "url": [
+   "http://127.0.0.1:23002/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "apache-coyote",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "apache-coyote:1"
+   ]
+  },
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "tomcat",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:apache:tomcat:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "tomcat:1",
+    "tomcat:3"
+   ]
+  }
+ ]
+}

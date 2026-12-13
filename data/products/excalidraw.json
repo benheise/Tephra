@@ -1,0 +1,23 @@
+{
+ "id": "excalidraw",
+ "name": "Excalidraw",
+ "vendor": "Excalidraw",
+ "kind": "app",
+ "category": "Collaboration",
+ "website": "https://excalidraw.com/",
+ "rules": [
+  {
+   "id": "excalidraw:1",
+   "field": "title",
+   "match": "^Excalidraw Whiteboard$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: excalidraw/excalidraw@sha256:f7ee194addd607bf831d2af0f0a34463dd4225e426cf35199ef0b12a803398e9 run with its defaults, plain GET on loopback: the app page's title is 'Excalidraw Whiteboard'",
+   "examples": [
+    {
+     "value": "Excalidraw Whiteboard"
+    }
+   ]
+  }
+ ]
+}

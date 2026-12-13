@@ -1,0 +1,36 @@
+{
+ "id": "ntfy",
+ "name": "ntfy",
+ "vendor": "Philipp Heckel",
+ "kind": "app",
+ "category": "Web application",
+ "website": "https://ntfy.sh/",
+ "rules": [
+  {
+   "id": "ntfy:1",
+   "field": "title",
+   "match": "^ntfy web$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: binwiederhier/ntfy@sha256:921f9adcb8687d2e72904519b572f7dafdcba51fc37984d0df5466c88ec15559 run with its defaults, plain GET on loopback: the web app's title is 'ntfy web' (og:site_name the same, mask icon /static/images/ntfy-mask.svg)",
+   "examples": [
+    {
+     "value": "ntfy web"
+    }
+   ]
+  },
+  {
+   "id": "ntfy:2",
+   "field": "body",
+   "match": "/static/images/ntfy-mask\\.svg",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: binwiederhier/ntfy@sha256:921f9adcb8687d2e72904519b572f7dafdcba51fc37984d0df5466c88ec15559 run with its defaults, plain GET on loopback: <link rel=\"mask-icon\" href=\"/static/images/ntfy-mask.svg\" color=\"#317f6f\" />",
+   "examples": [
+    {
+     "value": "<link rel=\"mask-icon\" href=\"/static/images/ntfy-mask.svg\" color=\"#317f6f\" />"
+    }
+   ]
+  }
+ ]
+}

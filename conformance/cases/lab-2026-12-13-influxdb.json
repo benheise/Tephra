@@ -1,0 +1,117 @@
+{
+ "name": "lab-2026-12-13-influxdb",
+ "source": "Tephra lab 2026-12-13: influxdb@sha256:b8d940ca9376f85118260f5b6bd236b8a00b1749c3350c5578d4cde8e27f31f2, plain GET of / on loopback",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:23003/",
+  "status": 200,
+  "headers": [
+   [
+    "Accept-Ranges",
+    "bytes"
+   ],
+   [
+    "Cache-Control",
+    "public, max-age=3600"
+   ],
+   [
+    "Content-Length",
+    "534"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "Etag",
+    "\"5341318581\""
+   ],
+   [
+    "Last-Modified",
+    "Tue, 13 May 2025 18:58:01 GMT"
+   ],
+   [
+    "X-Influxdb-Build",
+    "OSS"
+   ],
+   [
+    "X-Influxdb-Version",
+    "v2.7.12"
+   ],
+   [
+    "Date",
+    "Sun, 13 Dec 2026 00:18:42 GMT"
+   ]
+  ],
+  "body": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"description\" content=\"InfluxDB is a time series platform, purpose-built by InfluxData for storing metrics and events, provides real-time visibility into stacks, sensors, and systems.\"><title>InfluxDB</title><base href=\"/\"><base href=\"\"><link rel=\"icon\" href=\"/favicon.ico\"></head><body><div id=\"react-root\" data-basepath=\"\"></div><script defer=\"defer\" src=\"/64a6202951.js\"></script></body></html>"
+ },
+ "require": {
+  "influxdb": "2.7.12"
+ },
+ "extracted": {
+  "header:accept-ranges": [
+   "bytes"
+  ],
+  "header:cache-control": [
+   "public, max-age=3600"
+  ],
+  "header:content-length": [
+   "534"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:date": [
+   "Sun, 13 Dec 2026 00:18:42 GMT"
+  ],
+  "header:etag": [
+   "\"5341318581\""
+  ],
+  "header:last-modified": [
+   "Tue, 13 May 2025 18:58:01 GMT"
+  ],
+  "header:x-influxdb-build": [
+   "OSS"
+  ],
+  "header:x-influxdb-version": [
+   "v2.7.12"
+  ],
+  "meta:description": [
+   "InfluxDB is a time series platform, purpose-built by InfluxData for storing metrics and events, provides real-time visibility into stacks, sensors, and systems."
+  ],
+  "meta:viewport": [
+   "width=device-width,initial-scale=1"
+  ],
+  "script": [
+   "/64a6202951.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "InfluxDB"
+  ],
+  "url": [
+   "http://127.0.0.1:23003/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "influxdb",
+   "version": "2.7.12",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:influxdata:influxdb:2.7.12:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "influxdb:1",
+    "influxdb:2",
+    "influxdb:3"
+   ]
+  }
+ ]
+}

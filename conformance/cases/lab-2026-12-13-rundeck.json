@@ -1,0 +1,205 @@
+{
+ "name": "lab-2026-12-13-rundeck",
+ "source": "Tephra lab 2026-12-13: rundeck/rundeck@sha256:8aebd86c96f21ec11f96c648f682d872cc3894077a6c64f1ede286aec4fb7c54, plain GET of /user/login on loopback",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:23001/user/login",
+  "status": 200,
+  "headers": [
+   [
+    "Date",
+    "Sun, 13 Dec 2026 00:18:41 GMT"
+   ],
+   [
+    "Vary",
+    "Origin"
+   ],
+   [
+    "Vary",
+    "Access-Control-Request-Method"
+   ],
+   [
+    "Vary",
+    "Access-Control-Request-Headers"
+   ],
+   [
+    "Referrer-Policy",
+    "strict-origin-when-cross-origin"
+   ],
+   [
+    "Cache-Control",
+    "no-cache, no-store, max-age=0, must-revalidate"
+   ],
+   [
+    "Pragma",
+    "no-cache"
+   ],
+   [
+    "Expires",
+    "Thu, 01 Jan 1970 00:00:00 GMT"
+   ],
+   [
+    "X-Frame-Options",
+    "deny"
+   ],
+   [
+    "Permissions-Policy",
+    "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()"
+   ],
+   [
+    "X-XSS-Protection",
+    "0"
+   ],
+   [
+    "X-Content-Type-Options",
+    "nosniff"
+   ],
+   [
+    "Content-Security-Policy",
+    "default-src 'none' ; script-src 'self' https://content.analytics.rundeck.com 'unsafe-inline' 'unsafe-eval' ; style-src 'self' 'unsafe-inline' ; img-src * data: ; font-src 'self' data: ; connect-src 'self' https://api.rundeck.com https://data.analytics.rundeck.com ; form-action 'self' ;"
+   ],
+   [
+    "Strict-Transport-Security",
+    "max-age=31536000; includeSubDomains"
+   ],
+   [
+    "Set-Cookie",
+    "JSESSIONID=node01uwwfc50ipdbk97eo5q5snl1m1.node0; Path=/; HttpOnly; SameSite=Lax"
+   ],
+   [
+    "Content-Language",
+    "en"
+   ],
+   [
+    "Content-Type",
+    "text/html;charset=utf-8"
+   ],
+   [
+    "Transfer-Encoding",
+    "chunked"
+   ]
+  ],
+  "body": "\n<!DOCTYPE html>\n<!--[if lt IE 7 ]> <html class=\"ie6\"> <![endif]-->\n<!--[if IE 7 ]>    <html class=\"ie7\"> <![endif]-->\n<!--[if IE 8 ]>    <html class=\"ie8\"> <![endif]-->\n<!--[if IE 9 ]>    <html class=\"ie9\"> <![endif]-->\n<!--[if (gt IE 9)|!(IE)]><!--> <html lang=\"en\"><!--<![endif]-->\n<head>\n    <title>\n\n    Rundeck - Login</title>\n    <meta HTTP-EQUIV=\"Pragma\" CONTENT=\"no-cache\">\n    <meta HTTP-EQUIV=\"Expires\" CONTENT=\"-1\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <link rel=\"SHORTCUT\" href=\"/static/images/favicon-152.png\"/>\n    <link rel=\"favicon\" href=\"/static/images/favicon-152.png\"/>\n    <link rel=\"shortcut icon\" href=\"/static/images/favicon.ico\"/>\n    <link rel=\"apple-touch-icon-precomposed\" href=\"/static/images/favicon-152.png\"/>\n    \n    <link rel=\"stylesheet\" href=\"/assets/static/css/components/theme-c53dbf7bfa763a8643c41e7307beca33.css\" />\n  \n\n    \n        <script type=\"text/javascript\" src=\"/assets/vendor/vue.global.prod-dc35d3e1a7d3ba06231f8aef2f387a92.js\" ></script>\n    \n    \n\n    <script type=\"text/javascript\" src=\"/assets/static/js/chunk-common-137a635bd24b4458bcc356d675064385.js\" ></script>\n    <script type=\"text/javascript\" src=\"/assets/static/js/chunk-vendors-15ad606d49097fe6ff10ef65587d191d.js\" ></script>\n    <script type=\"text/javascript\" src=\"/assets/static/pages/login-662860eb6a599b510025aa164ffe5c29.js\" ></script>\n\n    <!--[if lt IE 9]>\n    <script type=\"text/javascript\" src=\"/assets/respond.min-637594f0f89ff9a2c849eeb61b1669ea.js\" ></script>\n    <![endif]-->\n    <script type=\"text/javascript\" src=\"/assets/vendor/jquery-1741ec920ceb9e3cd38092c5cbb8d233.js\" ></script>\n    \n\n\n\n\n\n\n\n\n<style type=\"text/css\">\n  \n    .sidebar:after,\n    .sidebar:before,\n    .off-canvas-sidebar:after,\n    .off-canvas-sidebar:before {\n        background-color:  !important;\n    }\n  \n  \n    .sidebar .nav li:not(.active) > a,\n    .off-canvas-sidebar .nav li:not(.active) > a {\n      color:  !important;\n    }\n  \n  \n    .sidebar .nav li.active > a,\n    .off-canvas-sidebar .nav li.active > a,\n    .off-canvas-sidebar .nav li.active > a,\n    .off-canvas-sidebar .nav li.active > a {\n      color:  !important;\n    }\n  \n\n  \n    .label-default.instance-label{\n      background-color:  !important;\n    }\n  \n\n  \n    .label-default.instance-label{\n      color:  !important;\n    }\n  \n</style>\n\n    <script language=\"javascript\">\n        //<!--\n        jQuery(function() {jQuery('#login').trigger('focus');});\n        if (typeof(oopsEmbeddedLogin) == 'function') {\n            oopsEmbeddedLogin();\n        }\n        //-->\n    </script>\n    <style type=\"text/css\">\n        .sso-login-container {\n            display: flex;\n            flex-wrap: nowrap;\n            padding: 0 30px;\n            align-items: center;\n            justify-items: center;\n        }\n        .sso-login {\n            margin: 10px auto;\n            border-bottom: 1px solid #0f0f0f;\n            text-align: center;\n        }\n        .sso-login-img {\n            border: 2px solid #167df0;\n            border-radius: 2px 0 0 2px;\n            padding: 7px 6px 6px 6px;\n            flex: 0 0 auto;\n        }\n        .sso-login-link {\n            flex: auto;\n            padding: 4px 10px;\n            border-radius: 4px;\n            border: 1px solid #167df0;\n            background-color: #167df0;\n            color: #fff;\n            vertical-align: middle;\n            font-size: 1.2em;\n        }\n        .sso-login-link:hover {\n            border: 1px solid #0e53a0;\n            background-color: #0e53a0;\n            color: #fff;\n            text-decoration: none;\n        }\n    </style>\n</head>\n<body id=\"loginpage\">\n    <div class=\"login-page\">\n      <div class=\"content\">\n        <div class=\"container\">\n          <div class=\"row\">\n            \n            \n            <div class=\"col-md-4 col-sm-6 col-md-offset-4 col-sm-offset-3\">\n              <form action=\"/j_security_check\" method=\"post\" class=\"form \" role=\"form\" onsubmit=\"return onLoginClicked()\">\n                <div class=\"card\" data-background=\"color\" data-color=\"blue\">\n                  <div class=\"card-header\">\n                    <h3 class=\"card-title\">\n                      <div class=\"logo\">\n                          \n                          \n                          <a href=\"/\" title=\"Home\">\n                            <img src=\"/assets/static/img/rundeck-combination-876386703f763e9d8ede9fb4f7cc1698.svg\" alt=\"Rundeck\" style=\"width: 200px;\" onload=\"SVGInject(this)\"/>\n                          </a>\n\n                          \n                          \n                      </div>\n                    </h3>\n                  </div>\n                  <div class=\"card-content\">\n                    \n                    \n                    <!--SSO Login Feature-->\n                    \n                    \n                    <!--/SSO Login Feature-->\n                    \n                    \n\n                    \n                    \n                    <div class=\"form-group\">\n                        <label for=\"login\">Username</label>\n                        <input type=\"text\" name=\"j_username\" id=\"login\" class=\"form-control input-no-border\" autofocus=\"true\"/>\n                    </div>\n\n                    <div class=\"form-group\">\n                        <label for=\"password\">Password</label>\n                        <input type=\"password\" name=\"j_password\" id=\"password\" class=\"form-control input-no-border\" autocomplete=\"off\"/>\n                    </div>\n                        <div class=\"card-footer text-center\">\n                            <button type=\"submit\" id=\"btn-login\" class=\"btn btn-fill btn-wd btn-primary\">Log In</button>\n                            <span id=\"login-spinner\" style=\"display: none;\"><i class=\"fas fa-spinner fa-pulse\"></i></span>\n                        </div>\n                    \n                  </div>\n                  <div class=\"card-footer text-center\">\n                    \n                  <div class=\"alert alert-danger\" style=\"display:none;\" id=\"empty-username-msg\">\n                      <span>Username cannot be empty</span>\n                  </div>\n\n                    \n                    \n                  </div>\n                </div>\n              </form>\n            </div>\n          </div>\n        </div>\n        \n        \n\n      </div>\n    </div>\n      <script type=\"text/javascript\">\n          function onLoginClicked() {\n            let lbtn = jQuery(\"#btn-login\")\n            let emptyUserNameMsg = jQuery(\"#empty-username-msg\")\n            if(jQuery('#login').val() === '') {\n              emptyUserNameMsg.show()\n              return false\n            } else {\n              emptyUserNameMsg.hide()\n            }\n            let spinner = jQuery(\"#login-spinner\")\n            lbtn.hide()\n            spinner.show()\n            return true\n          }\n      </script>\n\n\n\n\n\n\n\n\n<footer class=\"footer\">\n    <div class=\"footer__group footer__group--left\">\n        <nav>\n            <ul>\n                <li>\n                    <a href=\"https://docs.rundeck.com/5.8.0/about/getting-help.html?utm_source=rundeckapp&amp;utm_medium=5.8.0-20241205%20Linux%20java%2011.0.25&amp;utm_campaign=helplink&amp;utm_content=user%2Flogin\" class=\"help \" target=\"_blank\">\n                        Help\n                    </a>\n                </li>\n                <li>\n                    \n                        \n                            \n\n                            \n                                <span class=\"vue-ui-socket\">\n                                    <ui-socket\n                                            section=\"server-info-display\"\n                                            location=\"main\"\n                                            socket-data=\"{&#34;serverUuid&#34;:&#34;a14bc3e6-75e8-4fe4-a90d-a16dcc976bf6&#34;,&#34;serverName&#34;:&#34;43e54e96d9c0&#34;}\"\n                                    ></ui-socket>\n                                </span>\n                            \n                        \n                    \n                </li>\n            </ul>\n        </nav>\n    </div>\n    <div class=\"footer__group footer__group--right\">\n        <div class=\"copyright\">\n            &copy; Copyright 2026 <a href=\"http://pagerduty.com\">PagerDuty, Inc.</a>\n\n            All rights reserved.\n        </div>\n    </div>\n  </div>\n</footer>\n\n<script asset-defer=\"true\" type=\"text/javascript\" src=\"/assets/static/components/server-identity-cba0891adef55c9f1ed3ef6d425e4fd3.js\"></script>\n</body>\n</html>\n"
+ },
+ "require": {
+  "rundeck": "5.8.0"
+ },
+ "extracted": {
+  "cookie": [
+   "JSESSIONID"
+  ],
+  "cookie:jsessionid": [
+   "node01uwwfc50ipdbk97eo5q5snl1m1.node0"
+  ],
+  "header:cache-control": [
+   "no-cache, no-store, max-age=0, must-revalidate"
+  ],
+  "header:content-language": [
+   "en"
+  ],
+  "header:content-security-policy": [
+   "default-src 'none' ; script-src 'self' https://content.analytics.rundeck.com 'unsafe-inline' 'unsafe-eval' ; style-src 'self' 'unsafe-inline' ; img-src * data: ; font-src 'self' data: ; connect-src 'self' https://api.rundeck.com https://data.analytics.rundeck.com ; form-action 'self' ;"
+  ],
+  "header:content-type": [
+   "text/html;charset=utf-8"
+  ],
+  "header:date": [
+   "Sun, 13 Dec 2026 00:18:41 GMT"
+  ],
+  "header:expires": [
+   "Thu, 01 Jan 1970 00:00:00 GMT"
+  ],
+  "header:permissions-policy": [
+   "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()"
+  ],
+  "header:pragma": [
+   "no-cache"
+  ],
+  "header:referrer-policy": [
+   "strict-origin-when-cross-origin"
+  ],
+  "header:set-cookie": [
+   "JSESSIONID=node01uwwfc50ipdbk97eo5q5snl1m1.node0; Path=/; HttpOnly; SameSite=Lax"
+  ],
+  "header:strict-transport-security": [
+   "max-age=31536000; includeSubDomains"
+  ],
+  "header:transfer-encoding": [
+   "chunked"
+  ],
+  "header:vary": [
+   "Origin",
+   "Access-Control-Request-Method",
+   "Access-Control-Request-Headers"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "header:x-frame-options": [
+   "deny"
+  ],
+  "header:x-xss-protection": [
+   "0"
+  ],
+  "link": [
+   "/assets/static/css/components/theme-c53dbf7bfa763a8643c41e7307beca33.css"
+  ],
+  "meta:expires": [
+   "-1"
+  ],
+  "meta:pragma": [
+   "no-cache"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1.0"
+  ],
+  "script": [
+   "/assets/vendor/vue.global.prod-dc35d3e1a7d3ba06231f8aef2f387a92.js",
+   "/assets/static/js/chunk-common-137a635bd24b4458bcc356d675064385.js",
+   "/assets/static/js/chunk-vendors-15ad606d49097fe6ff10ef65587d191d.js",
+   "/assets/static/pages/login-662860eb6a599b510025aa164ffe5c29.js",
+   "/assets/vendor/jquery-1741ec920ceb9e3cd38092c5cbb8d233.js",
+   "/assets/static/components/server-identity-cba0891adef55c9f1ed3ef6d425e4fd3.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Rundeck - Login"
+  ],
+  "url": [
+   "http://127.0.0.1:23001/user/login"
+  ]
+ },
+ "expect": [
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 70,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "java:1"
+   ]
+  },
+  {
+   "product": "rundeck",
+   "version": "5.8.0",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:pagerduty:rundeck:5.8.0:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "rundeck:1",
+    "rundeck:2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "apache-coyote",
+ "name": "Apache Coyote",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "Application server",
+ "website": "https://tomcat.apache.org/",
+ "implies": [
+  "java"
+ ],
+ "legacy": {
+  "hinterland": [
+   "Apache Coyote",
+   "Coyote"
+  ]
+ },
+ "notes": "Tomcat's HTTP connector; before Tomcat 8.5 it named itself in the Server header. The 1.1 is the HTTP version, not a product version.",
+ "rules": [
+  {
+   "id": "apache-coyote:1",
+   "field": "header:server",
+   "match": "^Apache-Coyote/[0-9.]+$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13: tomcat@sha256:f7d37d248d0eacec1e5995736234c9c22155626fcb27ea3ead13b9db24e698f7 run with its defaults, plain GET on loopback: Tomcat 7 answers with Server: Apache-Coyote/1.1",
+   "examples": [
+    {
+     "value": "Apache-Coyote/1.1"
+    }
+   ]
+  }
+ ]
+}

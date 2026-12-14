@@ -228,6 +228,10 @@
    "checked": "2026-12-13",
    "names": 309
   },
+  "cpe:2.3:a:audiobookshelf:audiobookshelf": {
+   "checked": "2026-12-13",
+   "names": 159
+  },
   "cpe:2.3:a:auth0:lock": {
    "checked": "2026-12-13",
    "names": 1118
@@ -299,6 +303,10 @@
   "cpe:2.3:a:barracuda:web_application_firewall": {
    "checked": "2026-12-13",
    "names": 2
+  },
+  "cpe:2.3:a:bazarr:bazarr": {
+   "checked": "2026-12-13",
+   "names": 612
   },
   "cpe:2.3:a:bbpress:bbpress": {
    "checked": "2026-12-13",
@@ -584,6 +592,10 @@
    "checked": "2026-12-13",
    "names": 150
   },
+  "cpe:2.3:a:deluge-torrent:deluge": {
+   "checked": "2026-12-13",
+   "names": 29
+  },
   "cpe:2.3:a:dena:h2o": {
    "checked": "2026-12-13",
    "names": 74
@@ -868,6 +880,10 @@
    "checked": "2026-12-13",
    "names": 35
   },
+  "cpe:2.3:a:freshrss:freshrss": {
+   "checked": "2026-12-13",
+   "names": 84
+  },
   "cpe:2.3:a:friendica:friendica": {
    "checked": "2026-12-13",
    "names": 66
@@ -955,6 +971,10 @@
   "cpe:2.3:a:graylog:graylog": {
    "checked": "2026-12-13",
    "names": 471
+  },
+  "cpe:2.3:a:grocy_project:grocy": {
+   "checked": "2026-12-13",
+   "names": 75
   },
   "cpe:2.3:a:gtm4wp:google_tag_manager": {
    "checked": "2026-12-13",
@@ -1284,6 +1304,10 @@
    "checked": "2026-12-13",
    "names": 78
   },
+  "cpe:2.3:a:lldap:lldap": {
+   "checked": "2026-12-13",
+   "names": 10
+  },
   "cpe:2.3:a:lodash:lodash": {
    "checked": "2026-12-13",
    "names": 197
@@ -1339,6 +1363,10 @@
   "cpe:2.3:a:mattermost:mattermost_server": {
    "checked": "2026-12-13",
    "names": 1357
+  },
+  "cpe:2.3:a:mealie:mealie": {
+   "checked": "2026-12-13",
+   "names": 81
   },
   "cpe:2.3:a:mediawiki:mediawiki": {
    "checked": "2026-12-13",
@@ -1471,6 +1499,10 @@
   "cpe:2.3:a:nagios:nagios": {
    "checked": "2026-12-13",
    "names": 70
+  },
+  "cpe:2.3:a:navidrome:navidrome": {
+   "checked": "2026-12-13",
+   "names": 113
   },
   "cpe:2.3:a:neo4j:neo4j": {
    "checked": "2026-12-13",
@@ -1887,6 +1919,10 @@
    "checked": "2026-12-13",
    "names": 670
   },
+  "cpe:2.3:a:qbittorrent:qbittorrent": {
+   "checked": "2026-12-13",
+   "names": 250
+  },
   "cpe:2.3:a:qnap:qts": {
    "checked": "2026-12-13",
    "names": 63,
@@ -1906,6 +1942,10 @@
   "cpe:2.3:a:rapid7:nexpose": {
    "checked": "2026-12-13",
    "names": 300
+  },
+  "cpe:2.3:a:readarr:readarr": {
+   "checked": "2026-12-13",
+   "names": 70
   },
   "cpe:2.3:a:really-simple-plugins:complianz": {
    "checked": "2026-12-13",
@@ -1995,6 +2035,10 @@
    "checked": "2026-12-13",
    "names": 26
   },
+  "cpe:2.3:a:sabnzbd:sabnzbd": {
+   "checked": "2026-12-13",
+   "names": 272
+  },
   "cpe:2.3:a:sailsjs:sails": {
    "checked": "2026-12-13",
    "names": 251
@@ -2037,6 +2081,10 @@
   "cpe:2.3:a:select2:select2": {
    "checked": "2026-12-13",
    "names": 41
+  },
+  "cpe:2.3:a:sencha:ext_js": {
+   "checked": "2026-12-13",
+   "names": 35
   },
   "cpe:2.3:a:sensiolabs:symfony": {
    "checked": "2026-12-13",
@@ -2121,6 +2169,10 @@
    "checked": "2026-12-13",
    "names": 41
   },
+  "cpe:2.3:a:sonarr:sonarr": {
+   "checked": "2026-12-13",
+   "names": 163
+  },
   "cpe:2.3:a:sonarsource:sonarqube": {
    "checked": "2026-12-13",
    "names": 196
@@ -2184,6 +2236,10 @@
   "cpe:2.3:a:tablepress:tablepress": {
    "checked": "2026-12-13",
    "names": 62
+  },
+  "cpe:2.3:a:tautulli:tautulli": {
+   "checked": "2026-12-13",
+   "names": 131
   },
   "cpe:2.3:a:techearty:easy_accordion": {
    "checked": "2026-12-13",
@@ -2251,6 +2307,10 @@
   "cpe:2.3:a:traefik:traefik_enterprise": {
    "checked": "2026-12-13",
    "names": 196
+  },
+  "cpe:2.3:a:transmissionbt:transmission": {
+   "checked": "2026-12-13",
+   "names": 103
   },
   "cpe:2.3:a:tridium:niagara": {
    "checked": "2026-12-13",
@@ -2406,6 +2466,10 @@
   "cpe:2.3:a:webmin:webmin": {
    "checked": "2026-12-13",
    "names": 215
+  },
+  "cpe:2.3:a:webtechnologies:changedetection": {
+   "checked": "2026-12-13",
+   "names": 226
   },
   "cpe:2.3:a:webtechstreet:elementor_addon_elements": {
    "checked": "2026-12-13",

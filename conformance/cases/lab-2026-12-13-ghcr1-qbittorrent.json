@@ -1,0 +1,89 @@
+{
+ "name": "lab-2026-12-13-ghcr1-qbittorrent",
+ "source": "Tephra lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/qbittorrent@sha256:f9ce3b344bcbb2b5921392879a2a8347fe03b52ee4c66fbe35ef5bc526545a5c, plain GET of / on loopback; API keys and tokens zeroed, cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:24011/",
+  "status": 401,
+  "headers": [
+   [
+    "content-security-policy",
+    "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self' 'unsafe-inline'; object-src 'none'; form-action 'self'; frame-src 'self' blob:; frame-ancestors 'self';"
+   ],
+   [
+    "content-type",
+    "text/plain; charset=UTF-8"
+   ],
+   [
+    "cross-origin-opener-policy",
+    "same-origin"
+   ],
+   [
+    "referrer-policy",
+    "same-origin"
+   ],
+   [
+    "x-content-type-options",
+    "nosniff"
+   ],
+   [
+    "x-frame-options",
+    "SAMEORIGIN"
+   ],
+   [
+    "x-xss-protection",
+    "1; mode=block"
+   ]
+  ],
+  "body": "Unauthorized"
+ },
+ "require": {
+  "qbittorrent": ""
+ },
+ "extracted": {
+  "header:content-security-policy": [
+   "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self' 'unsafe-inline'; object-src 'none'; form-action 'self'; frame-src 'self' blob:; frame-ancestors 'self';"
+  ],
+  "header:content-type": [
+   "text/plain; charset=UTF-8"
+  ],
+  "header:cross-origin-opener-policy": [
+   "same-origin"
+  ],
+  "header:referrer-policy": [
+   "same-origin"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "header:x-frame-options": [
+   "SAMEORIGIN"
+  ],
+  "header:x-xss-protection": [
+   "1; mode=block"
+  ],
+  "status": [
+   "401"
+  ],
+  "url": [
+   "http://127.0.0.1:24011/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "qbittorrent",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:qbittorrent:qbittorrent:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "qbittorrent:2"
+   ]
+  }
+ ]
+}

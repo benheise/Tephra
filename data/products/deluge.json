@@ -1,0 +1,30 @@
+{
+ "id": "deluge",
+ "name": "Deluge",
+ "vendor": "Deluge",
+ "kind": "app",
+ "category": "File sharing",
+ "cpe": [
+  "cpe:2.3:a:deluge-torrent:deluge"
+ ],
+ "website": "https://deluge-torrent.org/",
+ "implies": [
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "deluge:1",
+   "field": "title",
+   "match": "^Deluge WebUI(?: (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+))?$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/deluge@sha256:425e63d573960ebe8d81a2cf2e6eaa4bfb70968ad71642099c2b4b832243ed75 (image version 2.2.0) run with its defaults, plain GET on loopback: / has <title>Deluge WebUI 2.2.0</title>, served with Server: TwistedWeb",
+   "examples": [
+    {
+     "value": "Deluge WebUI 2.2.0",
+     "version": "2.2.0"
+    }
+   ]
+  }
+ ]
+}

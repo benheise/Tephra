@@ -1,0 +1,56 @@
+{
+ "id": "grocy",
+ "name": "Grocy",
+ "vendor": "Grocy",
+ "kind": "app",
+ "category": "Web application",
+ "cpe": [
+  "cpe:2.3:a:grocy_project:grocy"
+ ],
+ "website": "https://grocy.info/",
+ "implies": [
+  "php"
+ ],
+ "rules": [
+  {
+   "id": "grocy:1",
+   "field": "title",
+   "match": "(?:^| \\| )Grocy$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/grocy@sha256:93975fb6e86b4580ed0306160e604ef32e05779ad4462175bbc28d6da88bef81 (image version 4.7.1) run with its defaults, plain GET on loopback: / redirects to /login, whose page has <title>Login | Grocy</title>",
+   "examples": [
+    {
+     "value": "Login | Grocy"
+    }
+   ]
+  },
+  {
+   "id": "grocy:2",
+   "field": "cookie",
+   "match": "^grocy_session_access_token$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/grocy@sha256:93975fb6e86b4580ed0306160e604ef32e05779ad4462175bbc28d6da88bef81 (image version 4.7.1) run with its defaults, plain GET on loopback: the login page sets grocy_session_access_token and grocy_session_remember_me_token",
+   "examples": [
+    {
+     "value": "grocy_session_access_token"
+    }
+   ]
+  },
+  {
+   "id": "grocy:3",
+   "field": "link",
+   "match": "/css/grocy\\.css\\?v=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/grocy@sha256:93975fb6e86b4580ed0306160e604ef32e05779ad4462175bbc28d6da88bef81 (image version 4.7.1) run with its defaults, plain GET on loopback: the login page loads /css/grocy.css?v=4.7.1 and its other assets with ?v=4.7.1",
+   "examples": [
+    {
+     "value": "http://127.0.0.1:24009/css/grocy.css?v=4.7.1",
+     "version": "4.7.1"
+    }
+   ]
+  }
+ ]
+}

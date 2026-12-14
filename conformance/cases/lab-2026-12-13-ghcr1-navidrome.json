@@ -1,0 +1,141 @@
+{
+ "name": "lab-2026-12-13-ghcr1-navidrome",
+ "source": "Tephra lab 2026-12-13 (ghcr.io batch 1): ghcr.io/navidrome/navidrome@sha256:9e53a54af883627d7c4ca54a7a11c804e4b89844544eb715656fa93badce0ce4, plain GET of /app/ on loopback; API keys and tokens zeroed, cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:24015/app/",
+  "status": 200,
+  "headers": [
+   [
+    "Cache-Control",
+    "no-store, no-cache, must-revalidate"
+   ],
+   [
+    "Content-Encoding",
+    "gzip"
+   ],
+   [
+    "Content-Type",
+    "text/html"
+   ],
+   [
+    "Permissions-Policy",
+    "autoplay=(), camera=(), microphone=(), usb=()"
+   ],
+   [
+    "Referrer-Policy",
+    "same-origin"
+   ],
+   [
+    "Vary",
+    "Origin"
+   ],
+   [
+    "Vary",
+    "Accept-Encoding"
+   ],
+   [
+    "X-Content-Type-Options",
+    "nosniff"
+   ],
+   [
+    "X-Frame-Options",
+    "DENY"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta\n            name=\"description\"\n            content=\"Navidrome Music Server - v0.65.0 (b2debbb3)\"\n    />\n    <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"./apple-touch-icon.png\">\n    <link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"./favicon-32x32.png\">\n    <link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"./android-chrome-192x192.png\">\n    <link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"./favicon-16x16.png\">\n    <link rel=\"mask-icon\" href=\"./safari-pinned-tab.svg\" color=\"#5b5fd5\">\n    <meta name=\"msapplication-TileColor\" content=\"#da532c\">\n    <meta name=\"theme-color\" content=\"#ffffff\">\n\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    \n    <link rel=\"manifest\" href=\"./manifest.webmanifest\" />\n    <meta property=\"og:site_name\" content=\"Navidrome\">\n    <meta property=\"og:url\" content=\"\">\n    <meta property=\"og:title\" content=\"\">\n    <meta property=\"og:image\" content=\"\">\n    <meta property=\"og:image:width\" content=\"300\">\n    <meta property=\"og:image:height\" content=\"300\">\n    <title>Navidrome</title>\n    <script>\n      \n      window.process = { env: {} };\n    </script>\n    <script>\n      window.__APP_CONFIG__ = \"{\\\"baseURL\\\":\\\"\\\",\\\"defaultDownloadableShare\\\":false,\\\"defaultDownsamplingFormat\\\":\\\"opus\\\",\\\"defaultLanguage\\\":\\\"\\\",\\\"defaultTheme\\\":\\\"Dark\\\",\\\"defaultUIVolume\\\":100,\\\"devActivityPanel\\\":true,\\\"devNewEventStream\\\":true,\\\"devShowArtistPage\\\":true,\\\"devSidebarPlaylists\\\":true,\\\"devUIShowConfig\\\":true,\\\"enableArtworkUpload\\\":true,\\\"enableCoverAnimation\\\":true,\\\"enableDownloads\\\":true,\\\"enableExternalServices\\\":true,\\\"enableFavourites\\\":true,\\\"enableInspect\\\":true,\\\"enableNowPlaying\\\":true,\\\"enableQuickConnect\\\":false,\\\"enableReplayGain\\\":true,\\\"enableSharing\\\":true,\\\"enableStarRating\\\":true,\\\"enableTranscodingConfig\\\":false,\\\"enableUserEditing\\\":true,\\\"extAuthLogoutURL\\\":\\\"\\\",\\\"firstTime\\\":true,\\\"gaTrackingId\\\":\\\"\\\",\\\"lastFMEnabled\\\":true,\\\"listenBrainzEnabled\\\":true,\\\"loginBackgroundURL\\\":\\\"/backgrounds\\\",\\\"losslessFormats\\\":\\\"FLAC,ALAC,APE,SHN,DSF,WV,WVP,TAK,WAV\\\",\\\"maxSidebarPlaylists\\\":100,\\\"pidAlbum\\\":\\\"musicbrainz_albumid|albumartistid,album,albumversion\\\",\\\"pidTrack\\\":\\\"musicbrainz_trackid|albumid,discnumber,tracknumber,title\\\",\\\"playbackReportIntervalMs\\\":60000,\\\"pluginsEnabled\\\":true,\\\"separator\\\":\\\"/\\\",\\\"shareURL\\\":\\\"\\\",\\\"uiAppendRemixers\\\":true,\\\"uiCoverArtSize\\\":300,\\\"uiSearchDebounceMs\\\":200,\\\"variousArtistsId\\\":\\\"63sqASlAfjbGMuLP4JhnZU\\\",\\\"version\\\":\\\"0.65.0 (b2debbb3)\\\",\\\"welcomeMessage\\\":\\\"\\\"}\"\n    </script>\n    <script>\n      window.__SHARE_INFO__ =  null \n    </script>\n    <script type=\"module\" crossorigin src=\"./assets/index-Ca9dvWRg.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"./assets/index-uCXnEN-G.css\">\n  <link rel=\"manifest\" href=\"./manifest.webmanifest\"></head>\n  <body>\n    <noscript>You need to enable JavaScript to run this app.</noscript>\n    <div id=\"root\"></div>\n    \n  </body>\n</html>\n"
+ },
+ "require": {
+  "navidrome": "0.65.0"
+ },
+ "extracted": {
+  "header:cache-control": [
+   "no-store, no-cache, must-revalidate"
+  ],
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:permissions-policy": [
+   "autoplay=(), camera=(), microphone=(), usb=()"
+  ],
+  "header:referrer-policy": [
+   "same-origin"
+  ],
+  "header:vary": [
+   "Origin",
+   "Accept-Encoding"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "header:x-frame-options": [
+   "DENY"
+  ],
+  "link": [
+   "./assets/index-uCXnEN-G.css"
+  ],
+  "meta:description": [
+   "Navidrome Music Server - v0.65.0 (b2debbb3)"
+  ],
+  "meta:msapplication-tilecolor": [
+   "#da532c"
+  ],
+  "meta:og:image": [
+   ""
+  ],
+  "meta:og:image:height": [
+   "300"
+  ],
+  "meta:og:image:width": [
+   "300"
+  ],
+  "meta:og:site_name": [
+   "Navidrome"
+  ],
+  "meta:og:title": [
+   ""
+  ],
+  "meta:og:url": [
+   ""
+  ],
+  "meta:theme-color": [
+   "#ffffff"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1"
+  ],
+  "script": [
+   "./assets/index-Ca9dvWRg.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Navidrome"
+  ],
+  "url": [
+   "http://127.0.0.1:24015/app/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "navidrome",
+   "version": "0.65.0",
+   "version_conflict": false,
+   "confidence": 100,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:navidrome:navidrome:0.65.0:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "navidrome:1",
+    "navidrome:2"
+   ]
+  }
+ ]
+}

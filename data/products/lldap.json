@@ -1,0 +1,26 @@
+{
+ "id": "lldap",
+ "name": "LLDAP",
+ "vendor": "LLDAP",
+ "kind": "app",
+ "category": "Identity provider",
+ "cpe": [
+  "cpe:2.3:a:lldap:lldap"
+ ],
+ "website": "https://github.com/lldap/lldap",
+ "rules": [
+  {
+   "id": "lldap:1",
+   "field": "title",
+   "match": "^LLDAP Administration$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/lldap/lldap@sha256:e788c81d3533c9af927d0ec077103f36c298b542223366da965d39ad3af89703 (image version 0.6.4) run with its defaults, plain GET on loopback: the web UI (port 17170) has <title>LLDAP Administration</title>",
+   "examples": [
+    {
+     "value": "LLDAP Administration"
+    }
+   ]
+  }
+ ]
+}

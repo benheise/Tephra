@@ -1,0 +1,60 @@
+{
+ "id": "heimdall-dashboard",
+ "name": "Heimdall",
+ "vendor": "LinuxServer.io",
+ "kind": "app",
+ "category": "Web application",
+ "website": "https://heimdall.site/",
+ "implies": [
+  "php"
+ ],
+ "notes": "The application dashboard, not Dadrus Heimdall (an identity proxy, CPE dadrus:heimdall).",
+ "rules": [
+  {
+   "id": "heimdall-dashboard:1",
+   "field": "title",
+   "match": "^Heimdall$",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/heimdall@sha256:05814ef2ee0ad03643050133f447983b31a9f9ac87cfed1bff8ec8e21415ac88 (image version 2.8.5) run with its defaults, plain GET on loopback: / has <title>Heimdall</title>",
+   "examples": [
+    {
+     "value": "Heimdall"
+    }
+   ]
+  },
+  {
+   "id": "heimdall-dashboard:2",
+   "field": "cookie",
+   "match": "^heimdall_session$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/heimdall@sha256:05814ef2ee0ad03643050133f447983b31a9f9ac87cfed1bff8ec8e21415ac88 (image version 2.8.5) run with its defaults, plain GET on loopback: / sets the cookies XSRF-TOKEN and heimdall_session",
+   "examples": [
+    {
+     "value": "heimdall_session"
+    }
+   ]
+  },
+  {
+   "id": "heimdall-dashboard:3",
+   "field": "link",
+   "match": "/css/all\\.min\\.css\\?v=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)$",
+   "and": [
+    {
+     "field": "title",
+     "match": "^Heimdall$"
+    }
+   ],
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/heimdall@sha256:05814ef2ee0ad03643050133f447983b31a9f9ac87cfed1bff8ec8e21415ac88 (image version 2.8.5) run with its defaults, plain GET on loopback: / loads css/all.min.css?v=2.8.5; resources/views/layouts/app.blade.php:29 in the image builds it as asset('css/all.min.css?v='.config('app.version')), and config/app.php:8 has 'version' => '2.8.5'",
+   "examples": [
+    {
+     "value": "http://127.0.0.1:24007/css/all.min.css?v=2.8.5",
+     "version": "2.8.5"
+    }
+   ]
+  }
+ ]
+}

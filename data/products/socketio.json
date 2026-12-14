@@ -23,6 +23,19 @@
    "match": "/socket\\.io/socket\\.io(?:\\.min)?\\.js",
    "basis": "npm",
    "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "socketio:3",
+   "field": "script",
+   "match": "(?:^|/)socket\\.io(?:\\.min)?\\.js(?:[?#]|$)",
+   "confidence": 90,
+   "basis": "npm",
+   "evidence": "npm socket.io-client 4.8.1, dist/socket.io.js and dist/socket.io.min.js; seen in the lab 2026-12-13 on changedetection.io (ghcr.io/dgtlmoon/changedetection.io@sha256:0f930879aec40b9b9d1d39b07136962393972c434f6b10b9e25046103c522480) as /static/js/socket.io.min.js?v=...",
+   "examples": [
+    {
+     "value": "/static/js/socket.io.min.js?v=1797010903-61701"
+    }
+   ]
   }
  ]
 }

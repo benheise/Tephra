@@ -1,0 +1,49 @@
+{
+ "id": "changedetection",
+ "name": "changedetection.io",
+ "vendor": "Web Technologies",
+ "kind": "app",
+ "category": "Monitoring",
+ "cpe": [
+  "cpe:2.3:a:webtechnologies:changedetection"
+ ],
+ "website": "https://changedetection.io/",
+ "implies": [
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "changedetection:1",
+   "field": "meta:description",
+   "match": "^Self hosted website change detection\\.$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/dgtlmoon/changedetection.io@sha256:0f930879aec40b9b9d1d39b07136962393972c434f6b10b9e25046103c522480 (image version 0.71.3) run with its defaults, plain GET on loopback: / has <meta name=\"description\" content=\"Self hosted website change detection.\"> and <title>Change Detection</title>",
+   "examples": [
+    {
+     "value": "Self hosted website change detection."
+    }
+   ]
+  },
+  {
+   "id": "changedetection:2",
+   "field": "body",
+   "match": "<div class=\\\"action-sidebar-item\\\" >v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)</div>",
+   "and": [
+    {
+     "field": "title",
+     "match": "^Change Detection$"
+    }
+   ],
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/dgtlmoon/changedetection.io@sha256:0f930879aec40b9b9d1d39b07136962393972c434f6b10b9e25046103c522480 (image version 0.71.3) run with its defaults, plain GET on loopback: the sidebar of / shows <div class=\"action-sidebar-item\" >v0.71.3</div>",
+   "examples": [
+    {
+     "value": "<div class=\"action-sidebar-item\" >v0.71.3</div>",
+     "version": "0.71.3"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "jackett",
+ "name": "Jackett",
+ "vendor": "Jackett",
+ "kind": "app",
+ "category": "Web application",
+ "website": "https://github.com/Jackett/Jackett",
+ "rules": [
+  {
+   "id": "jackett:1",
+   "field": "location",
+   "match": "/UI/Dashboard$",
+   "and": [
+    {
+     "field": "header:server",
+     "match": "^Kestrel$"
+    }
+   ],
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/jackett@sha256:11d754e4f0ef311d69f5c9ace212a5762426307f2942445f70f32fa77d0b92eb (image version 0.25.143) run with its defaults, plain GET on loopback: / answers 301 with Location: /UI/Dashboard and Server: Kestrel",
+   "examples": [
+    {
+     "value": "/UI/Dashboard"
+    }
+   ]
+  },
+  {
+   "id": "jackett:2",
+   "field": "link",
+   "match": "(?:^|/)jackett_medium\\.png$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/jackett@sha256:11d754e4f0ef311d69f5c9ace212a5762426307f2942445f70f32fa77d0b92eb (image version 0.25.143) run with its defaults, plain GET on loopback: the dashboard (/UI/Dashboard, after the TestCookie step) has <title>Jackett</title> and <link rel=\"mask-icon\" href=\"../jackett_medium.png\">",
+   "examples": [
+    {
+     "value": "../jackett_medium.png"
+    }
+   ]
+  },
+  {
+   "id": "jackett:3",
+   "field": "title",
+   "match": "^Jackett$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/jackett@sha256:11d754e4f0ef311d69f5c9ace212a5762426307f2942445f70f32fa77d0b92eb (image version 0.25.143) run with its defaults, plain GET on loopback: the dashboard (/UI/Dashboard, after the TestCookie step) has <title>Jackett</title> and <link rel=\"mask-icon\" href=\"../jackett_medium.png\">",
+   "examples": [
+    {
+     "value": "Jackett"
+    }
+   ]
+  }
+ ]
+}

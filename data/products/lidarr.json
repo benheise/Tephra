@@ -1,0 +1,36 @@
+{
+ "id": "lidarr",
+ "name": "Lidarr",
+ "vendor": "Lidarr",
+ "kind": "app",
+ "category": "Media server",
+ "website": "https://lidarr.audio/",
+ "rules": [
+  {
+   "id": "lidarr:1",
+   "field": "body",
+   "match": "window\\.Lidarr = \\{",
+   "confidence": 95,
+   "basis": "source",
+   "evidence": "github.com/Lidarr/Lidarr at dd2562780a3d712a3d6399c9a2d53ecf86e47d02, frontend/src/index.ejs:17 <meta name=\"description\" content=\"Lidarr\"> and :56 window.Lidarr = {; the same template as Sonarr's, Radarr's and Prowlarr's, whose pages were captured in the lab 2026-12-13",
+   "examples": [
+    {
+     "value": "window.Lidarr = {"
+    }
+   ]
+  },
+  {
+   "id": "lidarr:2",
+   "field": "meta:description",
+   "match": "^Lidarr$",
+   "confidence": 85,
+   "basis": "source",
+   "evidence": "github.com/Lidarr/Lidarr at dd2562780a3d712a3d6399c9a2d53ecf86e47d02, frontend/src/index.ejs:17 <meta name=\"description\" content=\"Lidarr\"> and :56 window.Lidarr = {; the same template as Sonarr's, Radarr's and Prowlarr's, whose pages were captured in the lab 2026-12-13",
+   "examples": [
+    {
+     "value": "Lidarr"
+    }
+   ]
+  }
+ ]
+}

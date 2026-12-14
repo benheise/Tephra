@@ -1,0 +1,215 @@
+{
+ "name": "lab-2026-12-13-ghcr1-grocy",
+ "source": "Tephra lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/grocy@sha256:93975fb6e86b4580ed0306160e604ef32e05779ad4462175bbc28d6da88bef81, plain GET of /login on loopback; API keys and tokens zeroed, cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:24009/login",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "nginx"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=UTF-8"
+   ],
+   [
+    "X-Powered-By",
+    "PHP/8.5.13"
+   ],
+   [
+    "Strict-Transport-Security",
+    "max-age=63072000"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html lang=\"en\"\n\tdir=\"ltr\">\n\n<head>\n\t<meta charset=\"utf-8\">\n\t<meta name=\"viewport\"\n\t\tcontent=\"width=device-width, initial-scale=1\">\n\t<meta name=\"robots\"\n\t\tcontent=\"noindex,nofollow\">\n\n\t<link rel=\"icon\"\n\t\ttype=\"image/png\"\n\t\tsizes=\"32x32\"\n\t\thref=\"http://127.0.0.1:24009/img/icon-32.png?v=4.7.1\">\n\n\t\n\t<title>Login | Grocy</title>\n\n\t<link href=\"http://127.0.0.1:24009/packages/@fontsource/roboto/400.css?v=4.7.1\"\n\t\trel=\"stylesheet\">\n\t<link href=\"http://127.0.0.1:24009/packages/@fontsource/roboto/500.css?v=4.7.1\"\n\t\trel=\"stylesheet\">\n\t<link href=\"http://127.0.0.1:24009/packages/@fontsource/roboto/700.css?v=4.7.1\"\n\t\trel=\"stylesheet\">\n\t<link href=\"http://127.0.0.1:24009/packages/bootstrap/dist/css/bootstrap.min.css?v=4.7.1\"\n\t\trel=\"stylesheet\">\n\t<link href=\"http://127.0.0.1:24009/packages/@fortawesome/fontawesome-free/css/fontawesome.min.css?v=4.7.1\"\n\t\trel=\"stylesheet\">\n\t<link href=\"http://127.0.0.1:24009/packages/@fortawesome/fontawesome-free/css/solid.min.css?v=4.7.1\"\n\t\trel=\"stylesheet\">\n\t<link href=\"http://127.0.0.1:24009/packages/toastr/build/toastr.min.css?v=4.7.1\"\n\t\trel=\"stylesheet\">\n\n\t\t\t\t\t\t\t\t\n\t<link href=\"http://127.0.0.1:24009/css/grocy_menu_layout.css?v=4.7.1\"\n\t\trel=\"stylesheet\">\n\t<link href=\"http://127.0.0.1:24009/css/grocy.css?v=4.7.1\"\n\t\trel=\"stylesheet\">\n\n\t\n\t\n\t\t<script>\n\t\tvar Grocy = { };\n\t\tGrocy.Components = { };\n\t\tGrocy.Mode = 'production';\n\t\tGrocy.BaseUrl = 'http://127.0.0.1:24009/';\n\t\tGrocy.CurrentUrlRelative = \"/\" + window.location.href.split('?')[0].replace(Grocy.BaseUrl, \"\");\n\t\tGrocy.View = 'login';\n\t\tGrocy.Currency = 'USD';\n\t\tGrocy.EnergyUnit = 'kcal';\n\t\tGrocy.CalendarFirstDayOfWeek = '';\n\t\tGrocy.CalendarShowWeekNumbers = true;\n\t\tGrocy.LocalizationStrings = {\"domain\":\"grocy\\/strings\",\"plural-forms\":null,\"messages\":{\"\":{\"no-assignment\":[\"No assignment\"],\"who-least-did-first\":[\"Who least did first\"],\"random\":[\"Random\"],\"in-alphabetical-order\":[\"In alphabetical order\"],\"timeago_locale\":[\"en\"],\"timeago_nan\":[\"NaN years ago\"],\"moment_locale\":[\"x\"],\"datatables_localization\":[\"{\\\"sEmptyTable\\\":\\\"No data available in table\\\",\\\"sInfo\\\":\\\"Showing _START_ to _END_ of _TOTAL_ entries\\\",\\\"sInfoEmpty\\\":\\\"Showing 0 to 0 of 0 entries\\\",\\\"sInfoFiltered\\\":\\\"(filtered from _MAX_ total entries)\\\",\\\"sInfoPostFix\\\":\\\"\\\",\\\"sInfoThousands\\\":\\\",\\\",\\\"sLengthMenu\\\":\\\"Show _MENU_ entries\\\",\\\"sLoadingRecords\\\":\\\"Loading...\\\",\\\"sProcessing\\\":\\\"Processing...\\\",\\\"sSearch\\\":\\\"Search:\\\",\\\"sZeroRecords\\\":\\\"No matching records found\\\",\\\"oPaginate\\\":{\\\"sFirst\\\":\\\"First\\\",\\\"sLast\\\":\\\"Last\\\",\\\"sNext\\\":\\\"Next\\\",\\\"sPrevious\\\":\\\"Previous\\\"},\\\"oAria\\\":{\\\"sSortAscending\\\":\\\": activate to sort column ascending\\\",\\\"sSortDescending\\\":\\\": activate to sort column descending\\\"}}\"],\"summernote_locale\":[\"x\"],\"fullcalendar_locale\":[\"x\"],\"bootstrap-select_locale\":[\"x\"],\"purchase\":[\"Purchase\"],\"transfer_to\":[\"Transfer To\"],\"transfer_from\":[\"Transfer From\"],\"consume\":[\"Consume\"],\"inventory-correction\":[\"Inventory correction\"],\"product-opened\":[\"Product opened\"],\"stock-edit-old\":[\"Stock entry edited (old values)\"],\"stock-edit-new\":[\"Stock entry edited (new values)\"],\"self-production\":[\"Self-production\"],\"manually\":[\"Manually\"],\"daily\":[\"Daily\"],\"weekly\":[\"Weekly\"],\"monthly\":[\"Monthly\"],\"yearly\":[\"Yearly\"],\"hourly\":[\"Hourly\"],\"adaptive\":[\"Adaptive\"],\"text-single-line\":[\"Text (single line)\"],\"text-multi-line\":[\"Text (multi line)\"],\"number-integral\":[\"Number (integral)\"],\"number-decimal\":[\"Number (decimal)\"],\"number-currency\":[\"Number (currency)\"],\"date\":[\"Date (without time)\"],\"datetime\":[\"Date & time\"],\"checkbox\":[\"Checkbox\"],\"preset-list\":[\"Select list (a single item can be selected)\"],\"preset-checklist\":[\"Select list (multiple items can be selected)\"],\"link\":[\"Link\"],\"link-with-title\":[\"Link (with title)\"],\"file\":[\"File\"],\"image\":[\"Image\"],\"ADMIN\":[\"All permissions\"],\"USERS_CREATE\":[\"Create users\"],\"USERS_EDIT\":[\"Edit users (including passwords)\"],\"USERS_READ\":[\"Show users\"],\"USERS_EDIT_SELF\":[\"Edit own user data \\/ change own password\"],\"BATTERIES_UNDO_CHARGE_CYCLE\":[\"Undo charge cycle\"],\"BATTERIES_TRACK_CHARGE_CYCLE\":[\"Track charge cycle\"],\"CHORE_TRACK_EXECUTION\":[\"Track execution\"],\"CHORE_UNDO_EXECUTION\":[\"Undo execution\"],\"MASTER_DATA_EDIT\":[\"Edit master data\"],\"TASKS_UNDO_EXECUTION\":[\"Undo execution\"],\"TASKS_MARK_COMPLETED\":[\"Mark completed\"],\"STOCK_EDIT\":[\"Edit stock entries\"],\"STOCK_TRANSFER\":[\"Transfer\"],\"STOCK_INVENTORY\":[\"Inventory\"],\"STOCK_CONSUME\":[\"Consume\"],\"STOCK_OPEN\":[\"Open products\"],\"STOCK_PURCHASE\":[\"Purchase\"],\"SHOPPINGLIST_ITEMS_ADD\":[\"Add items\"],\"SHOPPINGLIST_ITEMS_DELETE\":[\"Remove items\"],\"USERS\":[\"User management\"],\"STOCK\":[\"Stock\"],\"SHOPPINGLIST\":[\"Shopping list\"],\"CHORES\":[\"Chores\"],\"BATTERIES\":[\"Batteries\"],\"TASKS\":[\"Tasks\"],\"RECIPES\":[\"Recipes\"],\"EQUIPMENT\":[\"Equipment\"],\"CALENDAR\":[\"Calendar\"],\"RECIPES_MEALPLAN\":[\"Meal plan\"],\"cs\":[\"Czech\"],\"da\":[\"Danish\"],\"de\":[\"German\"],\"el_GR\":[\"Greek\"],\"en\":[\"English\"],\"en_GB\":[\"English (Great Britain)\"],\"es\":[\"Spanish\"],\"fr\":[\"French\"],\"hu\":[\"Hungarian\"],\"it\":[\"Italian\"],\"ja\":[\"Japanese\"],\"ko_KR\":[\"Korean\"],\"nl\":[\"Dutch\"],\"no\":[\"Norwegian\"],\"pl\":[\"Polish\"],\"pt_BR\":[\"Portuguese (Brazil)\"],\"pt_PT\":[\"Portuguese (Portugal)\"],\"ru\":[\"Russian\"],\"sk_SK\":[\"Slovak\"],\"sl\":[\"Slovenian\"],\"sv_SE\":[\"Swedish\"],\"tr\":[\"Turkish\"],\"zh_TW\":[\"Chinese (Taiwan)\"],\"zh_CN\":[\"Chinese (China)\"],\"he_IL\":[\"Hebrew (Israel)\"],\"ta\":[\"Tamil\"],\"fi\":[\"Finnish\"],\"ca\":[\"Catalan\"],\"lt\":[\"Lithuanian\"],\"uk\":[\"Ukrainian\"],\"ro_RO\":[\"Romanian\"],\"et_EE\":[\"Estonian\"],\"bg_BG\":[\"Bulgarian\"]}}};\n\t\tGrocy.LocalizationStringsQu = {\"domain\":null,\"plural-forms\":\"\",\"messages\":{\"\":{\"Piece\":[\"Piece\"],\"Pack\":[\"Pack\"]}}};\n\t\tGrocy.FeatureFlags = {\"GROCY_FEATURE_FLAG_STOCK\":true,\"GROCY_FEATURE_FLAG_SHOPPINGLIST\":true,\"GROCY_FEATURE_FLAG_RECIPES\":true,\"GROCY_FEATURE_FLAG_CHORES\":true,\"GROCY_FEATURE_FLAG_TASKS\":true,\"GROCY_FEATURE_FLAG_BATTERIES\":true,\"GROCY_FEATURE_FLAG_EQUIPMENT\":true,\"GROCY_FEATURE_FLAG_CALENDAR\":true,\"GROCY_FEATURE_FLAG_LABEL_PRINTER\":false,\"GROCY_FEATURE_FLAG_STOCK_PRICE_TRACKING\":true,\"GROCY_FEATURE_FLAG_STOCK_LOCATION_TRACKING\":true,\"GROCY_FEATURE_FLAG_STOCK_BEST_BEFORE_DATE_TRACKING\":true,\"GROCY_FEATURE_FLAG_STOCK_PRODUCT_OPENED_TRACKING\":true,\"GROCY_FEATURE_FLAG_STOCK_PRODUCT_FREEZING\":true,\"GROCY_FEATURE_FLAG_STOCK_BEST_BEFORE_DATE_FIELD_NUMBER_PAD\":true,\"GROCY_FEATURE_FLAG_SHOPPINGLIST_MULTIPLE_LISTS\":true,\"GROCY_FEATURE_FLAG_RECIPES_MEALPLAN\":true,\"GROCY_FEATURE_FLAG_CHORES_ASSIGNMENTS\":true,\"GROCY_FEATURE_FLAG_THERMAL_PRINTER\":false,\"GROCY_FEATURE_FLAG_DISABLE_BROWSER_BARCODE_CAMERA_SCANNING\":false,\"GROCY_FEATURE_FLAG_AUTO_TORCH_ON_WITH_CAMERA\":true};\n\t\tGrocy.Webhooks = {\n\t\t\t\t};\n\n\t\t\t\tGrocy.UserId = -1;\n\t\tGrocy.UserSettings = { };\n\t\t\t</script>\n</head>\n\n<body class=\"fixed-nav  \">\n\t\t<nav id=\"mainNav\"\n\t\tclass=\"navbar navbar-expand-lg navbar-light fixed-top\">\n\t\t<a class=\"navbar-brand py-0\"\n\t\t\thref=\"http://127.0.0.1:24009/\">\n\t\t\t<img src=\"http://127.0.0.1:24009/img/logo.svg?v=4.7.1\"\n\t\t\t\twidth=\"114\"\n\t\t\t\theight=\"30\">\n\t\t</a>\n\t\t<span id=\"clock-container\"\n\t\t\tclass=\"text-muted font-italic d-none\">\n\t\t\t<i class=\"fa-solid fa-clock\"></i>\n\t\t\t<span id=\"clock-small\"\n\t\t\t\tclass=\"d-inline d-sm-none\"></span>\n\t\t\t<span id=\"clock-big\"\n\t\t\t\tclass=\"d-none d-sm-inline\"></span>\n\t\t</span>\n\n\t\t\t</nav>\n\t\n\t<div class=\" pt-0\">\n\t\t<div class=\"container-fluid  \">\n\t\t\t<div class=\"row mb-3\">\n\t\t\t\t<div id=\"page-content\"\n\t\t\t\t\tclass=\"col content-text fa-width-auto\">\n\t\t\t\t\t<div class=\"row\">\n\t<div class=\"col-lg-4 offset-lg-4 col-md-6 offset-md-3 col-12\">\n\t\t<h2 class=\"text-center\">Login</h2>\n\n\t\t<hr class=\"my-2\">\n\n\t\t<form method=\"post\"\n\t\t\taction=\"http://127.0.0.1:24009/login\"\n\t\t\tid=\"login-form\"\n\t\t\tnovalidate>\n\n\t\t\t<div class=\"form-group\">\n\t\t\t\t<label for=\"username\">Username</label>\n\t\t\t\t<input type=\"text\"\n\t\t\t\t\tclass=\"form-control\"\n\t\t\t\t\trequired\n\t\t\t\t\tid=\"username\"\n\t\t\t\t\tname=\"username\">\n\t\t\t</div>\n\n\n\t\t\t<input type=\"hidden\"\n\t\t\t\tid=\"password_base64\"\n\t\t\t\tname=\"password_base64\">\n\t\t\t<div class=\"form-group\">\n\t\t\t\t<label for=\"password_input\">Password</label>\n\t\t\t\t<input type=\"password\"\n\t\t\t\t\tclass=\"form-control\"\n\t\t\t\t\trequired\n\t\t\t\t\tid=\"password_input\">\n\t\t\t\t<div id=\"login-error\"\n\t\t\t\t\tclass=\"form-text text-danger d-none\"></div>\n\t\t\t</div>\n\n\t\t\t<div class=\"form-group mt-n2\">\n\t\t\t\t<div class=\"custom-control custom-checkbox\">\n\t\t\t\t\t<input type=\"checkbox\"\n\t\t\t\t\t\tclass=\"form-check-input custom-control-input\"\n\t\t\t\t\t\tid=\"remember_me\"\n\t\t\t\t\t\tname=\"remember_me\">\n\t\t\t\t\t<label class=\"form-check-label custom-control-label\"\n\t\t\t\t\t\tfor=\"remember_me\">\n\t\t\t\t\t\tRemember Me\n\t\t\t\t\t</label>\n\t\t\t\t</div>\n\t\t\t</div>\n\n\t\t\t<button id=\"login-button\"\n\t\t\t\tclass=\"btn btn-success\">OK</button>\n\n\t\t</form>\n\t</div>\n</div>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t</div>\n\n\t<script src=\"http://127.0.0.1:24009/packages/jquery/dist/jquery.min.js?v=4.7.1\"></script>\n\t<script src=\"http://127.0.0.1:24009/packages/bootstrap/dist/js/bootstrap.bundle.min.js?v=4.7.1\"></script>\n\t<script src=\"http://127.0.0.1:24009/packages/bootbox/dist/bootbox.min.js?v=4.7.1\"></script>\n\t<script src=\"http://127.0.0.1:24009/packages/jquery-serializejson/jquery.serializejson.min.js?v=4.7.1\"></script>\n\t<script src=\"http://127.0.0.1:24009/packages/moment/min/moment.min.js?v=4.7.1\"></script>\n\t\t<script src=\"http://127.0.0.1:24009/packages/toastr/build/toastr.min.js?v=4.7.1\"></script>\n\t<script src=\"http://127.0.0.1:24009/packages/sprintf-js/dist/sprintf.min.js?v=4.7.1\"></script>\n\t<script src=\"http://127.0.0.1:24009/packages/gettext-translator/dist/translator.js?v=4.7.1\"></script>\n\t<script src=\"http://127.0.0.1:24009/packages/nosleep.js/dist/NoSleep.min.js?v=4.7.1\"></script>\n\n\t\t\t\t\t\t\t\t\t\t\n\t<script src=\"http://127.0.0.1:24009/js/extensions.js?v=4.7.1\"></script>\n\t<script src=\"http://127.0.0.1:24009/js/grocy_menu_layout.js?v=4.7.1\"></script>\n\t<script src=\"http://127.0.0.1:24009/js/grocy.js?v=4.7.1\"></script>\n\t<script src=\"http://127.0.0.1:24009/js/grocy_dbchangedhandling.js?v=4.7.1\"></script>\n\t<script src=\"http://127.0.0.1:24009/js/grocy_wakelockhandling.js?v=4.7.1\"></script>\n\t<script src=\"http://127.0.0.1:24009/js/grocy_nightmode.js?v=4.7.1\"></script>\n\t<script src=\"http://127.0.0.1:24009/js/grocy_clock.js?v=4.7.1\"></script>\n\n\t\t\n\t\t\t<script src=\"http://127.0.0.1:24009/viewjs/login.js?v=4.7.1\"></script>\n\n\t</body>\n\n</html>\n"
+ },
+ "require": {
+  "grocy": "4.7.1"
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "header:server": [
+   "nginx"
+  ],
+  "header:strict-transport-security": [
+   "max-age=63072000"
+  ],
+  "header:x-powered-by": [
+   "PHP/8.5.13"
+  ],
+  "link": [
+   "http://127.0.0.1:24009/packages/@fontsource/roboto/400.css?v=4.7.1",
+   "http://127.0.0.1:24009/packages/@fontsource/roboto/500.css?v=4.7.1",
+   "http://127.0.0.1:24009/packages/@fontsource/roboto/700.css?v=4.7.1",
+   "http://127.0.0.1:24009/packages/bootstrap/dist/css/bootstrap.min.css?v=4.7.1",
+   "http://127.0.0.1:24009/packages/@fortawesome/fontawesome-free/css/fontawesome.min.css?v=4.7.1",
+   "http://127.0.0.1:24009/packages/@fortawesome/fontawesome-free/css/solid.min.css?v=4.7.1",
+   "http://127.0.0.1:24009/packages/toastr/build/toastr.min.css?v=4.7.1",
+   "http://127.0.0.1:24009/css/grocy_menu_layout.css?v=4.7.1",
+   "http://127.0.0.1:24009/css/grocy.css?v=4.7.1"
+  ],
+  "meta:robots": [
+   "noindex,nofollow"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1"
+  ],
+  "script": [
+   "http://127.0.0.1:24009/packages/jquery/dist/jquery.min.js?v=4.7.1",
+   "http://127.0.0.1:24009/packages/bootstrap/dist/js/bootstrap.bundle.min.js?v=4.7.1",
+   "http://127.0.0.1:24009/packages/bootbox/dist/bootbox.min.js?v=4.7.1",
+   "http://127.0.0.1:24009/packages/jquery-serializejson/jquery.serializejson.min.js?v=4.7.1",
+   "http://127.0.0.1:24009/packages/moment/min/moment.min.js?v=4.7.1",
+   "http://127.0.0.1:24009/packages/toastr/build/toastr.min.js?v=4.7.1",
+   "http://127.0.0.1:24009/packages/sprintf-js/dist/sprintf.min.js?v=4.7.1",
+   "http://127.0.0.1:24009/packages/gettext-translator/dist/translator.js?v=4.7.1",
+   "http://127.0.0.1:24009/packages/nosleep.js/dist/NoSleep.min.js?v=4.7.1",
+   "http://127.0.0.1:24009/js/extensions.js?v=4.7.1",
+   "http://127.0.0.1:24009/js/grocy_menu_layout.js?v=4.7.1",
+   "http://127.0.0.1:24009/js/grocy.js?v=4.7.1",
+   "http://127.0.0.1:24009/js/grocy_dbchangedhandling.js?v=4.7.1",
+   "http://127.0.0.1:24009/js/grocy_wakelockhandling.js?v=4.7.1",
+   "http://127.0.0.1:24009/js/grocy_nightmode.js?v=4.7.1",
+   "http://127.0.0.1:24009/js/grocy_clock.js?v=4.7.1",
+   "http://127.0.0.1:24009/viewjs/login.js?v=4.7.1"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Login | Grocy"
+  ],
+  "url": [
+   "http://127.0.0.1:24009/login"
+  ]
+ },
+ "expect": [
+  {
+   "product": "bootbox",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:bootboxjs:bootbox:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "bootbox:1"
+   ]
+  },
+  {
+   "product": "bootstrap",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "bootstrap:4",
+    "bootstrap:5"
+   ]
+  },
+  {
+   "product": "fontawesome",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "fontawesome:6"
+   ]
+  },
+  {
+   "product": "grocy",
+   "version": "4.7.1",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:grocy_project:grocy:4.7.1:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "grocy:1",
+    "grocy:3"
+   ]
+  },
+  {
+   "product": "jquery",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:7"
+   ]
+  },
+  {
+   "product": "moment",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:momentjs:moment:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "moment:6"
+   ]
+  },
+  {
+   "product": "nginx",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:nginx:nginx:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nginx:1",
+    "nginx:2"
+   ]
+  },
+  {
+   "product": "php",
+   "version": "8.5.13",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:php:php:8.5.13:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "php:1",
+    "php:5"
+   ]
+  }
+ ]
+}

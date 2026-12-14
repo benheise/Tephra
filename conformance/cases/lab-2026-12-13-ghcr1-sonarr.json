@@ -1,0 +1,147 @@
+{
+ "name": "lab-2026-12-13-ghcr1-sonarr",
+ "source": "Tephra lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/sonarr@sha256:b1741c12b620ed9345bafd5b0266c28ac8c44b46a3ee8548ab0f15c501d54156, plain GET of / on loopback; API keys and tokens zeroed, cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:24001/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html"
+   ],
+   [
+    "Server",
+    "Kestrel"
+   ],
+   [
+    "Cache-Control",
+    "no-cache, no-store"
+   ],
+   [
+    "Content-Encoding",
+    "br"
+   ],
+   [
+    "Pragma",
+    "no-cache"
+   ],
+   [
+    "Vary",
+    "Accept-Encoding"
+   ]
+  ],
+  "body": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><meta name=\"theme-color\" content=\"#3a3f51\"/><meta name=\"msapplication-navbutton-color\" content=\"#3a3f51\"/><meta name=\"mobile-web-app-capable\" content=\"yes\"/><meta name=\"apple-mobile-web-app-capable\" content=\"yes\"/><meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black-translucent\"/><meta name=\"format-detection\" content=\"telephone=no\"><meta name=\"description\" content=\"Sonarr\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/Content/Images/Icons/apple-touch-icon.png?h=d+iS4xWxn2A2bjUwrERmSg\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/Content/Images/Icons/favicon-32x32.png?h=s64FHSxrh1sgZCiBBIVikQ\"/><link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/Content/Images/Icons/favicon-16x16.png?h=wksVbPqhKGB2B5P0O0h8IQ\"/><link rel=\"manifest\" href=\"/Content/manifest.json?h=ha7Qimh4kpwwtF1t/N273Q\" crossorigin=\"use-credentials\"/><link rel=\"mask-icon\" href=\"/Content/Images/Icons/safari-pinned-tab.svg?h=00yLx0v47nGMoh9FRbDFkg\" color=\"#00ccff\"/><link rel=\"shortcut icon\" type=\"image/ico\" href=\"/favicon.ico\"/><meta name=\"msapplication-config\" content=\"/Content/browserconfig.xml\"/><link rel=\"stylesheet\" href=\"/Content/Fonts/fonts.css?h=zGLiHXGOeD2wslXPvUJgKA\"><script>window.Sonarr = {\n        urlBase: ''\n      };</script><script src=\"/index-cf02e6f1e5a4c0f40ef2.js\"></script><link href=\"/Content/styles.css?h=zd/NtvlL8ktbpoBZYtb1Yw\" rel=\"stylesheet\"><title>Sonarr</title><style>.root {\n        overflow: hidden;\n        height: 100%; /* needed for proper layout */\n      }\n\n      @media only screen and (max-width: 768px) {\n        .root {\n          display: flex;\n          flex-direction: column;\n          min-height: 100%;\n          height: auto;\n        }\n      }</style></head><body><div id=\"portal-root\"></div><div id=\"root\" class=\"root\"></div></body></html>"
+ },
+ "require": {
+  "sonarr": ""
+ },
+ "extracted": {
+  "header:cache-control": [
+   "no-cache, no-store"
+  ],
+  "header:content-encoding": [
+   "br"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:pragma": [
+   "no-cache"
+  ],
+  "header:server": [
+   "Kestrel"
+  ],
+  "header:vary": [
+   "Accept-Encoding"
+  ],
+  "link": [
+   "/Content/Fonts/fonts.css?h=zGLiHXGOeD2wslXPvUJgKA",
+   "/Content/styles.css?h=zd/NtvlL8ktbpoBZYtb1Yw"
+  ],
+  "meta:apple-mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:apple-mobile-web-app-status-bar-style": [
+   "black-translucent"
+  ],
+  "meta:description": [
+   "Sonarr"
+  ],
+  "meta:format-detection": [
+   "telephone=no"
+  ],
+  "meta:mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:msapplication-config": [
+   "/Content/browserconfig.xml"
+  ],
+  "meta:msapplication-navbutton-color": [
+   "#3a3f51"
+  ],
+  "meta:theme-color": [
+   "#3a3f51"
+  ],
+  "meta:viewport": [
+   "width=device-width,initial-scale=1"
+  ],
+  "script": [
+   "/index-cf02e6f1e5a4c0f40ef2.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Sonarr"
+  ],
+  "url": [
+   "http://127.0.0.1:24001/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "aspnet-core",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:microsoft:asp.net_core:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "kestrel",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "kestrel:1",
+    "kestrel:2"
+   ]
+  },
+  {
+   "product": "sonarr",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:sonarr:sonarr:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "sonarr:1",
+    "sonarr:2"
+   ]
+  }
+ ]
+}

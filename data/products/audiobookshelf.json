@@ -1,0 +1,43 @@
+{
+ "id": "audiobookshelf",
+ "name": "Audiobookshelf",
+ "vendor": "Audiobookshelf",
+ "kind": "app",
+ "category": "Media server",
+ "cpe": [
+  "cpe:2.3:a:audiobookshelf:audiobookshelf"
+ ],
+ "website": "https://www.audiobookshelf.org/",
+ "implies": [
+  "nodejs"
+ ],
+ "rules": [
+  {
+   "id": "audiobookshelf:1",
+   "field": "title",
+   "match": "^Audiobookshelf$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/advplyr/audiobookshelf@sha256:2a75a62a6f03133ec03a9464f925269fb97c9ccc2d044a469641d79297cf10ed (image version 2.39.0) run with its defaults, plain GET on loopback: / has <title>Audiobookshelf</title>",
+   "examples": [
+    {
+     "value": "Audiobookshelf"
+    }
+   ]
+  },
+  {
+   "id": "audiobookshelf:2",
+   "field": "body",
+   "match": "window\\.__NUXT__=\\{config:\\{version:\\\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\\\",routerBasePath:",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-13 (ghcr.io batch 1): ghcr.io/advplyr/audiobookshelf@sha256:2a75a62a6f03133ec03a9464f925269fb97c9ccc2d044a469641d79297cf10ed (image version 2.39.0) run with its defaults, plain GET on loopback: / ends with <script>window.__NUXT__={config:{version:\"2.39.0\",routerBasePath:\"/audiobookshelf\",...",
+   "examples": [
+    {
+     "value": "<script>window.__NUXT__={config:{version:\"2.39.0\",routerBasePath:\"/audiobookshelf\"",
+     "version": "2.39.0"
+    }
+   ]
+  }
+ ]
+}

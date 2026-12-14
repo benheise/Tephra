@@ -36,13 +36,14 @@
    "product": "socketio",
    "version": "4.8.4",
    "version_conflict": false,
-   "confidence": 85,
+   "confidence": 90,
    "implied": false,
    "cpe": [],
    "roles": [],
    "tags": [],
    "rules": [
-    "socketio:1"
+    "socketio:1",
+    "socketio:3"
    ]
   }
  ]

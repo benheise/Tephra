@@ -1,0 +1,80 @@
+{
+ "name": "lab-2026-12-13-ghcr1-lldap",
+ "source": "Tephra lab 2026-12-13 (ghcr.io batch 1): ghcr.io/lldap/lldap@sha256:e788c81d3533c9af927d0ec077103f36c298b542223366da965d39ad3af89703, plain GET of / on loopback; API keys and tokens zeroed, cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:24017/",
+  "status": 200,
+  "headers": [
+   [
+    "content-type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<!doctype html>\n<html lang=\"en\">\n\n<head>\n    <meta charset=\"utf-8\" />\n    <title>LLDAP Administration</title>\n    <base href=\"/\">\n    <script src=\"static/main.js\" type=\"module\" defer></script>\n    <link\n      href=\"static/bootstrap-nightshade.min.css\"\n      rel=\"preload stylesheet\"\n      integrity=\"sha384-CvItGYrXmque42UjYhp+bjRR8tgQz78Nlwk42gYsNzBc6y0DuXNtdUaRzr1cl2uK\"\n      as=\"style\" />\n    <script\n      src=\"static/bootstrap.bundle.min.js\"\n      integrity=\"sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ\"></script>\n    <script\n    src=\"static/darkmode.min.js\"\n    integrity=\"sha384-A4SLs39X/aUfwRclRaXvNeXNBTLZdnZdHhhteqbYFS2jZTRD79tKeFeBn7SGXNpi\"></script>\n    <link\n      rel=\"stylesheet\"\n      href=\"static/bootstrap-icons.css\"\n      integrity=\"sha384-tKLJeE1ALTUwtXlaGjJYM3sejfssWdAaWR2s97axw4xkiAdMzQjtOjgcyw0Y50KU\"\n      as=\"style\" />\n    <link\n      rel=\"stylesheet\"\n      integrity=\"sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN\"\n      href=\"static/font-awesome.min.css\" />\n    <link\n      rel=\"stylesheet\"\n      href=\"static/fonts.css\" />\n    <link\n      rel=\"stylesheet\"\n      href=\"static/style.css\" />\n    <script>\n      function inDarkMode(){\n        return darkmode.inDarkMode;\n      }\n    </script>\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n</head>\n\n<body>\n    <noscript>\n        <!-- This will be displayed if the user doesn't have JavaScript enabled. -->\n        LLDAP requires JavaScript, please switch to a compatible browser or\n        enable it.\n    </noscript>\n\n    <script>\n        /* Detect if the user has WASM support. */\n        if (typeof WebAssembly === 'undefined') {\n            const pWASMMsg = document.createElement(\"p\")\n            pWASMMsg.innerHTML = `\n            LLDAP requires WASM and JIT for JavaScript, please switch to a\n            compatible browser or enable it.\n            `\n            document.body.appendChild(pWASMMsg)\n        }\n    </script>\n</body>\n\n</html>\n"
+ },
+ "require": {
+  "lldap": ""
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "link": [
+   "static/bootstrap-nightshade.min.css",
+   "static/bootstrap-icons.css",
+   "static/font-awesome.min.css",
+   "static/fonts.css",
+   "static/style.css"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1"
+  ],
+  "script": [
+   "static/main.js",
+   "static/bootstrap.bundle.min.js",
+   "static/darkmode.min.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "LLDAP Administration"
+  ],
+  "url": [
+   "http://127.0.0.1:24017/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "bootstrap",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 75,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "bootstrap:4"
+   ]
+  },
+  {
+   "product": "lldap",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:lldap:lldap:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "lldap:1"
+   ]
+  }
+ ]
+}

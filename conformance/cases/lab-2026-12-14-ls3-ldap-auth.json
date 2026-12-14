@@ -1,0 +1,76 @@
+{
+ "name": "lab-2026-12-14-ls3-ldap-auth",
+ "source": "Tephra lab 2026-12-14 (ls3): ghcr.io/linuxserver/ldap-auth@sha256:798609a8a17191e95d824556b1951b565228aee2846e6304ab30876a72af771b, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:26013/",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "BaseHTTP/0.6 Python/3.14.11"
+   ]
+  ],
+  "body": "Hello, world! Requested URL: /\n"
+ },
+ "require": {
+  "nginx-ldap-auth": ""
+ },
+ "extracted": {
+  "header:server": [
+   "BaseHTTP/0.6 Python/3.14.11"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "http://127.0.0.1:26013/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "nginx-ldap-auth",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 80,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nginx-ldap-auth:1"
+   ]
+  },
+  {
+   "product": "python",
+   "version": "3.14.11",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:python:python:3.14.11:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "python:1",
+    "python:2"
+   ]
+  },
+  {
+   "product": "python-simplehttp",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [
+    "dev-server"
+   ],
+   "tags": [],
+   "rules": [
+    "python-simplehttp:2"
+   ]
+  }
+ ]
+}

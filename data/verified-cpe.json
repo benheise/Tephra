@@ -1216,6 +1216,10 @@
    "checked": "2026-12-14",
    "names": 88
   },
+  "cpe:2.3:a:kavitareader:kavita": {
+   "checked": "2026-12-14",
+   "names": 36
+  },
   "cpe:2.3:a:kemptechnologies:loadmaster": {
    "checked": "2026-12-14",
    "names": 7,

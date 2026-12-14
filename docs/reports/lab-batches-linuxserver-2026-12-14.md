@@ -1,0 +1,72 @@
+# Lab batches: the rest of the LinuxServer.io catalogue (2026-12-14)
+
+This picks up after ghcr.io batches 1 and 2 (`lab-batch-ghcr-1-2026-12-13.md`, `lab-batch-ghcr-2-2026-12-14.md`) and
+works through the rest of the catalogue until nothing with a web interface is left. The catalogue is the image list in
+`linuxserver/docker-documentation` at 138ca70: 231 live images.
+
+Each batch uses the same method:
+- every image runs with its defaults on a loopback port;
+- Hinterland 3.3.0 with its packs and Tephra (`tools/sidebyside/tephra_scan.py`) scan the same targets;
+- captures follow redirects on our own host only;
+- conformance cases have keys, CSRF tokens and cookie values redacted;
+- afterwards the containers, images, volumes and networks are deleted.
+
+## The catalogue, sorted
+
+| Group | Images | What it means for Tephra |
+|---|---|---|
+| Web desktop apps on Selkies | 100 | Desktop applications (browsers, editors, emulators, office suites) streamed to the browser by Selkies. The web surface is Selkies, whatever the app, so one product covers them: see the last batch. |
+| Web desktop apps on KasmVNC | 4 | The same for KasmVNC (the base image, Kasm Workspaces, Series Troxide, SteamOS). |
+| Base images and build tools | 12 | `baseimage-*`, `ci`, `ci-debug`, `build-agent`, `d2-builder`, `jenkins-builder`: no service. |
+| Command-line tools | 6 | `ffmpeg`, `python`, `qemu-static`, `unrar`, `yq`, `kometa`: nothing listens. |
+| Services that don't speak HTTP | 16 | `openssh-server` (Tephra reads the SSH banner), `mariadb` (MySQL banner), `rdesktop` (RDP), `wireguard`, `syslog-ng`, `fail2ban`, `ddclient`, `duckdns`, `rsnapshot`, `webgrabplus`, `doplarr`, `doplarr_rs` (Discord bots), `faster-whisper`, `piper` (Wyoming protocol), `ngircd` and `luanti` (IRC and a game server). |
+| Web apps already in Tephra | 50 | Covered before, or by batches 1 and 2. |
+| Web apps left | 42 | Batches 3 onwards. |
+
+## Batch 3: 19 standalone web apps
+
+**Images:** Apprise API, AudioSilo, Baby Buddy, beets, COPS, davos, FlexGet, Folding@home, HA Bridge, hiSHtory server,
+HTPC Manager, Kavita, ldap-auth (nginx-ldap-auth), minisatip, mStream, OpenVSCode Server, OSCam and pwndrop. code-server
+was also run, as a reference.
+
+**Dropped:**
+- netboot.xyz: its image has no amd64 build.
+- Limnoria: its web server only starts after an interactive setup wizard.
+
+**Before:** neither tool named the primary product on any of the 18. Tephra mistook OpenVSCode Server for code-server,
+because the old `code-server:1` rule matched the VS Code workbench meta tag, which every VS Code web server shares.
+
+**Added:** 19 products from the lab runs. Notes on the less obvious ones:
+- **Versions:**
+  - from the title: OSCam;
+  - from the Server header: minisatip;
+  - from an asset tag: Apprise API;
+  - from code-server's workbench settings (`codeServerVersion`);
+  - from hiSHtory's download endpoint.
+- **hiSHtory server** shows only Go's bare 404 at `/`. An identify probe of `/api/v1/download` finds it, with its
+  version, from its own release URLs.
+- **pwndrop** redirects everything to a decoy URL by default. An identify probe of its default admin path, `/pwndrop`,
+  finds the cookie it sets there. A changed `SECRET_PATH` hides it, which is the point.
+- **AudioSilo** answers plain HTTP with a redirect to HTTPS on the same port. Its page was fetched verifying the
+  container's own self-signed certificate, and that certificate's subject (`CN=AudioSilo`) is a rule too.
+- **Folding@home's** client answers `/` with a redirect to the vendor's web control for its release series. The rule
+  reads that Location. The redirect was not followed.
+- **`code-server:1`** now matches code-server's own `codeServerVersion` setting, with lab evidence. Before, it matched
+  the shared workbench tag on a docs basis. OpenVSCode Server matches that tag only together with its `/stable-<commit>/`
+  resource paths, at confidence 75, because Microsoft's own `code serve-web` serves the same page.
+
+From the libraries Hinterland found: FullCalendar (new, npm) and SweetAlert2's file names (npm).
+
+**After:** Tephra names all 19 (5 with a version). What only Hinterland finds:
+- its 26 built-in false positives;
+- HSTS;
+- Flask on beets (Tephra reports Werkzeug, the server it can see);
+- PHP on HTPC Manager, which is Python;
+- ZURB Foundation on mStream, which isn't in the page.
+
+## Lab notes
+
+- **IPv4-only lab.** mStream needed `"address": "0.0.0.0"` in its config. The batch script removes nginx's
+  `listen [::]` lines automatically when an image doesn't answer.
+- **Redirects.** Two first captures in batch 3 followed redirects off to the vendors' sites (Folding@home and YouTube)
+  before the capture step was limited to our own host. Nothing from those responses was used.

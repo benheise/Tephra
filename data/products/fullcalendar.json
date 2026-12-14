@@ -1,0 +1,37 @@
+{
+ "id": "fullcalendar",
+ "name": "FullCalendar",
+ "vendor": "FullCalendar",
+ "kind": "app",
+ "category": "JavaScript library",
+ "website": "https://fullcalendar.io/",
+ "npm": "fullcalendar",
+ "rules": [
+  {
+   "id": "fullcalendar:1",
+   "field": "script",
+   "match": "(?:^|/)fullcalendar(?:\\.min)?\\.js(?:[?#]|$)",
+   "confidence": 90,
+   "basis": "npm",
+   "evidence": "npm fullcalendar 3.10.5, dist/fullcalendar.js and dist/fullcalendar.min.js (with fullcalendar.css and fullcalendar.min.css); seen in the lab 2026-12-14 on HTPC Manager (ghcr.io/linuxserver/htpcmanager@sha256:f3a6b42240a3d270c6dbf352b9957c82cad6df8c44966698c9f2261abad6e6a6) as /js/libs/fullcalendar.min.js",
+   "examples": [
+    {
+     "value": "/js/libs/fullcalendar.min.js"
+    }
+   ]
+  },
+  {
+   "id": "fullcalendar:2",
+   "field": "link",
+   "match": "(?:^|/)fullcalendar(?:\\.min)?\\.css(?:[?#]|$)",
+   "confidence": 85,
+   "basis": "npm",
+   "evidence": "npm fullcalendar 3.10.5, dist/fullcalendar.css and dist/fullcalendar.min.css; seen in the lab 2026-12-14 on HTPC Manager (ghcr.io/linuxserver/htpcmanager@sha256:f3a6b42240a3d270c6dbf352b9957c82cad6df8c44966698c9f2261abad6e6a6) as /css/fullcalendar.min.css",
+   "examples": [
+    {
+     "value": "/css/fullcalendar.min.css"
+    }
+   ]
+  }
+ ]
+}

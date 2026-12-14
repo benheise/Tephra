@@ -1,0 +1,39 @@
+{
+ "id": "ha-bridge",
+ "name": "HA Bridge",
+ "vendor": "HA Bridge",
+ "kind": "app",
+ "category": "Home automation",
+ "website": "https://github.com/bwssytems/ha-bridge",
+ "implies": [
+  "java"
+ ],
+ "rules": [
+  {
+   "id": "ha-bridge:1",
+   "field": "title",
+   "match": "^HA Bridge$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/habridge@sha256:f7c2094e02b4f7645076832e545d0f3a1b3d0c02c1435e4f82ad232a1a40d4f4 (image build_version v5.4.1-ls237), plain GET on loopback: / has <title>HA Bridge</title>, served with Server: Jetty(9.4.z-SNAPSHOT)",
+   "examples": [
+    {
+     "value": "HA Bridge"
+    }
+   ]
+  },
+  {
+   "id": "ha-bridge:2",
+   "field": "body",
+   "match": "href=\\\"https://github\\.com/bwssytems/ha-bridge/",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/habridge@sha256:f7c2094e02b4f7645076832e545d0f3a1b3d0c02c1435e4f82ad232a1a40d4f4 (image build_version v5.4.1-ls237), plain GET on loopback: / links its own documentation, https://github.com/bwssytems/ha-bridge/blob/master/README.md",
+   "examples": [
+    {
+     "value": "<a href=\"https://github.com/bwssytems/ha-bridge/blob/master/README.md\" target=\"_blank\">"
+    }
+   ]
+  }
+ ]
+}

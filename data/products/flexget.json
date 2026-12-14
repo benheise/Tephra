@@ -1,0 +1,26 @@
+{
+ "id": "flexget",
+ "name": "FlexGet",
+ "vendor": "FlexGet",
+ "kind": "app",
+ "category": "Web application",
+ "website": "https://flexget.com/",
+ "implies": [
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "flexget:1",
+   "field": "title",
+   "match": "^FlexGet Manager$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/flexget@sha256:bfd8c3d9bd9924cc5b8b526c692a4daa794fd17e2a89f3d599d8e9bf148d8b10 (image build_version v3.22.21-ls407) run with FG_WEBUI_PASSWORD set, plain GET on loopback: the web UI (port 5050) has <title>FlexGet Manager</title>; its API answers 401 without the web UI password",
+   "examples": [
+    {
+     "value": "FlexGet Manager"
+    }
+   ]
+  }
+ ]
+}

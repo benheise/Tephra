@@ -1,0 +1,155 @@
+{
+ "name": "lab-2026-12-14-ls3-beets",
+ "source": "Tephra lab 2026-12-14 (ls3): ghcr.io/linuxserver/beets@sha256:76f171fd0fc6cef7f3893ce61048e2ea5dcd6e01170c4ade3f79a7298db6fcef, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:26004/",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "Werkzeug/3.1.9 Python/3.12.16"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\">\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n        <meta name=\"description\" content=\"the music geek’s media organizer\">\n        <meta name=\"keywords\"\n              content=\"beets, media, music, library, metadata, player, tagger, grep, transcoder, organizer\">\n        <title>beets</title>\n        <link rel=\"stylesheet\"\n              href=\"/static/beets.css\"\n              type=\"text/css\">\n        <script src=\"/static/jquery.js\"></script>\n        <script src=\"/static/underscore.js\"></script>\n        <script src=\"/static/backbone.js\"></script>\n        <script src=\"/static/beets.js\"></script>\n    </head>\n    <body>\n        <div id=\"header\">\n            <h1>beets</h1>\n            <div id=\"player\">\n                <audio></audio>\n                <button class=\"disabled\">&#9654;</button>\n                <button class=\"play\">&#9654;</button>\n                <button class=\"pause\" style=\"letter-spacing: 1px;\">&#10073;&#10073;</button>\n                <span class=\"times\">\n                    <span class=\"currentTime\"></span>\n                </span>\n            </div>\n        </div>\n        <div id=\"entities\">\n            <form id=\"queryForm\">\n                <input type=\"search\" id=\"query\" placeholder=\"Query\">\n            </form>\n            <ul id=\"results\">\n            </ul>\n        </div>\n        <div id=\"main-detail\"></div>\n        <div id=\"extra-detail\"></div>\n        <!-- Templates. -->\n        <script type=\"text/template\" id=\"item-entry-template\">\n            <% if (artist) { %><%- artist %><% } %>\n            <% if (artist && album) { %> &ndash; <% } %>\n            <% if (album) { %><%- album %><% } %>\n            <% if ((artist || album) && title) { %> &ndash; <% } %>\n            <%- title %>\n            <span class=\"playing\">&#9654;</span>\n        </script>\n        <script type=\"text/template\" id=\"item-main-detail-template\">\n            <span class=\"artist\"><%- artist %></span>\n            <span class=\"album\">\n                <span class=\"albumtitle\"><%- album %></span>\n                <span class=\"year\">(<%- year %>)</span>\n            </span>\n            <span class=\"title\"><%- title %></span>\n\n            <button class=\"play\">&#9654;</button>\n\n            \n        </script>\n        <script type=\"text/template\" id=\"item-extra-detail-template\">\n            <dl>\n                <dt>Track</dt>\n                <dd><%- track %>/<%- tracktotal %></dd>\n                <% if (disc) { %>\n                    <dt>Disc</dt>\n                    <dd><%- disc %>/<%- disctotal %></dd>\n                <% } %>\n                <dt>Length</dt>\n                <dd><%- timeFormat(length) %></dd>\n                <dt>Format</dt>\n                <dd><%- format %></dd>\n                <dt>Bitrate</dt>\n                <dd><%- Math.round(bitrate/1000) %> kbps</dd>\n                <% if (mb_trackid) { %>\n                    <dt>MusicBrainz entry</dt>\n                    <dd>\n                        <a target=\"_blank\" href=\"http://musicbrainz.org/recording/<%- mb_trackid %>\">view</a>\n                    </dd>\n                <% } %>\n                <dt>File</dt>\n                <dd>\n                    <a target=\"_blank\" class=\"download\" href=\"item/<%- id %>/file\">download</a>\n                </dd>\n                <% if (lyrics) { %>\n                    <dt>Lyrics</dt>\n                    <dd class=\"lyrics\"><%- lyrics %></dd>\n                <% } %>\n                <% if (comments) { %>\n                    <dt>Comments</dt>\n                    <dd><%- comments %></dd>\n                <% } %>\n            </dl>\n        </script>\n    </body>\n</html>"
+ },
+ "require": {
+  "backbone": "",
+  "beets": "",
+  "underscore": ""
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:server": [
+   "Werkzeug/3.1.9 Python/3.12.16"
+  ],
+  "link": [
+   "/static/beets.css"
+  ],
+  "meta:description": [
+   "the music geek’s media organizer"
+  ],
+  "meta:keywords": [
+   "beets, media, music, library, metadata, player, tagger, grep, transcoder, organizer"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1"
+  ],
+  "script": [
+   "/static/jquery.js",
+   "/static/underscore.js",
+   "/static/backbone.js",
+   "/static/beets.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "beets"
+  ],
+  "url": [
+   "http://127.0.0.1:26004/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "backbone",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:backbone_project:backbone:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "backbone:5"
+   ]
+  },
+  {
+   "product": "beets",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "beets:1",
+    "beets:2"
+   ]
+  },
+  {
+   "product": "jquery",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:7"
+   ]
+  },
+  {
+   "product": "python",
+   "version": "3.12.16",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:python:python:3.12.16:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "python:1",
+    "python:2"
+   ]
+  },
+  {
+   "product": "underscore",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:underscorejs:underscore:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "underscore:2"
+   ]
+  },
+  {
+   "product": "werkzeug",
+   "version": "3.1.9",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:palletsprojects:werkzeug:3.1.9:*:*:*:*:*:*:*"
+   ],
+   "roles": [
+    "dev-server"
+   ],
+   "tags": [],
+   "rules": [
+    "werkzeug:1",
+    "werkzeug:2"
+   ]
+  }
+ ]
+}

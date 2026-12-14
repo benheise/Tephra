@@ -15,6 +15,19 @@
    "match": "\\* sweetalert2 v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "basis": "npm",
    "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+  },
+  {
+   "id": "sweetalert2:2",
+   "field": "script",
+   "match": "(?:^|/)sweetalert2(?:\\.all|\\.esm|\\.esm\\.all)?(?:\\.min)?\\.js(?:[?#]|$)",
+   "confidence": 90,
+   "basis": "npm",
+   "evidence": "npm sweetalert2 11.26.25, dist/: sweetalert2.js, sweetalert2.min.js, sweetalert2.all.js, sweetalert2.all.min.js and the .esm builds; seen in the lab 2026-12-14 on Apprise API (ghcr.io/linuxserver/apprise-api@sha256:fbc9c4aca70317881f93d0424b833ba1a65fba9fdcdc38e7c7934efc15707632) as /s/js/sweetalert2.all.min.js?v=11.26.25",
+   "examples": [
+    {
+     "value": "/s/js/sweetalert2.all.min.js?v=11.26.25"
+    }
+   ]
   }
  ]
 }

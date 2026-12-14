@@ -1,0 +1,26 @@
+{
+ "id": "htpc-manager",
+ "name": "HTPC Manager",
+ "vendor": "HTPC Manager",
+ "kind": "app",
+ "category": "Media server",
+ "website": "https://github.com/HTPC-Manager/HTPC-Manager",
+ "implies": [
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "htpc-manager:1",
+   "field": "title",
+   "match": "^HTPC Manager$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/htpcmanager@sha256:f3a6b42240a3d270c6dbf352b9957c82cad6df8c44966698c9f2261abad6e6a6 (image build_version 26a641bf-ls308), plain GET on loopback: / has <title>HTPC Manager</title>, served with Server: CherryPy/18.10.0",
+   "examples": [
+    {
+     "value": "HTPC Manager"
+    }
+   ]
+  }
+ ]
+}

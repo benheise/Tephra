@@ -1,0 +1,122 @@
+{
+ "name": "lab-2026-12-14-ls3-audiosilo",
+ "source": "Tephra lab 2026-12-14 (ls3): ghcr.io/linuxserver/audiosilo@sha256:dde4051d204d78b9542012c918aa97ae1a78d382108b618341821b3b5f1d60b0, GET of / over HTTPS on loopback, verifying the container's own self-signed certificate (CN=AudioSilo, SAN 127.0.0.1); plain HTTP on the same port answers 308 to it",
+ "options": {},
+ "observation": {
+  "cert.subject": [
+   "CN=AudioSilo"
+  ]
+ },
+ "http": {
+  "url": "https://127.0.0.1:26002/",
+  "status": 200,
+  "headers": [
+   [
+    "content-encoding",
+    "gzip"
+   ],
+   [
+    "content-security-policy",
+    "default-src 'self'; img-src 'self' data:; style-src 'self'; style-src-attr 'unsafe-hashes' 'sha256-3oFxofzq3N//6J8H86e9ul4WT2OkJrtonB66gn/TLJw='; script-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; frame-ancestors 'none'"
+   ],
+   [
+    "content-type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "cross-origin-resource-policy",
+    "same-site"
+   ],
+   [
+    "etag",
+    "\"69bac85ebcff5c4284fdcb8d84a99293-gz\""
+   ],
+   [
+    "referrer-policy",
+    "no-referrer"
+   ],
+   [
+    "vary",
+    "Accept-Encoding"
+   ],
+   [
+    "x-content-type-options",
+    "nosniff"
+   ],
+   [
+    "x-frame-options",
+    "DENY"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title data-i18n=\"connect.docTitle\">AudioSilo - Connect</title>\n  <link rel=\"icon\" type=\"image/svg+xml\" href=\"/assets/favicon.svg\">\n  <script src=\"/assets/theme-init.js\"></script>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <div class=\"center\">\n    <div class=\"column\">\n      <div class=\"brand\">\n        <span class=\"tile\"><span class=\"mark\"></span></span>\n        <span class=\"wordmark\">AudioSilo</span>\n      </div>\n      <div class=\"card\">\n        <h1 data-i18n=\"connect.heading\">Connect a device</h1>\n        <p id=\"intro\" class=\"muted\" data-i18n=\"connect.intro\">Enter the invite code from your server's admin.</p>\n\n        <form id=\"redeem-form\">\n          <div class=\"field\">\n            <label for=\"code\" data-i18n=\"connect.codeLabel\">Invite code</label>\n            <input id=\"code\" name=\"code\" placeholder=\"XXXX-XXXX-XXXX-XXXX\" autocomplete=\"off\" autocapitalize=\"characters\" required>\n          </div>\n          <button type=\"submit\" class=\"block\" data-i18n=\"connect.continue\">Continue</button>\n        </form>\n\n        <div id=\"msg\" class=\"msg\" role=\"alert\"></div>\n\n        <div id=\"result\" class=\"hidden\">\n          <!-- On a phone: get the app first; the QR would only point back at this phone. -->\n          <div id=\"phone-lead\" class=\"hidden\">\n            <h2 id=\"phone-heading\" data-i18n=\"connect.phoneHeading\">Get the app, then come back to this link</h2>\n            <p id=\"phone-body\" class=\"muted\" data-i18n=\"connect.phoneBody\">Install AudioSilo, then open this invite link again and tap Open in app. Or listen in your browser now with the web player.</p>\n          </div>\n          <div id=\"scan-block\">\n            <h2 data-i18n=\"connect.scanHeading\">Scan to pair</h2>\n            <div class=\"qr\"><img id=\"qr\" alt=\"Pairing QR code\" data-i18n-alt=\"connect.qrAlt\"></div>\n            <p class=\"muted\" data-i18n=\"connect.scanHint\">Open the AudioSilo app and tap Scan a QR code. The phone's camera opens the web player instead.</p>\n          </div>\n          <p id=\"uses-note\" class=\"muted hidden\"></p>\n          <p id=\"reopen-hint\" class=\"muted\" data-i18n=\"connect.reopenHint\">Keep this page open while you set up your devices. To see this code again later, open your invite link again.</p>\n          <div class=\"links\">\n            <a id=\"link-app\" class=\"button secondary block\" href=\"#\" aria-disabled=\"true\" data-i18n=\"connect.openApp\">Open in app</a>\n            <a id=\"link-web\" class=\"button block\" href=\"#\" aria-disabled=\"true\" data-i18n=\"connect.openWeb\">Open web player</a>\n            <a id=\"link-admin\" class=\"button secondary block hidden\" href=\"/admin\" data-i18n=\"connect.adminSection\">Admin section</a>\n          </div>\n        </div>\n\n        <!-- Where to get the app: shown before and after a redeem (connect.js moves it\n             under the phone lead). The same links as the pairing payload's links. -->\n        <div id=\"get-app\" class=\"get-app\">\n          <p class=\"get-app-title\" data-i18n=\"connect.getApp\">Get the AudioSilo app</p>\n          <div class=\"store-links\">\n            <a class=\"button secondary\" href=\"https://apps.apple.com/us/app/audiosilo/id6783431375\" target=\"_blank\" rel=\"noopener noreferrer\" data-i18n=\"connect.appStore\">App Store</a>\n            <a class=\"button secondary\" href=\"https://play.google.com/store/apps/details?id=app.audiosilo\" target=\"_blank\" rel=\"noopener noreferrer\" data-i18n=\"connect.googlePlay\">Google Play</a>\n          </div>\n          <a class=\"get-app-apk\" href=\"https://github.com/KodeStar/audiosilo-frontend/releases/latest\" target=\"_blank\" rel=\"noopener noreferrer\" data-i18n=\"connect.apk\">Android without Google Play? Download the APK</a>\n        </div>\n      </div>\n\n      <div class=\"lang-row\">\n        <label for=\"lang\" data-i18n=\"ui.language\">Language</label>\n        <select id=\"lang\" class=\"lang-select\" data-i18n-switch aria-label=\"Language\"></select>\n      </div>\n    </div>\n  </div>\n  <script src=\"/assets/i18n-dict.js\"></script>\n  <script src=\"/assets/i18n.js\"></script>\n  <script src=\"/assets/connect.js\"></script>\n</body>\n</html>\n"
+ },
+ "require": {
+  "audiosilo": ""
+ },
+ "extracted": {
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-security-policy": [
+   "default-src 'self'; img-src 'self' data:; style-src 'self'; style-src-attr 'unsafe-hashes' 'sha256-3oFxofzq3N//6J8H86e9ul4WT2OkJrtonB66gn/TLJw='; script-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; frame-ancestors 'none'"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:cross-origin-resource-policy": [
+   "same-site"
+  ],
+  "header:etag": [
+   "\"69bac85ebcff5c4284fdcb8d84a99293-gz\""
+  ],
+  "header:referrer-policy": [
+   "no-referrer"
+  ],
+  "header:vary": [
+   "Accept-Encoding"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "header:x-frame-options": [
+   "DENY"
+  ],
+  "link": [
+   "/assets/style.css"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1"
+  ],
+  "script": [
+   "/assets/theme-init.js",
+   "/assets/i18n-dict.js",
+   "/assets/i18n.js",
+   "/assets/connect.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "AudioSilo - Connect"
+  ],
+  "url": [
+   "https://127.0.0.1:26002/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "audiosilo",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "audiosilo:1",
+    "audiosilo:2"
+   ]
+  }
+ ]
+}

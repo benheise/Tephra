@@ -1,0 +1,36 @@
+{
+ "id": "audiosilo",
+ "name": "AudioSilo",
+ "vendor": "AudioSilo",
+ "kind": "app",
+ "category": "Media server",
+ "website": "https://github.com/linuxserver/docker-audiosilo",
+ "rules": [
+  {
+   "id": "audiosilo:1",
+   "field": "title",
+   "match": "^AudioSilo(?: - |$)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/audiosilo@sha256:dde4051d204d78b9542012c918aa97ae1a78d382108b618341821b3b5f1d60b0 (image build_version v2.7.1-ls18), plain GET on loopback: plain HTTP on its port answers 308 to https on the same port; the HTTPS page has <title>AudioSilo - Connect</title>",
+   "examples": [
+    {
+     "value": "AudioSilo - Connect"
+    }
+   ]
+  },
+  {
+   "id": "audiosilo:2",
+   "field": "cert.subject",
+   "match": "^CN=AudioSilo$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/audiosilo@sha256:dde4051d204d78b9542012c918aa97ae1a78d382108b618341821b3b5f1d60b0 (image build_version v2.7.1-ls18), plain GET on loopback: its self-signed certificate has the subject CN=AudioSilo (SAN localhost, 127.0.0.1, ::1)",
+   "examples": [
+    {
+     "value": "CN=AudioSilo"
+    }
+   ]
+  }
+ ]
+}

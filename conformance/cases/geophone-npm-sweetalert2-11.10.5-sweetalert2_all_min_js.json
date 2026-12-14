@@ -36,13 +36,14 @@
    "product": "sweetalert2",
    "version": "11.10.5",
    "version_conflict": false,
-   "confidence": 85,
+   "confidence": 90,
    "implied": false,
    "cpe": [],
    "roles": [],
    "tags": [],
    "rules": [
-    "sweetalert2:1"
+    "sweetalert2:1",
+    "sweetalert2:2"
    ]
   }
  ]

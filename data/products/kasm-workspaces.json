@@ -1,0 +1,24 @@
+{
+ "id": "kasm-workspaces",
+ "name": "Kasm Workspaces",
+ "vendor": "Kasm Technologies",
+ "kind": "app",
+ "category": "Remote access",
+ "website": "https://kasmweb.com/",
+ "notes": "Only the LinuxServer.io image's first-run setup wizard was observed (port 3000, HTTPS); the Workspaces interface itself needs the installer to pull its service images.",
+ "rules": [
+  {
+   "id": "kasm-workspaces:1",
+   "field": "title",
+   "match": "^Kasm Wizard$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 5): ghcr.io/linuxserver/kasm@sha256:2875a15670ad8065c85185716a22092220b7351dff1df87ded6dbedc2d26d836 (image build_version 1.19.0.1-ls162) run privileged with KASM_SETUP=true, plain GET on loopback: with KASM_SETUP=true, port 3000 serves HTTPS only; fetched verifying the container's own self-signed certificate (CN is the container's hostname), / has <title>Kasm Wizard</title> and loads public/js/xterm.js, served with X-Powered-By: Express",
+   "examples": [
+    {
+     "value": "Kasm Wizard"
+    }
+   ]
+  }
+ ]
+}

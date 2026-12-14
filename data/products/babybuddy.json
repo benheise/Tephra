@@ -1,0 +1,40 @@
+{
+ "id": "babybuddy",
+ "name": "Baby Buddy",
+ "vendor": "Baby Buddy",
+ "kind": "app",
+ "category": "Web application",
+ "website": "https://docs.baby-buddy.net/",
+ "implies": [
+  "django",
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "babybuddy:1",
+   "field": "meta:application-name",
+   "match": "^Baby Buddy$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/babybuddy@sha256:e4a6ff421a83eebb4cb3e9f886dcb2c1ba3a9fe0216e355437c2ffd313eb7f0e (image build_version v2.11.0-ls264) run with CSRF_TRUSTED_ORIGINS set, plain GET on loopback: / redirects to /login/?next=/, whose page has <meta name=\"application-name\" content=\"Baby Buddy\"> and <title>Login | Baby Buddy</title>",
+   "examples": [
+    {
+     "value": "Baby Buddy"
+    }
+   ]
+  },
+  {
+   "id": "babybuddy:2",
+   "field": "title",
+   "match": "\\| Baby Buddy$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/babybuddy@sha256:e4a6ff421a83eebb4cb3e9f886dcb2c1ba3a9fe0216e355437c2ffd313eb7f0e (image build_version v2.11.0-ls264) run with CSRF_TRUSTED_ORIGINS set, plain GET on loopback: /login/ has <title>Login | Baby Buddy</title>",
+   "examples": [
+    {
+     "value": "Login | Baby Buddy"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "name": "lab-2026-12-14-ls3-mstream",
+ "source": "Tephra lab 2026-12-14 (ls3): ghcr.io/linuxserver/mstream@sha256:fdf6c61c9f89593827f802c8ded8e53483363893c731a4f71974c7d8d4f6efe5, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted; body cut after </head>",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:26016/",
+  "status": 200,
+  "headers": [
+   [
+    "X-Powered-By",
+    "Express"
+   ],
+   [
+    "Access-Control-Allow-Origin",
+    "*"
+   ],
+   [
+    "Access-Control-Allow-Headers",
+    "Origin, X-Requested-With, Content-Type, Accept"
+   ],
+   [
+    "Accept-Ranges",
+    "bytes"
+   ],
+   [
+    "Cache-Control",
+    "public, max-age=0"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<!doctype html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"utf-8\">\n  <title>mStream Music</title>\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"/>\n\n  <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"assets/fav/apple-touch-icon.png\">\n  <link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"assets/fav/favicon-32x32.png\">\n  <link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"assets/fav/favicon-16x16.png\">\n  <link rel=\"manifest\" href=\"assets/fav/site.webmanifest\">\n  <link rel=\"mask-icon\" href=\"assets/fav/safari-pinned-tab.svg\" color=\"#5bbad5\">\n  <link rel=\"shortcut icon\" href=\"assets/fav/favicon.ico\">\n  <meta name=\"msapplication-TileColor\" content=\"#da532c\">\n  <meta name=\"msapplication-config\" content=\"assets/fav/browserconfig.xml\">\n  <meta name=\"theme-color\" content=\"#ffffff\">\n\n  <script src=\"assets/js/i18n.js\"></script>\n  <script>I18N.loadLanguage(I18N.detectLanguage());</script>\n  <script src=\"assets/js/flags.js\"></script>\n  <script defer src=\"assets/js/lib/cookie.min.js\"></script>\n\n  <!-- Fonts -->\n  <link href=\"assets/fonts/jura.css\" rel=\"stylesheet\">\n  \n  <!-- Style Sheets -->\n  <link rel=\"stylesheet\" href=\"alpha/spa.css\">\n  <link rel=\"stylesheet\" href=\"assets/css/lang-dropdown.css\">\n  <link rel=\"stylesheet\" href=\"assets/css/materialize.css\">\n\n  <!-- JS -->\n  <script defer src=\"alpha/spa.js\"></script>\n  <script defer src=\"assets/js/lang-dropdown.js\"></script>\n  <link rel=\"stylesheet\" href=\"assets/css/waves.css\">\n  <script defer src=\"assets/js/waves.js\"></script>\n\n  <!-- iziToast -->\n  <script src=\"assets/js/lib/izi-toast.js\"></script>\n  <link rel=\"stylesheet\" href=\"assets/css/izi-toast.css\">\n\n  <script defer src=\"alpha/api.js\"></script>\n  <!-- Auto-DJ helpers (pure functions + localStorage state). Loaded\n       before m.js because the Auto-DJ panel + the player both read\n       from window.AUTODJ. No DOM access of its own — safe to load\n       early with `defer`. -->\n  <script defer src=\"alpha/auto-dj.js\"></script>\n  <script defer src=\"alpha/m.js\"></script>\n\n  <script src=\"assets/js/lib/vue2.js\"></script>\n  <!-- Sortable JS -->\n  <script src=\"assets/js/lib/sortable.js\"></script>\n  <!-- https://github.com/SortableJS/Vue.Draggable - v2.14.1 -->\n  <script src=\"assets/js/lib/vue-sortable.js\"></script>\n\n  <!-- Star Rating System -->\n  <script src=\"assets/js/lib/star-rating.js\"></script>\n  <script src=\"assets/js/lib/popper.js\"></script>\n\n  <link rel=\"stylesheet\" href=\"assets/css/spinner.css\">\n\n  <!-- Modal -->\n  <script src=\"assets/js/lib/hyst-modal.js\"></script>\n  <link rel=\"stylesheet\" href=\"assets/css/modal.css\">\n\n  <script src=\"assets/js/mstream.play-session.js\"></script>\n  <script src=\"assets/js/mstream.player.js\"></script>\n\n  <!-- Lazy Loading Polyfill-->\n  <script src=\"assets/js/lib/lazy-load-polyfill.js\"></script>\n  <link rel=\"stylesheet\" href=\"assets/css/lazy-load-polyfill.css\">\n  \n  <script src=\"assets/js/mstream.jukebox.js\"></script>\n  <script defer src=\"assets/js/lib/qr.js\"></script>\n  <script defer src=\"assets/js/quick-connect.js\"></script>\n  \n  <!-- Visualizer. butterchurn and its two preset packs are ~1.65 MB of the\n       boot payload for a feature reached by one click, so t.js injects them\n       on first open instead (VIZ.initPlayer). Do not put them back here. -->\n  <script src=\"assets/js/t.js\"></script>\n\n  <script src=\"assets/js/lib/dropzone.js\"></script>\n</head>"
+ },
+ "require": {
+  "mstream": ""
+ },
+ "extracted": {
+  "header:accept-ranges": [
+   "bytes"
+  ],
+  "header:access-control-allow-headers": [
+   "Origin, X-Requested-With, Content-Type, Accept"
+  ],
+  "header:access-control-allow-origin": [
+   "*"
+  ],
+  "header:cache-control": [
+   "public, max-age=0"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:x-powered-by": [
+   "Express"
+  ],
+  "link": [
+   "assets/fonts/jura.css",
+   "alpha/spa.css",
+   "assets/css/lang-dropdown.css",
+   "assets/css/materialize.css",
+   "assets/css/waves.css",
+   "assets/css/izi-toast.css",
+   "assets/css/spinner.css",
+   "assets/css/modal.css",
+   "assets/css/lazy-load-polyfill.css"
+  ],
+  "meta:msapplication-config": [
+   "assets/fav/browserconfig.xml"
+  ],
+  "meta:msapplication-tilecolor": [
+   "#da532c"
+  ],
+  "meta:theme-color": [
+   "#ffffff"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1.0"
+  ],
+  "script": [
+   "assets/js/i18n.js",
+   "assets/js/flags.js",
+   "assets/js/lib/cookie.min.js",
+   "alpha/spa.js",
+   "assets/js/lang-dropdown.js",
+   "assets/js/waves.js",
+   "assets/js/lib/izi-toast.js",
+   "alpha/api.js",
+   "alpha/auto-dj.js",
+   "alpha/m.js",
+   "assets/js/lib/vue2.js",
+   "assets/js/lib/sortable.js",
+   "assets/js/lib/vue-sortable.js",
+   "assets/js/lib/star-rating.js",
+   "assets/js/lib/popper.js",
+   "assets/js/lib/hyst-modal.js",
+   "assets/js/mstream.play-session.js",
+   "assets/js/mstream.player.js",
+   "assets/js/lib/lazy-load-polyfill.js",
+   "assets/js/mstream.jukebox.js",
+   "assets/js/lib/qr.js",
+   "assets/js/quick-connect.js",
+   "assets/js/t.js",
+   "assets/js/lib/dropzone.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "mStream Music"
+  ],
+  "url": [
+   "http://127.0.0.1:26016/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "express",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:expressjs:express:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:openjsf:express:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "express:1"
+   ]
+  },
+  {
+   "product": "mstream",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "mstream:1"
+   ]
+  },
+  {
+   "product": "nodejs",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:nodejs:node.js:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "popper",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "popper:3"
+   ]
+  }
+ ]
+}

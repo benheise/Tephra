@@ -15,9 +15,15 @@
   {
    "id": "code-server:1",
    "field": "body",
-   "match": "<meta id=\"vscode-workbench-web-configuration\"",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "match": "&quot;codeServerVersion&quot;:&quot;",
+   "confidence": 100,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/code-server@sha256:01c2514e5e1c6f2d63ed1fd98b2f34ca35e29345e95eebaf96b78721e18b3dc4 (image build_version 4.150.0), plain GET on loopback: / redirects to ./?folder=/config/workspace, whose workbench page carries <meta id=\"vscode-workbench-web-configuration\" data-settings=\"{...&quot;productConfiguration&quot;:{&quot;codeServerVersion&quot;:&quot;4.150.0&quot;,&quot;nameShort&quot;:&quot;code-server&quot;,...\">. The bare workbench meta tag this rule matched before is shared with OpenVSCode Server and VS Code's own server",
+   "examples": [
+    {
+     "value": "&quot;productConfiguration&quot;:{&quot;codeServerVersion&quot;:&quot;4.150.0&quot;,&quot;nameShort&quot;:&quot;code-server&quot;"
+    }
+   ]
   },
   {
    "id": "code-server:2",
@@ -25,6 +31,20 @@
    "match": "^code-server$",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "code-server:3",
+   "field": "body",
+   "match": "&quot;codeServerVersion&quot;:&quot;(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)&quot;",
+   "confidence": 100,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/code-server@sha256:01c2514e5e1c6f2d63ed1fd98b2f34ca35e29345e95eebaf96b78721e18b3dc4 (image build_version 4.150.0), plain GET on loopback: the workbench configuration names the version, &quot;codeServerVersion&quot;:&quot;4.150.0&quot;",
+   "examples": [
+    {
+     "value": "&quot;codeServerVersion&quot;:&quot;4.150.0&quot;",
+     "version": "4.150.0"
+    }
+   ]
   }
  ]
 }

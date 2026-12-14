@@ -1,0 +1,28 @@
+{
+ "id": "pwndrop",
+ "name": "pwndrop",
+ "vendor": "Kuba Gretzky",
+ "kind": "app",
+ "category": "File sharing",
+ "website": "https://github.com/kgretzky/pwndrop",
+ "notes": "A self-hosted payload and file drop for red teams. A changed SECRET_PATH hides it.",
+ "rules": [
+  {
+   "id": "pwndrop:1",
+   "field": "path:/pwndrop.header:set-cookie",
+   "match": "^BCWL=[0-9a-f]{64};",
+   "confidence": 90,
+   "probe": {
+    "path": "/pwndrop",
+    "when": "identify"
+   },
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/pwndrop@sha256:9b08482680b00832b743cdb458afe77ecbf2ec2ea02d6c4d3122a987457c9ec1 (image build_version 1.0.1-ls173), plain GET on loopback: / and unknown paths redirect to a decoy URL (its default: a YouTube video); GET /pwndrop, the default SECRET_PATH, sets the cookie BCWL=<64 hex> and redirects to / to open the admin panel",
+   "examples": [
+    {
+     "value": "BCWL=7eb36c623179d1a51ef26aaefa6204fdef61746f0129f4796a0eec39d806661f; Path=/; Expires=Sun, 14 Mar 2027 13:13:51 GMT; HttpOnly"
+    }
+   ]
+  }
+ ]
+}

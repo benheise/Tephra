@@ -1,0 +1,157 @@
+{
+ "name": "lab-2026-12-14-ls4-znc",
+ "source": "Tephra lab 2026-12-14 (ls4): ghcr.io/linuxserver/znc@sha256:c7beec7701f71c1dbb9616db0c59de468d69c4fe1101dc334585e588e0bbc5ce, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27009/",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "ZNC 1.11.0-alpha1 - https://znc.in"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "X-Frame-Options",
+    "SAMEORIGIN"
+   ],
+   [
+    "X-Content-Type-Options",
+    "nosniff"
+   ],
+   [
+    "Referrer-Policy",
+    "no-referrer"
+   ],
+   [
+    "Content-Security-Policy",
+    "script-src 'self' 'nonce-e03ee0f1c37ca2f4dfe52fde8f58996ec706233b5092c58d2c30c80092b114a1'; object-src 'none'; base-uri 'none'"
+   ],
+   [
+    "Cache-Control",
+    "no-store"
+   ],
+   [
+    "Set-Cookie",
+    "6501-SessionId=redacted; HttpOnly; path=/; SameSite=Strict;"
+   ],
+   [
+    "Content-Encoding",
+    "gzip"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<title>ZNC - Web Frontend</title>\n\t\t<link rel=\"shortcut icon\" href=\"/favicon.ico\" type=\"image/x-icon\" />\n\t\t<link rel=\"stylesheet\" type=\"text/css\" href=\"/pub/_default_.css\" />\n\t\t<link rel=\"stylesheet\" type=\"text/css\" href=\"/skinfiles/_default_/global.css\" />\n\t\t<link rel=\"stylesheet\" type=\"text/css\" href=\"/pub/jquery-ui-sortable.1.11.4.min.css\" />\n\t\t<link rel=\"stylesheet\" type=\"text/css\" href=\"/pub/selectize-0.12.1.css\" />\n\t\t<link rel=\"stylesheet\" type=\"text/css\" href=\"/pub/selectize-znc-dark.css\" />\n\n\t\t<script type=\"text/javascript\" src=\"/pub/jquery-3.5.1.min.js\"></script>\n\t\t<script type=\"text/javascript\" src=\"/pub/jquery-ui-sortable.1.11.4.min.js\"></script>\n\t\t<script type=\"text/javascript\" src=\"/pub/selectize-standalone-0.12.1.min.js\"></script>\n\n<style>\na.external {\n\tbackground: url(/skinfiles/_default_/External.png) center right no-repeat;\n\tpadding-right: 13px;\n}\n</style>\t</head>\n\n\t<body>\n\t\t<!-- Wrapper -->\n\t\t<div id=\"wrapper\">\n\t\t\t<!-- Banner -->\n<div id=\"banner_top\"><h1><a href=\"/\">ZNC</a></h1></div>\t\t\t<!-- !Banner -->\n\n\t\t\t<!-- MessageBar -->\n\n\t\t\t<!-- !MessageBar -->\n\n\t\t\t<!-- InfoBar -->\n<div id=\"infobar\">\n\t<span id=\"infobar_ident\">\n\t\t\t<span id=\"logged_in_no\">Not logged in</span>\n\t</span>\n\t\t\t\t<form action=\"/login\" method=\"post\">\n\t\t\t\t\t<div class=\"loginbox\">\n\t\t\t\t\t\t<input type=\"hidden\" name=\"submitted\" value=\"1\" />\n\t\t\t\t\t\t<label for=\"user\">User:</label><input id=\"user\" type=\"text\" name=\"user\" />\n\t\t\t\t\t\t<label for=\"pass\">Pass:</label><input id=\"pass\" type=\"password\" name=\"pass\" />\n\t\t\t\t\t\t<input type=\"submit\" class=\"submit\" value=\"Login\" />\n\t\t\t\t\t</div>\n\t\t\t\t</form>\n</div>\n\t\t\t<!-- !InfoBar -->\n\n\t\t\t<!-- Main -->\n\t\t\t<div id=\"main\">\n\t\t\t\t<!-- Menu -->\n<div id=\"menu\">\n\t<ul class=\"nav\">\n\t\t<li class=\"topitem active\"><a href=\"/\">Home</a></li>\n\n\n\n\t</ul>\n</div>\n\t\t\t\t<!-- !Menu -->\n\n\t\t\t\t<!-- Content -->\n\t\t\t\t<div id=\"content\">\n\n\t\t\t\t\t<!-- BreadCrumbs -->\n\t\t\t\t\t<div id=\"breadcrumb\">\n\t\t\t\t\t\t<a href=\"/\">ZNC</a>\n\t\t\t\t\t</div>\n\t\t\t\t\t<!-- !BreadCrumbs -->\n\n\t\t\t\t\t<div id=\"subpage\">\n\n\n<div class=\"textsection\">\n\n\t<p>Welcome to ZNC's web interface!</p>\n\n\n</div>\n\n\t\t\t\t\t</div>\n\t\t\t\t\t<!-- !SubPage -->\n\t\t\t\t</div>\n\t\t\t\t<!-- !Content -->\n\t\t\t</div>\n\t\t\t<!-- !Main -->\n\n\t\t\t<!-- FooterBar -->\n\t\t\t<div id=\"footerbar\">\n\t\t\t</div>\n\t\t\t<!-- !FooterBar -->\n\t\t</div>\n\t\t<!-- !Wrapper -->\n\n\t\t<!-- LowerBanner -->\n\t\t\t<div id=\"tag\"><p>ZNC 1.11.0-alpha1 - <a href=\"https://znc.in\">https://znc.in</a></p></div>\n\t\t<!-- !LowerBanner -->\n\t</body>\n</html>\n"
+ },
+ "require": {
+  "jquery-ui": "1.11.4",
+  "znc": "1.11.0"
+ },
+ "extracted": {
+  "cookie": [
+   "6501-SessionId"
+  ],
+  "cookie:6501-sessionid": [
+   "redacted"
+  ],
+  "header:cache-control": [
+   "no-store"
+  ],
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-security-policy": [
+   "script-src 'self' 'nonce-e03ee0f1c37ca2f4dfe52fde8f58996ec706233b5092c58d2c30c80092b114a1'; object-src 'none'; base-uri 'none'"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:referrer-policy": [
+   "no-referrer"
+  ],
+  "header:server": [
+   "ZNC 1.11.0-alpha1 - https://znc.in"
+  ],
+  "header:set-cookie": [
+   "6501-SessionId=redacted; HttpOnly; path=/; SameSite=Strict;"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "header:x-frame-options": [
+   "SAMEORIGIN"
+  ],
+  "link": [
+   "/pub/_default_.css",
+   "/skinfiles/_default_/global.css",
+   "/pub/jquery-ui-sortable.1.11.4.min.css",
+   "/pub/selectize-0.12.1.css",
+   "/pub/selectize-znc-dark.css"
+  ],
+  "script": [
+   "/pub/jquery-3.5.1.min.js",
+   "/pub/jquery-ui-sortable.1.11.4.min.js",
+   "/pub/selectize-standalone-0.12.1.min.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "ZNC - Web Frontend"
+  ],
+  "url": [
+   "http://127.0.0.1:27009/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "jquery",
+   "version": "3.5.1",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:3.5.1:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:3",
+    "jquery:5"
+   ]
+  },
+  {
+   "product": "jquery-ui",
+   "version": "1.11.4",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jqueryui:jquery_ui:1.11.4:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery-ui:7"
+   ]
+  },
+  {
+   "product": "znc",
+   "version": "1.11.0",
+   "version_conflict": false,
+   "confidence": 100,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:znc:znc:1.11.0:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "znc:1",
+    "znc:2"
+   ]
+  }
+ ]
+}

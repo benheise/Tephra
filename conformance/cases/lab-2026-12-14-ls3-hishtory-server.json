@@ -1,0 +1,71 @@
+{
+ "name": "lab-2026-12-14-ls3-hishtory-server",
+ "source": "Tephra lab 2026-12-14 (ls3): ghcr.io/linuxserver/hishtory-server@sha256:c5446530416d510fd3450ca69c562a21093572c2cb40b063f001f9e7faa4f99a, plain GET of / on loopback; probe GET /api/v1/download; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:26010/",
+  "status": 404,
+  "headers": [
+   [
+    "Content-Type",
+    "text/plain; charset=utf-8"
+   ],
+   [
+    "X-Content-Type-Options",
+    "nosniff"
+   ]
+  ],
+  "body": "404 page not found\n"
+ },
+ "probes": {
+  "/api/v1/download": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "Content-Type",
+     "text/plain; charset=utf-8"
+    ]
+   ],
+   "body": "{\"linux_amd_64_url\":\"https://github.com/ddworken/hishtory/releases/download/v0.335/hishtory-linux-amd64\",\"linux_amd_64_attestation_url\":\"https://github.com/ddworken/hishtory/releases/download/v0.335/hishtory-linux-amd64.intoto.jsonl\",\"linux_arm_64_url\":\"https://github.com/ddworken/hishtory/releases/download/v0.335/hishtory-linux-arm64\",\"linux_arm_64_attestation_url\":\"https://github.com/ddworken/hishtory/releases/download/v0.335/hishtory-linux-arm64.intoto.jsonl\",\"linux_arm_7_url\":\"https://github.com/ddworken/hishtory/releases/download/v0.335/hishtory-linux-arm\",\"linux_arm_7_attestation_url\":\"https://github.com/ddworken/hishtory/releases/download/v0.335/hishtory-linux-arm.intoto.jsonl\",\"darwin_amd_64_url\":\"https://github.com/ddworken/hishtory/releases/download/v0.335/hishtory-darwin-amd64\",\"darwin_amd_64_unsigned_url\":\"https://github.com/ddworken/hishtory/releases/download/v0.335/hishtory-darwin-amd64-unsigned\",\"darwin_amd_64_attestation_url\":\"https://github.com/ddworken/hishtory/releases/download/v0.335/hishtory-darwin-amd64.intoto.jsonl\",\"darwin_arm_64_url\":\"https://github.com/ddworken/hishtory/releases/download/v0.335/hishtory-darwin-arm64\",\"darwin_arm_64_unsigned_url\":\"https://github.com/ddworken/hishtory/releases/download/v0.335/hishtory-darwin-arm64-unsigned\",\"darwin_arm_64_attestation_url\":\"https://github.com/ddworken/hishtory/releases/download/v0.335/hishtory-darwin-arm64.intoto.jsonl\",\"version\":\"v0.335\"}\n"
+  }
+ },
+ "require": {
+  "hishtory-server": "0.335"
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/plain; charset=utf-8"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "path:/api/v1/download.header:content-type": [
+   "text/plain; charset=utf-8"
+  ],
+  "path:/api/v1/download.status": [
+   "200"
+  ],
+  "status": [
+   "404"
+  ],
+  "url": [
+   "http://127.0.0.1:26010/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "hishtory-server",
+   "version": "0.335",
+   "version_conflict": false,
+   "confidence": 100,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "hishtory-server:1"
+   ]
+  }
+ ]
+}

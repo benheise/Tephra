@@ -1,0 +1,58 @@
+{
+ "name": "lab-2026-12-14-ls3-foldingathome",
+ "source": "Tephra lab 2026-12-14 (ls3): ghcr.io/linuxserver/foldingathome@sha256:d45f0a141c7c5283ca8dc8bb550669100ad7089c1dfe2534ed374832ccbc7301, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted",
+ "notes": "The engines take location from the sensor's redirect chain, not from http, so this 307's Location is also given as an observation.",
+ "options": {},
+ "observation": {
+  "location": [
+   "https://v8-5.foldingathome.org/"
+  ]
+ },
+ "http": {
+  "url": "http://127.0.0.1:26008/",
+  "status": 307,
+  "headers": [
+   [
+    "Location",
+    "https://v8-5.foldingathome.org/"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=UTF-8"
+   ]
+  ],
+  "body": ""
+ },
+ "require": {
+  "foldingathome": ""
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "header:location": [
+   "https://v8-5.foldingathome.org/"
+  ],
+  "status": [
+   "307"
+  ],
+  "url": [
+   "http://127.0.0.1:26008/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "foldingathome",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "foldingathome:1"
+   ]
+  }
+ ]
+}

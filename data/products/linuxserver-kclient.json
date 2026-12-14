@@ -1,0 +1,27 @@
+{
+ "id": "linuxserver-kclient",
+ "name": "KClient",
+ "vendor": "LinuxServer.io",
+ "kind": "app",
+ "category": "Remote access",
+ "website": "https://github.com/linuxserver/kclient",
+ "implies": [
+  "nodejs"
+ ],
+ "notes": "The web client of LinuxServer.io's KasmVNC-based desktop images (KasmVNC streams the desktop behind it). The title is the app's name.",
+ "rules": [
+  {
+   "id": "linuxserver-kclient:1",
+   "field": "link",
+   "match": "(?:^|/)public/css/kclient\\.css$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 5): ghcr.io/linuxserver/series-troxide@sha256:a86c0f9b6500be2596e3fdf12bf3b341f6b842c1b1fc88d44b6ef3362f9b58df (image build_version v0.5.1-ls63), plain GET on loopback: / (port 3000) loads public/css/kclient.css, public/js/pcm-player.js and audio/socket.io/socket.io.js, with the app's name as <title> (Series-Troxie), served with X-Powered-By: Express",
+   "examples": [
+    {
+     "value": "public/css/kclient.css"
+    }
+   ]
+  }
+ ]
+}

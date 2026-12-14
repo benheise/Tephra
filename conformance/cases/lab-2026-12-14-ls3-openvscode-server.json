@@ -1,0 +1,84 @@
+{
+ "name": "lab-2026-12-14-ls3-openvscode-server",
+ "source": "Tephra lab 2026-12-14 (ls3): ghcr.io/linuxserver/openvscode-server@sha256:5eec52a4cdcaa07959c345e3e946de6243a17da4839f87867cc51e55fdf1a130, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:26018/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html"
+   ],
+   [
+    "Content-Security-Policy",
+    "default-src 'self'; img-src 'self' https: data: blob:; media-src 'self'; script-src 'self' 'unsafe-eval'  blob: 'nonce-1nline-m4p' 'sha256-HuyBNEnumn/Bw3njx2R0EXAv9HicWHLQQd9NJ9ruyrk=' 'sha256-YmUQB+S3DoURn2+I7f54HKz5RC0lIh0gMNCdxEUNeos=' 'sha256-yxwQ9j8YGPsfU554CNGiSCW08z5yqDVvuQmssjoPsm8=' 'sha256-2Q+j4hfT09+1+imS46J2YlkCtHWQt0/BE79PXjJ0ZJ8=' 'sha256-/r7rqQ+yrxt57sxLuQ6AMYcy/lUpvAIzHjIJt/OeLWU=' http://127.0.0.1:26018; child-src 'self'; frame-src 'self' https://*.vscode-cdn.net data:; worker-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; connect-src 'self' ws: wss: https:; font-src 'self' blob:; manifest-src 'self';"
+   ]
+  ],
+  "body": "<!-- Copyright (C) Microsoft Corporation. All rights reserved. -->\n<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<script>\n\t\t\tperformance.mark('code/didStartRenderer');\n\t\t</script>\n\t\t<meta charset=\"utf-8\" />\n\n\t\t<!-- Mobile tweaks -->\n\t\t<meta name=\"mobile-web-app-capable\" content=\"yes\" />\n\t\t<meta name=\"apple-mobile-web-app-capable\" content=\"yes\" />\n\t\t<meta name=\"apple-mobile-web-app-title\" content=\"Code\">\n\t\t<link rel=\"apple-touch-icon\" href=\"/stable-072586267e68ece9a47aa43f8c108e0dcbf44622/static/resources/server/code-192.png\" />\n\n\t\t<!-- Disable pinch zooming -->\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no\">\n\n\t\t<!-- Workbench Configuration -->\n\t\t<meta id=\"vscode-workbench-web-configuration\" data-settings=\"{&quot;remoteAuthority&quot;:&quot;127.0.0.1:26018&quot;,&quot;serverBasePath&quot;:&quot;/&quot;,&quot;developmentOptions&quot;:{&quot;logLevel&quot;:3},&quot;enableWorkspaceTrust&quot;:true,&quot;productConfiguration&quot;:{},&quot;callbackRoute&quot;:&quot;/stable-072586267e68ece9a47aa43f8c108e0dcbf44622/callback&quot;}\">\n\n\t\t<!-- Workbench Auth Session -->\n\t\t<meta id=\"vscode-workbench-auth-session\" data-settings=\"\">\n\n\t\t<!-- Workbench Icon/Manifest/CSS -->\n\t\t<link rel=\"icon\" href=\"/stable-072586267e68ece9a47aa43f8c108e0dcbf44622/static/resources/server/favicon.ico\" type=\"image/x-icon\" />\n\t\t<link rel=\"manifest\" href=\"/stable-072586267e68ece9a47aa43f8c108e0dcbf44622/static/resources/server/manifest.json\" crossorigin=\"use-credentials\" />\n\t\t<link rel=\"stylesheet\" href=\"/stable-072586267e68ece9a47aa43f8c108e0dcbf44622/static/out/vs/code/browser/workbench/workbench.css\">\n\n\t</head>\n\n\t<body aria-label=\"\">\n\t</body>\n\n\t<!-- Startup (do not modify order of script tags!) -->\n\t<script>\n\t\tconst baseUrl = new URL('/stable-072586267e68ece9a47aa43f8c108e0dcbf44622/static', window.location.origin).toString();\n\t\tglobalThis._VSCODE_FILE_ROOT = baseUrl + '/out/';\n\t</script>\n\t<script>\n\t\tperformance.mark('code/willLoadWorkbenchMain');\n\t</script>\n\t<!-- always ensure built in english NLS messages -->\n\t<script type=\"module\" src=\"/stable-072586267e68ece9a47aa43f8c108e0dcbf44622/static/out/nls.messages.js\"></script>\n\t<!-- attempt to load NLS messages in case non-english -->\n\t<script type=\"module\" src=\"\"></script>\n\t<script type=\"module\" src=\"/stable-072586267e68ece9a47aa43f8c108e0dcbf44622/static/out/vs/code/browser/workbench/workbench.js\"></script>\n</html>\n"
+ },
+ "require": {
+  "openvscode-server": ""
+ },
+ "extracted": {
+  "header:content-security-policy": [
+   "default-src 'self'; img-src 'self' https: data: blob:; media-src 'self'; script-src 'self' 'unsafe-eval'  blob: 'nonce-1nline-m4p' 'sha256-HuyBNEnumn/Bw3njx2R0EXAv9HicWHLQQd9NJ9ruyrk=' 'sha256-YmUQB+S3DoURn2+I7f54HKz5RC0lIh0gMNCdxEUNeos=' 'sha256-yxwQ9j8YGPsfU554CNGiSCW08z5yqDVvuQmssjoPsm8=' 'sha256-2Q+j4hfT09+1+imS46J2YlkCtHWQt0/BE79PXjJ0ZJ8=' 'sha256-/r7rqQ+yrxt57sxLuQ6AMYcy/lUpvAIzHjIJt/OeLWU=' http://127.0.0.1:26018; child-src 'self'; frame-src 'self' https://*.vscode-cdn.net data:; worker-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; connect-src 'self' ws: wss: https:; font-src 'self' blob:; manifest-src 'self';"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "link": [
+   "/stable-072586267e68ece9a47aa43f8c108e0dcbf44622/static/out/vs/code/browser/workbench/workbench.css"
+  ],
+  "meta:apple-mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:apple-mobile-web-app-title": [
+   "Code"
+  ],
+  "meta:mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no"
+  ],
+  "script": [
+   "/stable-072586267e68ece9a47aa43f8c108e0dcbf44622/static/out/nls.messages.js",
+   "/stable-072586267e68ece9a47aa43f8c108e0dcbf44622/static/out/vs/code/browser/workbench/workbench.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "http://127.0.0.1:26018/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "nodejs",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 75,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:nodejs:node.js:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "openvscode-server",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 75,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "openvscode-server:1"
+   ]
+  }
+ ]
+}

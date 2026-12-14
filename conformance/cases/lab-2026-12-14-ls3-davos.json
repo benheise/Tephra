@@ -1,0 +1,121 @@
+{
+ "name": "lab-2026-12-14-ls3-davos",
+ "source": "Tephra lab 2026-12-14 (ls3): ghcr.io/linuxserver/davos@sha256:3d623a05753ad37db517180a2b397add40984112751aa5aa54e14ba432a1f314, plain GET of /schedules on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:26006/schedules",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html;charset=UTF-8"
+   ],
+   [
+    "Content-Language",
+    "en-US"
+   ]
+  ],
+  "body": "<!doctype html>\n\n<html lang=\"en\">\n\n<head>\n    <meta charset=\"utf-8\" />\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\n    <meta name=\"description\" content=\"An automated FTP client for your home server\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n\n    <title>Schedules</title>\n\n    <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\" />\n\t<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32x32.png\" />\n\t<link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicon-16x16.png\" />\n\t<link rel=\"manifest\" href=\"/manifest.json\" />\n\t<link rel=\"mask-icon\" href=\"/safari-pinned-tab.svg\" color=\"#5bbad5\" />\n\t<meta name=\"theme-color\" content=\"#ffffff\" />\n\n    <link type=\"text/css\" rel=\"stylesheet\" media=\"screen,projection\" href=\"/css/bootstrap.min.css\" />\n    <link type=\"text/css\" rel=\"stylesheet\" media=\"screen\" href=\"/css/davos.css\" />\n\n</head>\n\n<body>\n\n    <div class=\"navbar navbar-default navbar-fixed-top\">\n\t        <div class=\"container\">\n\t            <div class=\"navbar-header\">\n\t                <a class=\"navbar-brand\" href=\"/\">davos<small>v2</small></a>\n\t                <button class=\"navbar-toggle\" type=\"button\" data-toggle=\"collapse\" data-target=\"#navbar-main\">\n\t            <span class=\"icon-bar\"></span>\n\t            <span class=\"icon-bar\"></span>\n\t            <span class=\"icon-bar\"></span>\n\t          </button>\n\t            </div>\n\t            <div class=\"navbar-collapse collapse\" id=\"navbar-main\">\n\t                <ul class=\"nav navbar-nav\">\n\t                    <li class=\"dropdown\">\n\t                        <a class=\"dropdown-toggle\" data-toggle=\"dropdown\" href=\"#\" id=\"scheduling\">Scheduling <span class=\"caret\"></span></a>\n\t                        <ul class=\"dropdown-menu\" aria-labelledby=\"scheduling\">\n\t                            <li><a href=\"/schedules\"><span class=\"glyphicon glyphicon-time\"></span>&nbsp;&nbsp; Schedules</a></li>\n\t                            <li><a href=\"/hosts\"><span class=\"glyphicon glyphicon-cloud\"></span>&nbsp;&nbsp; Hosts</a></li>\n\t                        </ul>\n\t                    </li>\n\t                    <li>\n\t                        <a class=\"dropdown-toggle\" data-toggle=\"dropdown\" href=\"#\" id=\"settings\">Settings <span class=\"caret\"></span></a>\n\t                        <ul class=\"dropdown-menu\" aria-labelledby=\"settings\">\n\t                            <li><a href=\"/schedules/new\"><span class=\"glyphicon glyphicon-plus\"></span>&nbsp;&nbsp; New Schedule</a></li>\n\t                            <li><a href=\"/hosts/new\"><span class=\"glyphicon glyphicon-plus\"></span>&nbsp;&nbsp; New Host</a></li>\n\t                            <li class=\"divider\"></li>\n\t                            <li><a href=\"/settings\"><span class=\"glyphicon glyphicon-cog\"></span>&nbsp;&nbsp; App Settings</a></li>\n\t                        </ul>\n\t                    </li>\n\t\n\t                </ul>\n\t\n\t            </div>\n\t        </div>\n\t    </div>\n    \n\n    <div class=\"container\">\n\n        <div class=\"schedules-section\">\n\n            <div class=\"row\">\n                <div class=\"col-md-12\">\n                    <div class=\"page-header\">\n                        <h2>Schedules</h2>\n                    </div>\n                </div>\n            </div>\n\n            <div class=\"row\">\n                <div class=\"col-md-12\">\n                    <div class=\"well\" id=\"noSchedules\">\n                        No schedules!\n                    </div>\n                </div>\n            </div>\n\n            \n\n        </div>\n\n    </div>\n\n    <script type=\"text/javascript\" src=\"/js/jquery-2.1.4.min.js\"></script>\n    <script type=\"text/javascript\" src=\"/js/bootstrap.min.js\"></script>\n    <script type=\"text/javascript\" src=\"/js/bootstrap-notify.min.js\"></script>\n    <script type=\"text/javascript\" src=\"/js/davos.js\"></script>\n\n    <script>\n        $('body').popover({ container: 'body', selector: '[data-toggle=\"popover\"]', trigger: 'hover' });\n    </script>\n\n</body>\n\n</html>\n"
+ },
+ "require": {
+  "davos": ""
+ },
+ "extracted": {
+  "header:content-language": [
+   "en-US"
+  ],
+  "header:content-type": [
+   "text/html;charset=UTF-8"
+  ],
+  "link": [
+   "/css/bootstrap.min.css",
+   "/css/davos.css"
+  ],
+  "meta:description": [
+   "An automated FTP client for your home server"
+  ],
+  "meta:theme-color": [
+   "#ffffff"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1"
+  ],
+  "meta:x-ua-compatible": [
+   "IE=edge"
+  ],
+  "script": [
+   "/js/jquery-2.1.4.min.js",
+   "/js/bootstrap.min.js",
+   "/js/bootstrap-notify.min.js",
+   "/js/davos.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Schedules"
+  ],
+  "url": [
+   "http://127.0.0.1:26006/schedules"
+  ]
+ },
+ "expect": [
+  {
+   "product": "bootstrap",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "bootstrap:4",
+    "bootstrap:5"
+   ]
+  },
+  {
+   "product": "davos",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "davos:1",
+    "davos:2"
+   ]
+  },
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "jquery",
+   "version": "2.1.4",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:2.1.4:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:3",
+    "jquery:5"
+   ]
+  }
+ ]
+}

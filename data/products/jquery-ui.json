@@ -82,6 +82,20 @@
      "version": "1.13.3"
     }
    ]
+  },
+  {
+   "id": "jquery-ui:7",
+   "field": "link",
+   "match": "(?:^|/)jquery-ui(?:-[a-z]+)?[.-](?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:\\.custom)?(?:\\.min)?\\.css(?:[?#]|$)",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/znc@sha256:c7beec7701f71c1dbb9616db0c59de468d69c4fe1101dc334585e588e0bbc5ce (ZNC 1.11.0-alpha1), / loads /pub/jquery-ui-sortable.1.11.4.min.css, a jQuery UI build (the sortable component) under its versioned name",
+   "examples": [
+    {
+     "value": "/pub/jquery-ui-sortable.1.11.4.min.css",
+     "version": "1.11.4"
+    }
+   ]
   }
  ]
 }

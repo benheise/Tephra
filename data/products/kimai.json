@@ -1,0 +1,43 @@
+{
+ "id": "kimai",
+ "name": "Kimai",
+ "vendor": "Kimai",
+ "kind": "app",
+ "category": "Web application",
+ "cpe": [
+  "cpe:2.3:a:kimai:kimai",
+  "cpe:2.3:a:kimai:kimai_2"
+ ],
+ "website": "https://www.kimai.org/",
+ "implies": [
+  "php"
+ ],
+ "rules": [
+  {
+   "id": "kimai:1",
+   "field": "meta:application-name",
+   "match": "^Kimai$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/kimai@sha256:60c81effcc6ef6c0eb49d902fa6119517b4eeb2d6b677a6e8bfb5f1cbbf5eb1d (image build_version 2.74.0-ls221) run against MariaDB 11.8 on a private network, plain GET on loopback: / redirects to /en/login, whose page has <meta name=\"application-name\" content=\"Kimai\"> and <title>Kimai</title>",
+   "examples": [
+    {
+     "value": "Kimai"
+    }
+   ]
+  },
+  {
+   "id": "kimai:2",
+   "field": "title",
+   "match": "^Kimai$",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/kimai@sha256:60c81effcc6ef6c0eb49d902fa6119517b4eeb2d6b677a6e8bfb5f1cbbf5eb1d (image build_version 2.74.0-ls221) run against MariaDB 11.8 on a private network, plain GET on loopback: /en/login has <title>Kimai</title>",
+   "examples": [
+    {
+     "value": "Kimai"
+    }
+   ]
+  }
+ ]
+}

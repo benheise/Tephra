@@ -1,0 +1,37 @@
+{
+ "id": "oscam",
+ "name": "OSCam",
+ "vendor": "OSCam",
+ "kind": "app",
+ "category": "Media server",
+ "website": "https://git.streamboard.tv/common/oscam",
+ "rules": [
+  {
+   "id": "oscam:1",
+   "field": "title",
+   "match": "^OSCam (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)-[0-9]+$",
+   "confidence": 100,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/oscam@sha256:99e44dcb10fb61d3935678d9c1ad1db04109102e3dc0b2e56cd30b46350e87b1 (image build_version 11991-ls32), plain GET on loopback: the web interface (port 8888) has <title>OSCam 2.26.11-11991</title>, served with Server: webserver/1.0",
+   "examples": [
+    {
+     "value": "OSCam 2.26.11-11991",
+     "version": "2.26.11"
+    }
+   ]
+  },
+  {
+   "id": "oscam:2",
+   "field": "script",
+   "match": "(?:^|/)oscam\\.js\\?v=",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/oscam@sha256:99e44dcb10fb61d3935678d9c1ad1db04109102e3dc0b2e56cd30b46350e87b1 (image build_version 11991-ls32), plain GET on loopback: / loads oscam.js?v=2.26.11-11991 and site.css?v=2.26.11-11991",
+   "examples": [
+    {
+     "value": "oscam.js?v=2.26.11-11991"
+    }
+   ]
+  }
+ ]
+}

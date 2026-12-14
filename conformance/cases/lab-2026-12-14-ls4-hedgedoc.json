@@ -1,0 +1,216 @@
+{
+ "name": "lab-2026-12-14-ls4-hedgedoc",
+ "source": "Tephra lab 2026-12-14 (ls4): ghcr.io/linuxserver/hedgedoc@sha256:ea54232d0a44673a4ebac248083794588326060820bc4bc591a6a119acf3ab3c, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27014/",
+  "status": 200,
+  "headers": [
+   [
+    "X-Powered-By",
+    "Express"
+   ],
+   [
+    "Strict-Transport-Security",
+    "max-age=31536000; includeSubDomains"
+   ],
+   [
+    "Referrer-Policy",
+    "same-origin"
+   ],
+   [
+    "Content-Security-Policy",
+    "default-src 'none';base-uri 'self';connect-src 'self' ws://127.0.0.1 https://vimeo.com/api/v2/video/;font-src 'self';manifest-src 'self';frame-src 'self' https://player.vimeo.com https://www.youtube.com https://gist.github.com *;img-src * data:;script-src http://127.0.0.1/build/ http://127.0.0.1/js/ http://127.0.0.1/config 'unsafe-inline' 'nonce-622cc6fb-d146-438f-909a-18d4bc8eefd6' 'sha256-81acLZNZISnyGYZrSuoYhpzwDTTxi7vC1YM4uNxqWaM=';style-src http://127.0.0.1/build/ http://127.0.0.1/css/ 'unsafe-inline';object-src * *;form-action 'self';media-src *"
+   ],
+   [
+    "HedgeDoc-Version",
+    "1.12.3"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "Set-Cookie",
+    "connect.sid=redacted; Path=/; Expires=Mon, 28 Dec 2026 13:43:16 GMT; HttpOnly; SameSite=Lax"
+   ],
+   [
+    "Vary",
+    "Accept-Encoding"
+   ],
+   [
+    "Content-Encoding",
+    "br"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html>\n\n<head>\n    <meta charset=\"utf-8\">\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, user-scalable=no\">\n<meta name=\"apple-mobile-web-app-capable\" content=\"yes\">\n<meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black\">\n<meta name=\"mobile-web-app-capable\" content=\"yes\">\n<meta name=\"description\" content=\"Ideas grow better together\">\n<meta name=\"keywords\" content=\"Collaborative, Markdown, Notes\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"http://127.0.0.1/icons/apple-touch-icon.png\">\n<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"http://127.0.0.1/icons/favicon-32x32.png\">\n<link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"http://127.0.0.1/icons/favicon-16x16.png\">\n<link rel=\"manifest\" href=\"http://127.0.0.1/icons/site.webmanifest\">\n<link rel=\"mask-icon\" href=\"http://127.0.0.1/icons/safari-pinned-tab.svg\" color=\"#b51f08\">\n<link rel=\"shortcut icon\" href=\"http://127.0.0.1/icons/favicon.ico\">\n<meta name=\"apple-mobile-web-app-title\" content=\"HedgeDoc - Ideas grow better together\">\n<meta name=\"application-name\" content=\"HedgeDoc - Ideas grow better together\">\n<meta name=\"msapplication-TileColor\" content=\"#b51f08\">\n<meta name=\"msapplication-config\" content=\"http://127.0.0.1/icons/browserconfig.xml\">\n<meta name=\"theme-color\" content=\"#b51f08\">\n\n<meta property=\"og:title\" content=\"HedgeDoc - Ideas grow better together\">\n<meta property=\"og:description\" content=\"Ideas grow better together\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:url\" content=\"http://127.0.0.1\">\n<meta property=\"og:image\" content=\"http://127.0.0.1/icons/android-chrome-512x512.png\">\n<meta property=\"og:image:alt\" content=\"HedgeDoc logo\">\n<meta property=\"og:image:type\" content=\"image/png\">\n<base href=\"http://127.0.0.1/\">\n<title>HedgeDoc - Ideas grow better together</title>\n<link href=\"build/font-pack.4362583c9249021b5028.css\" rel=\"stylesheet\"><link href=\"build/3.15c517ea2148f55c8206.css\" rel=\"stylesheet\"><link href=\"build/6.ec6e7d6280fcd73e729d.css\" rel=\"stylesheet\"><link href=\"build/cover-styles-pack.b648f312ee4d780e4818.css\" rel=\"stylesheet\"><link href=\"build/cover.e6dcfddabfc3aa3af727.css\" rel=\"stylesheet\">\n\n</head>\n\n<body>\n    \n    <div class=\"site-wrapper\">\n    <div class=\"site-wrapper-inner\">\n        <div class=\"cover-container\">\n\n            <div class=\"masthead clearfix\">\n                <div class=\"inner\">\n                    <h3 class=\"masthead-brand\"></h3>\n                    <nav>\n                        <ul class=\"nav masthead-nav\">\n                            <li class=\"ui-home active\"><a href=\"#\">Intro</a>\n                            </li>\n                            <li class=\"ui-history\"><a href=\"#\">History</a>\n                            </li>\n                            <div class=\"ui-signin\" style=\"float: right; margin-top: 8px;\">\n                                \n                                <a type=\"button\" href=\"http://127.0.0.1/new\" class=\"btn btn-sm btn-primary\"><i class=\"fa fa-plus\"></i> New guest note</a>\n                                \n                                \n                                <button class=\"btn btn-sm btn-success ui-signin\" data-toggle=\"modal\" data-target=\".signin-modal\">Sign In</button>\n                                \n                            </div>\n                            <div class=\"ui-signout\" style=\"float: right; margin-top: 8px; display: none;\">\n                                \n                                <a type=\"button\" href=\"http://127.0.0.1/new\" class=\"btn btn-sm btn-primary\"><i class=\"fa fa-plus\"></i> New note</a>\n                                \n                                <span class=\"ui-profile dropdown pull-right\">\n                                    <button id=\"profileLabel\" class=\"btn btn-sm btn-link ui-profile-label\" style=\"padding-right: 0;\" data-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\">\n                                        <img class=\"ui-avatar\" width=\"20\" height=\"20\"><span class=\"hidden-xs hidden-sm\">&ensp;<span class=\"ui-name\"></span></span>&ensp;<i class=\"fa fa-caret-down\"></i>\n                                    </button>\n                                    <ul class=\"dropdown-menu\" aria-labelledby=\"profileLabel\">\n                                        <li><a href=\"http://127.0.0.1/features\"><i class=\"fa fa-dot-circle-o fa-fw\"></i> Features</a></li>\n                                        <li><a href=\"http://127.0.0.1/me/export\"><i class=\"fa fa-cloud-download fa-fw\"></i> Export user data</a></li>\n                                        <li><a class=\"ui-delete-user\" data-toggle=\"modal\" data-target=\".delete-user-modal\"><i class=\"fa fa-trash fa-fw\"></i> Delete user</a></li>\n                                        <li><a href=\"http://127.0.0.1/logout\"><i class=\"fa fa-sign-out fa-fw\"></i> Sign Out</a></li>\n                                    </ul>\n                                </span>\n                            </div>\n                        </ul>\n                    </nav>\n                </div>\n            </div>\n\n            <div id=\"home\" class=\"section\">\n                <div class=\"inner cover\">\n                    <h1 class=\"cover-heading\"><img src=\"http://127.0.0.1/banner/banner_vertical_color.svg\" width=\"400\" alt=\"HedgeDoc logo\"></h1>\n                    <p class=\"lead\">\n                        Ideas grow better together\n                    </p>\n                    \n                    \n                    \n                    <span class=\"ui-signin\">\n                        <br>\n                        <a type=\"button\" class=\"btn btn-lg btn-success ui-signin\" data-toggle=\"modal\" data-target=\".signin-modal\" style=\"min-width: 200px;\">Sign In</a>\n                    </span>\n                    <span class=\"ui-or\">or</span>\n                    \n                    <span class=\"ui-signin\">\n                        <a type=\"button\" href=\"http://127.0.0.1/features\" class=\"btn btn-lg btn-primary\" style=\"min-width: 200px;\">Explore all features</a>\n                        <br>\n                        <br>\n                        <img src=\"http://127.0.0.1/screenshot.png\" class=\"screenshot ui-signin\">\n                    </span>\n                    <div class=\"lead row\" style=\"width: 90%; margin: 0 auto;\">\n                        <div class=\"col-md-4 inner\">\n                            <a href=\"http://127.0.0.1/features#Share-Notes\">\n                                <i class=\"fa fa-bolt fa-3x\"></i>\n                                <h4>Real time collaboration</h4>\n                            </a>\n                        </div>\n                        <div class=\"col-md-4 inner\">\n                            <a href=\"http://127.0.0.1/features#MathJax\">\n                                <i class=\"fa fa-bar-chart fa-3x\"></i>\n                                <h4>Works with charts and MathJax</h4>\n                            </a>\n                        </div>\n                        <div class=\"col-md-4 inner\">\n                            <a href=\"http://127.0.0.1/features#Slide-Mode\">\n                                <i class=\"fa fa-tv fa-3x\"></i>\n                                <h4>Supports slide mode</h4>\n                            </a>\n                        </div>\n                    </div>\n                </div>\n            </div>\n\n            <div id=\"history\" class=\"section\" style=\"display:none;\">\n                <div class=\"ui-signin\">\n                    <p>Below is history from this browser</p>\n                </div>\n                <br>\n                <form class=\"form-inline\">\n                    <div class=\"form-group\" style=\"vertical-align: bottom;\">\n                        <input class=\"form-control ui-use-tags\" placeholder=\"Select tags…\" />\n                    </div>\n                    <div class=\"form-group\">\n                        <input class=\"search form-control\" placeholder=\"Search keyword…\" />\n                    </div>\n                    <a href=\"#\" class=\"sort btn btn-default\" data-sort=\"text\" title=\"Sort by title\">\n                    Title\n                    </a>\n                    <a href=\"#\" class=\"sort btn btn-default\" data-sort=\"timestamp\" title=\"Sort by time\">\n                    Time\n                    </a>\n                    <span class=\"hidden-xs hidden-sm\">\n                        <a href=\"#\" class=\"btn btn-default ui-save-history\" title=\"Export history\"><i class=\"fa fa-save\"></i></a>\n                        <span class=\"btn btn-default btn-file ui-open-history\" title=\"Import history\">\n                            <i class=\"fa fa-folder-open-o\"></i><input type=\"file\" />\n                        </span>\n                    <a href=\"#\" class=\"btn btn-default ui-clear-history\" title=\"Clear history\" data-toggle=\"modal\" data-target=\".delete-history-modal\"><i class=\"fa fa-trash-o\"></i></a>\n                    </span>\n                    <a href=\"#\" class=\"btn btn-default ui-refresh-history\" title=\"Refresh history\"><i class=\"fa fa-refresh\"></i></a>\n                </form>\n                <h4 class=\"ui-nohistory\" style=\"display:none;\">\n                    No history\n                </h4>\n                <a href=\"#\" class=\"btn btn-primary ui-import-from-browser\" style=\"display:none;\">Import from browser</a>\n                <ul id=\"history-list\" class=\"list\">\n                </ul>\n                <ul class=\"pagination\"></ul>\n            </div>\n\n            <div class=\"mastfoot\">\n                <div class=\"inner\">\n                    <select class=\"ui-locale\"></select>\n                    <p>\n                        Powered by <a href=\"https://hedgedoc.org\">HedgeDoc</a> | <a href=\"http://127.0.0.1/s/release-notes\" target=\"_blank\" rel=\"noopener\">Releases</a> | <a href=\"https://github.com/hedgedoc/hedgedoc/tree/1.12.3\" target=\"_blank\" rel=\"noopener\">Source Code</a>\n                    </p>\n                    <h6 class=\"social-foot\">\n                        Follow us on <a href=\"https://github.com/hedgedoc/hedgedoc\" target=\"_blank\" rel=\"noopener\"><i class=\"fa fa-github\"></i> GitHub</a>, <a href=\"https://community.hedgedoc.org\" target=\"_blank\" rel=\"noopener\"><i class=\"fa fa-users\" aria-hidden=\"true\"></i> Discourse</a>, <a href=\"https://chat.hedgedoc.org\" target=\"_blank\" rel=\"noopener\"><i class=\"fa fa-comments\"></i> Matrix</a>, <a href=\"https://social.hedgedoc.org/mastodon\" target=\"_blank\" rel=\"noopener\"><i class=\"fa fa-mastodon\"></i> Mastodon</a>, and <a href=\"https://translate.hedgedoc.org\" target=\"_blank\" rel=\"noopener\"><i class=\"fa fa-globe\"></i> POEditor</a>.\n                    </h6>\n                </div>\n            </div>\n        </div>\n    </div>\n</div>\n<!-- delete history modal -->\n<div class=\"modal fade delete-history-modal\" tabindex=\"-1\" role=\"dialog\" aria-labelledby=\"myModalLabel\" aria-hidden=\"true\">\n    <div class=\"modal-dialog modal-sm\">\n        <div class=\"modal-content\">\n            <div class=\"modal-header\">\n                <button type=\"button\" class=\"close\" data-dismiss=\"modal\" aria-label=\"Close\"><span aria-hidden=\"true\">&times;</span>\n                </button>\n                <h4 class=\"modal-title\" id=\"myModalLabel\">Are you sure?</h4>\n            </div>\n            <div class=\"modal-body\">\n                <h5 class=\"ui-delete-history-modal-msg\"></h5>\n                <strong class=\"ui-delete-history-modal-item\"></strong>\n            </div>\n            <div class=\"modal-footer\">\n                <button type=\"button\" class=\"btn btn-default\" data-dismiss=\"modal\">Cancel</button>\n                <button type=\"button\" class=\"btn btn-danger ui-delete-history-modal-confirm\">Yes, do it!</button>\n            </div>\n        </div>\n    </div>\n</div>\n<!-- delete user modal -->\n<div class=\"modal fade delete-user-modal\" tabindex=\"-1\" role=\"dialog\" aria-labelledby=\"myModalLabel\" aria-hidden=\"true\">\n    <div class=\"modal-dialog modal-sm\">\n        <div class=\"modal-content\">\n            <div class=\"modal-header\">\n                <button type=\"button\" class=\"close\" data-dismiss=\"modal\" aria-label=\"Close\"><span aria-hidden=\"true\">&times;</span>\n                </button>\n                <h4 class=\"modal-title\" id=\"myModalLabel\">Are you sure?</h4>\n            </div>\n            <div class=\"modal-body\">\n                <h5 class=\"ui-delete-user-modal-msg\">Do you really want to delete your user account?</h5>\n                <strong class=\"ui-delete-user-modal-item\">This will delete your account, all notes that are owned by you and remove all references to your account from other notes.</strong>\n            </div>\n            <div class=\"modal-footer\">\n                <button type=\"button\" class=\"btn btn-default ui-delete-user-modal-cancel\" data-dismiss=\"modal\">Cancel</button>\n                <a type=\"button\" class=\"btn btn-danger\" href=\"http://127.0.0.1/me/delete/\">Yes, do it!</a>\n            </div>\n        </div>\n    </div>\n</div>\n<!-- signin modal -->\n<div class=\"modal fade signin-modal\" tabindex=\"-1\" role=\"dialog\" aria-labelledby=\"mySmallModalLabel\" aria-hidden=\"true\">\n    <div class=\"modal-dialog modal-sm\">\n        <div class=\"modal-content\">\n            <div class=\"modal-header\">\n                <button type=\"button\" class=\"close\" data-dismiss=\"modal\" aria-label=\"Close\"><span aria-hidden=\"true\">&times;</span>\n                </button>\n                <h4 class=\"modal-title\" id=\"mySmallModalLabel\">Choose method</h4>\n            </div>\n            <div class=\"modal-body\" style=\"text-align: center;\">\n                \n                \n                \n                \n                \n                \n                \n                \n                \n                \n                \n                \n                \n                \n                \n                <h4>Sign in via E-Mail</h4>\n                <form data-toggle=\"validator\" role=\"form\" class=\"form-horizontal\" method=\"post\" enctype=\"application/x-www-form-urlencoded\">\n                    <div class=\"form-group\">\n                        <div class=\"col-sm-12\">\n                            <input type=\"email\" class=\"form-control\" name=\"email\" placeholder=\"E-Mail\" required>\n                            <span class=\"help-block control-label with-errors\" style=\"display: inline;\"></span>\n                        </div>\n                    </div>\n                    <div class=\"form-group\">\n                        <div class=\"col-sm-12\">\n                            <input type=\"password\" class=\"form-control\" name=\"password\" placeholder=\"Password\" required>\n                            <span class=\"help-block control-label with-errors\" style=\"display: inline;\"></span>\n                        </div>\n                    </div>\n                    <div class=\"form-group\">\n                        <div class=\"col-sm-12\">\n                            <button type=\"submit\" class=\"btn btn-primary\" formaction=\"http://127.0.0.1/login\">Sign In</button>\n                            <button type=\"submit\" class=\"btn btn-default\" formaction=\"http://127.0.0.1/register\">Register</button>\n                        </div>\n                    </div>\n                </form>\n                \n            </div>\n        </div>\n    </div>\n</div>\n\n\n    <script src=\"config\"></script><script src=\"build/constrain-object.min.js\"></script><script src=\"build/vendors~common.65d870dcefb764b6955b.js\" defer=\"defer\"></script><script src=\"build/common.d3fb40d39b167a299712.js\" defer=\"defer\"></script><script src=\"build/vendors~cover~cover-pack~index~index-pack~pretty~pretty-pack~slide~slide-pack.9f17fd2e7bbfd96ae42c.js\" defer=\"defer\"></script><script src=\"build/vendors~cover~cover-pack.cda682ee4c2a148cedcb.js\" defer=\"defer\"></script><script src=\"build/cover-pack.f4ba25ea145eb6a15383.js\" defer=\"defer\"></script>\n\n</body>\n\n</html>\n"
+ },
+ "require": {
+  "hedgedoc": "1.12.3"
+ },
+ "extracted": {
+  "cookie": [
+   "connect.sid"
+  ],
+  "cookie:connect.sid": [
+   "redacted"
+  ],
+  "header:content-encoding": [
+   "br"
+  ],
+  "header:content-security-policy": [
+   "default-src 'none';base-uri 'self';connect-src 'self' ws://127.0.0.1 https://vimeo.com/api/v2/video/;font-src 'self';manifest-src 'self';frame-src 'self' https://player.vimeo.com https://www.youtube.com https://gist.github.com *;img-src * data:;script-src http://127.0.0.1/build/ http://127.0.0.1/js/ http://127.0.0.1/config 'unsafe-inline' 'nonce-622cc6fb-d146-438f-909a-18d4bc8eefd6' 'sha256-81acLZNZISnyGYZrSuoYhpzwDTTxi7vC1YM4uNxqWaM=';style-src http://127.0.0.1/build/ http://127.0.0.1/css/ 'unsafe-inline';object-src * *;form-action 'self';media-src *"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:hedgedoc-version": [
+   "1.12.3"
+  ],
+  "header:referrer-policy": [
+   "same-origin"
+  ],
+  "header:set-cookie": [
+   "connect.sid=redacted; Path=/; Expires=Mon, 28 Dec 2026 13:43:16 GMT; HttpOnly; SameSite=Lax"
+  ],
+  "header:strict-transport-security": [
+   "max-age=31536000; includeSubDomains"
+  ],
+  "header:vary": [
+   "Accept-Encoding"
+  ],
+  "header:x-powered-by": [
+   "Express"
+  ],
+  "link": [
+   "build/font-pack.4362583c9249021b5028.css",
+   "build/3.15c517ea2148f55c8206.css",
+   "build/6.ec6e7d6280fcd73e729d.css",
+   "build/cover-styles-pack.b648f312ee4d780e4818.css",
+   "build/cover.e6dcfddabfc3aa3af727.css"
+  ],
+  "meta:apple-mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:apple-mobile-web-app-status-bar-style": [
+   "black"
+  ],
+  "meta:apple-mobile-web-app-title": [
+   "HedgeDoc - Ideas grow better together"
+  ],
+  "meta:application-name": [
+   "HedgeDoc - Ideas grow better together"
+  ],
+  "meta:description": [
+   "Ideas grow better together"
+  ],
+  "meta:keywords": [
+   "Collaborative, Markdown, Notes"
+  ],
+  "meta:mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:msapplication-config": [
+   "http://127.0.0.1/icons/browserconfig.xml"
+  ],
+  "meta:msapplication-tilecolor": [
+   "#b51f08"
+  ],
+  "meta:og:description": [
+   "Ideas grow better together"
+  ],
+  "meta:og:image": [
+   "http://127.0.0.1/icons/android-chrome-512x512.png"
+  ],
+  "meta:og:image:alt": [
+   "HedgeDoc logo"
+  ],
+  "meta:og:image:type": [
+   "image/png"
+  ],
+  "meta:og:title": [
+   "HedgeDoc - Ideas grow better together"
+  ],
+  "meta:og:type": [
+   "website"
+  ],
+  "meta:og:url": [
+   "http://127.0.0.1"
+  ],
+  "meta:theme-color": [
+   "#b51f08"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1.0, user-scalable=no"
+  ],
+  "meta:x-ua-compatible": [
+   "IE=edge"
+  ],
+  "script": [
+   "config",
+   "build/constrain-object.min.js",
+   "build/vendors~common.65d870dcefb764b6955b.js",
+   "build/common.d3fb40d39b167a299712.js",
+   "build/vendors~cover~cover-pack~index~index-pack~pretty~pretty-pack~slide~slide-pack.9f17fd2e7bbfd96ae42c.js",
+   "build/vendors~cover~cover-pack.cda682ee4c2a148cedcb.js",
+   "build/cover-pack.f4ba25ea145eb6a15383.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "HedgeDoc - Ideas grow better together"
+  ],
+  "url": [
+   "http://127.0.0.1:27014/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "express",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:expressjs:express:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:openjsf:express:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "express:1",
+    "express:3"
+   ]
+  },
+  {
+   "product": "hedgedoc",
+   "version": "1.12.3",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:hedgedoc:hedgedoc:1.12.3:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "hedgedoc:1",
+    "hedgedoc:2"
+   ]
+  },
+  {
+   "product": "nodejs",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:nodejs:node.js:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "raneto",
+ "name": "Raneto",
+ "vendor": "Raneto",
+ "kind": "app",
+ "category": "Wiki",
+ "cpe": [
+  "cpe:2.3:a:raneto_project:raneto"
+ ],
+ "website": "https://raneto.com/",
+ "implies": [
+  "nodejs"
+ ],
+ "rules": [
+  {
+   "id": "raneto:1",
+   "field": "link",
+   "match": "^/styles/raneto\\.css$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/raneto@sha256:18129e1b71dcbd049154119e43fe70155c7feb5b6b85ae33d734cd805f853a88 (image build_version 0.18.1-ls218), plain GET on loopback: / loads /styles/raneto.css; its title is the configurable site title, Raneto Docs by default",
+   "examples": [
+    {
+     "value": "/styles/raneto.css"
+    }
+   ]
+  }
+ ]
+}

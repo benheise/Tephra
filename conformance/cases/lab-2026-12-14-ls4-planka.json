@@ -1,0 +1,100 @@
+{
+ "name": "lab-2026-12-14-ls4-planka",
+ "source": "Tephra lab 2026-12-14 (ls4): ghcr.io/linuxserver/planka@sha256:b076e9dd9d43a7839e28c635f086c7eba3f833df881067406d69c4569ee00291, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27017/",
+  "status": 200,
+  "headers": [
+   [
+    "Cache-Control",
+    "public, max-age=0, must-revalidate"
+   ],
+   [
+    "X-Exit",
+    "success"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "Vary",
+    "Accept-Encoding"
+   ]
+  ],
+  "body": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\" />\n    <meta name=\"theme-color\" content=\"#000000\" />\n    <meta name=\"description\" content=\"PLANKA is the kanban-style project mastering tool for everyone\" />\n    <title>PLANKA</title>\n    <link rel=\"icon\" href=\"/favicon.ico\" />\n    <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n    <link rel=\"manifest\" href=\"/manifest.json\" />\n    <script type=\"module\" crossorigin src=\"/assets/index-CaiwBWdb.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-CE-vNk-g.css\">\n    <script>window.BASE_PATH = '';</script>\n  </head>\n  <body id=\"app\"></body>\n    <noscript>You need to enable JavaScript to run this app.</noscript>\n    <div id=\"root\"></div>\n  </body>\n</html>\n"
+ },
+ "require": {
+  "planka": ""
+ },
+ "extracted": {
+  "header:cache-control": [
+   "public, max-age=0, must-revalidate"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:vary": [
+   "Accept-Encoding"
+  ],
+  "header:x-exit": [
+   "success"
+  ],
+  "link": [
+   "/assets/index-CE-vNk-g.css"
+  ],
+  "meta:description": [
+   "PLANKA is the kanban-style project mastering tool for everyone"
+  ],
+  "meta:theme-color": [
+   "#000000"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1, user-scalable=no"
+  ],
+  "script": [
+   "/assets/index-CaiwBWdb.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "PLANKA"
+  ],
+  "url": [
+   "http://127.0.0.1:27017/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "nodejs",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:nodejs:node.js:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "planka",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:planka:planka:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "planka:1",
+    "planka:2"
+   ]
+  }
+ ]
+}

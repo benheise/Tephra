@@ -1,0 +1,79 @@
+{
+ "name": "lab-2026-12-14-ls4-resilio-sync",
+ "source": "Tephra lab 2026-12-14 (ls4): ghcr.io/linuxserver/resilio-sync@sha256:d08969dc90b2f9cae9c0d618f60213387ac55105b8d872ef65170e993f2b07be, plain GET of /gui/ on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27003/gui/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<title>Sync</title>\n\t\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n\t\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"/>\n\t\t<link rel=\"shortcut icon\" href=\"favicon.ico?v=2\" />\n\n\t\t<script type=\"text/javascript\" src=\"locales/en.2025-10-28.js\"></script>\n\t\t<script type=\"text/javascript\" src=\"js/app.2025-10-28.js\"></script>\n\n\t\t<link rel=\"icon\" type=\"image/png\" href=\"favicon.ico\" />\n\t\t<link href=\"css/bootstrap.2025-10-28.css\" rel=\"stylesheet\" type=\"text/css\" />\n\t\t<link href=\"css/combined.2025-10-28-1.css\" rel=\"stylesheet\" type=\"text/css\" />\n\t\t<link href=\"css/combined.2025-10-28-2.css\" rel=\"stylesheet\" type=\"text/css\" />\n\t</head>\n\n\t<body>\n\t\t<div class=\"core-loading-animation\">\n\t\t\t<div class=\"icon-container\">\n\t\t\t\t<span class=\"mycon mycon-core-loading\"></span>\n\t\t\t</div>\n\t\t\t<div class=\"loading-state\">\n\t\t\t\t<span id=\"app-loading-text\"></span>\n\t\t\t</div>\n\t\t</div>\n\n\t\t<div id=\"noload\" style=\"position:fixed; top:0px; height:100%; left:0px; width:100%; background:white; padding:40px; z-index: 9999;\">\n\t\t\t<br>\n\t\t\t<div>\n\t\t\t\tYour system was unable to load Resilio Sync properly.\n\t\t\t\tFor information on how to fix this issue, please see the\n\t\t\t\t<a href=\"https://helpfiles.resilio.com/helpcenter1\">Sync Knowledge Base</a>.\n\t\t\t</div>\n\t\t\t<br>\n\t\t\t<div id=\"user-agent-text\"></div>\n\t\t\t<br>\n\t\t\t<input type=\"button\" onClick=\"history.go(0)\" value=\"Reload\">\n\t\t\t<br><br>\n\t\t</div>\n\t\t<script language=\"javascript\" type=\"text/javascript\">\n\t\t\tdocument.getElementById('user-agent-text').innerHTML = navigator.userAgent;\n\t\t</script>\n\n\t\t<div id=\"browser-container\">\n\t\t\t<div id=\"main-container\">\n\t\t\t\t<div id=\"logo-container\">\n\t\t\t\t\t<img id=\"logo-image\" src=\"images/logo.png\">\n\t\t\t\t</div>\n\t\t\t\t<div id=\"center-container\">\n\t\t\t\t\t<div class=\"textmain\">\n\t\t\t\t\t\tSync does not support your web browser.\n\t\t\t\t\t</div>\n\t\t\t\t\t<div class=\"text\">\n\t\t\t\t\t\tFor your security, please use a current version of Chrome or Firefox.\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t</body>\n</html>\n"
+ },
+ "require": {
+  "bootstrap": "",
+  "resilio-sync": ""
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html"
+  ],
+  "link": [
+   "css/bootstrap.2025-10-28.css",
+   "css/combined.2025-10-28-1.css",
+   "css/combined.2025-10-28-2.css"
+  ],
+  "meta:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "meta:x-ua-compatible": [
+   "IE=edge"
+  ],
+  "script": [
+   "locales/en.2025-10-28.js",
+   "js/app.2025-10-28.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Sync"
+  ],
+  "url": [
+   "http://127.0.0.1:27003/gui/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "bootstrap",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 80,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "bootstrap:9"
+   ]
+  },
+  {
+   "product": "resilio-sync",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "resilio-sync:1"
+   ]
+  }
+ ]
+}

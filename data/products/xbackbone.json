@@ -1,0 +1,39 @@
+{
+ "id": "xbackbone",
+ "name": "XBackBone",
+ "vendor": "XBackBone",
+ "kind": "app",
+ "category": "File sharing",
+ "website": "https://xbackbone.app/",
+ "implies": [
+  "php"
+ ],
+ "rules": [
+  {
+   "id": "xbackbone:1",
+   "field": "cookie",
+   "match": "^xbackbone_session$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/xbackbone@sha256:f5ecf1afd8cd35d892d6b0dcf0cc33ba4ee0055aa36df24f434273b830ce6cd1 (image build_version 3.8.2-ls254), plain GET on loopback: / redirects to ./install/ before setup and sets the cookie xbackbone_session",
+   "examples": [
+    {
+     "value": "xbackbone_session"
+    }
+   ]
+  },
+  {
+   "id": "xbackbone:2",
+   "field": "title",
+   "match": "^XBackBone(?: |$)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/xbackbone@sha256:f5ecf1afd8cd35d892d6b0dcf0cc33ba4ee0055aa36df24f434273b830ce6cd1 (image build_version 3.8.2-ls254), plain GET on loopback: /install/ has <title>XBackBone Installer</title>",
+   "examples": [
+    {
+     "value": "XBackBone Installer"
+    }
+   ]
+  }
+ ]
+}

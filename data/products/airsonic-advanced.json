@@ -1,0 +1,47 @@
+{
+ "id": "airsonic-advanced",
+ "name": "Airsonic-Advanced",
+ "vendor": "Airsonic-Advanced",
+ "kind": "app",
+ "category": "Media server",
+ "website": "https://github.com/airsonic-advanced/airsonic-advanced",
+ "implies": [
+  "java"
+ ],
+ "notes": "A fork of Airsonic; no CPE of its own (airsonic_project:airsonic is the original).",
+ "rules": [
+  {
+   "id": "airsonic-advanced:1",
+   "field": "path:/login.body",
+   "match": "<title>Airsonic</title>",
+   "confidence": 90,
+   "probe": {
+    "path": "/login",
+    "when": "identify",
+    "ports_hint": [
+     4040
+    ]
+   },
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/airsonic-advanced@sha256:05ab3464406da71d377a8aef10a509022becbde3f6da1efece5f73bcb8ba3fc4 (image build_version 11.1.4-ls201), plain GET on loopback: / answers 401 with WWW-Authenticate: Basic realm=\"Realm\" (Spring Security's default); /login is the login page with <title>Airsonic</title> and <meta name=\"description\" content=\"Airsonic: A free, web-based media streamer, ...\">",
+   "examples": [
+    {
+     "value": "<title>Airsonic</title>"
+    }
+   ]
+  },
+  {
+   "id": "airsonic-advanced:2",
+   "field": "meta:description",
+   "match": "^Airsonic: A free, web-based media streamer",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/airsonic-advanced@sha256:05ab3464406da71d377a8aef10a509022becbde3f6da1efece5f73bcb8ba3fc4 (image build_version 11.1.4-ls201), plain GET on loopback: /login has <meta name=\"description\" content=\"Airsonic: A free, web-based media streamer, ...\">",
+   "examples": [
+    {
+     "value": "Airsonic: A free, web-based media streamer, providing ubiquitous access to your music."
+    }
+   ]
+  }
+ ]
+}

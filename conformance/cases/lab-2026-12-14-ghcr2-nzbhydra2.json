@@ -1,0 +1,148 @@
+{
+ "name": "lab-2026-12-14-ghcr2-nzbhydra2",
+ "source": "Tephra lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/nzbhydra2@sha256:fdaac2f6d2fc11e3d57da1200fd785433157d0678f120950522d4b0de66b4f24, plain GET of / on loopback; cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:25013/",
+  "status": 200,
+  "headers": [
+   [
+    "Set-Cookie",
+    "HYDRA-XSRF-TOKEN=redacted; Path=/"
+   ],
+   [
+    "Set-Cookie",
+    "JSESSIONID=redacted; Expires=Mon, 04 Jan 2027 00:59:38 GMT; Max-Age=1800000; Path=/; HttpOnly"
+   ],
+   [
+    "X-Content-Type-Options",
+    "nosniff"
+   ],
+   [
+    "X-XSS-Protection",
+    "0"
+   ],
+   [
+    "Cache-Control",
+    "no-cache, no-store, max-age=0, must-revalidate"
+   ],
+   [
+    "Pragma",
+    "no-cache"
+   ],
+   [
+    "vary",
+    "accept-encoding"
+   ],
+   [
+    "Content-Encoding",
+    "gzip"
+   ],
+   [
+    "Content-Type",
+    "text/html;charset=UTF-8"
+   ],
+   [
+    "Content-Language",
+    "en-US"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html>\n    <head>\n        <title>NZBHydra 2</title>\n        <base href=\"/\" />\n        <meta name=\"robots\" content=\"noindex\" />\n        <meta name=\"referrer\" content=\"no-referrer\" />\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n        <link rel=\"shortcut icon\" type=\"image/x-icon\" href=\"static/img/favicon.ico\" />\n        <link rel=\"icon\" href=\"static/img/favicon.svg\" sizes=\"any\" type=\"image/svg+xml\">\n        <link rel=\"icon\" type=\"image/png\" href=\"static/img/favicon32.png\" sizes=\"32x32\">\n        <link rel=\"icon\" type=\"image/png\" href=\"static/img/favicon48.png\" sizes=\"48x48\">\n        <link rel=\"icon\" type=\"image/png\" href=\"static/img/favicon96.png\" sizes=\"96x96\">\n        <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"static/img/favicon180.png\">\n        <link rel=\"stylesheet\" href=\"static/react/assets/index.css\" />\n        <meta charset=\"utf-8\" />\n    </head>\n    <body>\n        <div id=\"root\"></div>\n        <script>\n            window.__NZBHYDRA_BOOTSTRAP__ = {\"username\":null,\"authType\":\"NONE\",\"showLogout\":true,\"maySeeSearch\":true,\"adminRestricted\":false,\"statsRestricted\":false,\"maySeeStats\":true,\"searchRestricted\":false,\"maySeeDetailsDl\":true,\"maySeeAdmin\":true,\"authConfigured\":false,\"showIndexerSelection\":true,\"safeConfig\":{\"categoriesConfig\":{\"enableCategorySizes\":true,\"categories\":[{\"mayBeSelected\":true,\"name\":\"All\",\"searchType\":\"SEARCH\",\"ignoreResultsFrom\":\"NONE\",\"preselect\":false,\"maxSizePreset\":null,\"minSizePreset\":null},{\"mayBeSelected\":true,\"name\":\"Anime\",\"searchType\":\"SEARCH\",\"ignoreResultsFrom\":\"NONE\",\"preselect\":true,\"maxSizePreset\":3000,\"minSizePreset\":50},{\"mayBeSelected\":true,\"name\":\"Audio\",\"searchType\":\"MUSIC\",\"ignoreResultsFrom\":\"NONE\",\"preselect\":true,\"maxSizePreset\":2000,\"minSizePreset\":1},{\"mayBeSelected\":true,\"name\":\"Audiobook\",\"searchType\":\"MUSIC\",\"ignoreResultsFrom\":\"NONE\",\"preselect\":true,\"maxSizePreset\":1000,\"minSizePreset\":50},{\"mayBeSelected\":true,\"name\":\"Comic\",\"searchType\":\"SEARCH\",\"ignoreResultsFrom\":\"NONE\",\"preselect\":true,\"maxSizePreset\":250,\"minSizePreset\":1},{\"mayBeSelected\":true,\"name\":\"Console\",\"searchType\":\"SEARCH\",\"ignoreResultsFrom\":\"NONE\",\"preselect\":true,\"maxSizePreset\":40000,\"minSizePreset\":100},{\"mayBeSelected\":true,\"name\":\"Ebook\",\"searchType\":\"BOOK\",\"ignoreResultsFrom\":\"NONE\",\"preselect\":true,\"maxSizePreset\":100,\"minSizePreset\":null},{\"mayBeSelected\":true,\"name\":\"FLAC\",\"searchType\":\"MUSIC\",\"ignoreResultsFrom\":\"NONE\",\"preselect\":true,\"maxSizePreset\":2000,\"minSizePreset\":10},{\"mayBeSelected\":true,\"name\":\"MP3\",\"searchType\":\"MUSIC\",\"ignoreResultsFrom\":\"NONE\",\"preselect\":true,\"maxSizePreset\":500,\"minSizePreset\":1},{\"mayBeSelected\":true,\"name\":\"Movies\",\"searchType\":\"MOVIE\",\"ignoreResultsFrom\":\"NONE\",\"preselect\":true,\"maxSizePreset\":20000,\"minSizePreset\":500},{\"mayBeSelected\":true,\"name\":\"Movies HD\",\"searchType\":\"MOVIE\",\"ignoreResultsFrom\":\"NONE\",\"preselect\":true,\"maxSizePreset\":90000,\"minSizePreset\":3000},{\"mayBeSelected\":true,\"name\":\"Movies SD\",\"searchType\":\"MOVIE\",\"ignoreResultsFrom\":\"NONE\",\"preselect\":true,\"maxSizePreset\":3000,\"minSizePreset\":500},{\"mayBeSelected\":true,\"name\":\"PC\",\"searchType\":\"SEARCH\",\"ignoreResultsFrom\":\"NONE\",\"preselect\":true,\"maxSizePreset\":50000,\"minSizePreset\":100},{\"mayBeSelected\":true,\"name\":\"TV\",\"searchType\":\"TVSEARCH\",\"ignoreResultsFrom\":\"NONE\",\"preselect\":true,\"maxSizePreset\":5000,\"minSizePreset\":50},{\"mayBeSelected\":true,\"name\":\"TV HD\",\"searchType\":\"TVSEARCH\",\"ignoreResultsFrom\":\"NONE\",\"preselect\":true,\"maxSizePreset\":12000,\"minSizePreset\":300},{\"mayBeSelected\":true,\"name\":\"TV SD\",\"searchType\":\"TVSEARCH\",\"ignoreResultsFrom\":\"NONE\",\"preselect\":true,\"maxSizePreset\":1000,\"minSizePreset\":50},{\"mayBeSelected\":true,\"name\":\"XXX\",\"searchType\":\"SEARCH\",\"ignoreResultsFrom\":\"NONE\",\"preselect\":true,\"maxSizePreset\":10000,\"minSizePreset\":100}],\"defaultCategory\":\"All\"},\"authType\":\"NONE\",\"dereferer\":\"\",\"searching\":{\"ignoreTemporarilyDisabled\":false,\"coverSize\":128,\"maxAge\":null,\"showQuickFilterButtons\":true,\"alwaysShowQuickFilterButtons\":false,\"customQuickFilterButtons\":[\"Source:CAM \\/ TS=\\/cam|ts\\/\",\"Source:TV=hdtv\",\"Source:WEB=\\/webrip|web-dl|webdl\\/\",\"Source:DVD=dvd\",\"Source:Blu-Ray=\\/bluray|blu-ray\\/\",\"Resolution:480p=480p\",\"Resolution:720p=720p\",\"Resolution:1080p=1080p\",\"Resolution:2160p=2160p\",\"Other:3D=3d\",\"Other:x265=x265\",\"Other:HEVC=hevc\"],\"preselectQuickFilterButtons\":[],\"showQualityIndicator\":false,\"languagesToDisplay\":[]},\"downloading\":{\"saveTorrentsTo\":null,\"saveNzbsTo\":null,\"sendMagnetLinks\":true,\"downloaders\":[],\"showDownloaderStatus\":true,\"primaryDownloader\":null,\"fileDownloadAccessType\":\"PROXY\"},\"logging\":{\"historyUserInfoType\":\"NONE\"},\"notificationConfig\":{\"displayNotifications\":true,\"displayNotificationsMax\":5},\"emby\":{\"embyBaseUrl\":null,\"embyApiKeySet\":false},\"showNews\":true,\"keepHistory\":true,\"disableTour\":false,\"indexerSelectionAsCheckboxes\":false,\"showIndexerGroupsSeparately\":false,\"resultsPageSize\":null,\"indexers\":[]},\"baseUrl\":\"\\/\",\"serverTimeZone\":\"Etc\\/UTC\",\"userPreferences\":{}};\n        </script>\n        <script type=\"module\" src=\"static/react/assets/index.js\"></script>\n    </body>\n</html>\n"
+ },
+ "require": {
+  "nzbhydra2": ""
+ },
+ "extracted": {
+  "cookie": [
+   "HYDRA-XSRF-TOKEN",
+   "JSESSIONID"
+  ],
+  "cookie:hydra-xsrf-token": [
+   "redacted"
+  ],
+  "cookie:jsessionid": [
+   "redacted"
+  ],
+  "header:cache-control": [
+   "no-cache, no-store, max-age=0, must-revalidate"
+  ],
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-language": [
+   "en-US"
+  ],
+  "header:content-type": [
+   "text/html;charset=UTF-8"
+  ],
+  "header:pragma": [
+   "no-cache"
+  ],
+  "header:set-cookie": [
+   "HYDRA-XSRF-TOKEN=redacted; Path=/",
+   "JSESSIONID=redacted; Expires=Mon, 04 Jan 2027 00:59:38 GMT; Max-Age=1800000; Path=/; HttpOnly"
+  ],
+  "header:vary": [
+   "accept-encoding"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "header:x-xss-protection": [
+   "0"
+  ],
+  "link": [
+   "static/react/assets/index.css"
+  ],
+  "meta:referrer": [
+   "no-referrer"
+  ],
+  "meta:robots": [
+   "noindex"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1.0"
+  ],
+  "script": [
+   "static/react/assets/index.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "NZBHydra 2"
+  ],
+  "url": [
+   "http://127.0.0.1:25013/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 70,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "java:1"
+   ]
+  },
+  {
+   "product": "nzbhydra2",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nzbhydra2:1",
+    "nzbhydra2:2"
+   ]
+  }
+ ]
+}

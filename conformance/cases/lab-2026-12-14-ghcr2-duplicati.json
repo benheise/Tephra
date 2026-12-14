@@ -1,0 +1,108 @@
+{
+ "name": "lab-2026-12-14-ghcr2-duplicati",
+ "source": "Tephra lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/duplicati@sha256:4063a173afad8fbc05c0806ceb1e9bbb6d28aeb70c582f284cc3589a7d6921a9, plain GET of / on loopback; cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:25018/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html"
+   ],
+   [
+    "Server",
+    "Kestrel"
+   ],
+   [
+    "Accept-Ranges",
+    "bytes"
+   ],
+   [
+    "Cache-Control",
+    "no-store, must-revalidate, no-cache"
+   ]
+  ],
+  "body": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=9\" />\n<title>Backup</title>\n\n<script type=\"text/javascript\">\n    function parseCookies(){\n\n        var cookiestrings = document.cookie.split('; ');\n        var cookies = {};\n\n        for(var i=cookiestrings.length-1; i>=0; i--){\n           var parts = cookiestrings[i].split('=');\n           cookies[parts[0]] = parts[1];\n        }\n\n        return cookies;\n    }\n\n    function setCookieAndRun(theme) {\n        var d = new Date();\n        d.setTime(d.getTime() + (90*24*60*60*1000));\n\n        document.cookie = 'default-client=' + theme  + '; expires=' + d.toUTCString() + '; path=/';\n\n        // Make an absolute path redirect, as relative redirects break if the port is non-standard\n        var path = window.location.pathname;\n        \n        if (path.lastIndexOf('.html') !== -1 && path.lastIndexOf('.html') == path.length - '.html'.length)\n            path = path.substr(0, path.lastIndexOf('/'));\n        \n        if (path.lastIndexOf('/') + 1 != path.length)\n            path = path + '/';\n\n        path += theme +'/index.html';\n        window.location.replace(path);\n    }\n\n    var theme = parseCookies()['default-client'];\n    if ((theme || '').trim().length == 0)\n        theme = 'ngclient';\n    \n    setCookieAndRun(theme); // Refresh\n\n</script>\n\n    <script type=\"text/javascript\" src=\"oem/root/index/oem.js?v=2.4.1.2\" ></script>\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"oem/root/index/oem.css?v=2.4.1.2\" />\n\n</head>\n\n<body>\n<noscript>\n    <p>Duplicati web UI relies on JavaScript</p>\n    <p>Please enable scripting on this page or turn off script blockers in your browser.</p>\n</noscript>\n\n</body>\n</html>\n"
+ },
+ "require": {
+  "duplicati": "2.4.1.2"
+ },
+ "extracted": {
+  "header:accept-ranges": [
+   "bytes"
+  ],
+  "header:cache-control": [
+   "no-store, must-revalidate, no-cache"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:server": [
+   "Kestrel"
+  ],
+  "link": [
+   "oem/root/index/oem.css?v=2.4.1.2"
+  ],
+  "meta:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "meta:x-ua-compatible": [
+   "IE=9"
+  ],
+  "script": [
+   "oem/root/index/oem.js?v=2.4.1.2"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Backup"
+  ],
+  "url": [
+   "http://127.0.0.1:25018/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "aspnet-core",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:microsoft:asp.net_core:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "duplicati",
+   "version": "2.4.1.2",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "duplicati:1"
+   ]
+  },
+  {
+   "product": "kestrel",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "kestrel:1",
+    "kestrel:2"
+   ]
+  }
+ ]
+}

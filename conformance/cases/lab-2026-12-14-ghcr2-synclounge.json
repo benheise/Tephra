@@ -1,0 +1,136 @@
+{
+ "name": "lab-2026-12-14-ghcr2-synclounge",
+ "source": "Tephra lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/synclounge@sha256:5040e010487f9d4f6637c92334630c14a2872dcc590b8cb737a801f3bff9d4af, plain GET of / on loopback; cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:25010/",
+  "status": 200,
+  "headers": [
+   [
+    "X-Powered-By",
+    "Express"
+   ],
+   [
+    "Access-Control-Allow-Origin",
+    "*"
+   ],
+   [
+    "Accept-Ranges",
+    "bytes"
+   ],
+   [
+    "Cache-Control",
+    "public, max-age=0"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=UTF-8"
+   ]
+  ],
+  "body": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><link rel=\"icon\" href=\"favicon.png\"/><title>SyncLounge</title><link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css?family=Roboto:100,300,400,500,700,900\"/><link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css?family=Material+Icons\"/><script defer=\"defer\" src=\"https://www.gstatic.com/cv/js/sender/v1/cast_sender.js\"></script><script defer=\"defer\" src=\"js/chunk-vendors.dd1729ba.js\" integrity=\"sha384-8huf1itx+dewUHCNNm2eXAzUD6rqQTJXS7D5P6GZ9NZ6AlDX+SZaSVRpZ+dsPvUG\"></script><script defer=\"defer\" src=\"js/app.8eb8818e.js\" integrity=\"sha384-MVW3FCL+Hkhi9VK+bC1iN31f/ALKbT+vBQtpCXfzb5Qhn7Iwuc+zccda4TOTsHaQ\"></script><link href=\"css/chunk-vendors.023f66df.css\" rel=\"stylesheet\" integrity=\"sha384-2Vh39Onb2zHLijTYUFRUphO59IOrzWybEKc0fUzLe0yNvabzFoprC/GTSjMA2cUW\"><link href=\"css/app.8ee2c882.css\" rel=\"stylesheet\" integrity=\"sha384-qubPtPZZgaYnrbQCCHsIQiHL0cKMXmw+Eg18SdQmJB26o7rxKG+vvfY7CqTYLAqX\"></head><body><noscript><strong>We're sorry but SyncLounge doesn't work properly without JavaScript enabled. Please enable it to continue.</strong></noscript><div id=\"app\"></div></body></html>"
+ },
+ "require": {
+  "synclounge": ""
+ },
+ "extracted": {
+  "header:accept-ranges": [
+   "bytes"
+  ],
+  "header:access-control-allow-origin": [
+   "*"
+  ],
+  "header:cache-control": [
+   "public, max-age=0"
+  ],
+  "header:content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "header:x-powered-by": [
+   "Express"
+  ],
+  "link": [
+   "https://fonts.googleapis.com/css?family=Roboto:100,300,400,500,700,900",
+   "https://fonts.googleapis.com/css?family=Material+Icons",
+   "css/chunk-vendors.023f66df.css",
+   "css/app.8ee2c882.css"
+  ],
+  "meta:viewport": [
+   "width=device-width,initial-scale=1"
+  ],
+  "meta:x-ua-compatible": [
+   "IE=edge"
+  ],
+  "script": [
+   "https://www.gstatic.com/cv/js/sender/v1/cast_sender.js",
+   "js/chunk-vendors.dd1729ba.js",
+   "js/app.8eb8818e.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "SyncLounge"
+  ],
+  "url": [
+   "http://127.0.0.1:25010/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "express",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:expressjs:express:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:openjsf:express:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "express:1"
+   ]
+  },
+  {
+   "product": "google-fonts",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "google-fonts:1"
+   ]
+  },
+  {
+   "product": "nodejs",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:nodejs:node.js:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "synclounge",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "synclounge:1",
+    "synclounge:2"
+   ]
+  }
+ ]
+}

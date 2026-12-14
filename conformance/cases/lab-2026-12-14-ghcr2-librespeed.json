@@ -1,0 +1,96 @@
+{
+ "name": "lab-2026-12-14-ghcr2-librespeed",
+ "source": "Tephra lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/librespeed@sha256:6ff77dd4cc8cacc098fee686fcf3aeeb73fac5a701d51a0e992ff55e23f626fb, plain GET of / on loopback; cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:25003/",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "nginx"
+   ],
+   [
+    "Content-Type",
+    "text/html"
+   ],
+   [
+    "Strict-Transport-Security",
+    "max-age=63072000"
+   ],
+   [
+    "Accept-Ranges",
+    "bytes"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html>\n\n<head>\n    <link rel=\"shortcut icon\" href=\"favicon.ico\">\n    <link rel=\"manifest\" href=\"manifest.webmanifest\">\n    <link rel=\"apple-touch-icon\" href=\"images/icon-192.png\">\n    <meta name=\"theme-color\" content=\"#000000\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no, user-scalable=no\" />\n    <meta charset=\"UTF-8\" />\n    <script type=\"text/javascript\" src=\"design-switch.js\"></script>\n    <title>LibreSpeed</title>\n</head>\n\n<body>\n    <p>Loading...</p>\n</body>\n\n</html>"
+ },
+ "require": {
+  "librespeed": ""
+ },
+ "extracted": {
+  "header:accept-ranges": [
+   "bytes"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:server": [
+   "nginx"
+  ],
+  "header:strict-transport-security": [
+   "max-age=63072000"
+  ],
+  "meta:theme-color": [
+   "#000000"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1, shrink-to-fit=no, user-scalable=no"
+  ],
+  "script": [
+   "design-switch.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "LibreSpeed"
+  ],
+  "url": [
+   "http://127.0.0.1:25003/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "librespeed",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "librespeed:1",
+    "librespeed:2"
+   ]
+  },
+  {
+   "product": "nginx",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:nginx:nginx:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nginx:1",
+    "nginx:2"
+   ]
+  }
+ ]
+}

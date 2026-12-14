@@ -1,0 +1,224 @@
+{
+ "name": "lab-2026-12-14-ghcr2-airsonic-advanced",
+ "source": "Tephra lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/airsonic-advanced@sha256:05ab3464406da71d377a8aef10a509022becbde3f6da1efece5f73bcb8ba3fc4, plain GET of / on loopback; probe GET /login; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:25019/",
+  "status": 401,
+  "headers": [
+   [
+    "Vary",
+    "Origin"
+   ],
+   [
+    "Vary",
+    "Access-Control-Request-Method"
+   ],
+   [
+    "Vary",
+    "Access-Control-Request-Headers"
+   ],
+   [
+    "Set-Cookie",
+    "JSESSIONID=redacted; Path=/; HttpOnly"
+   ],
+   [
+    "WWW-Authenticate",
+    "Basic realm=\"Realm\""
+   ],
+   [
+    "X-Content-Type-Options",
+    "nosniff"
+   ],
+   [
+    "X-XSS-Protection",
+    "0"
+   ],
+   [
+    "Cache-Control",
+    "no-cache, no-store, max-age=0, must-revalidate"
+   ],
+   [
+    "Pragma",
+    "no-cache"
+   ],
+   [
+    "X-Frame-Options",
+    "SAMEORIGIN"
+   ],
+   [
+    "Content-Type",
+    "application/json"
+   ]
+  ],
+  "body": "{\"timestamp\":\"2026-12-14T04:59:38.783+00:00\",\"status\":401,\"error\":\"Unauthorized\",\"path\":\"/\"}"
+ },
+ "probes": {
+  "/login": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "Vary",
+     "Origin"
+    ],
+    [
+     "Vary",
+     "Access-Control-Request-Method"
+    ],
+    [
+     "Vary",
+     "Access-Control-Request-Headers"
+    ],
+    [
+     "Set-Cookie",
+     "JSESSIONID=redacted; Path=/; HttpOnly"
+    ],
+    [
+     "X-Content-Type-Options",
+     "nosniff"
+    ],
+    [
+     "X-XSS-Protection",
+     "0"
+    ],
+    [
+     "Cache-Control",
+     "no-cache, no-store, max-age=0, must-revalidate"
+    ],
+    [
+     "Pragma",
+     "no-cache"
+    ],
+    [
+     "X-Frame-Options",
+     "SAMEORIGIN"
+    ],
+    [
+     "Content-Type",
+     "text/html;charset=UTF-8"
+    ],
+    [
+     "Content-Language",
+     "en"
+    ]
+   ],
+   "body": "<!DOCTYPE html>\n<html><head>\n    <!DOCTYPE html>\n\n<html>\n    <head>\n        \n            <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n            <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/icons/apple-touch-icon.png\"/>\n            <link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/icons/favicon-32x32.png\"/>\n            <link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/icons/favicon-16x16.png\"/>\n            <link rel=\"manifest\" href=\"/icons/site.webmanifest\"/>\n            <link rel=\"mask-icon\" href=\"/icons/safari-pinned-tab.svg\" color=\"#2f7bd9\"/>\n            <meta name=\"msapplication-TileColor\" content=\"#ffffff\">\n            <meta name=\"theme-color\" content=\"#ffffff\">\n            <meta name=\"description\" content=\"Airsonic: A free, web-based media streamer, providing ubiquitous access to your music.\">\n            <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n            <!-- Included before airsonic stylesheet to allow overriding -->\n            <link type=\"text/css\" rel=\"stylesheet\" href=\"/script/mediaelement/mediaelementplayer.min.css\" />\n            <link rel=\"stylesheet\" href=\"/style/default.css\" type=\"text/css\" />\n            <title>Airsonic</title>\n            \n            <script defer type=\"text/javascript\" src=\"/script/mousetrap-1.6.5.min.js\"></script>\n            <script defer type=\"text/javascript\" src=\"/script/keyboard_shortcuts.js\"></script>\n            <script defer type=\"text/javascript\" src=\"/script/feather-4.29.2.min.js\"></script>\n            <script type=\"text/javascript\" src=\"/script/purify-3.1.6.min.js\"></script>\n            <script type=\"text/javascript\">\n                function changeLocation(dest) {\n                    const safeDest = DOMPurify.sanitize(dest);\n                    location.href = safeDest;\n                }\n            </script>\n        \n    </head>\n</html>\n    <script type=\"text/javascript\">\n        if (window != window.top) {\n            top.location.href = location.href;\n        }\n    </script>\n\n</head>\n<body style=\"min-width:550px\" class=\"mainframe bgcolor1\">\n\n    <form action=\"/login\" method=\"POST\"><input type=\"hidden\" name=\"_csrf\" value=\"redacted\"/>\n        <div id=\"loginframe\" class=\"bgcolor2 shadow\">\n\n            <img src=\"icons/default_light/logo.png\" alt=\"\">\n\n            <div class=\"loginmessagetop\"></div>\n\n            <input required type=\"text\" autofocus id=\"j_username\" name=\"j_username\" tabindex=\"1\"\n                   placeholder=\"Username\">\n\n            <input required type=\"password\" autocomplete=\"off\"  name=\"j_password\" tabindex=\"2\"\n                   placeholder=\"Password\">\n\n            <input name=\"submit\" type=\"submit\" value=\"Log in\" tabindex=\"4\">\n\n            <div class=\"details\">\n                <div id=\"loginremember\">\n                    <label for=\"remember\">Remember me</label>\n                    <input type=\"checkbox\" name=\"remember-me\" id=\"remember\" tabindex=\"3\">\n                </div>\n\n                <a href=\"recover.view\">Forgotten your password?</a>\n            </div>\n\n            \n\n            \n\n            \n                <div class=\"loginmessagebottom\">\n                    <p class=\"warning\">Airsonic is not secured. Please log in with username and<br>password \"admin\". Then change the password immediately.</p>\n                </div>\n            \n\n        </div>\n    </form>\n\n</body>\n</html>\n"
+  }
+ },
+ "require": {
+  "airsonic-advanced": ""
+ },
+ "extracted": {
+  "cookie": [
+   "JSESSIONID"
+  ],
+  "cookie:jsessionid": [
+   "redacted"
+  ],
+  "header:cache-control": [
+   "no-cache, no-store, max-age=0, must-revalidate"
+  ],
+  "header:content-type": [
+   "application/json"
+  ],
+  "header:pragma": [
+   "no-cache"
+  ],
+  "header:set-cookie": [
+   "JSESSIONID=redacted; Path=/; HttpOnly"
+  ],
+  "header:vary": [
+   "Origin",
+   "Access-Control-Request-Method",
+   "Access-Control-Request-Headers"
+  ],
+  "header:www-authenticate": [
+   "Basic realm=\"Realm\""
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "header:x-frame-options": [
+   "SAMEORIGIN"
+  ],
+  "header:x-xss-protection": [
+   "0"
+  ],
+  "path:/login.cookie": [
+   "JSESSIONID"
+  ],
+  "path:/login.cookie:jsessionid": [
+   "redacted"
+  ],
+  "path:/login.header:cache-control": [
+   "no-cache, no-store, max-age=0, must-revalidate"
+  ],
+  "path:/login.header:content-language": [
+   "en"
+  ],
+  "path:/login.header:content-type": [
+   "text/html;charset=UTF-8"
+  ],
+  "path:/login.header:pragma": [
+   "no-cache"
+  ],
+  "path:/login.header:set-cookie": [
+   "JSESSIONID=redacted; Path=/; HttpOnly"
+  ],
+  "path:/login.header:vary": [
+   "Origin",
+   "Access-Control-Request-Method",
+   "Access-Control-Request-Headers"
+  ],
+  "path:/login.header:x-content-type-options": [
+   "nosniff"
+  ],
+  "path:/login.header:x-frame-options": [
+   "SAMEORIGIN"
+  ],
+  "path:/login.header:x-xss-protection": [
+   "0"
+  ],
+  "path:/login.status": [
+   "200"
+  ],
+  "path:/login.title": [
+   "Airsonic"
+  ],
+  "status": [
+   "401"
+  ],
+  "url": [
+   "http://127.0.0.1:25019/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "airsonic-advanced",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "airsonic-advanced:1"
+   ]
+  },
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 70,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "java:1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "name": "lab-2026-12-14-ghcr2-sickgear",
+ "source": "Tephra lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/sickgear@sha256:59e828c22813cbd12f8a8b137793bbebbc51a2022de37f27444eaf6e61c6c513, plain GET of /daily-schedule/ on loopback; cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:25011/daily-schedule/",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "TornadoServer/6.6.1"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=UTF-8"
+   ],
+   [
+    "Cache-Control",
+    "no-store, no-cache, must-revalidate, max-age=0"
+   ],
+   [
+    "X-Robots-Tag",
+    "noindex, nofollow, noarchive, nocache, noodp, noydir, noimageindex, nosnippet"
+   ],
+   [
+    "X-Frame-Options",
+    "SAMEORIGIN"
+   ],
+   [
+    "Vary",
+    "Accept-Encoding"
+   ],
+   [
+    "Content-Encoding",
+    "gzip"
+   ],
+   [
+    "Set-Cookie",
+    "_xsrf=redacted; expires=Wed, 13 Jan 2027 04:59:38 GMT; Path=/"
+   ]
+  ],
+  "body": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n\t<meta charset=\"utf-8\">\n\t<meta name=\"robots\" content=\"noindex, nofollow, noarchive, nocache, noodp, noydir, noimageindex, nosnippet\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n\n\t<title>SickGear - Daily Schedule</title>\n\n\t<!--[if lt IE 9]>\n\t<script src=\"https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js\"></script>\n\t<script src=\"https://oss.maxcdn.com/respond/1.4.2/respond.min.js\"></script>\n\t<![endif]-->\n\n\t<link rel=\"shortcut icon\" href=\"/images/ico/favicon.ico\">\n\t<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/images/ico/apple-touch-icon-180x180.png\">\n\t<link rel=\"apple-touch-icon\" sizes=\"152x152\" href=\"/images/ico/apple-touch-icon-152x152.png\">\n\t<link rel=\"apple-touch-icon\" sizes=\"144x144\" href=\"/images/ico/apple-touch-icon-144x144.png\">\n\t<link rel=\"apple-touch-icon\" sizes=\"120x120\" href=\"/images/ico/apple-touch-icon-120x120.png\">\n\t<link rel=\"apple-touch-icon\" sizes=\"114x114\" href=\"/images/ico/apple-touch-icon-114x114.png\">\n\t<link rel=\"apple-touch-icon\" sizes=\"76x76\" href=\"/images/ico/apple-touch-icon-76x76.png\">\n\t<link rel=\"apple-touch-icon\" sizes=\"72x72\" href=\"/images/ico/apple-touch-icon-72x72.png\">\n\t<link rel=\"apple-touch-icon\" sizes=\"60x60\" href=\"/images/ico/apple-touch-icon-60x60.png\">\n\t<link rel=\"apple-touch-icon\" sizes=\"57x57\" href=\"/images/ico/apple-touch-icon-57x57.png\">\n\t<link rel=\"icon\" type=\"image/png\" href=\"/images/ico/favicon-192x192.png\" sizes=\"192x192\">\n\t<link rel=\"icon\" type=\"image/png\" href=\"/images/ico/favicon-160x160.png\" sizes=\"160x160\">\n\t<link rel=\"icon\" type=\"image/png\" href=\"/images/ico/favicon-96x96.png\" sizes=\"96x96\">\n\t<link rel=\"icon\" type=\"image/png\" href=\"/images/ico/favicon-32x32.png\" sizes=\"32x32\">\n\t<link rel=\"icon\" type=\"image/png\" href=\"/images/ico/favicon-16x16.png\" sizes=\"16x16\">\n\t<meta name=\"msapplication-TileColor\" content=\"#2b5797\">\n\t<meta name=\"msapplication-TileImage\" content=\"/images/ico/mstile-144x144.png\">\n\t<meta name=\"msapplication-config\" content=\"/css/browserconfig.xml\">\n\t<meta name=\"theme-color\" content=\"#15528F\">\n\n\t<link rel=\"preload\" href=\"/css/fonts/OpenSans-Regular-webfont.woff\" as=\"font\" type=\"font/woff\" crossorigin>\n\t<link rel=\"preload\" href=\"/css/fonts/OpenSans-Semibold-webfont.woff\" as=\"font\" type=\"font/woff\" crossorigin>\n\t<link rel=\"preload\" href=\"/css/fonts/sgicons.woff?v4\" as=\"font\" type=\"font/woff\" crossorigin>\n\t<link rel=\"stylesheet\" href=\"/css/lib/bootstrap.min.css?v=154\">\n\t<link rel=\"stylesheet\" href=\"/css/lib/bootstrap-theme.min.css?v=154\">\n\t<link rel=\"stylesheet\" href=\"/css/browser.css?v=154\">\n\t<link rel=\"stylesheet\" href=\"/css/lib/jquery-ui.min.css?v=154\">\n\t<link rel=\"stylesheet\" href=\"/css/lib/jquery.qtip.min.css?v=154\">\n\t<link rel=\"stylesheet\" href=\"/css/lib/pnotify.custom.min.css?v=154\">\n\t<link rel=\"stylesheet\" href=\"/css/lib/token-input.min.css?v=154\">\n\t<link rel=\"stylesheet\" href=\"/css/style.css?v=154\">\n\t<link rel=\"stylesheet\" href=\"/css/dark.css?v=154\">\n\n\t<script src=\"/js/lib/jquery-2.2.4.min.js?v=154\"></script>\n\t<script src=\"/js/lib/bootstrap.min.js?v=154\"></script>\n\t<script src=\"/js/lib/bootstrap-hover-dropdown.min.js?v=154\"></script>\n\t<script src=\"/js/lib/jquery-ui.min.js?v=154\"></script>\n\t<script src=\"/js/lib/jquery.json.min.js?v=154\"></script>\n\t<script src=\"/js/lib/js.cookie.min.js?v=154\"></script>\n\t<script src=\"/js/lib/jquery.cookiejar.min.js?v=154\"></script>\n\t<script src=\"/js/lib/jquery.selectboxes.min.js?v=154\"></script>\n\t<script src=\"/js/lib/jquery.tablesorter.combined.min.js?v=154\"></script>\n\t<script src=\"/js/lib/jquery.qtip.min.js?v=154\"></script>\n\t<script src=\"/js/lib/pnotify.custom.min.js?v=154\"></script>\n\t<script src=\"/js/lib/jquery.form.min.js?v=154\"></script>\n\t<script src=\"/js/lib/jquery.ui.touch-punch.min.js?v=154\"></script>\n\t<script src=\"/js/lib/isotope.pkgd.min.js?v=154\"></script>\n\t<script src=\"/js/lib/imagesloaded.pkgd.min.js?v=154\"></script>\n\t<script src=\"/js/lib/jquery.confirm.js?v=154\"></script>\n\t<script src=\"/js/script.js?v=154\"></script>\n\t<script charset=\"utf-8\">\n\t<!--\n\t\tvar sbRoot = '', anonURL = '', themeSpinner = '-dark',\n\t\t\ttop_image_html = '<img src=\"/images/top.gif\" width=\"31\" height=\"11\" alt=\"Jump to top\">';\n\t\t$.SickGear = {Root: '', PID: '154', anonURL: ''};\n\t//-->\n\t</script>\n\t<script src=\"/js/inc_top.js?v=154\"></script>\n\t<script src=\"/js/lib/jquery.scrolltopcontrol-1.1.js\"></script>\n\t<script src=\"/js/browser.js\"></script>\n\t<script src=\"/js/ajaxNotifications.js?v=154\"></script>\n\t<script src=\"/js/confirmations.js?v=154\"></script>\n</head>\n\n\n<body id=\"episode-view\" class=\"daybyday portrait translucent pro ii\">\n\t<nav class=\"navbar navbar-default navbar-fixed-top\" role=\"navigation\">\n\t\t<div class=\"container-fluid\">\n\n\t\t\t<div class=\"navbar-header\">\n\t\t\t\t<button type=\"button\" class=\"navbar-toggle collapsed\" data-toggle=\"collapse\" data-target=\"#bs-example-navbar-collapse-1\">\n\t\t\t\t\t<span class=\"sr-only\">Toggle navigation</span>\n\t\t\t\t\t<span class=\"icon-bar\"></span>\n\t\t\t\t\t<span class=\"icon-bar\"></span>\n\t\t\t\t\t<span class=\"icon-bar\"></span>\n\t\t\t\t</button>\n\t\t\t\t<a href=\"/home/\" class=\"navbar-brand\" tabindex=\"-1\" title=\"SickGear\"><img alt=\"SickGear\" src=\"/images/sickgear-xmas.png\" style=\"height: 50px;\" class=\"img-responsive pull-left\"></a>\n\t\t\t</div>\n\t\t\t<div class=\"collapse navbar-collapse\" id=\"bs-example-navbar-collapse-1\">\n\t\t\t\t<ul class=\"nav navbar-nav navbar-right\">\n\t\t\t\t\t<li id=\"NAVhome\" class=\"dropdown active\">\n\t\t\t\t\t\t<a href=\"/home/\" class=\"dropdown-toggle\" data-toggle=\"dropdown\" data-hover=\"dropdown\" data-hover-delay=\"400\" data-delay=\"500\" tabindex=\"4\">Shows <b class=\"caret\"></b></a>\n\t\t\t\t\t\t<ul class=\"dropdown-menu\" style=\"min-width:204px\">\n\t\t\t\t\t\t\t<li><a href=\"/view-shows/\" tabindex=\"5\"><i class=\"sgicon-list\" style=\"font-size:12px\"></i>Show List </a></li>\n\t\t\t\t\t\t\t<li><a href=\"/daily-schedule/\" tabindex=\"6\"><i class=\"sgicon-cal\"></i>Daily Schedule (<i class=\"sgicon-home tight\"></i>)</a></li>\n\t\t\t\t\t\t\t<li>\n\t\t\t\t\t\t\t\t<a href=\"/history/\" class=\"history\" tabindex=\"7\"><i class=\"sgicon-mediafile\"></i>History  (<i class=\"sgicon-downloaded\"></i>)</a>\n\t\t\t\t\t\t\t\t<a href=\"/history/?layout=connect_failures\" class=\"history-sub\" title=\"Stats\" tabindex=\"9\"><i class=\"sgicon-failures\"></i></a>\n\t\t\t\t\t\t\t\t<a href=\"/history/?layout=compact_watched\" class=\"history-sub\" title=\"Watched\" tabindex=\"8\"><i class=\"sgicon-watched\"></i></a>\n\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t<li class=\"divider\"></li>\n\t\t\t\t\t\t\t<li class=\"menu-item-noicon\"><span class=\"add-tab1 opacity60\">Add show...</span><span class=\"add-tab2 opacity60 default-off\">Added last...</span><span class=\"add-tab3 opacity60 default-off\">History new...</span><a id=\"add-view\" data-view=\"add-tab1\" href=\"#\" tabindex=\"10\">[<span class=\"add-tab1\">1</span><span class=\"add-tab2 default-off\">2</span><span class=\"add-tab3 default-off\">3</span><span class=\"paginate\">/3</span>]</a></li>\n\t\t\t\t\t\t\t<li><ul class=\"nav add-tab1\">\n\t\t\t\t\t\t\t\t<li><a id=\"add-show-name\" data-href=\"/add-shows/find/\" tabindex=\"11\"><i class=\"sgicon-addshow\"></i>\n\t\t\t\t\t\t\t\t\t<input  class=\"form-control form-control-inline input-sm\" type=\"text\" placeholder=\"Search\" tabindex=\"12\">\n\t\t\t\t\t\t\t\t\t<div class=\"menu-item-desc opacity60\">find show at TV info source</div></a></li>\n\t\t\t\t\t\t\t\t<li><a href=\"/add-shows/tvdb-default/\" tabindex=\"13\"><i class=\"sgicon-addshow\"></i>TVDb Cards\n\t\t\t\t\t\t\t\t\t<div class=\"menu-item-desc opacity60\">upcoming...</div></a></li>\n\t\t\t\t\t\t\t\t<li><a href=\"/add-shows/tvm-default/\" tabindex=\"14\"><i class=\"sgicon-tvmaze\"></i>TVmaze Cards\n\t\t\t\t\t\t\t\t\t<div class=\"menu-item-desc opacity60\">new shows...</div></a></li>\n\t\t\t\t\t\t\t\t<li><a href=\"/add-shows/tmdb-default/\" tabindex=\"15\"><i class=\"sgicon-addshow\"></i>TMDB Cards\n\t\t\t\t\t\t\t\t\t<div class=\"menu-item-desc opacity60\">upcoming...</div></a></li>\n\t\t\t\t\t\t\t\t<li><a href=\"/add-shows/trakt-default/\" tabindex=\"16\"><i class=\"sgicon-trakt\"></i>Trakt Cards\n\t\t\t\t\t\t\t\t\t<div class=\"menu-item-desc opacity60\">trends, tailored suggestions...</div></a></li>\n\t\t\t\t\t\t\t\t<li><a href=\"/add-shows/imdb-default/\" tabindex=\"17\"><i class=\"sgicon-imdb\"></i>IMDb Cards\n\t\t\t\t\t\t\t\t\t<div class=\"menu-item-desc opacity60\">popular decades, watchlists......</div></a></li>\n\t\t\t\t\t\t\t\t<li><a href=\"/add-shows/mc-default/\" tabindex=\"18\"><i class=\"sgicon-metac\"></i>Metacritic Cards\n\t\t\t\t\t\t\t\t\t<div class=\"menu-item-desc opacity60\">new shows, coming soon, or by rating...</div></a></li>\n\t\t\t\t\t\t\t\t<li><a href=\"/add-shows/tvc-default/\" tabindex=\"19\"><i class=\"sgicon-tvc\"></i>TV Calendar Cards\n\t\t\t\t\t\t\t\t\t<div class=\"menu-item-desc opacity60\">new shows...</div></a></li>\n\t\t\t\t\t\t\t\t<li><a href=\"/add-shows/ne-default/\" tabindex=\"20\"><i class=\"sgicon-ne\"></i>Next Episode Cards\n\t\t\t\t\t\t\t\t\t<div class=\"menu-item-desc opacity60\">new popular...</div></a></li>\n\t\t\t\t\t\t\t\t<li><a href=\"/config/anime/\" class=\"opacity60\" tabindex=\"21\"><div class=\"img-anime-16 square-16\"></div>Anime Cards\n\t\t\t\t\t\t\t\t\t<div class=\"menu-item-desc\">to use, first enable AniDB here</div></a></li>\n\t\t\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t\t\t<ul class=\"nav add-tab2 default-off\">\n\t\t\t\t\t\t\t\t\t<li><span style=\"padding-left:20px\">This will list added shows</span></li>\n\t\t\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t\t\t<ul class=\"nav add-tab3 default-off\">\n\t\t\t\t\t\t\t\t\t<li><span style=\"padding-left:20px\">This will list latest history</span></li>\n\t\t\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t</li>\n\n\t\t\t\t\t<li id=\"NAVmanage\" class=\"dropdown\">\n\t\t\t\t\t\t<a href=\"/manage/\" class=\"dropdown-toggle\" data-toggle=\"dropdown\" data-hover=\"dropdown\" data-hover-delay=\"400\" data-delay=\"500\" tabindex=\"22\">Manage <b class=\"caret\"></b><span class=\"snf bar\"><i class=\"sgicon-warning\"><em class=\"pulse\"></em></i></span></a>\n\t\t\t\t\t\t<ul class=\"dropdown-menu\">\n\t\t\t\t\t\t\t<li><a href=\"/home/process-media/\" tabindex=\"23\"><i class=\"sgicon-postprocess\"></i>Process Media</a></li>\n\t\t\t\t\t\t\t<li class=\"divider\"></li>\n\t\t\t\t\t\t\t<li><a href=\"/manage/bulk\" tabindex=\"24\"><i class=\"sgicon-bulk-change\"></i>Bulk Change</a></li>\n\t\t\t\t\t\t\t<li><a href=\"/manage/backlog-overview/\" tabindex=\"25\"><i class=\"sgicon-backlog\"></i>Backlog Overview</a></li>\n\t\t\t\t\t\t\t<li><a href=\"/manage/search-tasks/\" tabindex=\"26\"><i class=\"sgicon-search\"></i>Search Tasks</a></li>\n\t\t\t\t\t\t\t<li><a href=\"/manage/show-tasks/\" tabindex=\"27\"><span class=\"snf item\"><i class=\"sgicon-warning\"><em class=\"pulse\"></em></i><i class=\"sgicon-showqueue\"></i></span>Show Tasks</a></li>\n\t\t\t\t\t\t\t<li><a href=\"/manage/episode-overview/\" tabindex=\"28\"><i class=\"sgicon-episodestatus\"></i>Episode Overview</a></li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t</li>\n\n\t\t\t\t\t<li id=\"NAVconfig\" class=\"dropdown\">\n\t\t\t\t\t\t<a href=\"/config/general/\" class=\"dropdown-toggle\" data-toggle=\"dropdown\" data-hover=\"dropdown\" data-hover-delay=\"400\" data-delay=\"500\" tabindex=\"29\"><img src=\"/images/menu/system18.png\" class=\"navbaricon hidden-xs\"><b class=\"caret hidden-xs\"></b><span class=\"visible-xs\">Config <b class=\"caret\"></b></span></a>\n\t\t\t\t\t\t<ul class=\"dropdown-menu\">\n        \t\t\t\t\t<li><a href=\"#\" id=\"theme\" tabindex=\"30\"><i class=\"glyphicon glyphicon-lamp\"></i>Light or Dark</a></li>\n\t\t\t\t\t\t\t<li class=\"divider\"></li>\n\t\t\t\t\t\t\t<li class=\"menu-item-noicon opacity60\">Settings...</li>\n\t\t\t\t\t\t\t<li><a href=\"/config/general/\" tabindex=\"31\"><i class=\"sgicon-config\"></i>General</a></li>\n\t\t\t\t\t\t\t<li><a href=\"/config/providers/\" tabindex=\"32\"><i class=\"sgicon-book\"></i>Media Providers</a></li>\n\t\t\t\t\t\t\t<li><a href=\"/config/search/\" tabindex=\"33\"><i class=\"sgicon-search\"></i>Search</a></li>\n\t\t\t\t\t\t\t<li><a href=\"/config/subtitles/\" tabindex=\"34\"><i class=\"sgicon-subtitles\"></i>Subtitles</a></li>\n\t\t\t\t\t\t\t<li><a href=\"/config/media-process/\" tabindex=\"35\"><i class=\"sgicon-postprocess\"></i>Media Process</a></li>\n\t\t\t\t\t\t\t<li><a href=\"/config/notifications/\" tabindex=\"36\"><i class=\"sgicon-notification\"></i>Notifications</a></li>\n\t\t\t\t\t\t\t<li><a href=\"/config/anime/\" tabindex=\"37\"><i class=\"sgicon-anime\"></i>Anime</a></li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t</li>\n\n\t\t\t\t\t<li id=\"NAVtools\" class=\"dropdown errors n\">\n\t\t\t\t\t\t<a href=\"/about/\" class=\"dropdown-toggle\" data-toggle=\"dropdown\" data-hover=\"dropdown\" data-hover-delay=\"400\" data-delay=\"500\" tabindex=\"38\"><img src=\"/images/menu/system18-2.png\" class=\"navbaricon hidden-xs\"><b class=\"caret hidden-xs\"></b><span class=\"visible-xs\">System <b class=\"caret\"></b></span><span class=\"logger bar errors n\"><i class=\"sgicon-warning\"><em class=\"pulse\"></em></i></span></a>\n\t\t\t\t\t\t<ul class=\"dropdown-menu\">\n\t\t\t\t\t\t\t<li><a href=\"/about/\" tabindex=\"39\"><i class=\"sgicon-info\"></i>About</a></li>\n\t\t\t\t\t\t\t<li class=\"divider\"></li>\n\t\t\t\t\t\t\t<li><a href=\"/home/view-changes\" tabindex=\"40\"><i class=\"sgicon-changes\"></i>View Changes</a></li>\n\t\t\t\t\t\t\t<li class=\"divider\"></li>\n\t\t\t\t\t\t\t<li><a href=\"/errors/\" tabindex=\"41\"><span class=\"logger item errors n\"><i class=\"sgicon-warning\"><em class=\"pulse\"></em></i></span></i>View Errors</a></li>\n\t\t\t\t\t\t\t<li><a href=\"/events/view-log/\" tabindex=\"42\"><i class=\"sgicon-log\"></i>View Log File</a></li>\n\t\t\t\t\t\t\t<li class=\"divider\"></li>\n\t\t\t\t\t\t\t<li><a href=\"/add-shows/import/\" tabindex=\"43\"><i class=\"sgicon-import\"></i>Import\n\t\t\t\t\t\t\t\t<div class=\"menu-item-desc opacity60\">existing shows</div></a></li>\n\t\t\t\t\t\t\t<li class=\"divider\"></li>\n\t\t\t\t\t\t\t<li><a href=\"/home/restart/?pid=154\" class=\"confirm restart hover-green\" tabindex=\"44\"><i class=\"sgicon-restart\"></i>Restart</a></li>\n\t\t\t\t\t\t\t<li><a href=\"/home/shutdown/?pid=154\" class=\"confirm shutdown hover-red\" tabindex=\"45\"><i class=\"sgicon-shutdown\"></i>Shutdown</a></li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t</li>\n\t\t\t\t</ul>\n\t\t\t</div><!-- /.navbar-collapse -->\n\n\t\t</div><!-- /.container-fluid -->\n\t</nav>\n\n\t<div id=\"contentWrapper\">\n\t\t<div id=\"content\" role=\"main\" class=\"home-detailed\">\n\n<script>\n<!--\n\tvar config = {hasArt: !1}\n//-->\n</script>\n\n\n<script src=\"/js/plotTooltip.js?v=154\"></script>\n\n<script>\n<!--\n\t$(document).ready(function(){\n\t\t$('#Carousel div[title], #Carousel span[title]').tooltip({placement: 'top', html: !0});\n\n\t\t$.sgDayContainer = [];\n\t\t$.each($('[id^=day]'), function(){$.sgDayContainer.push($('#' + $(this).attr('id')))});\n\n\t\tjQuery.each($.sgDayContainer, function(j) {\n\t\t\tthis.isotope({\n\t\t\t\titemSelector: '.daybyday-show',\n\t\t\t\tsortBy: '$sort',\n\t\t\t\tlayoutMode: 'vertical',\n\t\t\t\ttransitionDuration: 0,\n\t\t\t\tgetSortData: {\n\t\t\t\t\tnetwork: function(itemElem) {\n\t\t\t\t\t\treturn $(itemElem).attr('data-network') || '';\n\t\t\t\t\t},\n\t\t\t\t\tshowname: function(itemElem) {\n\t\t\t\t\t\treturn $(itemElem).attr('data-name') || '';\n\t\t\t\t\t},\n\t\t\t\t\tseason: function(itemElem) {\n\t\t\t\t\t\tvar season = $(itemElem).attr('data-season') || '0';\n\t\t\t\t\t\treturn season.length && parseInt(season, 10);\n\t\t\t\t\t},\n\t\t\t\t\tepisode: function(itemElem) {\n\t\t\t\t\t\tvar episode = $(itemElem).attr('data-episode') || '0';\n\t\t\t\t\t\treturn episode.length && parseInt(episode, 10);\n\t\t\t\t\t},\n\t\t\t\t\ttime: function(itemElem) {\n\t\t\t\t\t\tvar time = $(itemElem).attr('data-time') || '0';\n\t\t\t\t\t\treturn time.length && parseInt(time, 10);\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t});\n\t\t});\n\n\t\timagesLoaded('.daybyday-show', function() {\n\t\t\tjQuery.each($.sgDayContainer, function(j) {\n\t\t\t\tthis.isotope('layout');\n\t\t\t});\n\t\t});\n\n\t\t$.sgUiSortBy = (function(sortBy) {\n\t\t\tvar sortCriteria;\n\t\t\tswitch (sortBy) {\n\t\t\t\tcase 'network':\n\t\t\t\t\tsortCriteria = ['network', 'time', 'showname', 'season', 'episode'];\n\t\t\t\t\tbreak;\n\t\t\t\tcase 'show':\n\t\t\t\t\tsortCriteria = ['showname', 'time', 'season', 'episode'];\n\t\t\t\t\tbreak;\n\t\t\t\tcase 'time':\n\t\t\t\tdefault:\n\t\t\t\t\tsortCriteria = ['time', 'showname', 'season', 'episode'];\n\t\t\t\t\tbreak;\n\t\t\t}\n\t\t\tjQuery.each($.sgDayContainer, function(j) {\n\t\t\t\tthis.isotope({\n\t\t\t\t\tsortBy: sortCriteria,\n\t\t\t\t\tsortAscending: 'asc' == $('#sort-dir').attr('data-sort-dir')\n\t\t\t\t});\n\t\t\t});\n\t\t});\n\n\t\t$('#sort').on('change', function() {\n\t\t\t$.sgUiSortBy(this.value);\n\t\t\t$.get(this.options[this.selectedIndex].getAttribute('data-sort'));\n\t\t});\n\n\t\t$('#sort-dir').on('click', function() {\n\t\t\tvar sortdir = $(this).attr('data-sort-dir'),\n\t\t\t\tnewdir = ('asc' == sortdir ? 'desc' : 'asc');\n\t\t\t$(this).attr('data-sort-dir', newdir);\n\t\t\t$(this).attr('title', 'Click to sort ' + sortdir + 'ending');\n\t\t\t$(this).removeClass(sortdir).addClass(newdir);\n\t\t\t$.sgUiSortBy($('#sort').val());\n\t\t});\n\n\t\t$('.carousel').on('slide.bs.carousel', function () {\n\t\t\timagesLoaded('.daybyday-show', function() {\n\t\t\t\tjQuery.each($.sgDayContainer, function(j) {\n\t\t\t\t\t$(this).isotope('layout');\n\t\t\t\t});\n\t\t\t});\n\t\t});\n\n\t\t$('#card-layout').on('click', function(e) {\n\t\t\tvar states$ = $('#episode-view.daybyday'), isPortrait = states$.hasClass('portrait'),\n\t\t\t\tstate = isPortrait ? ['landscape', 'portrait'] : ['portrait', 'landscape'],\n\t\t\t\timg = isPortrait ? ['poster', 'banner'] : ['banner', 'poster'],\n\t\t\t\told = img[0] + '_thumb', repl = img[1] + '_thumb',\n\t\t\t\tcachedImg = $.SickGear.Root + '/images/' + repl + '.jpg',\n\t\t\t\ttid, interval = 250, timeout = (5 * 1000)/interval;\n\n\t\t\tstates$.addClass(state[0]).removeClass(state[1]);\n\n\t\t\ttid = setInterval(function() {\n\t\t\t\tif (0 < $('.poster').find('img[src*=\"' + old + '\"]').length) {\n\t\t\t\t\ttimeout--;\n\t\t\t\t} else {\n\t\t\t\t\ttimeout = 0;\n\t\t\t\t}\n\t\t\t\tif (0 == timeout) {\n\t\t\t\t\tclearInterval(tid);\n\t\t\t\t\t$.each($('.poster').find('img[src*=\"' + cachedImg + '\"]'), function() {\n\t\t\t\t\t\t$(this).attr('src', $(this).attr('data-src-new')).removeAttr('data-src-new');\n\t\t\t\t\t});\n\t\t\t\t\t$.sgUiSortBy($('#sort').val());\n\t\t\t\t\t$.get($.SickGear.Root + '/set_cards_daily_schedule');\n\t\t\t\t}\n\t\t\t}, interval);\n\n\t\t\t$.each($('.poster').find('img[src*=\"' + old + '\"]'), function() {\n\t\t\t\t$(this).attr('data-src-new', $(this).attr('src').replace(old, repl));\n\t\t\t\t$(this).attr('src', cachedImg);\n\t\t\t});\n\n\t\t\treturn !1;\n\t\t});\n\n\t});\n//-->\n</script>\n\n<style>\n#SubMenu{display:none}\n.ep-caret{cursor:pointer; vertical-align:middle; margin-right:2px}\n.asc{border-top:0; border-bottom:8px solid}\n.desc{border-top:8px solid; border-bottom:0}\n.bfr{position:absolute;left:-999px;top:-999px}.bfr img,img.spinner,.spinner2,img.queued,img.search,img.yes,img.no{display:inline-block;width:16px;height:16px}img.spinner{background:url(/images/loading16-dark.gif) no-repeat 0 0}.spinner2{background:url(/images/loading16-red.gif) no-repeat 0 0;margin-top:3px !important}img.queued{background:url(/images/queued.png) no-repeat 0 0}img.search{background:url(/images/search16.png) no-repeat 0 0}img.yes{background:url(/images/yes16.png) no-repeat 0 0}img.no{background:url(/images/no16.png) no-repeat 0 0}\n</style>\n<div class=\"bfr\"><img src=\"/images/loading16-dark.gif\"><img src=\"/images/loading16-red.gif\"><img src=\"/images/queued.png\"><img src=\"/images/search16.png\"><img src=\"/images/no16.png\"><img src=\"/images/yes16.png\"></div>\n\n\t<h1 class=\"header\" style=\"margin-bottom:0\">Daily Schedule</h1>\n\n\t<div id=\"HomeLayout\" class=\"pull-right\">\n\t\t<div id=\"top-row\">\n\t\t\t<span>Layout\n\t\t\t\t<select name=\"layout\" class=\"form-control form-control-inline input-sm\" onchange=\"location = this.options[this.selectedIndex].value;\">\n\t\t\t\t\t<option value=\"/set-layout-daily-schedule/?layout=banner\" >Banner</option>\n\t\t\t\t\t<option value=\"/set-layout-daily-schedule/?layout=daybyday\"  selected=\"selected\">Day by Day</option>\n\t\t\t\t\t<option value=\"/set-layout-daily-schedule/?layout=list\" >List</option>\n\t\t\t\t\t<option value=\"/set-layout-daily-schedule/?layout=poster\" >Poster</option>\n\t\t\t\t</select>\n\t\t\t</span>\n\t\t\t&nbsp;\n\t\t\t<span>Sort\n\t\t\t\t<span id=\"sort-dir\" data-sort-dir=\"asc\" class=\"caret ep-caret asc\" title=\"Click to sort descending\">&nbsp;</span>\n\t\t\tBy\n\t\t\t\t<select name=\"sort\" id=\"sort\" class=\"form-control form-control-inline input-sm\">\n\t\t\t\t\t<option value=\"network\" data-sort=\"/set-sort-daily-schedule/?sort=network&redir=0\" >Network</option>\n\t\t\t\t\t<option value=\"show\" data-sort=\"/set-sort-daily-schedule/?sort=show&redir=0\" >Show</option>\n\t\t\t\t\t<option value=\"time\" data-sort=\"/set-sort-daily-schedule/?sort=time&redir=0\"  selected=\"selected\">Time</option>\n\t\t\t\t</select>\n\t\t\t</span>\n\t\t\t&nbsp;\n\t\t\t<span class=\"no-marginr\">View Paused\n\t\t\t\t<select name=\"viewpaused\" class=\"form-control form-control-inline input-sm\" onchange=\"location = this.options[this.selectedIndex].value;\" style=\"margin-bottom:10px\">\n\t\t\t\t\t<option value=\"/set-display-paused-daily-schedule?state=0\">Hidden</option>\n\t\t\t\t\t<option value=\"/set-display-paused-daily-schedule?state=1\" selected=\"selected\">Shown</option>\n\t\t\t\t\t<option value=\"/set-display-paused-daily-schedule?state=2\">Only</option>\n\t\t\t\t</select>\n\t\t\t</span>\n\t\t</div>\n\n\t\t<div class=\"key pull-right\">\n\t\t\t<a id=\"card-layout\" class=\"btn btn-inline\" name=\"\">\n\t\t\t\t<span id=\"landscape\">\n\t\t\t\t\t<i class=\"sgicon-img-landscape\"></i> Collapse Cards\n\t\t\t\t</span>\n\t\t\t\t<span id=\"portrait\">\n\t\t\t\t\t<i class=\"sgicon-img-portrait\"></i> Expand Cards\n\t\t\t\t</span>\n\t\t\t</a>\n\t\t\t<a class=\"btn btn-inline forceBacklog\" href=\"webcal://127.0.0.1:8081//calendar\">\n\t\t\t<i class=\"sgicon-cal\" style=\"font-size:14px\"></i> Webcal</a>\n\t\t</div>\n\t</div>\n\n\n\n\n\n    \n\n<span style=\"position:absolute;left:-999px;height:0px\">\n\t<img src=\"/images/poster_thumb.jpg\" alt=\"\"><img src=\"/images/banner_thumb.jpg\" alt=\"\">\n</span>\n<div id=\"background-container\">\n\n</div>\n\n<div class=\"daybydayCarouselContainer\">\n\t<div id=\"Carousel\" class=\"carousel slide\">\n\n\t\t<div class=\"controlsBlock\" style=\"background:transparent\">\n\t\t</div>\n\n\t\t<div class=\"carousel-inner\">\n\n                \n\n\t\t\t<div class=\"item active\"> <!-- start listing-soon -->\n\t\t\t\t<div class=\"daybydayWrapper\">\n\n\t\t\t\t\t<div class=\"day-of-week today odd\">\n\t\t\t\t\t\t<div class=\"day-number\">\n\t\t\t\t\t\t\t<div class=\"number\"> 14</div>\n\t\t\t\t\t\t\t<div class=\"day\">\n\t\t\t\t\t\t\t\t<span class=\"visible-lg\">Monday</span>\n\t\t\t\t\t\t\t\t<span class=\"hidden-lg\">Mon</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t<div class=\"month\">\n\t\t\t\t\t\t\t\t<span class=\"visible-lg\">December</span>\n\t\t\t\t\t\t\t\t<span class=\"hidden-lg\">Dec</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t<div id=\"day348\">\n\n\t\t\t\t\t\t\t<div class=\"daybyday-show\">\n\t\t\t\t\t\t\t\t<span class=\"episode-blank\">No shows today</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\n\t\t\t\t\t<div class=\"day-of-week even\">\n\t\t\t\t\t\t<div class=\"day-number\">\n\t\t\t\t\t\t\t<div class=\"number\"> 15</div>\n\t\t\t\t\t\t\t<div class=\"day\">\n\t\t\t\t\t\t\t\t<span class=\"visible-lg\">Tuesday</span>\n\t\t\t\t\t\t\t\t<span class=\"hidden-lg\">Tue</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t<div class=\"month\">\n\t\t\t\t\t\t\t\t<span class=\"visible-lg\">December</span>\n\t\t\t\t\t\t\t\t<span class=\"hidden-lg\">Dec</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t<div id=\"day349\">\n\n\t\t\t\t\t\t\t<div class=\"daybyday-show\">\n\t\t\t\t\t\t\t\t<span class=\"episode-blank\">No shows this day</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\n\t\t\t\t\t<div class=\"day-of-week odd\">\n\t\t\t\t\t\t<div class=\"day-number\">\n\t\t\t\t\t\t\t<div class=\"number\"> 16</div>\n\t\t\t\t\t\t\t<div class=\"day\">\n\t\t\t\t\t\t\t\t<span class=\"visible-lg\">Wednesday</span>\n\t\t\t\t\t\t\t\t<span class=\"hidden-lg\">Wed</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t<div class=\"month\">\n\t\t\t\t\t\t\t\t<span class=\"visible-lg\">December</span>\n\t\t\t\t\t\t\t\t<span class=\"hidden-lg\">Dec</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t<div id=\"day350\">\n\n\t\t\t\t\t\t\t<div class=\"daybyday-show\">\n\t\t\t\t\t\t\t\t<span class=\"episode-blank\">No shows this day</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\n\t\t\t\t\t<div class=\"day-of-week even\">\n\t\t\t\t\t\t<div class=\"day-number\">\n\t\t\t\t\t\t\t<div class=\"number\"> 17</div>\n\t\t\t\t\t\t\t<div class=\"day\">\n\t\t\t\t\t\t\t\t<span class=\"visible-lg\">Thursday</span>\n\t\t\t\t\t\t\t\t<span class=\"hidden-lg\">Thu</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t<div class=\"month\">\n\t\t\t\t\t\t\t\t<span class=\"visible-lg\">December</span>\n\t\t\t\t\t\t\t\t<span class=\"hidden-lg\">Dec</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t<div id=\"day351\">\n\n\t\t\t\t\t\t\t<div class=\"daybyday-show\">\n\t\t\t\t\t\t\t\t<span class=\"episode-blank\">No shows this day</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\n\t\t\t\t\t<div class=\"day-of-week odd\">\n\t\t\t\t\t\t<div class=\"day-number\">\n\t\t\t\t\t\t\t<div class=\"number\"> 18</div>\n\t\t\t\t\t\t\t<div class=\"day\">\n\t\t\t\t\t\t\t\t<span class=\"visible-lg\">Friday</span>\n\t\t\t\t\t\t\t\t<span class=\"hidden-lg\">Fri</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t<div class=\"month\">\n\t\t\t\t\t\t\t\t<span class=\"visible-lg\">December</span>\n\t\t\t\t\t\t\t\t<span class=\"hidden-lg\">Dec</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t<div id=\"day352\">\n\n\t\t\t\t\t\t\t<div class=\"daybyday-show\">\n\t\t\t\t\t\t\t\t<span class=\"episode-blank\">No shows this day</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\n\t\t\t\t\t<div class=\"day-of-week even\">\n\t\t\t\t\t\t<div class=\"day-number\">\n\t\t\t\t\t\t\t<div class=\"number\"> 19</div>\n\t\t\t\t\t\t\t<div class=\"day\">\n\t\t\t\t\t\t\t\t<span class=\"visible-lg\">Saturday</span>\n\t\t\t\t\t\t\t\t<span class=\"hidden-lg\">Sat</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t<div class=\"month\">\n\t\t\t\t\t\t\t\t<span class=\"visible-lg\">December</span>\n\t\t\t\t\t\t\t\t<span class=\"hidden-lg\">Dec</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t<div id=\"day353\">\n\n\t\t\t\t\t\t\t<div class=\"daybyday-show\">\n\t\t\t\t\t\t\t\t<span class=\"episode-blank\">No shows this day</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\n\t\t\t\t\t<div class=\"day-of-week odd\">\n\t\t\t\t\t\t<div class=\"day-number\">\n\t\t\t\t\t\t\t<div class=\"number\"> 20</div>\n\t\t\t\t\t\t\t<div class=\"day\">\n\t\t\t\t\t\t\t\t<span class=\"visible-lg\">Sunday</span>\n\t\t\t\t\t\t\t\t<span class=\"hidden-lg\">Sun</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t<div class=\"month\">\n\t\t\t\t\t\t\t\t<span class=\"visible-lg\">December</span>\n\t\t\t\t\t\t\t\t<span class=\"hidden-lg\">Dec</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t<div id=\"day354\">\n\n\t\t\t\t\t\t\t<div class=\"daybyday-show\">\n\t\t\t\t\t\t\t\t<span class=\"episode-blank\">No shows this day</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div> <!-- end daybydayWrapper //-->\n\t\t\t</div> <!-- end listing-soon //-->\n\n\t\t</div> <!-- end carouselinner //-->\n\t</div> <!-- end Carousel //-->\n</div> <!-- end daybydayCarouselContainer //-->\n\n<!-- end daybyday view //-->\n\n<div class=\"clearfix\"></div>\n\n<script>\n<!--\nwindow.setInterval('location.reload(true)', 30*60000); // Refresh every xx minutes\n\n$('#Carousel').carousel({interval: 0});\n\n$(document).bind('keyup', function(e) {\n\treturn (/undefined/i.test($.SickGear.PauseCarousel) &&\n\t\t(!('ctrlKey' in e && !!e.ctrlKey) && !('shiftKey' in e && !!e.shiftKey) && !(('altKey' in e && !!e.altKey) || ('metaKey' in e && !!e.metaKey))) && (\n\t\t(!(e.hasOwnProperty('ctrlKey') && e.ctrlKey) && !(e.hasOwnProperty('altKey') && e.altKey)) && (\n\t\t(39 == e.which && $('.carousel').carousel('next')) ||\n\t\t(37 == e.which && $('.carousel').carousel('prev'))) || !0));\n});\n//-->\n</script>\n\n\n\n<script>\n\tconfig.panelTitles = {'viewart0': 'Poster <em>left</em>', 'viewart1': 'Poster <em>right</em>', 'viewart2': 'No poster', 'viewart3': 'Open gear', 'viewart4': 'Backart only', 'translucent_on': 'Translucency <em>on</em>', 'translucent_off': 'Translucency <em>off</em>', 'rateart0': 'Random (default)', 'rateart1': 'Group random', 'rateart2': 'Always display', 'rateart3': 'Avoid image', 'backart_on': 'Backart <em>on</em>', 'backart_off': 'Backart <em>off</em>', 'viewmode0': 'Regular view', 'viewmode1': 'Proview I', 'viewmode2': 'Proview II', 'viewmode3': 'Set/Save art random/avoids'};\n</script>\n<script src=\"/js/livepanel.js?v=154\"></script>\n\n<div id=\"livepanel\" class=\"off highlight2\">\n\t<span class=\"over-layer0\">\n\t\t<span class=\"art-toggle oneof\">\n\t\t\t<i class=\"icon-glyph\"></i>\n\t\t\t<i class=\"icon-glyph\"></i>\n\t\t</span>\n\t\t<span class=\"art-toggle-all\"><i class=\"icon-glyph\"></i></span>\n\t\t<span class=\"art-toggle\">\n\t\t\t<i class=\"icon-glyph\"></i>\n\t\t\t<i class=\"icon-glyph rate-art\"></i>\n\t\t</span>\n\t\t<i class=\"icon-glyph\"></i>\n\t\t<span class=\"art-toggle-all\"><i class=\"icon-glyph last\"></i></span>\n\t</span>\n\t<span id=\"viewmodes\"  class=\"over-layer1\">\n\t\t<span class=\"art-toggle oneof\">\n\t\t\t<a id=\"art-next\" title=\"<span style='white-space:nowrap'>Next view</span>\" href=\"#\"><i class=\"icon-glyph\"></i></a>\n\t\t\t<a id=\"art-prev\" title=\"<span style='white-space:nowrap'>Previous view</span>\" href=\"#\"><i class=\"icon-glyph\"></i></a>\n\t\t</span>\n\t\t<span class=\"art-toggle-all\"><a id=\"viewart\" title=\"Poster left\" href=\"#\"><i class=\"icon-glyph\"></i></a></span>\n\t\t<span class=\"art-toggle\">\n\t\t\t<a id=\"translucent\" title=\"Translucency <em>on</em>\" href=\"#\"><i class=\"icon-glyph\"></i></a>\n\t\t\t<a id=\"rate-art\" title=\"Random (default)\" href=\"#\"><i class=\"icon-glyph\"></i></a>\n\t\t</span>\n\t\t<a id=\"back-art\" title=\"No art available!\" href=\"#\"><i class=\"icon-glyph image\"></i></a>\n\t\t<span class=\"art-toggle-all\"><a id=\"proview\" title=\"Proview I\" href=\"#\"><i class=\"icon-glyph\"></i></a></span>\n\t</span>\n</div>\n\t\t</div><!-- /content -->\n\t</div><!-- /contentWrapper -->\n\n\t<footer>\n\t\t<div class=\"footer clearfix\">\n\t\t\t<span class=\"footerhighlight\">0</span> shows (<span class=\"footerhighlight\">0</span> active)\n\t\t\t| <span class=\"footerhighlight\">0</span>&nbsp;/&nbsp;<span class=\"footerhighlight\">0</span> episodes downloaded \n\t\t\t<br>next connect <i class=\"icon-glyph layout time\" title=\"Change time layout\"></i> for...\n\t\t\t<span id=\"next-connect-recent\">| recent: <span class=\"footerhighlight recent\"><span class=\"time-hr\">05</span><span class=\"time-hr-min\">:</span><span class=\"time-min\">26</span><span class=\"time-am-pm\">AM</span></span></span>\n\t\t\t<span id=\"next-connect-backlog\">| backlog: <span class=\"footerhighlight backlog\"><span class=\"time-hr\">04</span><span class=\"time-hr-min\">:</span><span class=\"time-min\">51</span><span class=\"time-am-pm\">PM</span></span></span>\n\t\t\t<span id=\"next-connect-propers\">| propers: <span class=\"footerhighlight propers\"><span class=\"time-hr\">05</span><span class=\"time-hr-min\">:</span><span class=\"time-min\">01</span><span class=\"time-am-pm\">AM</span></span></span>\n\t\t\t<div class=\"table-responsive\" style=\"border:0\">\n<style>\n.stat-table{margin:0 auto}\n.stat-table > tbody > tr > td{padding:0 5px}\n</style>\n\t\t\t\t<table class=\"stat-table\" cellspacing=\"5\" cellpadding=\"5\">\n\t\t\t\t\t<caption style=\"display:none\">Free space stats for volume/path</caption>\n\t\t\t\t\t<tbody>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>free space</td>\n\t\t\t\t\t\t\t<td><span class=\"footerhighlight\">unavailable</span></td>\n\t\t\t\t\t\t\t<td style=\"text-align:left\">/tv</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t</tbody>\n\t\t\t\t</table>\n\t\t\t</div>\n\t\t\t<p style=\"margin-top:6px\">Metadata from <a href=https://thetvdb.com rel=\"noreferrer\" onclick=\"window.open(this.href, '_blank'); return false;\">TheTVDB</a>, <a href=https://tvmaze.com rel=\"noreferrer\" onclick=\"window.open(this.href, '_blank'); return false;\">TVmaze</a>, and <a href=https://tmdb.org rel=\"noreferrer\" onclick=\"window.open(this.href, '_blank'); return false;\">TMDB</a>\n\t\t</div>\n<script>\nvar footerTimeUrl = '/get-footer-time';\nfunction getFooterTime(params){\n\tparams = /undefined/.test(params) && {} || params;\n\t$.getJSON(footerTimeUrl, params, function(data){\n\t\tvar info, footerIcon$ = $('.footer').find('.icon-glyph.layout'), enabledPropers = !1;\n\t\t$.each(data, function(i, eventItems){\n\t\t\t$.each(eventItems, function(k, v){\n\t\t\t\tinfo = k.match(/(.*)_(timeleft|time)/);\n\t\t\t\t$('.footer').find('.' + info[1]).html(v);\n\t\t\t\tfooterIcon$.removeClass('time').removeClass('timeleft').addClass(info[2]);\n\t\t\t\tenabledPropers |= /propers/.test(info[1]); // enable only if key is found in response\n\t\t\t});\n\t\t});\n\n\t\tvar propers$ = $('#next-connect-propers');\n\t\tif(enabledPropers){\n\t\t\tpropers$.show();\n\t\t} else {\n\t\t\tpropers$.hide();\n\t\t}\n\t});\n}\n\n$(function(){\n\t$('.footer').find('.layout').click(function(){\n\t\tgetFooterTime();\n\t});\n});\n</script>\n\t</footer>\n</body>\n</html>\n"
+ },
+ "require": {
+  "sickgear": ""
+ },
+ "extracted": {
+  "cookie": [
+   "_xsrf"
+  ],
+  "cookie:_xsrf": [
+   "redacted"
+  ],
+  "header:cache-control": [
+   "no-store, no-cache, must-revalidate, max-age=0"
+  ],
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "header:server": [
+   "TornadoServer/6.6.1"
+  ],
+  "header:set-cookie": [
+   "_xsrf=redacted; expires=Wed, 13 Jan 2027 04:59:38 GMT; Path=/"
+  ],
+  "header:vary": [
+   "Accept-Encoding"
+  ],
+  "header:x-frame-options": [
+   "SAMEORIGIN"
+  ],
+  "header:x-robots-tag": [
+   "noindex, nofollow, noarchive, nocache, noodp, noydir, noimageindex, nosnippet"
+  ],
+  "link": [
+   "/css/fonts/OpenSans-Regular-webfont.woff",
+   "/css/fonts/OpenSans-Semibold-webfont.woff",
+   "/css/fonts/sgicons.woff?v4",
+   "/css/lib/bootstrap.min.css?v=154",
+   "/css/lib/bootstrap-theme.min.css?v=154",
+   "/css/browser.css?v=154",
+   "/css/lib/jquery-ui.min.css?v=154",
+   "/css/lib/jquery.qtip.min.css?v=154",
+   "/css/lib/pnotify.custom.min.css?v=154",
+   "/css/lib/token-input.min.css?v=154",
+   "/css/style.css?v=154",
+   "/css/dark.css?v=154"
+  ],
+  "meta:msapplication-config": [
+   "/css/browserconfig.xml"
+  ],
+  "meta:msapplication-tilecolor": [
+   "#2b5797"
+  ],
+  "meta:msapplication-tileimage": [
+   "/images/ico/mstile-144x144.png"
+  ],
+  "meta:robots": [
+   "noindex, nofollow, noarchive, nocache, noodp, noydir, noimageindex, nosnippet"
+  ],
+  "meta:theme-color": [
+   "#15528F"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1"
+  ],
+  "meta:x-ua-compatible": [
+   "IE=edge"
+  ],
+  "script": [
+   "/js/lib/jquery-2.2.4.min.js?v=154",
+   "/js/lib/bootstrap.min.js?v=154",
+   "/js/lib/bootstrap-hover-dropdown.min.js?v=154",
+   "/js/lib/jquery-ui.min.js?v=154",
+   "/js/lib/jquery.json.min.js?v=154",
+   "/js/lib/js.cookie.min.js?v=154",
+   "/js/lib/jquery.cookiejar.min.js?v=154",
+   "/js/lib/jquery.selectboxes.min.js?v=154",
+   "/js/lib/jquery.tablesorter.combined.min.js?v=154",
+   "/js/lib/jquery.qtip.min.js?v=154",
+   "/js/lib/pnotify.custom.min.js?v=154",
+   "/js/lib/jquery.form.min.js?v=154",
+   "/js/lib/jquery.ui.touch-punch.min.js?v=154",
+   "/js/lib/isotope.pkgd.min.js?v=154",
+   "/js/lib/imagesloaded.pkgd.min.js?v=154",
+   "/js/lib/jquery.confirm.js?v=154",
+   "/js/script.js?v=154",
+   "/js/inc_top.js?v=154",
+   "/js/lib/jquery.scrolltopcontrol-1.1.js",
+   "/js/browser.js",
+   "/js/ajaxNotifications.js?v=154",
+   "/js/confirmations.js?v=154",
+   "/js/plotTooltip.js?v=154",
+   "/js/livepanel.js?v=154"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "SickGear - Daily Schedule"
+  ],
+  "url": [
+   "http://127.0.0.1:25011/daily-schedule/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "bootstrap",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "bootstrap:4",
+    "bootstrap:5"
+   ]
+  },
+  {
+   "product": "imagesloaded",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "imagesloaded:2"
+   ]
+  },
+  {
+   "product": "jquery",
+   "version": "2.2.4",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:2.2.4:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:3",
+    "jquery:5"
+   ]
+  },
+  {
+   "product": "jquery-ui",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jqueryui:jquery_ui:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery-ui:4"
+   ]
+  },
+  {
+   "product": "python",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "sickgear",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "sickgear:1",
+    "sickgear:2"
+   ]
+  },
+  {
+   "product": "tornado",
+   "version": "6.6.1",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:tornadoweb:tornado:6.6.1:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "tornado:1",
+    "tornado:3"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "name": "lab-2026-12-14-ghcr2-calibre-web",
+ "source": "Tephra lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/calibre-web@sha256:1b7f45f085134ffef3e64213a0a63d4f904919ea5c45bb556be5287ee6fa9134, plain GET of /login on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:25001/login",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "Content-Security-Policy",
+    "default-src 'self' 'unsafe-inline' 'unsafe-eval'; font-src 'self' data:; img-src 'self' data:; object-src 'none';"
+   ],
+   [
+    "X-Content-Type-Options",
+    "nosniff"
+   ],
+   [
+    "X-Frame-Options",
+    "SAMEORIGIN"
+   ],
+   [
+    "X-XSS-Protection",
+    "1; mode=block"
+   ],
+   [
+    "Strict-Transport-Security",
+    "max-age=31536000"
+   ],
+   [
+    "Vary",
+    "Cookie"
+   ],
+   [
+    "Set-Cookie",
+    "session=redacted; HttpOnly; Path=/; SameSite=Lax"
+   ]
+  ],
+  "body": "\n\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <title>Calibre-Web | Login</title>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n    <meta name=\"mobile-web-app-capable\" content=\"yes\">\n    \n    <!-- Bootstrap -->\n    <link rel=\"apple-touch-icon\" sizes=\"140x140\" href=\"/static/favicon.ico\">\n    <link rel=\"shortcut icon\" href=\"/static/favicon.ico\">\n    <link href=\"/static/css/libs/bootstrap.min.css\" rel=\"stylesheet\" media=\"screen\">\n    \n    <link href=\"/static/css/style.css\" rel=\"stylesheet\" media=\"screen\">\n    <link href=\"/static/css/upload.css\" rel=\"stylesheet\" media=\"screen\">\n    \n  </head>\n  <body class=\"login \" data-text=\"Home\" data-textback=\"Back\">\n    <!-- Static navbar -->\n    <div class=\"navbar navbar-default navbar-static-top\" role=\"navigation\">\n      <div class=\"container-fluid\">\n        <div class=\"navbar-header\">\n          <button type=\"button\" class=\"navbar-toggle\" data-toggle=\"collapse\" data-target=\".navbar-collapse\">\n            <span class=\"sr-only\">Toggle Navigation</span>\n            <span class=\"icon-bar\"></span>\n            <span class=\"icon-bar\"></span>\n            <span class=\"icon-bar\"></span>\n          </button>\n          <a class=\"navbar-brand\" href=\"/\">Calibre-Web</a>\n        </div>\n        \n        \n        <div class=\"navbar-collapse collapse\">\n          \n          <ul class=\"nav navbar-nav navbar-right\" id=\"main-nav\">\n            \n            \n          </ul>\n        </div><!--/.nav-collapse -->\n      </div>\n    </div>\n    \n    \n    \n    <div class=\"container-fluid\">\n      <div class=\"row-fluid\">\n        \n        <div class=\"col-sm-10\">\n          \n<div class=\"well col-sm-6 col-sm-offset-2\">\n  <h2 style=\"margin-top: 0\">Login</h2>\n  <form method=\"POST\" role=\"form\">\n    <input type=\"hidden\" name=\"next\" value=\"/\">\n    <input type=\"hidden\" name=\"csrf_token\" value=\"redacted\">\n    <div class=\"form-group\">\n      <label for=\"username\">Username</label>\n      <input type=\"text\" class=\"form-control\" id=\"username\" name=\"username\" autocapitalize=\"off\" placeholder=\"Username\" value=\"\">\n    </div>\n    <div class=\"form-group\">\n      <label for=\"password\">Password</label>\n      <input type=\"password\" class=\"form-control\" id=\"password\" name=\"password\" placeholder=\"Password\" value=\"\">\n    </div>\n    <div class=\"checkbox\">\n      <label>\n        <input type=\"checkbox\" name=\"remember_me\" checked> Remember Me\n      </label>\n    </div>\n    <button type=\"submit\" name=\"submit\" class=\"btn btn-default\">Login</button>\n    \n    \n    \n    \n  </form>\n</div>\n  \n\n          \n      </div>\n    </div>\n  </div>\n    <div class=\"modal fade\" id=\"bookDetailsModal\" tabindex=\"-1\" role=\"dialog\" aria-labelledby=\"bookDetailsModalLabel\">\n      <div class=\"modal-dialog modal-lg\" role=\"document\">\n        <div class=\"modal-content\">\n          <div class=\"modal-header\">\n            <button type=\"button\" class=\"close\" data-dismiss=\"modal\" aria-label=\"Close\"><span aria-hidden=\"true\">&times;</span></button>\n            <h4 class=\"modal-title\" id=\"bookDetailsModalLabel\">Book Details</h4>\n          </div>\n          <div class=\"modal-body\">...</div>\n          <div class=\"modal-footer\">\n            <button type=\"button\" id=\"details_close\" class=\"btn btn-default\" data-dismiss=\"modal\">Close</button>\n          </div>\n        </div>\n      </div>\n    </div>\n    \n    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->\n    <script src=\"/static/js/libs/jquery.min.js\"></script>\n    <!-- Include all compiled plugins (below), or include individual files as needed -->\n    <script src=\"/static/js/libs/bootstrap.min.js\"></script>\n    <script src=\"/static/js/libs/underscore-umd-min.js\"></script>\n    <script src=\"/static/js/libs/intention.min.js\"></script>\n    <script src=\"/static/js/libs/context.min.js\"></script>\n    <script src=\"/static/js/libs/plugins.js\"></script>\n    <script src=\"/static/js/libs/jquery.form.min.js\"></script>\n    <script src=\"/static/js/uploadprogress.js\"> </script>\n    <script src=\"/static/js/main.js\"></script>\n    \n    \n  </body>\n</html>"
+ },
+ "require": {
+  "calibre-web": "",
+  "underscore": ""
+ },
+ "extracted": {
+  "cookie": [
+   "session"
+  ],
+  "cookie:session": [
+   "redacted"
+  ],
+  "header:content-security-policy": [
+   "default-src 'self' 'unsafe-inline' 'unsafe-eval'; font-src 'self' data:; img-src 'self' data:; object-src 'none';"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:set-cookie": [
+   "session=redacted; HttpOnly; Path=/; SameSite=Lax"
+  ],
+  "header:strict-transport-security": [
+   "max-age=31536000"
+  ],
+  "header:vary": [
+   "Cookie"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "header:x-frame-options": [
+   "SAMEORIGIN"
+  ],
+  "header:x-xss-protection": [
+   "1; mode=block"
+  ],
+  "link": [
+   "/static/css/libs/bootstrap.min.css",
+   "/static/css/style.css",
+   "/static/css/upload.css"
+  ],
+  "meta:mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1.0"
+  ],
+  "meta:x-ua-compatible": [
+   "IE=edge,chrome=1"
+  ],
+  "script": [
+   "/static/js/libs/jquery.min.js",
+   "/static/js/libs/bootstrap.min.js",
+   "/static/js/libs/underscore-umd-min.js",
+   "/static/js/libs/intention.min.js",
+   "/static/js/libs/context.min.js",
+   "/static/js/libs/plugins.js",
+   "/static/js/libs/jquery.form.min.js",
+   "/static/js/uploadprogress.js",
+   "/static/js/main.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Calibre-Web | Login"
+  ],
+  "url": [
+   "http://127.0.0.1:25001/login"
+  ]
+ },
+ "expect": [
+  {
+   "product": "bootstrap",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "bootstrap:4",
+    "bootstrap:5"
+   ]
+  },
+  {
+   "product": "calibre-web",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:janeczku:calibre-web:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "calibre-web:1"
+   ]
+  },
+  {
+   "product": "jquery",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:7"
+   ]
+  },
+  {
+   "product": "python",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "underscore",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:underscorejs:underscore:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "underscore:4"
+   ]
+  }
+ ]
+}

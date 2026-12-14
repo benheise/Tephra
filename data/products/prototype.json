@@ -18,6 +18,19 @@
    "match": "Prototype JavaScript framework, version (?P<v>[0-9]+(?:\\.[0-9]+)+)",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+  },
+  {
+   "id": "prototype:2",
+   "field": "script",
+   "match": "(?:^|/)prototype(?:\\.min)?\\.js(?:[?#]|$)",
+   "confidence": 75,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/smokeping@sha256:19f8588ebf5669c5b7487c16a8b2694a9c895a70e801709a9f3b8cacddcad9b8 (SmokePing 2.9.0), /smokeping/ loads js/prototype.js; the file in the image, /usr/share/webapps/smokeping/js/prototype.js, begins var Prototype={Version:\"1.7.3\". The name is generic, so the confidence is lower",
+   "examples": [
+    {
+     "value": "js/prototype.js"
+    }
+   ]
   }
  ]
 }

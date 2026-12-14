@@ -40,6 +40,36 @@
    "legacy": [
     "hinterland:v:cdn-datatables"
    ]
+  },
+  {
+   "id": "datatables:3",
+   "field": "script",
+   "match": "(?i)(?:^|/)(?:jquery\\.)?datatables(?:\\.min)?\\.js(?:[?#]|$)",
+   "confidence": 90,
+   "basis": "npm",
+   "evidence": "npm datatables.net 1.13.11 (js/jquery.dataTables.js, js/jquery.dataTables.min.js) and 2.1.8 (js/dataTables.js, js/dataTables.min.js): the file names in js/; seen in the lab 2026-12-14 on Domoticz as js/data-tables/jquery.dataTables.min.js and LazyLibrarian as js/datatables.min.js (ghcr.io/linuxserver/domoticz@sha256:db5939da7ee7979a2a29ac455f5bee6646d59ef32f3ea20a3be0d77667ef8428, ghcr.io/linuxserver/lazylibrarian@sha256:11732d72ca88945bb80e8974efa994e216c090fd9f38580975bfea301b04cd5d)",
+   "examples": [
+    {
+     "value": "js/data-tables/jquery.dataTables.min.js"
+    },
+    {
+     "value": "js/datatables.min.js"
+    }
+   ]
+  },
+  {
+   "id": "datatables:4",
+   "field": "script",
+   "match": "(?:^|/)jquery\\.dataTables\\.(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:\\.min)?\\.js(?:[?#]|$)",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/mylar3@sha256:2aecfd36a677b596ff2ab41ffc508ee344ef04689828f1a385fcf2f9efe5ed71 (Mylar3 0.11.0), /home loads js/libs/jquery.dataTables.1.10.25.min.js, DataTables' file name with its version added",
+   "examples": [
+    {
+     "value": "js/libs/jquery.dataTables.1.10.25.min.js",
+     "version": "1.10.25"
+    }
+   ]
   }
  ]
 }

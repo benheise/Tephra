@@ -140,6 +140,21 @@
    ]
   },
   {
+   "product": "datatables",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:datatables:datatables.net:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "datatables:3"
+   ]
+  },
+  {
    "product": "jackett",
    "version": "",
    "version_conflict": false,

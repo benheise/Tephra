@@ -1,0 +1,29 @@
+{
+ "id": "calibre-web",
+ "name": "Calibre-Web",
+ "vendor": "Calibre-Web",
+ "kind": "app",
+ "category": "Media server",
+ "cpe": [
+  "cpe:2.3:a:janeczku:calibre-web"
+ ],
+ "website": "https://github.com/janeczku/calibre-web",
+ "implies": [
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "calibre-web:1",
+   "field": "title",
+   "match": "^Calibre-Web(?: \\| |$)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/calibre-web@sha256:1b7f45f085134ffef3e64213a0a63d4f904919ea5c45bb556be5287ee6fa9134 (image build_version 0.6.27-ls413), plain GET on loopback: / redirects to /login, whose page has <title>Calibre-Web | Login</title>",
+   "examples": [
+    {
+     "value": "Calibre-Web | Login"
+    }
+   ]
+  }
+ ]
+}

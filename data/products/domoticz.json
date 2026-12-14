@@ -1,0 +1,39 @@
+{
+ "id": "domoticz",
+ "name": "Domoticz",
+ "vendor": "Domoticz",
+ "kind": "app",
+ "category": "Home automation",
+ "cpe": [
+  "cpe:2.3:a:domoticz:domoticz"
+ ],
+ "website": "https://www.domoticz.com/",
+ "rules": [
+  {
+   "id": "domoticz:1",
+   "field": "body",
+   "match": "A new version of Domoticz is Available!",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/domoticz@sha256:db5939da7ee7979a2a29ac455f5bee6646d59ef32f3ea20a3be0d77667ef8428 (image build_version 2023.2-ls143), plain GET on loopback: / has <title>Domoticz</title> and, in its inline script, $.t('A new version of Domoticz is Available!...')",
+   "examples": [
+    {
+     "value": "var msgtxt=$.t('A new version of Domoticz is Available!...');"
+    }
+   ]
+  },
+  {
+   "id": "domoticz:2",
+   "field": "title",
+   "match": "^Domoticz$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/domoticz@sha256:db5939da7ee7979a2a29ac455f5bee6646d59ef32f3ea20a3be0d77667ef8428 (image build_version 2023.2-ls143), plain GET on loopback: / has <title>Domoticz</title>",
+   "examples": [
+    {
+     "value": "Domoticz"
+    }
+   ]
+  }
+ ]
+}

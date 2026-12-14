@@ -1,0 +1,60 @@
+{
+ "id": "medusa",
+ "name": "Medusa",
+ "vendor": "pyMedusa",
+ "kind": "app",
+ "category": "Media server",
+ "cpe": [
+  "cpe:2.3:a:pymedusa:medusa"
+ ],
+ "website": "https://pymedusa.com/",
+ "implies": [
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "medusa:1",
+   "field": "script",
+   "match": "(?:^|/)js/medusa-runtime\\.js(?:[?#]|$)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/medusa@sha256:abed70ce2f9a508a5ae38b50b1153d3121ac12ebbd8c5ffcbc1ae183582931ad (image build_version v1.0.29-ls303), plain GET on loopback: / redirects to /home/, whose page loads js/medusa-runtime.js?151, served with Server: TornadoServer/6.5.8",
+   "examples": [
+    {
+     "value": "js/medusa-runtime.js?151"
+    }
+   ]
+  },
+  {
+   "id": "medusa:2",
+   "field": "title",
+   "match": "^Medusa$",
+   "confidence": 80,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/medusa@sha256:abed70ce2f9a508a5ae38b50b1153d3121ac12ebbd8c5ffcbc1ae183582931ad (image build_version v1.0.29-ls303), plain GET on loopback: /home/ has <title>Medusa</title>",
+   "examples": [
+    {
+     "value": "Medusa"
+    }
+   ]
+  },
+  {
+   "id": "medusa:3",
+   "field": "path:/api/v2/config/main.header:x-medusa-server",
+   "match": "^(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)$",
+   "version_only": true,
+   "probe": {
+    "path": "/api/v2/config/main",
+    "when": "version"
+   },
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/medusa@sha256:abed70ce2f9a508a5ae38b50b1153d3121ac12ebbd8c5ffcbc1ae183582931ad (image build_version v1.0.29-ls303), plain GET on loopback: GET /api/v2/config/main without a token answers 401 {\"error\": \"No authorization token.\"} with the header X-Medusa-Server: 1.0.29",
+   "examples": [
+    {
+     "value": "1.0.29",
+     "version": "1.0.29"
+    }
+   ]
+  }
+ ]
+}

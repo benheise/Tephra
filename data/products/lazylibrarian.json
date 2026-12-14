@@ -1,0 +1,39 @@
+{
+ "id": "lazylibrarian",
+ "name": "LazyLibrarian",
+ "vendor": "LazyLibrarian",
+ "kind": "app",
+ "category": "Media server",
+ "website": "https://lazylibrarian.gitlab.io/",
+ "implies": [
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "lazylibrarian:1",
+   "field": "title",
+   "match": "^LazyLibrarian(?: - |$)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/lazylibrarian@sha256:11732d72ca88945bb80e8974efa994e216c090fd9f38580975bfea301b04cd5d (image build_version a0144759-ls420), plain GET on loopback: / redirects to /home and /authors, whose page has <title>LazyLibrarian - Authors</title>, served with Server: CherryPy/18.10.0",
+   "examples": [
+    {
+     "value": "LazyLibrarian - Authors"
+    }
+   ]
+  },
+  {
+   "id": "lazylibrarian:2",
+   "field": "cookie",
+   "match": "^ll_template$",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/lazylibrarian@sha256:11732d72ca88945bb80e8974efa994e216c090fd9f38580975bfea301b04cd5d (image build_version a0144759-ls420), plain GET on loopback: the pages set a cookie named ll_template",
+   "examples": [
+    {
+     "value": "ll_template"
+    }
+   ]
+  }
+ ]
+}

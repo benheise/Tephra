@@ -1,0 +1,198 @@
+{
+ "name": "lab-2026-12-14-ghcr2-medusa",
+ "source": "Tephra lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/medusa@sha256:abed70ce2f9a508a5ae38b50b1153d3121ac12ebbd8c5ffcbc1ae183582931ad, plain GET of /home/ on loopback; probe GET /api/v2/config/main; cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:25009/home/",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "TornadoServer/6.5.8"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=UTF-8"
+   ],
+   [
+    "Vary",
+    "Accept-Encoding"
+   ],
+   [
+    "Content-Encoding",
+    "gzip"
+   ]
+  ],
+  "body": "\n<!DOCTYPE html>\n<html>\n\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"robots\" content=\"noindex, nofollow\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <meta name=\"theme-color\" content=\"#333333\">\n    <title>Medusa</title>\n    <base href=\"http://127.0.0.1:25009/\">\n    \n        <link rel=\"shortcut icon\" href=\"images/ico/favicon.ico?v=2\">\n        <link rel=\"icon\" sizes=\"16x16 32x32 64x64\" href=\"images/ico/favicon.ico\">\n        <link rel=\"icon\" type=\"image/png\" sizes=\"196x196\" href=\"images/ico/favicon-196.png\">\n        <link rel=\"icon\" type=\"image/png\" sizes=\"160x160\" href=\"images/ico/favicon-160.png\">\n        <link rel=\"icon\" type=\"image/png\" sizes=\"96x96\" href=\"images/ico/favicon-96.png\">\n        <link rel=\"icon\" type=\"image/png\" sizes=\"64x64\" href=\"images/ico/favicon-64.png\">\n        <link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"images/ico/favicon-32.png\">\n        <link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"images/ico/favicon-16.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"152x152\" href=\"images/ico/favicon-152.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"144x144\" href=\"images/ico/favicon-144.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"120x120\" href=\"images/ico/favicon-120.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"114x114\" href=\"images/ico/favicon-114.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"76x76\" href=\"images/ico/favicon-76.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"72x72\" href=\"images/ico/favicon-72.png\">\n        <link rel=\"apple-touch-icon\" href=\"images/ico/favicon-57.png\">\n        <style>\n        [v-cloak] {\n            display: none !important;\n        }\n        </style>\n\n        <link rel=\"stylesheet\" type=\"text/css\" href=\"css/vendors.css?151\"/>\n\n        <link rel=\"stylesheet\" type=\"text/css\" href=\"css/vender.min.css?151\"/>\n        <link rel=\"stylesheet\" type=\"text/css\" href=\"css/bootstrap-formhelpers.min.css?151\"/>\n        <link rel=\"stylesheet\" type=\"text/css\" href=\"css/browser.css?151\" />\n        <link rel=\"stylesheet\" type=\"text/css\" href=\"css/lib/jquery-ui-1.10.4.custom.min.css?151\" />\n        <link rel=\"stylesheet\" type=\"text/css\" href=\"css/lib/jquery.qtip-2.2.1.min.css?151\"/>\n        <link rel=\"stylesheet\" type=\"text/css\" href=\"css/style.css?151\"/>\n        <link rel=\"stylesheet\" type=\"text/css\" href=\"css/themed.css?151\" />\n        <link rel=\"stylesheet\" type=\"text/css\" href=\"css/print.css?151\" />\n        <link rel=\"stylesheet\" type=\"text/css\" href=\"css/country-flags.css?151\"/>\n        \n    </head>\n\n<body web-root=\"\" developer=\"False\">\n    <div id=\"app-wrapper\" class=\"container-fluid\"></div>\n\n    <script type=\"text/javascript\" src=\"js/vendors.js?151\"></script>\n    <script type=\"text/javascript\" src=\"js/vendors~date-fns.js?151\"></script>\n    <script type=\"text/javascript\" src=\"js/medusa-runtime.js?151\"></script>\n\n    <script type=\"text/javascript\" src=\"js/index.js?151\"></script>\n\n    <script type=\"text/javascript\" src=\"js/vender.min.js?151\"></script>\n\n    <!-- bfhlanguages used in language-select.vue -->\n    <script type=\"text/javascript\" src=\"js/lib/bootstrap-formhelpers.min.js?151\"></script>\n\n    <!-- Used by components root-dirs.vue -->\n    <script type=\"text/javascript\" src=\"js/browser.js?151\"></script>\n\n    <!-- Used by store/index -->\n    <script type=\"text/javascript\" src=\"js/notifications.js?151\"></script>\n\n    <script src=\"js/app.js?151\"></script>\n</body>\n</html>\n"
+ },
+ "probes": {
+  "/api/v2/config/main": {
+   "url": "",
+   "status": 401,
+   "headers": [
+    [
+     "Server",
+     "TornadoServer/6.5.8"
+    ],
+    [
+     "Content-Type",
+     "application/json; charset=UTF-8"
+    ],
+    [
+     "X-Medusa-Server",
+     "1.0.29"
+    ],
+    [
+     "Access-Control-Allow-Origin",
+     "*"
+    ],
+    [
+     "Access-Control-Allow-Headers",
+     "Origin, Accept, Authorization, Content-Type, X-Requested-With, X-CSRF-Token, X-Api-Key, X-Medusa-Server"
+    ],
+    [
+     "Access-Control-Allow-Methods",
+     "OPTIONS, GET, PATCH"
+    ],
+    [
+     "Vary",
+     "Accept-Encoding"
+    ]
+   ],
+   "body": "{\"error\": \"No authorization token.\"}"
+  }
+ },
+ "require": {
+  "medusa": "1.0.29"
+ },
+ "extracted": {
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "header:server": [
+   "TornadoServer/6.5.8"
+  ],
+  "header:vary": [
+   "Accept-Encoding"
+  ],
+  "link": [
+   "css/vendors.css?151",
+   "css/vender.min.css?151",
+   "css/bootstrap-formhelpers.min.css?151",
+   "css/browser.css?151",
+   "css/lib/jquery-ui-1.10.4.custom.min.css?151",
+   "css/lib/jquery.qtip-2.2.1.min.css?151",
+   "css/style.css?151",
+   "css/themed.css?151",
+   "css/print.css?151",
+   "css/country-flags.css?151"
+  ],
+  "meta:robots": [
+   "noindex, nofollow"
+  ],
+  "meta:theme-color": [
+   "#333333"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1.0"
+  ],
+  "meta:x-ua-compatible": [
+   "IE=edge"
+  ],
+  "path:/api/v2/config/main.header:access-control-allow-headers": [
+   "Origin, Accept, Authorization, Content-Type, X-Requested-With, X-CSRF-Token, X-Api-Key, X-Medusa-Server"
+  ],
+  "path:/api/v2/config/main.header:access-control-allow-methods": [
+   "OPTIONS, GET, PATCH"
+  ],
+  "path:/api/v2/config/main.header:access-control-allow-origin": [
+   "*"
+  ],
+  "path:/api/v2/config/main.header:content-type": [
+   "application/json; charset=UTF-8"
+  ],
+  "path:/api/v2/config/main.header:server": [
+   "TornadoServer/6.5.8"
+  ],
+  "path:/api/v2/config/main.header:vary": [
+   "Accept-Encoding"
+  ],
+  "path:/api/v2/config/main.header:x-medusa-server": [
+   "1.0.29"
+  ],
+  "path:/api/v2/config/main.status": [
+   "401"
+  ],
+  "script": [
+   "js/vendors.js?151",
+   "js/vendors~date-fns.js?151",
+   "js/medusa-runtime.js?151",
+   "js/index.js?151",
+   "js/vender.min.js?151",
+   "js/lib/bootstrap-formhelpers.min.js?151",
+   "js/browser.js?151",
+   "js/notifications.js?151",
+   "js/app.js?151"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Medusa"
+  ],
+  "url": [
+   "http://127.0.0.1:25009/home/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "medusa",
+   "version": "1.0.29",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:pymedusa:medusa:1.0.29:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "medusa:1",
+    "medusa:2",
+    "medusa:3"
+   ]
+  },
+  {
+   "product": "python",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "tornado",
+   "version": "6.5.8",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:tornadoweb:tornado:6.5.8:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "tornado:1",
+    "tornado:3"
+   ]
+  }
+ ]
+}

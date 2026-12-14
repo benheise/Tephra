@@ -1,0 +1,39 @@
+{
+ "id": "sickgear",
+ "name": "SickGear",
+ "vendor": "SickGear",
+ "kind": "app",
+ "category": "Media server",
+ "website": "https://github.com/SickGear/SickGear",
+ "implies": [
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "sickgear:1",
+   "field": "body",
+   "match": "\\$\\.SickGear = \\{Root: ",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/sickgear@sha256:59e828c22813cbd12f8a8b137793bbebbc51a2022de37f27444eaf6e61c6c513 (image build_version release_3.37.13-ls364), plain GET on loopback: / redirects to /home/ and /daily-schedule/, whose page sets $.SickGear = {Root: '', PID: '154', anonURL: ''} and has <title>SickGear - Daily Schedule</title>",
+   "examples": [
+    {
+     "value": "$.SickGear = {Root: '', PID: '154', anonURL: ''};"
+    }
+   ]
+  },
+  {
+   "id": "sickgear:2",
+   "field": "title",
+   "match": "^SickGear(?: - |$)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/sickgear@sha256:59e828c22813cbd12f8a8b137793bbebbc51a2022de37f27444eaf6e61c6c513 (image build_version release_3.37.13-ls364), plain GET on loopback: /daily-schedule/ has <title>SickGear - Daily Schedule</title>",
+   "examples": [
+    {
+     "value": "SickGear - Daily Schedule"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "librespeed",
+ "name": "LibreSpeed",
+ "vendor": "LibreSpeed",
+ "kind": "app",
+ "category": "Monitoring",
+ "website": "https://github.com/librespeed/speedtest",
+ "rules": [
+  {
+   "id": "librespeed:1",
+   "field": "title",
+   "match": "^LibreSpeed$",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/librespeed@sha256:6ff77dd4cc8cacc098fee686fcf3aeeb73fac5a701d51a0e992ff55e23f626fb (image build_version v6.3.2-ls307), plain GET on loopback: / has <title>LibreSpeed</title>",
+   "examples": [
+    {
+     "value": "LibreSpeed"
+    }
+   ]
+  },
+  {
+   "id": "librespeed:2",
+   "field": "script",
+   "match": "^design-switch\\.js$",
+   "and": [
+    {
+     "field": "title",
+     "match": "^LibreSpeed$"
+    }
+   ],
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/librespeed@sha256:6ff77dd4cc8cacc098fee686fcf3aeeb73fac5a701d51a0e992ff55e23f626fb (image build_version v6.3.2-ls307), plain GET on loopback: / loads design-switch.js, which picks LibreSpeed's classic or new UI, beside <title>LibreSpeed</title>",
+   "examples": [
+    {
+     "value": "design-switch.js"
+    }
+   ]
+  }
+ ]
+}

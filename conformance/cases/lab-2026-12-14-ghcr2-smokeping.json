@@ -1,0 +1,131 @@
+{
+ "name": "lab-2026-12-14-ghcr2-smokeping",
+ "source": "Tephra lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/smokeping@sha256:19f8588ebf5669c5b7487c16a8b2694a9c895a70e801709a9f3b8cacddcad9b8, plain GET of /smokeping/ on loopback; cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:25002/smokeping/",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "Apache"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html>\n<head>\n    <link href=\"data:image/x-icon;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH1gQSFA8qQC+y8wAAAB10RVh0Q29tbWVudABDcmVhdGVkIHdpdGggVGhlIEdJTVDvZCVuAAABd0lEQVQoz5WSy07CQBSGTzuF6Y1buQSiCYSgYli7MC54AZc+gC/CE7kzrPQBjDsNIdF4I8oCwr1gO51OOy4aAbGS+K/OTM6X85/5R2g0GvAfSesHjPyj3LyasrIKxch3fXHiSN0Fvv4wbCZuAobsnld7Scw4wIhEhiSCEc/IbgqzZicTMuG0NEpi9jhRLzuZOUXBJRK4ITOfr1yIy6oYIwDQ7KSX3QDgcWFgR9ZtrwCLIQAoJ8j2pVG9Xg8qDsJe0j5MWcW4g5FvMUQ8cRvQXeAplXY0mlfpftI+zpu1tBURed/CHhdCAADoWfiml3gxlYUraZKXVdxKwq6lPx8mqvM97QcQaEalV1O57cffTGVXdzKKa8isNdI3l/6tzly+eM4BQDlOQl4pVEECLDSHUowUNCqsdedVelYZAEB7rIUkfVKYHaQs4okTIjEuJKJePMoCY1fvRghwN9R9gIJKs4orCtxm6Gmq3I/01lDnob+1PdbWR/+lL5mtm+fskIeBAAAAAElFTkSuQmCC\" rel=\"icon\" type=\"image/x-icon\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <title>SmokePing Latency Page for Network Latency Grapher</title>\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"css/smokeping-print.css\" media=\"print\">\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"css/smokeping-screen.css\" media=\"screen\">\n    <script>\n    \twindow.options = {\n\t    step: 300\n\t}\n    </script>\n</head>\n<body id=\"body\">\n\n<div class=\"sidebar\" id=\"sidebar\">\n    <div class=\"sidebar-header\">\n        <div class=\"logo\">\n            <A HREF=\"https://oss.oetiker.ch/smokeping/counter.cgi/2.009000\"><img alt=\"Smokeping\" src=\"cache/smokeping.png\"></a>\n        </div>\n    </div>\n\n    <div class=\"sidebar-menu\">\n    <br><br>\n\t<ul class=\"menu\">\n\t<li class=\"menuitem\"><a class=\"menulink\" href=\"/\"><B>HOME</B></a></li></ul>\n        <form method=\"get\" action=\"\" enctype=\"multipart/form-data\" name=\"hswitch\"><div class=\"filter\"><label for=\"filter\" class=\"filter-label\">Filter:</label><div class=\"filter-text\"><input type=\"text\" name=\"filter\"  size=\"15\" id=\"filter\" onchange=\"hswitch.submit()\" placeholder=\"Filter menu...\" /></div></div></form><ul class=\"menu\">\n<li class=\"menuitem\"><a class=\"menulink\" href=\"?target=_charts\">Charts</a>\n</li><li class=\"menuitem\"><a class=\"menulink\" href=\"?target=InternetSites\">Internet Sites</a>\n</li><li class=\"menuitem\"><a class=\"menulink\" href=\"?target=Europe\">Europe</a>\n</li><li class=\"menuitem\"><a class=\"menulink\" href=\"?target=USA\">North America</a>\n</li><li class=\"menuitem\"><a class=\"menulink\" href=\"?target=DNS\">DNS</a>\n</li><li class=\"menuitem\"><a class=\"menulink\" href=\"?target=DNSProbes\">DNS Probes</a>\n</li></ul>\n\n        <div class=\"logo\">\n            <A HREF=\"https://oss.oetiker.ch/rrdtool/\"><img alt=\"RRDtool\" src=\"cache/rrdtool.png\"></a>\n        </div>\n    </div>\n</div>\n\n<div class=\"navbar\">\n    <div class=\"navbar-menu\"><a id=\"menu-button\" href=\"#\">Toggle Menu</a></div>\n    <div class=\"navbar-refresh\"><a id=\"refresh-button\" href=\"#\">Auto Refresh</a></div>\n    <div class=\"navbar-user\"><div class=\"icon-person\"></div>Guest</div>\n</div>\n\n<div class=\"main\">\n    <h1>Network Latency Grapher</h1>\n    <h2>Welcome to the SmokePing website of WORKS Company.  Here you will learn all about the latency of our network.</h2>\n\n    <div class=\"overview\">\n        \n    </div>\n\n    <div class=\"details\">\n        \n    </div>\n</div>\n<hr>\n<div class=\"footer\">\n    <p class=\"footer-right\"><small>Running on <A HREF=\"https://oss.oetiker.ch/smokeping/counter.cgi/2.009000\">SmokePing-2.9.0</A> by <A HREF=\"https://tobi.oetiker.ch/\">Tobi&nbsp;Oetiker</A> and Niko&nbsp;Tyni</small></p>\n    <p><small>Maintained by <a href=\"mailto:admin@linuxserver.io\">LinuxServer.io</a></small></p>\n</div>\n\n<script src=\"js/prototype.js\" type=\"text/javascript\"></script>\n<script src=\"js/scriptaculous/scriptaculous.js?load=builder,effects,dragdrop\" type=\"text/javascript\"></script>\n<script src=\"js//cropper/cropper.js\" type=\"text/javascript\"></script>\n<script src=\"js/smokeping.js\" type=\"text/javascript\"></script>\n\n</body>\n</html>\n"
+ },
+ "require": {
+  "prototype": "",
+  "script-aculo-us": "",
+  "smokeping": "2.9.0"
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:server": [
+   "Apache"
+  ],
+  "link": [
+   "css/smokeping-print.css",
+   "css/smokeping-screen.css"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1"
+  ],
+  "script": [
+   "js/prototype.js",
+   "js/scriptaculous/scriptaculous.js?load=builder,effects,dragdrop",
+   "js//cropper/cropper.js",
+   "js/smokeping.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "SmokePing Latency Page for Network Latency Grapher"
+  ],
+  "url": [
+   "http://127.0.0.1:25002/smokeping/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "apache-httpd",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:oracle:http_server:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "apache-httpd:1",
+    "apache-httpd:2"
+   ]
+  },
+  {
+   "product": "perl",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 100,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:perl:perl:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "prototype",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 75,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:prototypejs:prototype:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "prototype:2"
+   ]
+  },
+  {
+   "product": "script-aculo-us",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "script-aculo-us:2"
+   ]
+  },
+  {
+   "product": "smokeping",
+   "version": "2.9.0",
+   "version_conflict": false,
+   "confidence": 100,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:smokeping:smokeping:2.9.0:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "smokeping:1",
+    "smokeping:2"
+   ]
+  }
+ ]
+}

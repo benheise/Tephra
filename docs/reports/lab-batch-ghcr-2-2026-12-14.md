@@ -67,7 +67,13 @@ Overseerr's 220 KB page is cut after `</head>`.
   - "Bootstrap 3.3.7" on LazyLibrarian comes from a Bootswatch theme on the Bootstrap CDN. Tephra has no Bootswatch
     rule.
 
-**Name checklist:** see the Overlap run on the batch's pull request.
+**Name checklist** (Overlap run on 060de14, against the run after batch 1): Recog 283 → 285 of 1,947 vendor and product
+names, nuclei-templates 194 → 196, WhatWeb 168 → 169, webappanalyzer 655 → 656. Most of these apps are in none of
+the upstream sets, so the count barely moves.
+
+**Overlap:** the 4 findings on the new rules (`overlap-review-7-2026-12-14.md`) were each checked against the lab
+capture and confirmed. Two are LibreSpeed's title, one is a generic version pattern on Medusa's header, and one is
+the Vue CLI template sentence on SyncLounge's page.
 
 ## Lab notes
 

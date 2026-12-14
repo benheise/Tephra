@@ -1,0 +1,102 @@
+{
+ "name": "lab-2026-12-14-ls5-firefox",
+ "source": "Tephra lab 2026-12-14 (ls5): ghcr.io/linuxserver/firefox@sha256:e4db95554e52cba380aa559ae1f928ffcae52280368b25cbe17e8a5ed2b4b650, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:28002/",
+  "status": 200,
+  "headers": [
+   [
+    "content-type",
+    "text/html"
+   ],
+   [
+    "vary",
+    "accept-encoding"
+   ],
+   [
+    "content-encoding",
+    "gzip"
+   ],
+   [
+    "cache-control",
+    "no-cache"
+   ],
+   [
+    "content-security-policy",
+    "frame-ancestors 'self'"
+   ]
+  ],
+  "body": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><script>!function(){var e=new URL(document.URL);(e.username||e.password)&&(e.username=\"\",e.password=\"\",location.replace(e.href))}()</script><title>Selkies</title><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no\"><meta name=\"mobile-web-app-capable\" content=\"yes\"><meta name=\"apple-mobile-web-app-capable\" content=\"yes\"><meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black-translucent\"><link rel=\"apple-touch-icon\" href=\"icon-512.png\"><link rel=\"manifest\" href=\"manifest.json\" crossorigin=\"use-credentials\"><link rel=\"icon\" type=\"image/png\" href=\"icon.png\"><script type=\"module\" crossorigin src=\"./assets/main-DQQxVplc.js\"></script><link rel=\"modulepreload\" crossorigin href=\"./assets/rolldown-runtime-Dl_DZoUm.js\"><link rel=\"modulepreload\" crossorigin href=\"./assets/base-ui-CuXlYGW2.js\"><link rel=\"modulepreload\" crossorigin href=\"./assets/vendor-bRiL22qC.js\"><link rel=\"modulepreload\" crossorigin href=\"./assets/src-Hvxy945c.js\"><link rel=\"stylesheet\" crossorigin href=\"./assets/src-e5BndWGk.css\"><link rel=\"stylesheet\" crossorigin href=\"./assets/main-BLVQmQ3v.css\"></head><body><div id=\"app\"></div><div id=\"root\"></div><div id=\"touch-gamepad-host\"></div><script>window.__SELKIES_DEFER_INITIALIZATION=!0</script><script type=\"module\" src=\"selkies-core.js\"></script></body></html>"
+ },
+ "require": {
+  "selkies": ""
+ },
+ "extracted": {
+  "header:cache-control": [
+   "no-cache"
+  ],
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-security-policy": [
+   "frame-ancestors 'self'"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:vary": [
+   "accept-encoding"
+  ],
+  "link": [
+   "./assets/rolldown-runtime-Dl_DZoUm.js",
+   "./assets/base-ui-CuXlYGW2.js",
+   "./assets/vendor-bRiL22qC.js",
+   "./assets/src-Hvxy945c.js",
+   "./assets/src-e5BndWGk.css",
+   "./assets/main-BLVQmQ3v.css"
+  ],
+  "meta:apple-mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:apple-mobile-web-app-status-bar-style": [
+   "black-translucent"
+  ],
+  "meta:mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:viewport": [
+   "width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"
+  ],
+  "script": [
+   "./assets/main-DQQxVplc.js",
+   "selkies-core.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Selkies"
+  ],
+  "url": [
+   "http://127.0.0.1:28002/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "selkies",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "selkies:1",
+    "selkies:2",
+    "selkies:3"
+   ]
+  }
+ ]
+}

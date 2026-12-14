@@ -1,0 +1,211 @@
+{
+ "name": "lab-2026-12-14-ls5-series-troxide",
+ "source": "Tephra lab 2026-12-14 (ls5): ghcr.io/linuxserver/series-troxide@sha256:a86c0f9b6500be2596e3fdf12bf3b341f6b842c1b1fc88d44b6ef3362f9b58df, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:28003/",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "nginx/1.22.1"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "X-Powered-By",
+    "Express"
+   ],
+   [
+    "Access-Control-Allow-Origin",
+    "*"
+   ],
+   [
+    "Access-Control-Allow-Methods",
+    "GET, POST, OPTIONS"
+   ],
+   [
+    "Access-Control-Allow-Headers",
+    "Authorization,Content-Type,Accept,Origin,User-Agent,DNT,Cache-Control,X-Mx-ReqToken,Keep-Alive,X-Requested-With,If-Modified-Since"
+   ],
+   [
+    "Access-Control-Allow-Credentials",
+    "true"
+   ],
+   [
+    "Cross-Origin-Embedder-Policy",
+    "require-corp"
+   ],
+   [
+    "Cross-Origin-Opener-Policy",
+    "same-origin"
+   ],
+   [
+    "Cross-Origin-Resource-Policy",
+    "same-site"
+   ],
+   [
+    "Content-Encoding",
+    "gzip"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html>\n  <head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no\">\n    <title>Series-Troxie</title>\n    <meta name=\"apple-mobile-web-app-capable\" content=\"yes\">\n    <meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black-translucent\">\n    <link rel=\"apple-touch-icon\" href=\"icon.png\">\n    <link rel=\"manifest\" href=\"manifest.json\" crossorigin=\"use-credentials\">\n    <link href=\"public/css/kclient.css\" rel=\"stylesheet\">\n    <script src=\"audio/socket.io/socket.io.js\"></script>\n    <script src=\"public/js/pcm-player.js\"></script>\n  </head>\n  <body>\n    <!--KasmVNC Iframe-->\n    <iframe class=\"vnc\" src=\"vnc/index.html?autoconnect=1&resize=remote&clipboard_up=true&clipboard_down=true&clipboard_seamless=true&show_control_bar=true\"></iframe>\n    <!--LSIO Function Bar-->\n    <div id=\"lsbar\">\n      <img class=\"icons\" id=\"fileButton\" title=\"File Manager\" src=\"public/css/files.svg\" onclick=\"toggle('#files')\"/>\n      <img class=\"icons\" id=\"audioButton\" title=\"Enable Audio\" src=\"public/css/speaker.svg\" onclick=\"audio()\"/>\n      <img class=\"icons\" id=\"micButton\" title=\"Enable Microphone\" src=\"public/css/mic.svg\" onclick=\"mic()\"/>\n    </div>\n    <!--File Browser-->\n    <div id=\"files\">\n      <iframe id=\"files_frame\" name=\"files_frame\" src=\"files\" frameborder=\"0\"></iframe>\n      <div class=\"close\" onclick=\"closeToggle('#files')\"></div>\n    </div>\n    <!--Main logic-->\n    <script src=\"public/js/jquery.min.js\"></script>\n    <script src=\"public/js/kclient.js\"></script>\n  </body>\n</html>\n"
+ },
+ "require": {
+  "linuxserver-kclient": ""
+ },
+ "extracted": {
+  "header:access-control-allow-credentials": [
+   "true"
+  ],
+  "header:access-control-allow-headers": [
+   "Authorization,Content-Type,Accept,Origin,User-Agent,DNT,Cache-Control,X-Mx-ReqToken,Keep-Alive,X-Requested-With,If-Modified-Since"
+  ],
+  "header:access-control-allow-methods": [
+   "GET, POST, OPTIONS"
+  ],
+  "header:access-control-allow-origin": [
+   "*"
+  ],
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:cross-origin-embedder-policy": [
+   "require-corp"
+  ],
+  "header:cross-origin-opener-policy": [
+   "same-origin"
+  ],
+  "header:cross-origin-resource-policy": [
+   "same-site"
+  ],
+  "header:server": [
+   "nginx/1.22.1"
+  ],
+  "header:x-powered-by": [
+   "Express"
+  ],
+  "link": [
+   "public/css/kclient.css"
+  ],
+  "meta:apple-mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:apple-mobile-web-app-status-bar-style": [
+   "black-translucent"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+  ],
+  "script": [
+   "audio/socket.io/socket.io.js",
+   "public/js/pcm-player.js",
+   "public/js/jquery.min.js",
+   "public/js/kclient.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Series-Troxie"
+  ],
+  "url": [
+   "http://127.0.0.1:28003/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "express",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:expressjs:express:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:openjsf:express:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "express:1"
+   ]
+  },
+  {
+   "product": "jquery",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:7"
+   ]
+  },
+  {
+   "product": "linuxserver-kclient",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "linuxserver-kclient:1"
+   ]
+  },
+  {
+   "product": "nginx",
+   "version": "1.22.1",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:f5:nginx:1.22.1:*:*:*:*:*:*:*",
+    "cpe:2.3:a:nginx:nginx:1.22.1:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nginx:1",
+    "nginx:2"
+   ]
+  },
+  {
+   "product": "nodejs",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:nodejs:node.js:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "socketio",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "socketio:2",
+    "socketio:3"
+   ]
+  }
+ ]
+}

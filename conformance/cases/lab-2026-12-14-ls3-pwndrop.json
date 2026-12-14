@@ -1,7 +1,16 @@
 {
  "name": "lab-2026-12-14-ls3-pwndrop",
  "source": "Tephra lab 2026-12-14 (ls3): ghcr.io/linuxserver/pwndrop@sha256:9b08482680b00832b743cdb458afe77ecbf2ec2ea02d6c4d3122a987457c9ec1, plain GET of / on loopback; probe GET /pwndrop; cookie values (BCWL zeroed), CSRF tokens and keys redacted",
+ "notes": "The engines take location from the sensor's redirect chain, not from http, so the Location values of the root's 302 and of the /pwndrop probe's 302 are also given as observations (as in the Jackett and Folding@home cases); a consumer whose extraction reads them from the responses then agrees with the case.",
  "options": {},
+ "observation": {
+  "location": [
+   "https://www.youtube.com/watch?v=oHg5SJYRHA0"
+  ],
+  "path:/pwndrop.location": [
+   "/"
+  ]
+ },
  "http": {
   "url": "http://127.0.0.1:26020/",
   "status": 302,

@@ -1,0 +1,121 @@
+{
+ "name": "lab-2026-12-14-ls4-ubooquity",
+ "source": "Tephra lab 2026-12-14 (ls4): ghcr.io/linuxserver/ubooquity@sha256:96bd60388088d2905bfef1c5930d71c42e90e8c66482e71be56ffacee1b1392d, plain GET of / on loopback; probe GET /ubooquity/admin; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27007/",
+  "status": 500,
+  "headers": [
+   [
+    "Cache-Control",
+    "must-revalidate,no-cache,no-store"
+   ],
+   [
+    "Content-Type",
+    "text/html;charset=iso-8859-1"
+   ],
+   [
+    "Server",
+    "Jetty(11.0.15)"
+   ]
+  ],
+  "body": "<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=ISO-8859-1\"/>\n<title>Error 500 Could not find matching provider (wrong URL)</title>\n</head>\n<body><h2>HTTP ERROR 500 Could not find matching provider (wrong URL)</h2>\n<table>\n<tr><th>URI:</th><td>/</td></tr>\n<tr><th>STATUS:</th><td>500</td></tr>\n<tr><th>MESSAGE:</th><td>Could not find matching provider (wrong URL)</td></tr>\n<tr><th>SERVLET:</th><td>-</td></tr>\n</table>\n<hr/><a href=\"https://eclipse.org/jetty\">Powered by Jetty:// 11.0.15</a><hr/>\n\n</body>\n</html>\n"
+ },
+ "probes": {
+  "/ubooquity/admin": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "Content-Type",
+     "text/html;charset=utf-8"
+    ],
+    [
+     "Server",
+     "Jetty(11.0.15)"
+    ]
+   ],
+   "body": "<!DOCTYPE html>\r\n<html ng-app=\"passwordApp\" ng-controller=\"passwordController\">\r\n\r\n<head>\r\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\r\n    <link rel=\"stylesheet\" href=\"/ubooquity/admin-res/angular-material.min.css\">\r\n    <link rel=\"stylesheet\" href=\"/ubooquity/admin-res/roboto.css\">\r\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"/ubooquity/admin-res/admin.css\">\r\n    <title>Ubooquity admin password setting</title>\r\n    <link rel=\"icon\" href=\"/ubooquity/admin-res/favicon.ico\">\r\n</head>\r\n\r\n\r\n<body>\r\n    <div id=\"loginbanner\"></div>\r\n    <div id=\"waitingforserver\" ng-show=\"showServerProgress\">\r\n        <md-progress-circular md-diameter=\"120\"></md-progress-circular>\r\n    </div>\r\n    <md-content>\r\n        </div>\r\n        <md-divider></md-divider>\r\n        <form name=\"passwordForm\" id=\"passwordform\" action=\"admin\" method=\"post\">\r\n            <div layout=\"column\" layout-align=\"start center\">\r\n                <div>\r\n                    Choose administrator password\r\n                </div>\r\n                <md-input-container>\r\n                    <label>Password</label>\r\n                    <input ng-model=\"password\" type=\"password\">\r\n                </md-input-container>\r\n                <md-input-container>\r\n                    <label>Repeat password</label>\r\n                    <input ng-model=\"repeatedpassword\" type=\"password\">\r\n                </md-input-container>\r\n                <div>\r\n                    <md-button ng-click=\"submitForm()\" class=\"md-raised md-primary\">Submit</md-button>\r\n                </div>\r\n                <input type=\"hidden\" id=\"hash\" name=\"hash\">\r\n                </input>\r\n            </div>\r\n        </form>\r\n    </md-content>\r\n\r\n\r\n    <script src=\"/ubooquity/admin-res/sha256-min.js\"></script>\r\n    <script src=\"/ubooquity/admin-res/angular.min.js\"></script>\r\n    <script src=\"/ubooquity/admin-res/angular-animate.min.js\"></script>\r\n    <script src=\"/ubooquity/admin-res/angular-aria.min.js\"></script>\r\n    <script src=\"/ubooquity/admin-res/angular-messages.min.js\"></script>\r\n    <script src=\"/ubooquity/admin-res/angular-material.min.js\"></script>\r\n\r\n    <script src=\"/ubooquity/admin-res/password.js\"></script>\r\n</body>\r\n\r\n</html>"
+  }
+ },
+ "require": {
+  "ubooquity": ""
+ },
+ "extracted": {
+  "header:cache-control": [
+   "must-revalidate,no-cache,no-store"
+  ],
+  "header:content-type": [
+   "text/html;charset=iso-8859-1"
+  ],
+  "header:server": [
+   "Jetty(11.0.15)"
+  ],
+  "meta:content-type": [
+   "text/html;charset=ISO-8859-1"
+  ],
+  "path:/ubooquity/admin.header:content-type": [
+   "text/html;charset=utf-8"
+  ],
+  "path:/ubooquity/admin.header:server": [
+   "Jetty(11.0.15)"
+  ],
+  "path:/ubooquity/admin.status": [
+   "200"
+  ],
+  "path:/ubooquity/admin.title": [
+   "Ubooquity admin password setting"
+  ],
+  "status": [
+   "500"
+  ],
+  "title": [
+   "Error 500 Could not find matching provider (wrong URL)"
+  ],
+  "url": [
+   "http://127.0.0.1:27007/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "jetty",
+   "version": "11.0.15",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:eclipse:jetty:11.0.15:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jetty:1",
+    "jetty:2"
+   ]
+  },
+  {
+   "product": "ubooquity",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "ubooquity:1"
+   ]
+  }
+ ]
+}

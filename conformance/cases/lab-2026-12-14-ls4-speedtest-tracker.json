@@ -1,0 +1,163 @@
+{
+ "name": "lab-2026-12-14-ls4-speedtest-tracker",
+ "source": "Tephra lab 2026-12-14 (ls4): ghcr.io/linuxserver/speedtest-tracker@sha256:a62b3c8c14a34be43512085dae5a40b1193bdaa92ed7e73486c22a557802bf7c, plain GET of /getting-started on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27006/getting-started",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "nginx"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "X-Powered-By",
+    "PHP/8.5.13"
+   ],
+   [
+    "Cache-Control",
+    "no-cache, private"
+   ],
+   [
+    "Set-Cookie",
+    "XSRF-TOKEN=redacted; expires=Tue, 22 Dec 2026 01:43:15 GMT; Max-Age=648000; path=/; samesite=lax"
+   ],
+   [
+    "Set-Cookie",
+    "laravel_session=redacted; expires=Tue, 22 Dec 2026 01:43:15 GMT; Max-Age=648000; path=/; httponly; samesite=lax"
+   ],
+   [
+    "Strict-Transport-Security",
+    "max-age=63072000"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html lang=\"en\" class=\"h-full\">\n    <head>\n        <meta charset=\"utf-8\">\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\n        <title>Getting Started - Speedtest Tracker</title>\n\n        \n        <link href=\"http://127.0.0.1:27006/fonts/filament/filament/inter/index.css\" rel=\"stylesheet\" />\n\n        \n        <link\n            href=\"http://127.0.0.1:27006/fonts/filament/filament/inter/index.css?v=5.12.2.0\"\n            rel=\"stylesheet\"\n            data-navigate-track\n        />\n    \n<style>\n    :root {\n         --danger-50:oklch(0.971 0.013 17.38);  --danger-100:oklch(0.936 0.032 17.717);  --danger-200:oklch(0.885 0.062 18.334);  --danger-300:oklch(0.808 0.114 19.571);  --danger-400:oklch(0.704 0.191 22.216);  --danger-500:oklch(0.637 0.237 25.331);  --danger-600:oklch(0.577 0.245 27.325);  --danger-700:oklch(0.505 0.213 27.518);  --danger-800:oklch(0.444 0.177 26.899);  --danger-900:oklch(0.396 0.141 25.723);  --danger-950:oklch(0.258 0.092 26.042);  --gray-50:oklch(0.985 0 0);  --gray-100:oklch(0.967 0.001 286.375);  --gray-200:oklch(0.92 0.004 286.32);  --gray-300:oklch(0.871 0.006 286.286);  --gray-400:oklch(0.705 0.015 286.067);  --gray-500:oklch(0.552 0.016 285.938);  --gray-600:oklch(0.442 0.017 285.786);  --gray-700:oklch(0.37 0.013 285.805);  --gray-800:oklch(0.274 0.006 286.033);  --gray-900:oklch(0.21 0.006 285.885);  --gray-950:oklch(0.141 0.005 285.823);  --info-50:oklch(0.97 0.014 254.604);  --info-100:oklch(0.932 0.032 255.585);  --info-200:oklch(0.882 0.059 254.128);  --info-300:oklch(0.809 0.105 251.813);  --info-400:oklch(0.707 0.165 254.624);  --info-500:oklch(0.623 0.214 259.815);  --info-600:oklch(0.546 0.245 262.881);  --info-700:oklch(0.488 0.243 264.376);  --info-800:oklch(0.424 0.199 265.638);  --info-900:oklch(0.379 0.146 265.522);  --info-950:oklch(0.282 0.091 267.935);  --primary-50:oklch(0.987 0.022 95.277);  --primary-100:oklch(0.962 0.059 95.617);  --primary-200:oklch(0.924 0.12 95.746);  --primary-300:oklch(0.879 0.169 91.605);  --primary-400:oklch(0.828 0.189 84.429);  --primary-500:oklch(0.769 0.188 70.08);  --primary-600:oklch(0.666 0.179 58.318);  --primary-700:oklch(0.555 0.163 48.998);  --primary-800:oklch(0.473 0.137 46.201);  --primary-900:oklch(0.414 0.112 45.904);  --primary-950:oklch(0.279 0.077 45.635);  --success-50:oklch(0.982 0.018 155.826);  --success-100:oklch(0.962 0.044 156.743);  --success-200:oklch(0.925 0.084 155.995);  --success-300:oklch(0.871 0.15 154.449);  --success-400:oklch(0.792 0.209 151.711);  --success-500:oklch(0.723 0.219 149.579);  --success-600:oklch(0.627 0.194 149.214);  --success-700:oklch(0.527 0.154 150.069);  --success-800:oklch(0.448 0.119 151.328);  --success-900:oklch(0.393 0.095 152.535);  --success-950:oklch(0.266 0.065 152.934);  --warning-50:oklch(0.987 0.022 95.277);  --warning-100:oklch(0.962 0.059 95.617);  --warning-200:oklch(0.924 0.12 95.746);  --warning-300:oklch(0.879 0.169 91.605);  --warning-400:oklch(0.828 0.189 84.429);  --warning-500:oklch(0.769 0.188 70.08);  --warning-600:oklch(0.666 0.179 58.318);  --warning-700:oklch(0.555 0.163 48.998);  --warning-800:oklch(0.473 0.137 46.201);  --warning-900:oklch(0.414 0.112 45.904);  --warning-950:oklch(0.279 0.077 45.635);     }\n\n    </style>\n        <link rel=\"preload\" as=\"style\" href=\"http://127.0.0.1:27006/build/assets/app-BpfLaA16.css\" /><link rel=\"stylesheet\" href=\"http://127.0.0.1:27006/build/assets/app-BpfLaA16.css\" data-navigate-track=\"reload\" />\n        <script>\n            const theme = localStorage.getItem('theme') ?? 'system'\n\n            if (\n                theme === 'dark' ||\n                (theme === 'system' &&\n                    window.matchMedia('(prefers-color-scheme: dark)')\n                        .matches)\n            ) {\n                document.documentElement.classList.add('dark')\n            }\n        </script>\n    </head>\n    <body class=\"h-full antialiased bg-gray-50 dark:bg-gray-950 text-gray-950 dark:text-white\">\n        <main class=\"flex flex-col justify-center min-h-full p-4 space-y-4 sm:mx-auto sm:p-6 lg:p-8 sm:max-w-3xl sm:space-y-8\">\n            <header>\n                <h1 class=\"text-2xl font-bold tracking-tight sm:text-3xl\">Getting Started - Speedtest Tracker</h1>\n            </header>\n\n            <div>\n                <ul role=\"list\" class=\"divide dark:divide-white/5 divide-white/80\">\n                    <li class=\"relative flex items-center py-4 space-x-4\">\n                        <div class=\"flex-auto min-w-0\">\n                            <div class=\"flex items-center gap-x-3\">\n                                <div class=\"flex-none p-1 rounded-full text-amber-400 bg-gray-100/10\">\n                                    <div class=\"w-2 h-2 bg-current rounded-full\"></div>\n                                </div>\n\n                                <h2 class=\"min-w-0 text-sm font-semibold leading-6\">\n                                                                            <a href=\"http://127.0.0.1:27006/admin/login\" class=\"flex gap-x-2\">\n                                            <span class=\"truncate\">Sign In</span>\n                                            <span class=\"text-amber-400\">/</span>\n                                            <span class=\"whitespace-nowrap\">Admin Panel</span>\n                                            <span class=\"absolute inset-0\"></span>\n                                        </a>\n                                                                    </h2>\n                            </div>\n\n                            <div class=\"mt-3 flex items-center gap-x-2.5 text-sm leading-5 dark:text-gray-400 text-gray-950\">\n                                <p class=\"truncate\">\n                                    Access the admin panel to run your first speedtest or to setup scheduled tests.\n                                </p>\n                            </div>\n                        </div>\n\n                        <svg class=\"flex-none w-5 h-5 text-gray-400\" viewBox=\"0 0 20 20\" fill=\"currentColor\" aria-hidden=\"true\">\n                            <path fill-rule=\"evenodd\" d=\"M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z\" clip-rule=\"evenodd\" />\n                        </svg>\n                    </li>\n\n                    <li class=\"relative flex items-center py-4 space-x-4\">\n                        <div class=\"flex-auto min-w-0\">\n                            <div class=\"flex items-center gap-x-3\">\n                                <div class=\"flex-none p-1 rounded-full text-amber-400 bg-gray-100/10\">\n                                    <div class=\"w-2 h-2 bg-current rounded-full\"></div>\n                                </div>\n\n                                <h2 class=\"min-w-0 text-sm font-semibold leading-6\">\n                                    <a href=\"https://docs.speedtest-tracker.dev/\" target=\"_blank\" rel=\"nofollow\" class=\"flex gap-x-2\">\n                                        <span class=\"truncate\">Getting Started</span>\n                                        <span class=\"text-amber-400\">/</span>\n                                        <span class=\"whitespace-nowrap\">Docs</span>\n                                        <span class=\"absolute inset-0\"></span>\n                                    </a>\n                                </h2>\n                            </div>\n\n                            <div class=\"mt-3 flex items-center gap-x-2.5 text-sm leading-5 dark:text-gray-400 text-gray-950\">\n                                <p class=\"truncate\">\n                                    Need help getting started with Speedtest Tracker? Check out the docs.\n                                </p>\n                            </div>\n                        </div>\n\n                        <svg class=\"flex-none w-5 h-5 text-gray-400\" viewBox=\"0 0 20 20\" fill=\"currentColor\" aria-hidden=\"true\">\n                            <path fill-rule=\"evenodd\" d=\"M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z\" clip-rule=\"evenodd\" />\n                        </svg>\n                    </li>\n\n                    <li class=\"relative flex items-center py-4 space-x-4\">\n                        <div class=\"flex-auto min-w-0\">\n                            <div class=\"flex items-center gap-x-3\">\n                                <div class=\"flex-none p-1 rounded-full text-amber-400 bg-gray-100/10\">\n                                    <div class=\"w-2 h-2 bg-current rounded-full\"></div>\n                                </div>\n\n                                <h2 class=\"min-w-0 text-sm font-semibold leading-6\">\n                                    <a href=\"https://github.com/alexjustesen/speedtest-tracker\" target=\"_blank\" rel=\"nofollow\" class=\"flex gap-x-2\">\n                                        <span class=\"truncate\">GitHub</span>\n                                        <span class=\"text-amber-400\">/</span>\n                                        <span class=\"whitespace-nowrap\">Repo</span>\n                                        <span class=\"absolute inset-0\"></span>\n                                    </a>\n                                </h2>\n                            </div>\n                        </div>\n\n                        <svg class=\"flex-none w-5 h-5 text-gray-400\" viewBox=\"0 0 20 20\" fill=\"currentColor\" aria-hidden=\"true\">\n                            <path fill-rule=\"evenodd\" d=\"M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z\" clip-rule=\"evenodd\" />\n                        </svg>\n                    </li>\n\n                    <li class=\"relative flex items-center py-4 space-x-4\">\n                        <div class=\"flex-auto min-w-0\">\n                            <div class=\"flex items-center gap-x-3\">\n                                <div class=\"flex-none p-1 rounded-full text-amber-400 bg-gray-100/10\">\n                                    <div class=\"w-2 h-2 bg-current rounded-full\"></div>\n                                </div>\n\n                                <h2 class=\"min-w-0 text-sm font-semibold leading-6\">\n                                    <a href=\"https://github.com/alexjustesen/speedtest-tracker/discussions\" target=\"_blank\" rel=\"nofollow\" class=\"flex gap-x-2\">\n                                        <span class=\"truncate\">Discussions</span>\n                                        <span class=\"text-amber-400\">/</span>\n                                        <span class=\"whitespace-nowrap\">Community</span>\n                                        <span class=\"absolute inset-0\"></span>\n                                    </a>\n                                </h2>\n                            </div>\n                        </div>\n\n                        <svg class=\"flex-none w-5 h-5 text-gray-400\" viewBox=\"0 0 20 20\" fill=\"currentColor\" aria-hidden=\"true\">\n                            <path fill-rule=\"evenodd\" d=\"M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z\" clip-rule=\"evenodd\" />\n                        </svg>\n                    </li>\n\n                    <!-- More items... -->\n                  </ul>\n            </div>\n        </main>\n\n        \n        <script >\n        window.filamentData = []    </script>\n\n            \n            <script\n                src=\"http://127.0.0.1:27006/js/filament/actions/actions.js?v=5.12.2.0\"\n                \n                \n                \n                \n                \n                \n            ></script>\n        \n                \n            <script\n                src=\"http://127.0.0.1:27006/js/filament/notifications/notifications.js?v=5.12.2.0\"\n                \n                \n                \n                \n                \n                \n            ></script>\n        \n                \n            <script\n                src=\"http://127.0.0.1:27006/js/filament/schemas/schemas.js?v=5.12.2.0\"\n                \n                \n                \n                \n                \n                \n            ></script>\n        \n                \n            <script\n                src=\"http://127.0.0.1:27006/js/filament/support/support.js?v=5.12.2.0\"\n                \n                \n                \n                \n                \n                \n            ></script>\n        \n                \n            <script\n                src=\"http://127.0.0.1:27006/js/filament/tables/tables.js?v=5.12.2.0\"\n                \n                \n                \n                \n                \n                \n            ></script>\n        \n    \n<style>\n    :root {\n            }\n\n    </style>\n    </body>\n</html>\n"
+ },
+ "require": {
+  "speedtest-tracker": ""
+ },
+ "extracted": {
+  "cookie": [
+   "XSRF-TOKEN",
+   "laravel_session"
+  ],
+  "cookie:laravel_session": [
+   "redacted"
+  ],
+  "cookie:xsrf-token": [
+   "redacted"
+  ],
+  "header:cache-control": [
+   "no-cache, private"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:server": [
+   "nginx"
+  ],
+  "header:set-cookie": [
+   "XSRF-TOKEN=redacted; expires=Tue, 22 Dec 2026 01:43:15 GMT; Max-Age=648000; path=/; samesite=lax",
+   "laravel_session=redacted; expires=Tue, 22 Dec 2026 01:43:15 GMT; Max-Age=648000; path=/; httponly; samesite=lax"
+  ],
+  "header:strict-transport-security": [
+   "max-age=63072000"
+  ],
+  "header:x-powered-by": [
+   "PHP/8.5.13"
+  ],
+  "link": [
+   "http://127.0.0.1:27006/fonts/filament/filament/inter/index.css",
+   "http://127.0.0.1:27006/fonts/filament/filament/inter/index.css?v=5.12.2.0",
+   "http://127.0.0.1:27006/build/assets/app-BpfLaA16.css",
+   "http://127.0.0.1:27006/build/assets/app-BpfLaA16.css"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1.0"
+  ],
+  "script": [
+   "http://127.0.0.1:27006/js/filament/actions/actions.js?v=5.12.2.0",
+   "http://127.0.0.1:27006/js/filament/notifications/notifications.js?v=5.12.2.0",
+   "http://127.0.0.1:27006/js/filament/schemas/schemas.js?v=5.12.2.0",
+   "http://127.0.0.1:27006/js/filament/support/support.js?v=5.12.2.0",
+   "http://127.0.0.1:27006/js/filament/tables/tables.js?v=5.12.2.0"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Getting Started - Speedtest Tracker"
+  ],
+  "url": [
+   "http://127.0.0.1:27006/getting-started"
+  ]
+ },
+ "expect": [
+  {
+   "product": "laravel",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:laravel:framework:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:laravel:laravel:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "laravel:1"
+   ]
+  },
+  {
+   "product": "nginx",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:nginx:nginx:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nginx:1",
+    "nginx:2"
+   ]
+  },
+  {
+   "product": "php",
+   "version": "8.5.13",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:php:php:8.5.13:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "php:1",
+    "php:5"
+   ]
+  },
+  {
+   "product": "speedtest-tracker",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "speedtest-tracker:1"
+   ]
+  }
+ ]
+}

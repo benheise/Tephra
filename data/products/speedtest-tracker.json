@@ -1,0 +1,27 @@
+{
+ "id": "speedtest-tracker",
+ "name": "Speedtest Tracker",
+ "vendor": "Speedtest Tracker",
+ "kind": "app",
+ "category": "Monitoring",
+ "website": "https://github.com/alexjustesen/speedtest-tracker",
+ "implies": [
+  "laravel",
+  "php"
+ ],
+ "rules": [
+  {
+   "id": "speedtest-tracker:1",
+   "field": "title",
+   "match": "(?:^| - )Speedtest Tracker$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/speedtest-tracker@sha256:a62b3c8c14a34be43512085dae5a40b1193bdaa92ed7e73486c22a557802bf7c (image build_version v1.15.3-ls187) run with APP_KEY, APP_URL and DB_CONNECTION=sqlite, plain GET on loopback: / redirects to /getting-started, whose page has <title>Getting Started - Speedtest Tracker</title>",
+   "examples": [
+    {
+     "value": "Getting Started - Speedtest Tracker"
+    }
+   ]
+  }
+ ]
+}

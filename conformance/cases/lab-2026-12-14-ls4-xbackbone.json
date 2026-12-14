@@ -1,0 +1,177 @@
+{
+ "name": "lab-2026-12-14-ls4-xbackbone",
+ "source": "Tephra lab 2026-12-14 (ls4): ghcr.io/linuxserver/xbackbone@sha256:f5ecf1afd8cd35d892d6b0dcf0cc33ba4ee0055aa36df24f434273b830ce6cd1, plain GET of /install/ on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27008/install/",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "nginx"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=UTF-8"
+   ],
+   [
+    "X-Powered-By",
+    "PHP/8.5.13"
+   ],
+   [
+    "Set-Cookie",
+    "xbackbone_session=redacted; path=/; HttpOnly; SameSite=Strict"
+   ],
+   [
+    "Cache-Control",
+    "no-store, no-cache, must-revalidate"
+   ],
+   [
+    "Pragma",
+    "no-cache"
+   ],
+   [
+    "Strict-Transport-Security",
+    "max-age=63072000"
+   ]
+  ],
+  "body": "<!doctype html>\n<html lang=\"en\">\n<head>\n    <title>XBackBone Installer</title>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\n    <meta name=\"description\" content=\"XBackBone Installer\">\n\n    <link href=\"../static/bootstrap/css/bootstrap.min.css?1797255796\" rel=\"stylesheet\">\n    <link href=\"../static/fontawesome/css/all.min.css?1797255796\" rel=\"stylesheet\">\n    <link href=\"../static/app/app.css?1797255796\" rel=\"stylesheet\">\n\n    <script src=\"../static/jquery/jquery.min.js?1797255796\"></script>\n    <script src=\"../static/bootstrap/js/bootstrap.bundle.min.js?1797255796\"></script>\n    <script src=\"installer.js?1797255796\"></script>\n</head>\n<body class=\"bg-light\">\n<div class=\"container\">\n    <div class=\"mt-4\">\n            </div>\n    <div class=\"row justify-content-center\">\n        <div class=\"col-md-8\">\n            <div class=\"card mt-3 shadow-sm\">\n                <div class=\"card-header\">Install XBackBone</div>\n                <div class=\"card-body\">\n                    <form method=\"post\" onsubmit=\"$('#modalLoading').modal({backdrop: 'static', keyboard: false})\">\n                                                    <div class=\"form-group row\">\n                                <label for=\"base_url\" class=\"col-sm-3 col-form-label\">Base URL</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"text\" class=\"form-control\" id=\"base_url\" name=\"base_url\" value=\"http://127.0.0.1:27008\" autocomplete=\"off\" required>\n                                    <small>No trailing slash.</small>\n                                </div>\n                            </div>\n                            <hr>\n                            <div class=\"form-group row\">\n                                <label for=\"connection\" class=\"col-sm-3 col-form-label\">SQL Engine</label>\n                                <div class=\"col-sm-9\">\n                                    <select name=\"connection\" id=\"connection\" required class=\"form-control\">\n                                        <option value=\"sqlite\" selected>SQLite</option>\n                                        <option value=\"mysql\">MySQL</option>\n                                    </select>\n                                </div>\n                            </div>\n\n                            <div class=\"form-group row\">\n                                <label for=\"dsn\" class=\"col-sm-3 col-form-label\">Database Source Name (DSN)</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"text\" class=\"form-control\" id=\"dsn\" name=\"dsn\" value=\"/app/www/public/resources/database/xbackbone.db\" autocomplete=\"off\" required>\n                                </div>\n                            </div>\n\n                            <div class=\"form-group row hook-database\">\n                                <label for=\"db_user\" class=\"col-sm-3 col-form-label\">Database Username</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"text\" class=\"form-control hook-database-input\" id=\"db_user\" name=\"db_user\" value=\"db_user\" autocomplete=\"off\">\n                                </div>\n                            </div>\n\n                            <div class=\"form-group row hook-database\">\n                                <label for=\"db_password\" class=\"col-sm-3 col-form-label\">Database Password</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"password\" class=\"form-control hook-database-input\" id=\"db_password\" name=\"db_password\" autocomplete=\"off\">\n                                </div>\n                            </div>\n                            <hr>\n                            <div class=\"form-group row\">\n                                <label for=\"storage_driver\" class=\"col-sm-3 col-form-label\">Storage Driver</label>\n                                <div class=\"col-sm-9\">\n                                    <select id=\"storage_driver\" name=\"storage_driver\" class=\"form-control\" required>\n                                        <option value=\"local\">Local Storage</option>\n                                        <option value=\"ftp\">FTP/FTPS</option>\n                                        <option value=\"s3\">Amazon S3 (or compatible)</option>\n                                        <option value=\"google-cloud\">Google Cloud Storage</option>\n                                        <option value=\"azure\">Azure Blob Storage</option>\n                                        <option value=\"dropbox\">Dropbox</option>\n                                    </select>\n                                </div>\n                            </div>\n                            <div class=\"form-group row hook-storage\">\n                                <label for=\"storage_path\" class=\"col-sm-3 col-form-label\">Storage path root</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"text\" class=\"form-control hook-storage-input\" id=\"storage_path\" name=\"storage_path\" autocomplete=\"off\" data-default-local=\"/app/www/public/storage\">\n                                </div>\n                            </div>\n                            <div class=\"form-group row hook-storage\">\n                                <label for=\"storage_key\" class=\"col-sm-3 col-form-label\">AWS S3 key</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"text\" class=\"form-control hook-storage-input\" id=\"storage_key\" name=\"storage_key\" placeholder=\"your-key\" autocomplete=\"off\">\n                                </div>\n                            </div>\n                            <div class=\"form-group row hook-storage\">\n                                <label for=\"storage_secret\" class=\"col-sm-3 col-form-label\">AWS S3 secret</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"text\" class=\"form-control hook-storage-input\" id=\"storage_secret\" name=\"storage_secret\" placeholder=\"your-secret\" autocomplete=\"off\">\n                                </div>\n                            </div>\n                            <div class=\"form-group row hook-storage\">\n                                <label for=\"storage_region\" class=\"col-sm-3 col-form-label\">AWS S3 region</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"text\" class=\"form-control hook-storage-input\" id=\"storage_region\" name=\"storage_region\" placeholder=\"your-region\" autocomplete=\"off\">\n                                </div>\n                            </div>\n                            <div class=\"form-group row hook-storage\">\n                                <label for=\"storage_region\" class=\"col-sm-3 col-form-label\">AWS S3 endpoint</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"text\" class=\"form-control hook-storage-input\" id=\"storage_endpoint\" name=\"storage_endpoint\" placeholder=\"optional (for S3-compatible services)\" autocomplete=\"off\">\n                                </div>\n                            </div>\n                            <div class=\"form-group row hook-storage\">\n                                <label for=\"storage_token\" class=\"col-sm-3 col-form-label\">Dropbox token</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"text\" class=\"form-control hook-storage-input\" id=\"storage_token\" name=\"storage_token\" placeholder=\"authorization-token\" autocomplete=\"off\">\n                                </div>\n                            </div>\n                            <div class=\"form-group row hook-storage\">\n                                <label for=\"storage_host\" class=\"col-sm-3 col-form-label\">FTP host</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"text\" class=\"form-control hook-storage-input\" id=\"storage_host\" name=\"storage_host\" placeholder=\"127.0.0.1\" autocomplete=\"off\">\n                                </div>\n                            </div>\n                            <div class=\"form-group row hook-storage\">\n                                <label for=\"storage_username\" class=\"col-sm-3 col-form-label\">FTP username</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"text\" class=\"form-control hook-storage-input\" id=\"storage_username\" name=\"storage_username\" placeholder=\"username\" autocomplete=\"off\">\n                                </div>\n                            </div>\n                            <div class=\"form-group row hook-storage\">\n                                <label for=\"storage_password\" class=\"col-sm-3 col-form-label\">FTP password</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"password\" class=\"form-control hook-storage-input\" id=\"storage_password\" name=\"storage_password\" autocomplete=\"off\">\n                                </div>\n                            </div>\n                            <div class=\"form-group row hook-storage\">\n                                <label for=\"storage_port\" class=\"col-sm-3 col-form-label\">FTP port</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"number\" min=\"0\" max=\"65535\" class=\"form-control hook-storage-input\" id=\"storage_port\" name=\"storage_port\" placeholder=\"21\" autocomplete=\"off\">\n                                </div>\n                            </div>\n                            <div class=\"form-group row hook-storage\">\n                                <label for=\"storage_passive\" class=\"col-sm-3 col-form-label\">FTP passive mode</label>\n                                <div class=\"col-sm-9\">\n                                    <select name=\"storage_passive\" id=\"storage_passive\" class=\"form-control hook-storage-input\">\n                                        <option value=\"1\" selected>Yes</option>\n                                        <option value=\"0\">No</option>\n                                    </select>\n                                </div>\n                            </div>\n                            <div class=\"form-group row hook-storage\">\n                                <label for=\"storage_ssl\" class=\"col-sm-3 col-form-label\">FTP SSL enabled</label>\n                                <div class=\"col-sm-9\">\n                                    <select name=\"storage_ssl\" id=\"storage_ssl\" class=\"form-control hook-storage-input\">\n                                        <option value=\"1\">Yes</option>\n                                        <option value=\"0\" selected>No</option>\n                                    </select>\n                                </div>\n                            </div>\n                            <div class=\"form-group row hook-storage\">\n                                <label for=\"storage_project_id\" class=\"col-sm-3 col-form-label\">Google project id</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"text\" class=\"form-control hook-storage-input\" id=\"storage_project_id\" name=\"storage_project_id\" placeholder=\"your-project-id\" autocomplete=\"off\">\n                                </div>\n                            </div>\n                            <div class=\"form-group row hook-storage\">\n                                <label for=\"storage_key_path\" class=\"col-sm-3 col-form-label\">Google key path</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"text\" class=\"form-control hook-storage-input\" id=\"storage_key_path\" name=\"storage_key_path\" placeholder=\"/path/to/service-account.json\" autocomplete=\"off\">\n                                </div>\n                            </div>\n                            <div class=\"form-group row hook-storage\">\n                                <label for=\"storage_account_name\" class=\"col-sm-3 col-form-label\">Azure storage account name</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"text\" class=\"form-control hook-storage-input\" id=\"storage_account_name\" name=\"storage_account_name\" placeholder=\"your-storage-account-name\" autocomplete=\"off\">\n                                </div>\n                            </div>\n                            <div class=\"form-group row hook-storage\">\n                                <label for=\"storage_account_key\" class=\"col-sm-3 col-form-label\">Azure storage account key</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"text\" class=\"form-control hook-storage-input\" id=\"storage_account_key\" name=\"storage_account_key\" placeholder=\"Account (Access) Key\" autocomplete=\"off\">\n                                </div>\n                            </div>\n                            <div class=\"form-group row hook-storage\">\n                                <label for=\"storage_container_name\" class=\"col-sm-3 col-form-label\">Azure storage container name</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"text\" class=\"form-control hook-storage-input\" id=\"storage_container_name\" name=\"storage_container_name\" placeholder=\"your-blob-container-name\" autocomplete=\"off\">\n                                </div>\n                            </div>\n                            <div class=\"form-group row hook-storage\">\n                                <label for=\"storage_bucket\" class=\"col-sm-3 col-form-label\">Storage bucket</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"text\" class=\"form-control hook-storage-input\" id=\"storage_bucket\" name=\"storage_bucket\" placeholder=\"your-bucket-name\" autocomplete=\"off\">\n                                </div>\n                            </div>\n                            <hr>\n                            <div class=\"form-group row\">\n                                <label for=\"email\" class=\"col-sm-3 col-form-label\">Admin email</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"email\" class=\"form-control\" id=\"email\" placeholder=\"email@example.com\" name=\"email\" autocomplete=\"off\" required>\n                                </div>\n                            </div>\n\n                            <div class=\"form-group row\">\n                                <label for=\"password\" class=\"col-sm-3 col-form-label\">Admin password</label>\n                                <div class=\"col-sm-9\">\n                                    <input type=\"password\" class=\"form-control\" id=\"password\" placeholder=\"Password\" name=\"password\" autocomplete=\"off\" required>\n                                </div>\n                            </div>\n\n                            <div class=\"form-group row justify-content-md-end\">\n                                <div class=\"col-sm-9\">\n                                    <button type=\"submit\" class=\"btn btn-outline-success\">\n                                        <i class=\"fas fa-save fa-fw\"></i> Install\n                                    </button>\n                                </div>\n                            </div>\n\n                                            </form>\n                </div>\n            </div>\n        </div>\n    </div>\n</div>\n<div class=\"modal\" id=\"modalLoading\" tabindex=\"-1\" role=\"dialog\" aria-hidden=\"true\">\n    <div class=\"modal-dialog modal-sm\">\n        <div class=\"modal-content\">\n            <div class=\"modal-header\">\n                <h6 class=\"modal-title\">Please wait...</h6>\n            </div>\n            <div class=\"modal-body text-center\">\n                <i class=\"fas fa-10x fa-spinner fa-pulse\"></i>\n            </div>\n        </div>\n    </div>\n</div>\n</body>\n</html>\n"
+ },
+ "require": {
+  "xbackbone": ""
+ },
+ "extracted": {
+  "cookie": [
+   "xbackbone_session"
+  ],
+  "cookie:xbackbone_session": [
+   "redacted"
+  ],
+  "header:cache-control": [
+   "no-store, no-cache, must-revalidate"
+  ],
+  "header:content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "header:pragma": [
+   "no-cache"
+  ],
+  "header:server": [
+   "nginx"
+  ],
+  "header:set-cookie": [
+   "xbackbone_session=redacted; path=/; HttpOnly; SameSite=Strict"
+  ],
+  "header:strict-transport-security": [
+   "max-age=63072000"
+  ],
+  "header:x-powered-by": [
+   "PHP/8.5.13"
+  ],
+  "link": [
+   "../static/bootstrap/css/bootstrap.min.css?1797255796",
+   "../static/fontawesome/css/all.min.css?1797255796",
+   "../static/app/app.css?1797255796"
+  ],
+  "meta:description": [
+   "XBackBone Installer"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1, shrink-to-fit=no"
+  ],
+  "script": [
+   "../static/jquery/jquery.min.js?1797255796",
+   "../static/bootstrap/js/bootstrap.bundle.min.js?1797255796",
+   "installer.js?1797255796"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "XBackBone Installer"
+  ],
+  "url": [
+   "http://127.0.0.1:27008/install/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "bootstrap",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "bootstrap:4",
+    "bootstrap:5"
+   ]
+  },
+  {
+   "product": "jquery",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:7"
+   ]
+  },
+  {
+   "product": "nginx",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:nginx:nginx:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nginx:1",
+    "nginx:2"
+   ]
+  },
+  {
+   "product": "php",
+   "version": "8.5.13",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:php:php:8.5.13:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "php:1",
+    "php:5"
+   ]
+  },
+  {
+   "product": "xbackbone",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "xbackbone:1",
+    "xbackbone:2"
+   ]
+  }
+ ]
+}

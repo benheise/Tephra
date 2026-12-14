@@ -44,6 +44,19 @@
      "version": "3.2.4"
     }
    ]
+  },
+  {
+   "id": "haproxy:3",
+   "field": "body",
+   "match": "^<html><body><h1>403 Forbidden</h1>\\nRequest forbidden by administrative rules\\.",
+   "confidence": 80,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/socket-proxy@sha256:0d164a964d46a6981b97fd82809175f7348720f43db7b54856aebbfbfb3c35f2 (image build_version 3.4.9-r0-ls109) run with DISABLE_IPV6=1 and the Docker socket mounted read-only, plain GET on loopback: LinuxServer.io's socket-proxy, HAProxy 3.4.9 in front of the Docker socket, answers / with HAProxy's built-in 403 page, <html><body><h1>403 Forbidden</h1> Request forbidden by administrative rules.",
+   "examples": [
+    {
+     "value": "<html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+    }
+   ]
   }
  ]
 }

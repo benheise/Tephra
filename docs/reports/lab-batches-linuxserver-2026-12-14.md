@@ -18,10 +18,10 @@ Each batch uses the same method:
 | Web desktop apps on Selkies | 100 | Desktop applications (browsers, editors, emulators, office suites) streamed to the browser by Selkies. The web surface is Selkies, whatever the app, so one product covers them: see the last batch. |
 | Web desktop apps on KasmVNC | 4 | The same for KasmVNC (the base image, Kasm Workspaces, Series Troxide, SteamOS). |
 | Base images and build tools | 12 | `baseimage-*`, `ci`, `ci-debug`, `build-agent`, `d2-builder`, `jenkins-builder`: no service. |
-| Command-line tools | 6 | `ffmpeg`, `python`, `qemu-static`, `unrar`, `yq`, `kometa`: nothing listens. |
+| Command-line tools and internal services | 8 | `ffmpeg`, `python`, `qemu-static`, `unrar`, `yq`, `kometa` (nothing listens), `modmanager` (a Docker mod cache) and `lsio-api` (LinuxServer.io's own API, not for public use). |
 | Services that don't speak HTTP | 16 | `openssh-server` (Tephra reads the SSH banner), `mariadb` (MySQL banner), `rdesktop` (RDP), `wireguard`, `syslog-ng`, `fail2ban`, `ddclient`, `duckdns`, `rsnapshot`, `webgrabplus`, `doplarr`, `doplarr_rs` (Discord bots), `faster-whisper`, `piper` (Wyoming protocol), `ngircd` and `luanti` (IRC and a game server). |
 | Web apps already in Tephra | 50 | Covered before, or by batches 1 and 2. |
-| Web apps left | 42 | Batches 3 onwards. |
+| Web apps left | 40 | Batches 3 and 4. |
 
 ## Batch 3: 19 standalone web apps
 
@@ -64,9 +64,55 @@ From the libraries Hinterland found: FullCalendar (new, npm) and SweetAlert2's f
 - PHP on HTPC Manager, which is Python;
 - ZURB Foundation on mStream, which isn't in the page.
 
+## Batch 4: the last 21 web apps, 9 of them with a database
+
+**Images:**
+- standalone: AdGuardHome Sync, Raneto, Resilio Sync, socket-proxy, Speedtest Tracker, Ubooquity, XBackBone, ZNC,
+  Pydio Cells, Lychee and ProjectSend;
+- on a private network with MariaDB 11.8, PostgreSQL 16, Redis 7, Elasticsearch 8.19 or MongoDB 7: Manyfold,
+  HedgeDoc, Kimai, Monica, PLANKA, NetBox, diskover and Your Spotify.
+
+**Dropped:**
+- Snapdrop: no amd64 build.
+- modmanager: no web interface.
+- lsio-api: LinuxServer.io's internal API, "not meant for public consumption". Both go with the tools above.
+
+**Before:** Hinterland named 2 of the 19 primary products (Raneto from its Wappalyzer pack, ZNC from Recog). Tephra
+named none. On socket-proxy, Tephra found the Docker Engine API behind it, from its `/version` probe.
+
+**Added:** 16 products from the lab runs.
+- Versions:
+  - NetBox's `data-netbox-version`;
+  - HedgeDoc's footer link to its release tag;
+  - diskover's login page;
+  - ZNC's `Server` header.
+- **Ubooquity** answers `/` on its admin port with Jetty's 500. An identify probe of `/ubooquity/admin` finds its admin
+  page.
+- **Pydio Cells** serves only HTTPS on its port. Its installer page was fetched verifying the container's own
+  certificate, through the name in its SAN.
+- **HAProxy:** its built-in 403 page is now a rule. It is what socket-proxy shows at `/`.
+- File-name rules for jQuery UI component builds (`jquery-ui-sortable.1.11.4.min.css`, from ZNC). They also find
+  jQuery UI 1.10.4 on the Medusa case from batch 2. There is also a rule for Resilio Sync's dated Bootstrap file.
+
+**Not covered:**
+- **AdGuardHome Sync** answers every path with `401 Basic realm="Authorization Required"`, which is generic.
+- **Manyfold**, before setup, redirects between its sign-in and dashboard pages without serving either. Its only page
+  is a bare green `/health`.
+
+Neither has a signal that could be tied to the product.
+
+**After:** Tephra names 16 of the 19 primary products, plus HAProxy and the Docker API on socket-proxy. What only
+Hinterland finds:
+- its 11 built-in false positives;
+- HSTS and HTTP/3;
+- Basic auth on AdGuardHome Sync;
+- Google Tag Manager on diskover, which Tephra reports as Google Analytics because it is the same `gtag/js` tag;
+- PayPal on Lychee's installer;
+- ZNC's version as Recog reports it.
+
 ## Lab notes
 
-- **IPv4-only lab.** mStream needed `"address": "0.0.0.0"` in its config. The batch script removes nginx's
+- **IPv4-only lab.** mStream needed `"address": "0.0.0.0"` in its config. socket-proxy needed `DISABLE_IPV6=1`, and NetBox's uWSGI needed binding to `0.0.0.0`. Kimai needs `APP_SECRET`, or it answers 500. The batch script removes nginx's
   `listen [::]` lines automatically when an image doesn't answer.
 - **Redirects.** Two first captures in batch 3 followed redirects off to the vendors' sites (Folding@home and YouTube)
   before the capture step was limited to our own host. Nothing from those responses was used.

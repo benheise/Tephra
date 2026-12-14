@@ -1,0 +1,195 @@
+{
+ "name": "lab-2026-12-14-ls4-projectsend",
+ "source": "Tephra lab 2026-12-14 (ls4): ghcr.io/linuxserver/projectsend@sha256:43aeb7f9fe01fdaf0455497be6de5df8ff7fcd9e48dc007c617c515871618b89, plain GET of /install/make-config.php on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27013/install/make-config.php",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "nginx"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=UTF-8"
+   ],
+   [
+    "X-Powered-By",
+    "PHP/8.5.13"
+   ],
+   [
+    "Pragma",
+    "no-cache"
+   ],
+   [
+    "Cache-control",
+    "private"
+   ],
+   [
+    "Set-Cookie",
+    "PHPSESSID=redacted; path=/; HttpOnly; SameSite=Lax"
+   ],
+   [
+    "Strict-Transport-Security",
+    "max-age=63072000"
+   ]
+  ],
+  "body": "<!doctype html>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\">\n        <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    \n        \n    <title>Install &raquo; ProjectSend</title>\n    <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"../assets/img/favicon/apple-touch-icon.png\"><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"../assets/img/favicon/favicon-32x32.png\"><link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"../assets/img/favicon/favicon-16x16.png\"><link rel=\"manifest\" href=\"../assets/img/favicon/site.webmanifest\"><meta name=\"theme-color\" content=\"#4c2ab6\">    \n    <script name=\"jquery\" src=\"../assets/lib/jquery/jquery.min.js?v=3.6.1\" type=\"text/javascript\"></script>\n<script name=\"jquery-migrate\" src=\"../assets/lib/jquery-migrate/jquery-migrate.min.js?v=3.0.1\" type=\"text/javascript\"></script>\n<script name=\"ckeditor5\" src=\"../assets/lib/ckeditor5/ckeditor.js?v=44.3.0\" type=\"text/javascript\"></script>\n<!--[if lt IE 9]><script name=\"html5shiv\" src=\"../assets/lib/html5shiv.min.js?v=3.7.3\" type=\"text/javascript\"></script>\n<![endif]--><!--[if lt IE 9]><script name=\"respondjs\" src=\"../assets/lib/respond.min.js?v=1.4.2\" type=\"text/javascript\"></script>\n<![endif]--><link name=\"css_assets\" href=\"../assets/css/assets.css?v=\" rel=\"stylesheet\" media=\"all\" type=\"text/css\">\n<link name=\"css_main\" href=\"../assets/css/main.css?v=\" rel=\"stylesheet\" media=\"all\" type=\"text/css\">\n</head>\n\n<body class=\"make-config backend\" data-page-id=\"make_config\">\n    <header id=\"header\" class=\"navbar navbar-expand-md navbar-dark fixed-top bg-dark\">\n    <div class=\"container-fluid\">\n        \n        <div class=\"navbar-header ms-3 me-auto\">\n            <span class=\"navbar-brand\">\n                <a href=\"https://www.projectsend.org/\" target=\"_blank\">\n                    <svg viewBox=\"0 0 358 379\" xmlns=\"http://www.w3.org/2000/svg\">\n\t<path class=\"st0\" d=\"M348.8,227.2c-10.3-19-20.7-38-31-57c-28.2-51.7-56.3-103.5-84.5-155.2C227.6,4.8,218.6,1.8,208.9,7\n\t\tc-59.8,32.5-119.6,65-179.4,97.5c-3,1.6-2.8,2.7-0.9,5.1c9.2,11.1,19.3,21.2,30.5,30.2c33.9,27.5,72.5,46.4,113.3,61\n\t\tc52.4,18.7,106.3,29.8,162,31.7c3.7,0,7.3,0,11,0C351.6,232.4,351.6,232.4,348.8,227.2z\"/>\n\t<path class=\"st0\" d=\"M9.9,192.3c30.8,56.6,61.6,113.1,92.4,169.6c6.6,12.1,15.1,14.5,27.3,7.9c70.2-38.2,140.3-76.4,210.4-114.6\n\t\tc1.4-0.7,3-1.1,4-2.7C228.1,252.3,115.4,236.1,8,188.5C8.8,190,9.3,191.2,9.9,192.3z\"/>\n</svg>                </a> </span>\n        </div>\n\n        <ul class=\"nav pull-right nav_account\">\n            <li class=\"nav-item\">\n                <a href=\"#\" id=\"theme-toggle\" class=\"theme-toggle\" title=\"Toggle dark/light theme\">\n                    <i class=\"fa fa-moon-o theme-icon-dark\" aria-hidden=\"true\"></i>\n                    <i class=\"fa fa-sun-o theme-icon-light\" aria-hidden=\"true\" style=\"display: none;\"></i>\n                    <span class=\"sr-only\">Toggle theme</span>\n                </a>\n            </li>\n            <li class=\"dropdown\">\n                <a href=\"#\" class=\"dropdown-toggle\" id=\"language_dropdown\" data-toggle=\"dropdown\" role=\"button\" aria-haspopup=\"true\" aria-expanded=\"false\" data-bs-toggle=\"dropdown\" >\n                    <i class=\"fa fa-globe\" aria-hidden=\"true\"></i> <span>Language</span> <span class=\"caret\"></span>\n                </a>\n                <ul class=\"dropdown-menu dropdown-menu-end\" aria-labelledby=\"language_dropdown\">\n                                                <li>\n                                <a class=\"dropdown-item\" href=\"../process.php?do=change_language&language=en&return_to=..%2Fmake-config.php&csrf_token=00000000000000000000000000000000\">\n                                    English                                </a>\n                            </li>\n                                                        </ul>\n            </li>\n                    </ul>\n    </div>\n</header>\n\n    <main>\n        <div class=\"container-fluid\">\n            <div class=\"main_content_unlogged\">\n                \n                    <div class=\"row\">\n                        <div class=\"col-12 branding_unlogged\">\n                            <figure><img src=\"../assets/img/projectsend-logo.svg\" alt=\"\" /></figure>                        </div>\n                    </div>\n\n                    \n                    <div class=\"row justify-content-md-center\">\n                        <div class=\"col-12 col-sm-12 col-lg-4\">\n                                                    </div>\n                    </div>\n<div class=\"row justify-content-md-center\">\n    <div class=\"col-12 col-sm-12 col-lg-4\">\n        <div class=\"white-box\">\n            <div class=\"white-box-interior\">\n                <form action=\"make-config.php\" name=\"installform\" method=\"post\" class=\"form-horizontal\">\n\n                    <h3>Database configuration</h3>\n                    <p>You need to provide this data for a correct database communication.</p>\n\n                    <div class=\"form-group row\">\n                        <label for=\"dbdriver\" class=\"col-12 col-sm-4 control-label\">Select driver</label>\n                        <div class=\"col-12 col-sm-6\">\n                            <div class=\"radio \">\n                                <label for=\"dbdriver_mysql\">\n                                    <input type=\"radio\" id=\"dbdriver_mysql\" name=\"dbdriver\" value=\"mysql\"  checked />\n                                    MySQL/MariaDB                                 </label>\n                            </div>\n                            <div class=\"radio \">\n                                <label for=\"dbdriver_mssql\">\n                                    <input type=\"radio\" id=\"dbdriver_mssql\" name=\"dbdriver\" value=\"mssql\"   />\n                                    MS SQL Server                                 </label>\n                            </div>\n                        </div>\n                        <div class=\"col-sm-2\">\n                            <h3><span class=\"badge bg-success\"><i class=\"fa fa-check\" aria-hidden=\"true\"></i></span></h3>                        </div>\n                    </div>\n\n                    <div class=\"form-group row\">\n                        <label for=\"dbhost\" class=\"col-12 col-sm-4 control-label\">Host</label>\n                        <div class=\"col-12 col-sm-6\">\n                            <input type=\"text\" name=\"dbhost\" id=\"dbhost\"  class=\"required form-control\" value=\"localhost\" />\n                        </div>\n                        <div class=\"col-sm-2\">\n                                                    </div>\n                    </div>\n\n                    <div class=\"form-group row\">\n                        <label for=\"dbport\" class=\"col-12 col-sm-4 control-label\">Port</label>\n                        <div class=\"col-12 col-sm-6\">\n                            <input type=\"number\" name=\"dbport\" id=\"dbport\"  class=\"required form-control\" value=\"3306\" />\n                        </div>\n                        <div class=\"col-sm-2\">\n                                                    </div>\n                    </div>\n\n                    <div class=\"form-group row\">\n                        <label for=\"dbname\" class=\"col-12 col-sm-4 control-label\">Database name</label>\n                        <div class=\"col-12 col-sm-6\">\n                            <input type=\"text\" name=\"dbname\" id=\"dbname\"  class=\"required form-control\" value=\"projectsend\" />\n                        </div>\n                        <div class=\"col-sm-2\">\n                                                    </div>\n                    </div>\n\n                    <div class=\"form-group row\">\n                        <label for=\"dbuser\" class=\"col-12 col-sm-4 control-label\">Username</label>\n                        <div class=\"col-12 col-sm-6\">\n                            <input type=\"text\" name=\"dbuser\" id=\"dbuser\"  class=\"required form-control\" value=\"root\" />\n                        </div>\n                        <div class=\"col-sm-2\">\n                                                    </div>\n                    </div>\n\n                    <div class=\"form-group row\">\n                        <label for=\"dbpassword\" class=\"col-12 col-sm-4 control-label\">Password</label>\n                        <div class=\"col-12 col-sm-6\">\n                            <input type=\"password\" name=\"dbpassword\" id=\"dbpassword\"  class=\"required form-control attach_password_toggler\" value=\"root\" />\n                        </div>\n                        <div class=\"col-sm-2\">\n                                                    </div>\n                    </div>\n\n                    <div class=\"form-group row\">\n                        <label for=\"dbprefix\" class=\"col-12 col-sm-4 control-label\">Table prefix</label>\n                        <div class=\"col-12 col-sm-6\">\n                            <input type=\"text\" name=\"dbprefix\" id=\"dbprefix\"  class=\"required form-control\" value=\"tbl_\" />\n                                                    </div>\n                        <div class=\"col-sm-2\">\n                                                    </div>\n                    </div>\n\n                    \n                    <div class=\"options_divide\"></div>\n\n                    <h3>Language selection</h3>\n\n                    <div class=\"form-group row\">\n                        <label for=\"lang\" class=\"col-12 col-sm-4 control-label\">Language</label>\n                        <div class=\"col-12 col-sm-8\">\n                            <select class=\"form-select\" name=\"lang\">\n                                                                    <option value=\"en\" selected>English</option>\n                                                            </select>\n                        </div>\n                    </div>\n\n                    <div class=\"options_divide\"></div>\n\n                    <h3>Files</h3>\n\n                    <div class=\"form-group row\">\n                        <label for=\"lang\" class=\"col-12 col-sm-4 control-label\">Default maximum upload file size</label>\n                        <div class=\"col-12 col-sm-8\">\n                            <input type=\"number\" name=\"maxfilesize\" id=\"maxfilesize\" class=\"required form-control\" value=\"2048\" />\n                            <p class=\"field_note form-text\">Value expressed in MB, where 1GB = 1024</p>\n                        </div>\n                    </div>\n\n                    <div class=\"options_divide\"></div>\n\n                    <h3>Folders</h3>\n\n                                            <div class=\"form-group row\">\n                            <label class=\"col-12 col-sm-4 control-label\">\n                                Config file                            </label>\n                            <div class=\"col-sm-5\">\n                                <span class=\"format_url\">/app/www/public/includes/sys.config.php</span>\n                            </div>\n                            <div class=\"col-sm-3\">\n                                                                    <span class=\"badge bg-success\">Writable</span>\n                                                            </div>\n                        </div>\n                                            <div class=\"form-group row\">\n                            <label class=\"col-12 col-sm-4 control-label\">\n                                Upload directory                            </label>\n                            <div class=\"col-sm-5\">\n                                <span class=\"format_url\">/app/www/public/upload/files</span>\n                            </div>\n                            <div class=\"col-sm-3\">\n                                                                    <span class=\"badge bg-success\">Writable</span>\n                                                            </div>\n                        </div>\n                                            <div class=\"form-group row\">\n                            <label class=\"col-12 col-sm-4 control-label\">\n                                Temp directory                            </label>\n                            <div class=\"col-sm-5\">\n                                <span class=\"format_url\">/app/www/public/upload/temp</span>\n                            </div>\n                            <div class=\"col-sm-3\">\n                                                                    <span class=\"badge bg-success\">Writable</span>\n                                                            </div>\n                        </div>\n                    \n                    <div class=\"options_divide\"></div>\n\n                    <h3>System information</h3>\n\n                                            <div class=\"form-group row\">\n                            <label for=\"server_os\" class=\"col-12 col-sm-4 control-label\">Server OS</label>\n                            <div class=\"col-12 col-sm-8\">\n                                <input type=\"text\" name=\"server_os\" id=\"server_os\" class=\"form-control\" disabled value=\"Linux 05c83f3c9269 6.18.44-fc-v1607 #1 SMP PREEMPT_DYNAMIC @0 x86_64\" />\n                            </div>\n                        </div>\n                                            <div class=\"form-group row\">\n                            <label for=\"server_user\" class=\"col-12 col-sm-4 control-label\">Server user</label>\n                            <div class=\"col-12 col-sm-8\">\n                                <input type=\"text\" name=\"server_user\" id=\"server_user\" class=\"form-control\" disabled value=\"\" />\n                            </div>\n                        </div>\n                                            <div class=\"form-group row\">\n                            <label for=\"phpversion\" class=\"col-12 col-sm-4 control-label\">PHP version</label>\n                            <div class=\"col-12 col-sm-8\">\n                                <input type=\"text\" name=\"phpversion\" id=\"phpversion\" class=\"form-control\" disabled value=\"8.5.13\" />\n                            </div>\n                        </div>\n                                            <div class=\"form-group row\">\n                            <label for=\"sapi_name\" class=\"col-12 col-sm-4 control-label\">PHP SAPI</label>\n                            <div class=\"col-12 col-sm-8\">\n                                <input type=\"text\" name=\"sapi_name\" id=\"sapi_name\" class=\"form-control\" disabled value=\"fpm-fcgi\" />\n                            </div>\n                        </div>\n                                            <div class=\"form-group row\">\n                            <label for=\"memory_limit\" class=\"col-12 col-sm-4 control-label\">Memory limit</label>\n                            <div class=\"col-12 col-sm-8\">\n                                <input type=\"text\" name=\"memory_limit\" id=\"memory_limit\" class=\"form-control\" disabled value=\"512M\" />\n                            </div>\n                        </div>\n                                            <div class=\"form-group row\">\n                            <label for=\"post_max_size\" class=\"col-12 col-sm-4 control-label\">POST max size</label>\n                            <div class=\"col-12 col-sm-8\">\n                                <input type=\"text\" name=\"post_max_size\" id=\"post_max_size\" class=\"form-control\" disabled value=\"5000M\" />\n                            </div>\n                        </div>\n                                            <div class=\"form-group row\">\n                            <label for=\"upload_max_filesize\" class=\"col-12 col-sm-4 control-label\">Upload max filesize</label>\n                            <div class=\"col-12 col-sm-8\">\n                                <input type=\"text\" name=\"upload_max_filesize\" id=\"upload_max_filesize\" class=\"form-control\" disabled value=\"5000M\" />\n                            </div>\n                        </div>\n                    \n                    <div class=\"inside_form_buttons\">\n                                                                                <button type=\"submit\" name=\"submit\" class=\"btn btn-wide btn-primary\">Check</button>\n                                            </div>\n                </form>\n            </div>\n        </div>\n    </div>\n</div>\n\n                        <footer>\n        <div id=\"footer\">\n            Provided by <a href=\"https://www.projectsend.org/\" target=\"_blank\">ProjectSend</a>  - Free software        </div>\n    </footer>\n                </div> <!-- main-content -->\n            </div> <!-- container-fluid -->\n        </main>\n            <script type=\"text/javascript\">\n        /*<![CDATA[*/\n        var json_strings = {\"uri\":{\"base\":\"..\\/\",\"public_group\":\"..\\/public.php\",\"public_download\":\"..\\/download.php\",\"assets_img\":\"..\\/assets\\/img\",\"widgets\":\"..\\/includes\\/widgets\\/\"},\"login\":{\"button_text\":\"Log in\",\"logging_in\":\"Logging in\",\"redirecting\":\"Redirecting\",\"errors\":{\"invalid_credentials\":\"The supplied credentials are not valid.\",\"wrong_username\":\"The supplied username doesn't exist.\",\"wrong_password\":\"The supplied password is incorrect.\",\"account_inactive\":\"This account is not active.\",\"account_inactive_notice\":\"If you just registered, please wait until a system administrator approves your account.\",\"no_self_registration\":\"Client self registration is not allowed. If you need an account, please contact a system administrator.\",\"timeout\":\"Session timed out. Please log in again.\",\"2fa\":{\"invalid\":\"Code is not valid\",\"used\":\"Code has already been used\",\"expired\":\"Code expired\",\"throttle\":\"You have pending codes to verify. Please wait until %s to request a new one.\",\"totp_invalid\":\"The code is not valid. Please try again.\",\"backup_invalid\":\"Invalid backup code.\",\"backup_used\":\"This backup code has already been used.\"}}},\"translations\":{\"cannot_load_content\":\"Content could not be loaded\",\"public_group_note\":\"Send this URL to someone to view the allowed group contents according to your privacy settings.\",\"public_file_note\":\"Send this URL to someone to download the file without registering or logging in.\",\"copy_click_select\":\"Click the URL to select it and copy\",\"click_to_copy\":\"Click to copy\",\"copy_ok\":\"Successfully copied to clipboard\",\"copy_error\":\"Content could not be copied to clipboard\",\"public_url\":\"Public URL\",\"ok\":\"OK\",\"cancel\":\"Cancel\",\"select_one_or_more\":\"Please select at least one item to proceed.\",\"confirm_delete\":\"You are about to delete %d items. Are you sure you want to continue?\",\"confirm_delete_log\":\"You are about to delete all activities from the log. Only those used for statistics will remain. Are you sure you want to continue?\",\"download_wait\":\"Please wait while your download is prepared.\",\"download_long_wait\":\"This operation could take a few minutes, depending on the size of the files.\",\"confirm_unassign\":\"You are about to unassign %d files from this account. Are you sure you want to continue?\",\"no_results\":\"No results were found.\",\"email_templates\":{\"confirm_replace\":\"Please confirm: replace the custom template text with the default one?\",\"loading_error\":\"Error: the content could not be loaded\"},\"upload_form\":{\"no_files\":\"You must select at least one file to upload.\",\"leave_confirm\":\"Are you sure? Files currently being uploaded will be discarded if you leave this page.\",\"copy_selection\":\"Copy selection to all files?\",\"copy_expiration\":\"Copy expiration settings to all files?\",\"copy_public\":\"Copy public settings to all files?\",\"copy_hidden\":\"Copy setting to all files?\",\"some_files_had_errors\":\"Some of your files uploaded correctly, but others could not be uploaded.\",\"continue_to_editor\":\"Go to the file editor\"},\"confirm_generic\":\"Confirm this action?\",\"preview_failed\":\"Failed to load file preview\",\"failed_loading_resource\":\"Failed to load resource\"},\"thumbnails_regenerate\":{\"select_format\":\"Please select at least one image format to process.\",\"invalid_dimensions\":\"Thumbnail dimensions must be between 50 and 1000 pixels.\",\"invalid_date_range\":\"Start date cannot be later than end date.\",\"ajax_pending\":\"AJAX processing will be implemented in the next step.\",\"confirm_regeneration\":\"This will regenerate thumbnails for all selected images. Continue?\",\"processing\":\"Processing...\",\"processing_title\":\"Thumbnail Regeneration Progress\",\"processed\":\"Processed\",\"failed\":\"Failed\",\"total\":\"Total\",\"show_log\":\"Show Log\",\"hide_log\":\"Hide Log\",\"process_completed\":\"Process completed: {processed} processed, {failed} failed out of {total} total.\",\"completed_successfully\":\"Thumbnail regeneration completed successfully! {processed} files processed.\",\"completed_with_errors\":\"Thumbnail regeneration completed with errors. {processed} files processed successfully, {failed} files failed.\",\"start_regeneration\":\"Start Thumbnail Regeneration\",\"no_formats_selected\":\"No formats selected\",\"select_one_format\":\"Please select at least one image format to process.\",\"invalid_dimensions_title\":\"Invalid dimensions\",\"start_regeneration_title\":\"Start Thumbnail Regeneration?\",\"process_will_message\":\"This process will:\",\"replace_thumbnails\":\"Replace all existing thumbnails for the selected images\",\"take_minutes\":\"Take several minutes to complete for large batch operations\",\"run_background\":\"Run in the background using AJAX\",\"keep_page_open\":\"Require you to keep this page open while processing\",\"process_complete_title\":\"Process Complete\",\"process_complete_errors_title\":\"Process Complete with Errors\",\"invalid_date_range_title\":\"Invalid Date Range\"},\"ldap\":{\"connection_error\":\"LDAP connection error: %s\",\"bind_error\":\"Error binding to LDAP server.\",\"invalid_credentials\":\"The supplied email or password does not match an existing record.\",\"user_not_found\":\"The supplied email or password does not match an existing record.\",\"account_not_authorized\":\"Your LDAP account is not authorized. Please contact an administrator.\",\"user_creation_error\":\"Error creating user account from LDAP.\",\"not_enabled\":\"LDAP authentication is not enabled.\",\"required_fields\":\"Email and password are required.\",\"email_password_empty\":\"Email and password cannot be empty.\",\"user_created\":\"User account created successfully from LDAP.\",\"user_synced\":\"User profile synchronized from LDAP.\",\"login_successful\":\"LDAP authentication successful.\"},\"updates\":{\"cannot_update\":\"Cannot Update\",\"error_checking_requirements\":\"Error checking requirements\",\"downloading_update\":\"Downloading update...\",\"creating_backup\":\"Creating backup...\",\"installing_files\":\"Installing files...\",\"finalizing_update\":\"Finalizing update...\",\"processing\":\"Processing...\",\"update_failed\":\"Update failed\",\"rolling_back\":\"Rolling back changes...\",\"rollback_successful\":\"Rollback completed successfully\",\"rollback_failed\":\"Rollback failed\",\"update_complete\":\"Update completed successfully\"},\"validation\":{\"errors_found_title\":\"The following errors were found\",\"default\":\"Validation \\\"%s\\\" failed for field \\\"%s\\\"\",\"recaptcha\":\"reCAPTCHA verification failed\",\"no_name\":\"Name was not completed\",\"no_client\":\"No client was selected\",\"no_user\":\"Username was not completed\",\"no_pass\":\"Password was not completed\",\"no_pass2\":\"Password verification was not completed\",\"no_email\":\"E-mail was not completed\",\"no_title\":\"Title was not completed\",\"invalid_email\":\"E-mail address is not valid\",\"alpha_user\":\"Username must be alphanumeric and may contain dot or underscores (a-z, A-Z, 0-9, _ and . allowed)\",\"alpha_pass\":\"Password must be alphanumeric (a-z,A-Z,0-9 allowed)\",\"match_pass\":\"Passwords do not match\",\"rules_pass\":\"Password does not meet the required characters rules\",\"file_size\":\"File size value must be a whole number\",\"disk_quota\":\"Disk quota value must be a whole number\",\"no_role\":\"User role was not specified\",\"user_exists\":\"An account with this username already exists.\",\"email_exists\":\"An account with this e-mail address already exists.\",\"valid_pass\":\"Your password can only contain letters, numbers and the following characters:\",\"valid_chars\":\"` ! \\\" ? $ ? % ^ & * ( ) _ - + = { [ } ] : ; @ ~ # | < , > . ? ' \\/ \\\\ \",\"complete_all_options\":\"Please complete all the fields.\",\"enum_invalid\":\"Type is not valid\",\"numeric\":\"Value %s is not a number\",\"length_user\":\"Length should be between 5 and 60 characters long\",\"length_pass\":\"Length should be between 5 and 60 characters long\",\"req_upper\":\"1 uppercase character\",\"req_lower\":\"1 lowercase character\",\"req_number\":\"1 number\",\"req_special\":\"1 special character\",\"install_no_sitename\":\"Sitename was not completed.\",\"install_no_baseuri\":\"ProjectSend URI was not completed.\"},\"character_limits\":{\"user_min\":5,\"user_max\":60,\"password_min\":5,\"password_max\":60}};\n        /*]]>*/\n    </script>\n    <script name=\"js_assets\" src=\"../assets/js/assets.js?v=\" type=\"text/javascript\"></script>\n<script name=\"js_app\" src=\"../assets/js/app.js?v=\" type=\"text/javascript\"></script>\n    </body>\n</html>\n"
+ },
+ "require": {
+  "projectsend": ""
+ },
+ "extracted": {
+  "cookie": [
+   "PHPSESSID"
+  ],
+  "cookie:phpsessid": [
+   "redacted"
+  ],
+  "header:cache-control": [
+   "private"
+  ],
+  "header:content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "header:pragma": [
+   "no-cache"
+  ],
+  "header:server": [
+   "nginx"
+  ],
+  "header:set-cookie": [
+   "PHPSESSID=redacted; path=/; HttpOnly; SameSite=Lax"
+  ],
+  "header:strict-transport-security": [
+   "max-age=63072000"
+  ],
+  "header:x-powered-by": [
+   "PHP/8.5.13"
+  ],
+  "link": [
+   "../assets/css/assets.css?v=",
+   "../assets/css/main.css?v="
+  ],
+  "meta:theme-color": [
+   "#4c2ab6"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1"
+  ],
+  "meta:x-ua-compatible": [
+   "IE=edge"
+  ],
+  "script": [
+   "../assets/lib/jquery/jquery.min.js?v=3.6.1",
+   "../assets/lib/jquery-migrate/jquery-migrate.min.js?v=3.0.1",
+   "../assets/lib/ckeditor5/ckeditor.js?v=44.3.0",
+   "../assets/js/assets.js?v=",
+   "../assets/js/app.js?v="
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Install &raquo; ProjectSend"
+  ],
+  "url": [
+   "http://127.0.0.1:27013/install/make-config.php"
+  ]
+ },
+ "expect": [
+  {
+   "product": "ckeditor",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:ckeditor:ckeditor:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "ckeditor:3"
+   ]
+  },
+  {
+   "product": "jquery",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:7"
+   ]
+  },
+  {
+   "product": "jquery-migrate",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery-migrate:3"
+   ]
+  },
+  {
+   "product": "nginx",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:nginx:nginx:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nginx:1",
+    "nginx:2"
+   ]
+  },
+  {
+   "product": "php",
+   "version": "8.5.13",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:php:php:8.5.13:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "php:1",
+    "php:3",
+    "php:5"
+   ]
+  },
+  {
+   "product": "projectsend",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:projectsend:projectsend:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "projectsend:1"
+   ]
+  }
+ ]
+}

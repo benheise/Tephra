@@ -1,0 +1,256 @@
+{
+ "name": "lab-2026-12-14-ls4-raneto",
+ "source": "Tephra lab 2026-12-14 (ls4): ghcr.io/linuxserver/raneto@sha256:18129e1b71dcbd049154119e43fe70155c7feb5b6b85ae33d734cd805f853a88, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27002/",
+  "status": 200,
+  "headers": [
+   [
+    "RateLimit-Policy",
+    "200;w=60"
+   ],
+   [
+    "RateLimit-Limit",
+    "200"
+   ],
+   [
+    "RateLimit-Remaining",
+    "199"
+   ],
+   [
+    "RateLimit-Reset",
+    "60"
+   ],
+   [
+    "Content-Security-Policy",
+    "default-src 'self';script-src 'self' https://cdnjs.cloudflare.com;style-src 'self' 'nonce-OnTQOhWhWK9VnjrVJNWJUw==';img-src 'self' data: https:;font-src 'self' data:;connect-src 'self';frame-src 'none';object-src 'none';base-uri 'self';form-action 'self';frame-ancestors 'self';script-src-attr 'none'"
+   ],
+   [
+    "Cross-Origin-Opener-Policy",
+    "same-origin"
+   ],
+   [
+    "Cross-Origin-Resource-Policy",
+    "same-origin"
+   ],
+   [
+    "Origin-Agent-Cluster",
+    "?1"
+   ],
+   [
+    "Referrer-Policy",
+    "no-referrer"
+   ],
+   [
+    "Strict-Transport-Security",
+    "max-age=31536000; includeSubDomains"
+   ],
+   [
+    "X-Content-Type-Options",
+    "nosniff"
+   ],
+   [
+    "X-DNS-Prefetch-Control",
+    "off"
+   ],
+   [
+    "X-Download-Options",
+    "noopen"
+   ],
+   [
+    "X-Frame-Options",
+    "SAMEORIGIN"
+   ],
+   [
+    "X-Permitted-Cross-Domain-Policies",
+    "none"
+   ],
+   [
+    "X-XSS-Protection",
+    "0"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <title>Raneto Docs</title>\n  \n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <link rel=\"icon\" href=\"/v0.5.0/icons/favicon.ico\">\n  <link rel=\"icon\" href=\"/v0.5.0/icons/favicon-32x32.png\" sizes=\"32x32\" type=\"image/png\">\n  <link rel=\"icon\" href=\"/v0.5.0/icons/favicon-16x16.png\" sizes=\"16x16\" type=\"image/png\">\n  <link rel=\"apple-touch-icon\" href=\"/v0.5.0/icons/apple-touch-icon.png\" sizes=\"180x180\">\n\n  <link rel=\"stylesheet\" href=\"/lib/bootstrap/dist/css/bootstrap.min.css\">\n  <link rel=\"stylesheet\" href=\"/lib/highlight.js/styles/a11y-light.min.css\">\n  <script src=\"/scripts/init.js\" data-base-url=\"\" data-rtl=\"false\" data-csp-nonce=\"OnTQOhWhWK9VnjrVJNWJUw&#x3D;&#x3D;\"></script>\n  <link rel=\"stylesheet\" href=\"/lib/sweetalert2/dist/sweetalert2.min.css\">\n  <link rel=\"stylesheet\" href=\"/styles/raneto.css\">\n  <link rel=\"stylesheet\" href=\"/styles/search.css\">\n  <link rel=\"stylesheet\" href=\"/styles/edit.css\">\n\n  \n\n</head>\n<body class=\"page-home\">\n\n  <!-- Header -->\n  <header class=\"header\">\n    <div class=\"container-fluid\">\n      <div class=\"row justify-content-between\">\n        <div class=\"col-auto\">\n          <a href=\"/\" class=\"logo\">Raneto Docs</a>\n        </div>\n        <div class=\"col-auto\" id=\"search-and-login\">\n\n          <div class=\"float-end\">\n                <a id=\"btnLogin\" href=\"/login\" class=\"btn btn-info ms-2\">Login</a>\n          </div>\n\n          <search class=\"float-end\">\n          <form class=\"search-form\" action=\"/\">\n            <div>\n              <label class=\"form-label visually-hidden\" for=\"search\">Search</label>\n              <input type=\"search\" class=\"form-control\" name=\"search\" id=\"search\" size=\"30\" value=\"\" placeholder=\"Search\">\n            </div>\n          </form>\n          </search>\n        </div>\n      </div>\n    </div>\n  </header>\n\n  <!-- Main -->\n  <main class=\"container-fluid\">\n<search class=\"row jumbotron\">\n  <div class=\"col col-md-6 offset-md-3\">\n    <form class=\"search-form\" action=\"/\">\n      <div class=\"input-group\">\n        <label for=\"home-search\" class=\"form-label visually-hidden\"\n          >Search the knowledge base</label\n        >\n        <input\n          id=\"home-search\"\n          type=\"search\"\n          class=\"form-control form-control-lg\"\n          name=\"search\"\n          placeholder=\"Search the knowledge base\"\n        />\n        <button type=\"submit\" class=\"btn btn-primary\">\n          Search\n        </button>\n      </div>\n    </form>\n  </div>\n</search>\n\n<section class=\"home-categories\">\n  <div class=\"col\">\n    <div class=\"card category-index\">\n      <h2 class=\"card-heading\">Main articles</h2>\n      <ul class=\"list-group pages\">\n        <li>\n          <a href=\"/what-is-raneto\" class=\"list-group-item page\">\n            What is Raneto?\n          </a>\n        </li>\n        <li>\n          <a href=\"/getting-started\" class=\"list-group-item page\">\n            Getting Started\n          </a>\n        </li>\n        <li>\n          <a href=\"/news\" class=\"list-group-item page\">\n            News\n          </a>\n        </li>\n      </ul>\n    </div>\n  </div>\n  <div class=\"col\">\n    <div class=\"card category-install\">\n      <h2 class=\"card-heading\">Install</h2>\n      <ul class=\"list-group pages\">\n        <li>\n          <a href=\"/install&#x2F;requirements\" class=\"list-group-item page\">\n            Requirements\n          </a>\n        </li>\n        <li>\n          <a href=\"/install&#x2F;installing-raneto\" class=\"list-group-item page\">\n            Installing Raneto\n          </a>\n        </li>\n      </ul>\n    </div>\n  </div>\n  <div class=\"col\">\n    <div class=\"card category-usage\">\n      <h2 class=\"card-heading\">Usage</h2>\n      <ul class=\"list-group pages\">\n        <li>\n          <a href=\"/usage&#x2F;page-meta\" class=\"list-group-item page\">\n            Page Meta\n          </a>\n        </li>\n        <li>\n          <a href=\"/usage&#x2F;category-meta\" class=\"list-group-item page\">\n            Category Meta\n          </a>\n        </li>\n        <li>\n          <a href=\"/usage&#x2F;configuration\" class=\"list-group-item page\">\n            Configuration\n          </a>\n        </li>\n        <li>\n          <a href=\"/usage&#x2F;authentication\" class=\"list-group-item page\">\n            Authentication\n          </a>\n        </li>\n        <li>\n          <a href=\"/usage&#x2F;highlight-code\" class=\"list-group-item page\">\n            Highlight Node.js Code Title\n          </a>\n        </li>\n        <li>\n          <a href=\"/usage&#x2F;creating-pages\" class=\"list-group-item page\">\n            Creating Pages\n          </a>\n        </li>\n        <li>\n          <a href=\"/usage&#x2F;deleting-pages\" class=\"list-group-item page\">\n            Deleting Pages\n          </a>\n        </li>\n        <li>\n          <a href=\"/usage&#x2F;sorting\" class=\"list-group-item page\">\n            Sorting\n          </a>\n        </li>\n        <li>\n          <a href=\"/usage&#x2F;custom-homepage\" class=\"list-group-item page\">\n            Custom Homepage\n          </a>\n        </li>\n      </ul>\n    </div>\n  </div>\n  <div class=\"col\">\n    <div class=\"card category-tutorials\">\n      <h2 class=\"card-heading\">Tutorials</h2>\n      <ul class=\"list-group pages\">\n        <li>\n          <a href=\"/tutorials&#x2F;customizing-the-template\" class=\"list-group-item page\">\n            Customizing the Template\n          </a>\n        </li>\n        <li>\n          <a href=\"/tutorials&#x2F;deploying-raneto-to-heroku\" class=\"list-group-item page\">\n            Deploying Raneto to Heroku\n          </a>\n        </li>\n        <li>\n          <a href=\"/tutorials&#x2F;running-as-a-service\" class=\"list-group-item page\">\n            Running as a Service\n          </a>\n        </li>\n        <li>\n          <a href=\"/tutorials&#x2F;google-oauth-setup\" class=\"list-group-item page\">\n            Google OAuth Login Setup\n          </a>\n        </li>\n      </ul>\n    </div>\n  </div>\n  <div class=\"col\">\n    <div class=\"card category-deployment\">\n      <h2 class=\"card-heading\">Deployment</h2>\n      <ul class=\"list-group pages\">\n        <li>\n          <a href=\"/deployment&#x2F;updating-raneto\" class=\"list-group-item page\">\n            Updating Raneto\n          </a>\n        </li>\n        <li>\n          <a href=\"/deployment&#x2F;production-notes\" class=\"list-group-item page\">\n            Production Notes\n          </a>\n        </li>\n        <li>\n          <a href=\"/deployment&#x2F;security\" class=\"list-group-item page\">\n            Default Password\n          </a>\n        </li>\n        <li>\n          <a href=\"/deployment&#x2F;containers\" class=\"list-group-item page\">\n            Containers\n          </a>\n        </li>\n      </ul>\n    </div>\n  </div>\n  <div class=\"col\">\n    <div class=\"card category-community\">\n      <h2 class=\"card-heading\">Community</h2>\n      <ul class=\"list-group pages\">\n        <li>\n          <a href=\"/community&#x2F;credits\" class=\"list-group-item page\">\n            Credits\n          </a>\n        </li>\n        <li>\n          <a href=\"/community&#x2F;contributing\" class=\"list-group-item page\">\n            Contributing to Raneto\n          </a>\n        </li>\n        <li>\n          <a href=\"/community&#x2F;showcase\" class=\"list-group-item page\">\n            Showcase\n          </a>\n        </li>\n        <li>\n          <a href=\"/community&#x2F;roadmap\" class=\"list-group-item page\">\n            Roadmap\n          </a>\n        </li>\n        <li>\n          <a href=\"/community&#x2F;related-projects\" class=\"list-group-item page\">\n            Related Projects\n          </a>\n        </li>\n      </ul>\n    </div>\n  </div>\n</section>\n\n  </main>\n\n  <!-- Footer -->\n  <footer class=\"footer\">\n    <div class=\"container-fluid\">\n      <div class=\"row\">\n        <div class=\"col-lg-8 offset-lg-2\">\n          <div class=\"footer-content\">\n            <p class=\"footer-text\">\n              <span class=\"copyright\">Copyright &copy; 2026 Raneto Team</span>\n              <span class=\"separator\">•</span>\n              <span class=\"powered-by\">Powered by <a href=\"https://raneto.com\" target=\"_blank\" rel=\"noopener\">Raneto</a> with <a href=\"https://github.com/raneto/theme-default\" target=\"_blank\" rel=\"noopener\">Default Theme</a></span>\n            </p>\n          </div>\n        </div>\n      </div>\n    </div>\n  </footer>\n\n\n  <!-- JavaScript -->\n  <script src=\"/lib/jquery/dist/jquery.min.js\"></script>\n  <script src=\"/lib/bootstrap/dist/js/bootstrap.bundle.min.js\"></script>\n  <script src=\"/lib/sweetalert2/dist/sweetalert2.min.js\"></script>\n  <script src=\"/lib/highlight.js/11.11.1/highlight.min.js\"></script>\n  <script src=\"/lib/marked/lib/marked.umd.js\"></script>\n  <script src=\"/lib/dompurify/dist/purify.min.js\"></script>\n  <script src=\"/scripts/editor.js\"></script>\n  <script src=\"/scripts/raneto.js\"></script>\n\n</body>\n</html>"
+ },
+ "require": {
+  "raneto": ""
+ },
+ "extracted": {
+  "header:content-security-policy": [
+   "default-src 'self';script-src 'self' https://cdnjs.cloudflare.com;style-src 'self' 'nonce-OnTQOhWhWK9VnjrVJNWJUw==';img-src 'self' data: https:;font-src 'self' data:;connect-src 'self';frame-src 'none';object-src 'none';base-uri 'self';form-action 'self';frame-ancestors 'self';script-src-attr 'none'"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:cross-origin-opener-policy": [
+   "same-origin"
+  ],
+  "header:cross-origin-resource-policy": [
+   "same-origin"
+  ],
+  "header:origin-agent-cluster": [
+   "?1"
+  ],
+  "header:ratelimit-limit": [
+   "200"
+  ],
+  "header:ratelimit-policy": [
+   "200;w=60"
+  ],
+  "header:ratelimit-remaining": [
+   "199"
+  ],
+  "header:ratelimit-reset": [
+   "60"
+  ],
+  "header:referrer-policy": [
+   "no-referrer"
+  ],
+  "header:strict-transport-security": [
+   "max-age=31536000; includeSubDomains"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "header:x-dns-prefetch-control": [
+   "off"
+  ],
+  "header:x-download-options": [
+   "noopen"
+  ],
+  "header:x-frame-options": [
+   "SAMEORIGIN"
+  ],
+  "header:x-permitted-cross-domain-policies": [
+   "none"
+  ],
+  "header:x-xss-protection": [
+   "0"
+  ],
+  "link": [
+   "/lib/bootstrap/dist/css/bootstrap.min.css",
+   "/lib/highlight.js/styles/a11y-light.min.css",
+   "/lib/sweetalert2/dist/sweetalert2.min.css",
+   "/styles/raneto.css",
+   "/styles/search.css",
+   "/styles/edit.css"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1"
+  ],
+  "script": [
+   "/scripts/init.js",
+   "/lib/jquery/dist/jquery.min.js",
+   "/lib/bootstrap/dist/js/bootstrap.bundle.min.js",
+   "/lib/sweetalert2/dist/sweetalert2.min.js",
+   "/lib/highlight.js/11.11.1/highlight.min.js",
+   "/lib/marked/lib/marked.umd.js",
+   "/lib/dompurify/dist/purify.min.js",
+   "/scripts/editor.js",
+   "/scripts/raneto.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Raneto Docs"
+  ],
+  "url": [
+   "http://127.0.0.1:27002/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "bootstrap",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "bootstrap:4",
+    "bootstrap:5"
+   ]
+  },
+  {
+   "product": "highlightjs",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:highlightjs:highlight.js:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "highlightjs:2"
+   ]
+  },
+  {
+   "product": "jquery",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:7"
+   ]
+  },
+  {
+   "product": "nodejs",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:nodejs:node.js:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "raneto",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:raneto_project:raneto:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "raneto:1"
+   ]
+  },
+  {
+   "product": "sweetalert2",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "sweetalert2:2"
+   ]
+  }
+ ]
+}

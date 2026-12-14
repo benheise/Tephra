@@ -11,14 +11,14 @@ the same layer at sites hundreds of kilometres apart.
 
 | | |
 |---|---|
-| `data/products/` | the library source: 1,111 products, 2,087 rules (2,233 in the build, with the generated CDN rules) |
+| `data/products/` | the library source: 1,127 products, 2,116 rules (2,262 in the build, with the generated CDN rules) |
 | `dist/tephra.json` | the built library consumers vendor (`tephra build`) |
 | `docs/SPEC.md` | the format, field vocabulary, regex dialect, matching and version rules: the contract |
 | `CLEAN-ROOM.md` | how rules are written and checked, and what may never be read |
 | `tephra/` | the reference engine, Go standard library only (Craton, Geophone, Tideline) |
 | `python/tephra.py` | the engine for Python, standard library only (Outcrop) |
 | `dotnet/Tephra.cs`, `Tephra.ps1` | the engine in C# 5 for Windows PowerShell 5.1 and PowerShell 7 (Hinterland) |
-| `conformance/` | 344 cases every engine must pass identically (docs in `conformance/README.md`) |
+| `conformance/` | 361 cases every engine must pass identically (docs in `conformance/README.md`) |
 | `cmd/tephra` | build, lint, CPE verification, conformance, match, explain, stats |
 | `tools/vendor.sh`, `tools/check_vendored.py` | vendoring into a consumer, and the consumer's CI check (`docs/VENDORING.md`) |
 | `tools/overlap/` | the CI-only overlap check against upstream sets (`CLEAN-ROOM.md`, section 5) |
@@ -102,7 +102,8 @@ and a vendoring path with a checksum check. What the seed is and is not:
 - **The rest of the LinuxServer.io catalogue** (`docs/reports/lab-batches-linuxserver-2026-12-14.md`): 231 images,
   sorted into web apps, web desktops (Selkies, KasmVNC), tools and non-HTTP services; worked through in batches until
   no web app is left. Batch 3: 19 more web apps, none of them known to either tool before; `code-server:1` no longer
-  matches the VS Code workbench every VS Code web server shares.
+  matches the VS Code workbench every VS Code web server shares. Batch 4: the last 21, 9 with a database on a private
+  network; 16 now covered, 2 with no signal tied to the product.
 - **Library now:** 1,111 products, 2,087 rules (2,233 built), 663 CPEs, all in the NVD dictionary. Basis: 499 `lab`,
   249 `source`, 198 `npm`, 716 `docs`, 44 `observed`, 381 `unrecorded`. Every overlap finding on the new rules was
   confirmed (`docs/reports/overlap-review-*-2026-12-13.md`).

@@ -1,0 +1,33 @@
+{
+ "id": "ubooquity",
+ "name": "Ubooquity",
+ "vendor": "Vaemendis",
+ "kind": "app",
+ "category": "Media server",
+ "website": "https://vaemendis.net/ubooquity/",
+ "implies": [
+  "java"
+ ],
+ "rules": [
+  {
+   "id": "ubooquity:1",
+   "field": "path:/ubooquity/admin.body",
+   "match": "<title>Ubooquity admin",
+   "confidence": 95,
+   "probe": {
+    "path": "/ubooquity/admin",
+    "when": "identify",
+    "ports_hint": [
+     2203
+    ]
+   },
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/ubooquity@sha256:96bd60388088d2905bfef1c5930d71c42e90e8c66482e71be56ffacee1b1392d (image build_version 3.1.0-ls102), plain GET on loopback: the admin port (2203) answers / with Jetty's 500 Could not find matching provider (wrong URL); /ubooquity/admin is the admin page, <title>Ubooquity admin password setting</title> on first run, loading /ubooquity/admin-res/",
+   "examples": [
+    {
+     "value": "<title>Ubooquity admin password setting</title>"
+    }
+   ]
+  }
+ ]
+}

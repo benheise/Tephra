@@ -5,6 +5,10 @@
    "checked": "2026-12-14",
    "names": 372
   },
+  "cpe:2.3:a:abstrium:pydio_cells": {
+   "checked": "2026-12-14",
+   "names": 1
+  },
   "cpe:2.3:a:acme:mini_httpd": {
    "checked": "2026-12-14",
    "names": 34
@@ -624,6 +628,10 @@
    "checked": "2026-12-14",
    "names": 971
   },
+  "cpe:2.3:a:diskoverdata:diskover": {
+   "checked": "2026-12-14",
+   "names": 25
+  },
   "cpe:2.3:a:djangoproject:daphne": {
    "checked": "2026-12-14",
    "names": 63
@@ -1032,6 +1040,10 @@
    "checked": "2026-12-14",
    "names": 44
   },
+  "cpe:2.3:a:hedgedoc:hedgedoc": {
+   "checked": "2026-12-14",
+   "names": 37
+  },
   "cpe:2.3:a:highcharts:highcharts": {
    "checked": "2026-12-14",
    "names": 115
@@ -1232,6 +1244,14 @@
    "checked": "2026-12-14",
    "names": 941
   },
+  "cpe:2.3:a:kimai:kimai": {
+   "checked": "2026-12-14",
+   "names": 199
+  },
+  "cpe:2.3:a:kimai:kimai_2": {
+   "checked": "2026-12-14",
+   "names": 54
+  },
   "cpe:2.3:a:knockoutjs:knockout": {
    "checked": "2026-12-14",
    "names": 45
@@ -1335,6 +1355,10 @@
   "cpe:2.3:a:lwip_project:lwip": {
    "checked": "2026-12-14",
    "names": 32
+  },
+  "cpe:2.3:a:lycheeorg:lychee": {
+   "checked": "2026-12-14",
+   "names": 142
   },
   "cpe:2.3:a:machothemes:newsmag": {
    "checked": "2026-12-14",
@@ -1480,6 +1504,10 @@
    "checked": "2026-12-14",
    "names": 846
   },
+  "cpe:2.3:a:monicahq:monica": {
+   "checked": "2026-12-14",
+   "names": 95
+  },
   "cpe:2.3:a:mono-project:mono": {
    "checked": "2026-12-14",
    "names": 342
@@ -1531,6 +1559,10 @@
   "cpe:2.3:a:netapp:ontap": {
    "checked": "2026-12-14",
    "names": 44
+  },
+  "cpe:2.3:a:netbox:netbox": {
+   "checked": "2026-12-14",
+   "names": 305
   },
   "cpe:2.3:a:netdata:netdata": {
    "checked": "2026-12-14",
@@ -1823,6 +1855,10 @@
    "checked": "2026-12-14",
    "names": 277
   },
+  "cpe:2.3:a:planka:planka": {
+   "checked": "2026-12-14",
+   "names": 19
+  },
   "cpe:2.3:a:playframework:play_framework": {
    "checked": "2026-12-14",
    "names": 127,
@@ -1911,6 +1947,10 @@
    "checked": "2026-12-14",
    "names": 38
   },
+  "cpe:2.3:a:projectsend:projectsend": {
+   "checked": "2026-12-14",
+   "names": 46
+  },
   "cpe:2.3:a:prometheus:alertmanager": {
    "checked": "2026-12-14",
    "names": 1
@@ -1943,6 +1983,10 @@
    "checked": "2026-12-14",
    "names": 176
   },
+  "cpe:2.3:a:pydio:cells": {
+   "checked": "2026-12-14",
+   "names": 100
+  },
   "cpe:2.3:a:pyload-ng_project:pyload-ng": {
    "checked": "2026-12-14",
    "names": 103
@@ -1974,6 +2018,10 @@
   "cpe:2.3:a:rack:rack": {
    "checked": "2026-12-14",
    "names": 182
+  },
+  "cpe:2.3:a:raneto_project:raneto": {
+   "checked": "2026-12-14",
+   "names": 23
   },
   "cpe:2.3:a:rankmath:seo": {
    "checked": "2026-12-14",
@@ -2615,6 +2663,10 @@
    "checked": "2026-12-14",
    "names": 388
   },
+  "cpe:2.3:a:yooooomi:your_spotify": {
+   "checked": "2026-12-14",
+   "names": 25
+  },
   "cpe:2.3:a:yourls:yourls": {
    "checked": "2026-12-14",
    "names": 21
@@ -2638,6 +2690,10 @@
   "cpe:2.3:a:zimbra:collaboration": {
    "checked": "2026-12-14",
    "names": 183
+  },
+  "cpe:2.3:a:znc:znc": {
+   "checked": "2026-12-14",
+   "names": 77
   },
   "cpe:2.3:a:znuny:znuny": {
    "checked": "2026-12-14",

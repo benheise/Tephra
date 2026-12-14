@@ -1,0 +1,160 @@
+{
+ "name": "lab-2026-12-14-ls4-diskover",
+ "source": "Tephra lab 2026-12-14 (ls4): ghcr.io/linuxserver/diskover@sha256:a1c8c6a24c2dacd479aa75f501ee0356c930a4d1b25508d591af6d955a7b05eb, plain GET of /login.php on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27019/login.php",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "nginx"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=UTF-8"
+   ],
+   [
+    "X-Powered-By",
+    "PHP/8.5.13"
+   ],
+   [
+    "Set-Cookie",
+    "PHPSESSID=redacted; expires=Mon, 21 Dec 2026 13:43:16 GMT; Max-Age=604800; path=/"
+   ],
+   [
+    "Cache-Control",
+    "no-store, no-cache, must-revalidate"
+   ],
+   [
+    "Pragma",
+    "no-cache"
+   ],
+   [
+    "Strict-Transport-Security",
+    "max-age=63072000"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n    <!-- Global site tag (gtag.js) - Google Analytics -->\n    <script async src=\"https://www.googletagmanager.com/gtag/js?id=G-DYSE689C04\"></script>\n    <script>\n        window.dataLayer = window.dataLayer || [];\n        function gtag(){dataLayer.push(arguments);}\n        gtag('js', new Date());\n\n        gtag('config', 'G-DYSE689C04');\n    </script>\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <title>diskover ce &mdash; Login</title>\n    <link rel=\"stylesheet\" href=\"css/fontawesome-free/css/all.min.css\" media=\"screen\" />\n    <link rel=\"stylesheet\" href=\"css/bootswatch.min.css\" media=\"screen\" />\n    <link rel=\"stylesheet\" href=\"css/diskover.css\" media=\"screen\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"images/diskoverfavico.png\" />\n    <style>\n        .login-logo {\n            text-align: center;\n            padding: 40px 0 0 0;\n        }\n\n        .login {\n            width: 400px;\n            background-color: #060606;\n            box-shadow: 0 0 9px 0 rgba(0, 0, 0, 0.3);\n            margin: 100px auto;\n            border: 1px solid #202225;\n            border-radius: 10px;\n        }\n\n        .login h1 {\n            text-align: center;\n            color: #ffffff;\n            font-size: 24px;\n            padding: 0 0 5px 0;\n        }\n\n        .login h4 {\n            text-align: center;\n            color: darkgray;\n            font-size: 18px;\n        }\n\n        .version {\n            text-align: center;\n            color: darkgray;\n            font-size: 12px;\n            padding: 0;\n        }\n\n        .login-error {\n            text-align: center;\n            color: #ffcccc;\n            font-size: 16px;\n            margin-top: 20px;\n            padding: 0 20px;\n        }\n\n        .login-error.text-danger:hover {\n            color: #ffcccc;\n        }\n\n        .login form {\n            display: flex;\n            flex-wrap: wrap;\n            justify-content: center;\n            padding-top: 20px;\n        }\n\n        .login .input-label {\n            display: flex;\n            justify-content: center;\n            align-items: center;\n            width: 50px;\n            height: 50px;\n            background-color: #1C1E21;\n            color: lightgray;\n        }\n\n        .login form input[type=\"password\"],\n        .login form input[type=\"text\"] {\n            width: 310px;\n            height: 50px;\n            border: 1px solid #000000;\n            margin-bottom: 20px;\n            padding: 0 15px;\n            font-size: 16px;\n        }\n\n        .login form input[type=\"submit\"] {\n            width: 80%;\n            padding: 12px;\n            margin-top: 20px;\n            margin-bottom: 30px;\n            border: 0;\n            cursor: pointer;\n            font-weight: bold;\n            font-size: 16px;\n            color: #ffffff !important;\n            background-color: #3C4247 !important;\n            transition: background-color 0.2s;\n            border-radius: 30px;\n        }\n\n        .login form input[type=\"submit\"]:hover {\n            background-color: #474D54 !important;\n            transition: background-color 0.2s;\n        }\n    </style>\n</head>\n\n<body>\n    <div class=\"login\">\n        <div class=\"login-logo\"><img src=\"images/diskover.png\" alt=\"diskover\" width=\"249\" height=\"189\" /></div>\n        <h1>diskover</h1>\n        <p class=\"version\">v2.3.5 community edition (ce)</p>\n        <p class=\"login-error text-danger\"></p>\n        <form action=\"/login.php\" method=\"post\">\n            <label class=\"input-label\" for=\"username\">\n                <i class=\"fas fa-user\"></i>\n            </label>\n            <input type=\"text\" class=\"form-control\" name=\"username\" id=\"username\" placeholder=\"Username\" required autofocus>\n            <label class=\"input-label\" for=\"password\">\n                <i class=\"fas fa-lock\"></i>\n            </label>\n            <input type=\"password\" class=\"form-control\" name=\"password\" id=\"password\" placeholder=\"Password\" required>\n            <div class=\"checkbox\">\n                <label><input type=\"checkbox\" name=\"stayloggedin\" id=\"stayloggedin\"> Keep me logged in for 7 days</label>\n            </div>\n            <input type=\"submit\" id=\"loginbutton\" value=\"Log In\" onclick=\"loadingShow()\">\n        </form>\n    </div>\n    <div id=\"loading\">\n        <img id=\"loading-image\" width=\"32\" height=\"32\" src=\"images/ajax-loader.gif\" alt=\"Loading...\" />\n    </div>\n</body>\n\n<script type=\"text/javascript\">\n    var errormsg = '';\n    if (errormsg) {\n        loadingHide();\n    }\n\n    function loadingShow() {\n        if (document.getElementById('username').value !== '' && document.getElementById('password').value !== '') {\n            document.getElementById('loading').style.display = 'block';\n            document.getElementById('loginbutton').value = 'Loading...';\n        }\n    }\n\n    function loadingHide() {\n        document.getElementById('loading').style.display = 'none';\n        document.getElementById('loginbutton').value = 'Login';\n    }\n</script>\n\n</html>"
+ },
+ "require": {
+  "diskover": "2.3.5"
+ },
+ "extracted": {
+  "cookie": [
+   "PHPSESSID"
+  ],
+  "cookie:phpsessid": [
+   "redacted"
+  ],
+  "header:cache-control": [
+   "no-store, no-cache, must-revalidate"
+  ],
+  "header:content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "header:pragma": [
+   "no-cache"
+  ],
+  "header:server": [
+   "nginx"
+  ],
+  "header:set-cookie": [
+   "PHPSESSID=redacted; expires=Mon, 21 Dec 2026 13:43:16 GMT; Max-Age=604800; path=/"
+  ],
+  "header:strict-transport-security": [
+   "max-age=63072000"
+  ],
+  "header:x-powered-by": [
+   "PHP/8.5.13"
+  ],
+  "link": [
+   "css/fontawesome-free/css/all.min.css",
+   "css/bootswatch.min.css",
+   "css/diskover.css"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1"
+  ],
+  "meta:x-ua-compatible": [
+   "IE=edge"
+  ],
+  "script": [
+   "https://www.googletagmanager.com/gtag/js?id=G-DYSE689C04"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "diskover ce &mdash; Login"
+  ],
+  "url": [
+   "http://127.0.0.1:27019/login.php"
+  ]
+ },
+ "expect": [
+  {
+   "product": "diskover",
+   "version": "2.3.5",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:diskoverdata:diskover:2.3.5:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "diskover:1",
+    "diskover:2"
+   ]
+  },
+  {
+   "product": "google-analytics",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "google-analytics:1"
+   ]
+  },
+  {
+   "product": "nginx",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:nginx:nginx:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nginx:1",
+    "nginx:2"
+   ]
+  },
+  {
+   "product": "php",
+   "version": "8.5.13",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:php:php:8.5.13:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "php:1",
+    "php:3",
+    "php:5"
+   ]
+  }
+ ]
+}

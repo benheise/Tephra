@@ -1,0 +1,144 @@
+{
+ "name": "lab-2026-12-14-ls4-your_spotify",
+ "source": "Tephra lab 2026-12-14 (ls4): ghcr.io/linuxserver/your_spotify@sha256:a47c80c1aac94feb1856a9b52889c4dff744a1d9deb8594dc1d32a092bd74706, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27020/",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "nginx"
+   ],
+   [
+    "Content-Type",
+    "text/html"
+   ],
+   [
+    "Strict-Transport-Security",
+    "max-age=63072000"
+   ],
+   [
+    "Accept-Ranges",
+    "bytes"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"utf-8\" />\n\n  <!--\n    While setting the CSP in HTTP headers is preferred, there does not seem to\n    be a good way to do this in the react dev environment, so it is set here as\n    a meta tag. Note that frame-ancestors CANNOT be set in the meta tag and\n    MUST be set as a HTTP header in production!\n\n    Restricting connect-src is done at start of the client server.\n    -->\n  <meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'self'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://*.spotifycdn.com https://*.scdn.co; connect-src 'self' http://127.0.0.1:27020/api/;\" />\n\n  <link rel=\"icon\" href=\"/favicon.ico\" />\n  <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n  <link rel=\"manifest\" href=\"/manifest.json\" crossorigin=\"use-credentials\" />\n  <script src=\"/variables.js\"></script>\n\n  <title>Your Spotify</title>\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n  <meta name=\"theme-color\" content=\"#000000\" />\n\n  <meta name=\"title\" content=\"Your Spotify\">\n  <meta name=\"description\" content=\"Keep track of your Spotify listening habits with Your Spotify.\">\n\n  <meta property=\"og:type\" content=\"image/png\">\n  <meta property=\"og:title\" content=\"Your Spotify\">\n  <meta property=\"og:image:width\" content=\"1200\">\n  <meta property=\"og:image:height\" content=\"628\">\n  <meta property=\"og:description\" content=\"Keep track of your Spotify listening habits with Your Spotify.\">\n  <meta property=\"og:image\" content=\"http://127.0.0.1:27020/api/static/your_spotify_1200.png\">\n\n  <meta property=\"twitter:card\" content=\"summary\">\n  <meta property=\"twitter:title\" content=\"Your Spotify\">\n  <meta property=\"twitter:description\" content=\"Keep track of your Spotify listening habits with Your Spotify.\">\n  <meta property=\"twitter:image\" content=\"http://127.0.0.1:27020/api/static/your_spotify_1200.png\">\n<link rel=\"icon\" href=\"/favicon.ico\"><script defer src=\"/static/js/lib-react.46d02465ac.js\"></script><script defer src=\"/static/js/lib-router.d0bf1ea014.js\"></script><script defer src=\"/static/js/831.75d2e9c174.js\"></script><script defer src=\"/static/js/index.03aa534c87.js\"></script><link href=\"/static/css/index.47db3568f7.css\" rel=\"stylesheet\"></head>\n\n<body>\n  <noscript>You need to enable JavaScript to run this app.</noscript>\n  <div id=\"root\"></div>\n</body>\n\n</html>\n"
+ },
+ "require": {
+  "your-spotify": ""
+ },
+ "extracted": {
+  "header:accept-ranges": [
+   "bytes"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:server": [
+   "nginx"
+  ],
+  "header:strict-transport-security": [
+   "max-age=63072000"
+  ],
+  "link": [
+   "/static/css/index.47db3568f7.css"
+  ],
+  "meta:content-security-policy": [
+   "default-src 'self'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://*.spotifycdn.com https://*.scdn.co; connect-src 'self' http://127.0.0.1:27020/api/;"
+  ],
+  "meta:description": [
+   "Keep track of your Spotify listening habits with Your Spotify."
+  ],
+  "meta:og:description": [
+   "Keep track of your Spotify listening habits with Your Spotify."
+  ],
+  "meta:og:image": [
+   "http://127.0.0.1:27020/api/static/your_spotify_1200.png"
+  ],
+  "meta:og:image:height": [
+   "628"
+  ],
+  "meta:og:image:width": [
+   "1200"
+  ],
+  "meta:og:title": [
+   "Your Spotify"
+  ],
+  "meta:og:type": [
+   "image/png"
+  ],
+  "meta:theme-color": [
+   "#000000"
+  ],
+  "meta:title": [
+   "Your Spotify"
+  ],
+  "meta:twitter:card": [
+   "summary"
+  ],
+  "meta:twitter:description": [
+   "Keep track of your Spotify listening habits with Your Spotify."
+  ],
+  "meta:twitter:image": [
+   "http://127.0.0.1:27020/api/static/your_spotify_1200.png"
+  ],
+  "meta:twitter:title": [
+   "Your Spotify"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1"
+  ],
+  "script": [
+   "/variables.js",
+   "/static/js/lib-react.46d02465ac.js",
+   "/static/js/lib-router.d0bf1ea014.js",
+   "/static/js/831.75d2e9c174.js",
+   "/static/js/index.03aa534c87.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Your Spotify"
+  ],
+  "url": [
+   "http://127.0.0.1:27020/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "nginx",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:nginx:nginx:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nginx:1",
+    "nginx:2"
+   ]
+  },
+  {
+   "product": "your-spotify",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:yooooomi:your_spotify:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "your-spotify:1",
+    "your-spotify:2"
+   ]
+  }
+ ]
+}

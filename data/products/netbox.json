@@ -1,0 +1,44 @@
+{
+ "id": "netbox",
+ "name": "NetBox",
+ "vendor": "NetBox Labs",
+ "kind": "app",
+ "category": "Web application",
+ "cpe": [
+  "cpe:2.3:a:netbox:netbox"
+ ],
+ "website": "https://netboxlabs.com/",
+ "implies": [
+  "django",
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "netbox:1",
+   "field": "body",
+   "match": "data-netbox-version=\\\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\\\"",
+   "confidence": 100,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/netbox@sha256:ddc531e430fe531be17690e6b2699632981a7e5fa251da0af1847ad54d39b4bf (image build_version v4.7.7-ls399) run against PostgreSQL 16 on a private network and Redis 7, plain GET on loopback: / is the home page, whose <body> carries data-netbox-version=\"4.7.7\"; its assets are tagged /static/netbox.js?v=4.7.7",
+   "examples": [
+    {
+     "value": "data-netbox-version=\"4.7.7\"",
+     "version": "4.7.7"
+    }
+   ]
+  },
+  {
+   "id": "netbox:2",
+   "field": "title",
+   "match": "\\| NetBox$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/netbox@sha256:ddc531e430fe531be17690e6b2699632981a7e5fa251da0af1847ad54d39b4bf (image build_version v4.7.7-ls399) run against PostgreSQL 16 on a private network and Redis 7, plain GET on loopback: / has <title>Home | NetBox</title>",
+   "examples": [
+    {
+     "value": "Home | NetBox"
+    }
+   ]
+  }
+ ]
+}

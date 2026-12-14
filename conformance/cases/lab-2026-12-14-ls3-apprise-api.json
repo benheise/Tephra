@@ -1,0 +1,149 @@
+{
+ "name": "lab-2026-12-14-ls3-apprise-api",
+ "source": "Tephra lab 2026-12-14 (ls3): ghcr.io/linuxserver/apprise-api@sha256:fbc9c4aca70317881f93d0424b833ba1a65fba9fdcdc38e7c7934efc15707632, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted; body cut after </head>",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:26001/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "Vary",
+    "Accept-Language, Cookie"
+   ],
+   [
+    "Content-Language",
+    "en"
+   ],
+   [
+    "Set-Cookie",
+    "key=redacted; expires=Tue, 14 Dec 2027 13:18:06 GMT; HttpOnly; Max-Age=31536000; Path=/; SameSite=Lax"
+   ],
+   [
+    "Set-Cookie",
+    "theme=redacted; expires=Tue, 14 Dec 2027 13:18:06 GMT; Max-Age=31536000; Path=/"
+   ]
+  ],
+  "body": "\n\n\n<!DOCTYPE html>\n\n\n<html lang=\"en\"\n      dir=\"ltr\"\n      theme=\"auto\">\n  <head>\n    <meta charset=\"utf-8\">\n    <!--Let browser know website is optimized for mobile-->\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <meta name=\"description\" content=\"Apprise API - notification service API\" />\n    <meta name=\"keywords\" content=\"apprise,notifications,api,alerts\" />\n    <link rel=\"shortcut icon\"\n          type=\"image/png\"\n          href=\"/s/favicon.ico\" />\n    <!--materialize-->\n    <link rel=\"stylesheet\"\n          href=\"/s/css/materialize.min.css?v=2.4.0\" />\n    <!--material-design-icons-->\n    <link rel=\"stylesheet\"\n          href=\"/s/iconfont/material-icons.css?v=3.0.1\">\n    <!--highlightjs-->\n    <link rel=\"stylesheet\"\n          href=\"/s/css/highlight.min.css?v=11.12.0\">\n    <!--common-->\n    \n    <link rel=\"stylesheet\"\n          href=\"/s/css/base.css?v=2.4.0\" />\n    \n    <noscript>\n      <style>\n        @media (max-width: 600px) {\n          body:has(#site-side-menu) .nav .nav-actions>li:not(.auth-health-nav) {\n            display: flex;\n          }\n\n          body:has(#site-side-menu) .mobile-menu-toggle {\n            display: none;\n          }\n        }\n      </style>\n    </noscript>\n    <!--materialize-->\n    <script src=\"/s/js/materialize.min.js?v=2.4.0\"></script>\n    \n      <!--sweetalert2-->\n      <script src=\"/s/js/sweetalert2.all.min.js?v=11.26.25\"></script>\n      <!--highlightjs-->\n      <script src=\"/s/js/highlight.pack.js?v=11.12.0\"></script>\n      <!--qrcode generator, used by the Apprise Mobile QR code popup-->\n      <script src=\"/s/js/qrcode.min.js?v=2.0.4\"></script>\n      <script src=\"/s/js/apprise-qr.js?v=2.4.0\"></script>\n    \n    <!--theme-->\n    \n      \n      <link id=\"theme-stylesheet\"\n            rel=\"stylesheet\"\n            media=\"(prefers-color-scheme: light)\"\n            href=\"/s/css/theme-light.css?v=2.4.0\">\n      <link id=\"theme-stylesheet-dark\"\n            rel=\"stylesheet\"\n            media=\"(prefers-color-scheme: dark)\"\n            href=\"/s/css/theme-dark.css?v=2.4.0\">\n    \n    <title>\n      \n        Apprise API\n      \n    </title>\n  </head>"
+ },
+ "require": {
+  "apprise-api": "2.4.0",
+  "sweetalert2": ""
+ },
+ "extracted": {
+  "cookie": [
+   "key",
+   "theme"
+  ],
+  "cookie:key": [
+   "redacted"
+  ],
+  "cookie:theme": [
+   "redacted"
+  ],
+  "header:content-language": [
+   "en"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:set-cookie": [
+   "key=redacted; expires=Tue, 14 Dec 2027 13:18:06 GMT; HttpOnly; Max-Age=31536000; Path=/; SameSite=Lax",
+   "theme=redacted; expires=Tue, 14 Dec 2027 13:18:06 GMT; Max-Age=31536000; Path=/"
+  ],
+  "header:vary": [
+   "Accept-Language, Cookie"
+  ],
+  "link": [
+   "/s/css/materialize.min.css?v=2.4.0",
+   "/s/iconfont/material-icons.css?v=3.0.1",
+   "/s/css/highlight.min.css?v=11.12.0",
+   "/s/css/base.css?v=2.4.0",
+   "/s/css/theme-light.css?v=2.4.0",
+   "/s/css/theme-dark.css?v=2.4.0"
+  ],
+  "meta:description": [
+   "Apprise API - notification service API"
+  ],
+  "meta:keywords": [
+   "apprise,notifications,api,alerts"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1.0"
+  ],
+  "script": [
+   "/s/js/materialize.min.js?v=2.4.0",
+   "/s/js/sweetalert2.all.min.js?v=11.26.25",
+   "/s/js/highlight.pack.js?v=11.12.0",
+   "/s/js/qrcode.min.js?v=2.0.4",
+   "/s/js/apprise-qr.js?v=2.4.0"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Apprise API"
+  ],
+  "url": [
+   "http://127.0.0.1:26001/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "apprise-api",
+   "version": "2.4.0",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "apprise-api:1",
+    "apprise-api:2"
+   ]
+  },
+  {
+   "product": "django",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:djangoproject:django:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "python",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "sweetalert2",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "sweetalert2:2"
+   ]
+  }
+ ]
+}

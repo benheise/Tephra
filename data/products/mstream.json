@@ -1,0 +1,39 @@
+{
+ "id": "mstream",
+ "name": "mStream",
+ "vendor": "mStream",
+ "kind": "app",
+ "category": "Media server",
+ "website": "https://mstream.io/",
+ "implies": [
+  "nodejs"
+ ],
+ "rules": [
+  {
+   "id": "mstream:1",
+   "field": "title",
+   "match": "^mStream Music$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/mstream@sha256:fdf6c61c9f89593827f802c8ded8e53483363893c731a4f71974c7d8d4f6efe5 (image build_version v6.36.1-ls52) with its listen address set to 0.0.0.0 (the lab has no IPv6), plain GET on loopback: / has <title>mStream Music</title>",
+   "examples": [
+    {
+     "value": "mStream Music"
+    }
+   ]
+  },
+  {
+   "id": "mstream:2",
+   "field": "body",
+   "match": "href=\\\"https://github\\.com/IrosTheBeggar/mStream\\\"",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/mstream@sha256:fdf6c61c9f89593827f802c8ded8e53483363893c731a4f71974c7d8d4f6efe5 (image build_version v6.36.1-ls52) with its listen address set to 0.0.0.0 (the lab has no IPv6), plain GET on loopback: / links its repository, href=\"https://github.com/IrosTheBeggar/mStream\"",
+   "examples": [
+    {
+     "value": "<a href=\"https://github.com/IrosTheBeggar/mStream\" title=\"GitHub\""
+    }
+   ]
+  }
+ ]
+}

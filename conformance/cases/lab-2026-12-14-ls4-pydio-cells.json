@@ -1,0 +1,76 @@
+{
+ "name": "lab-2026-12-14-ls4-pydio-cells",
+ "source": "Tephra lab 2026-12-14 (ls4): ghcr.io/linuxserver/pydio-cells@sha256:386a652b172a126fe4b5f6658b283ee1528fbf7b12dd78cb067c4c579890ab49, GET of / over HTTPS on loopback, verifying the container's own certificate (SAN pydio-cells, resolved to 127.0.0.1); plain HTTP on the same port gets Go's Client sent an HTTP request to an HTTPS server.",
+ "options": {},
+ "http": {
+  "url": "https://pydio-cells:27010/",
+  "status": 200,
+  "headers": [
+   [
+    "accept-ranges",
+    "bytes"
+   ],
+   [
+    "alt-svc",
+    "h3=\":8080\"; ma=2592000"
+   ],
+   [
+    "content-type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "via",
+    "1.1 Caddy"
+   ]
+  ],
+  "body": "<html>\n    <head>\n        <link rel=\"stylesheet\" href=\"res/css/pydio.css\">\n    </head>\n\n    <body class=\"html \" style=\"display: flex\">\n\n        <div class=\"section-columns margin-top\" style=\"display: flex; max-width: 100%; flex: 1; align-items:center; margin: 0; padding: 0; background-image:url('res/css/background.jpg'); background-size:cover;background-repeat: no-repeat; background-position:center center;\">\n            <div id=\"install\" style=\"flex: 1\"/>\n        </div>\n\n        <script src=\"./res/build/PydioInstall.js\"></script>\n    </body>\n</html>\n"
+ },
+ "require": {
+  "pydio-cells": ""
+ },
+ "extracted": {
+  "header:accept-ranges": [
+   "bytes"
+  ],
+  "header:alt-svc": [
+   "h3=\":8080\"; ma=2592000"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:via": [
+   "1.1 Caddy"
+  ],
+  "link": [
+   "res/css/pydio.css"
+  ],
+  "script": [
+   "./res/build/PydioInstall.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://pydio-cells:27010/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "pydio-cells",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:abstrium:pydio_cells:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:pydio:cells:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "pydio-cells:1",
+    "pydio-cells:2"
+   ]
+  }
+ ]
+}

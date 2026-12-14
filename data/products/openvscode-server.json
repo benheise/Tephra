@@ -1,0 +1,33 @@
+{
+ "id": "openvscode-server",
+ "name": "OpenVSCode Server",
+ "vendor": "Gitpod",
+ "kind": "app",
+ "category": "Development tool",
+ "website": "https://github.com/gitpod-io/openvscode-server",
+ "implies": [
+  "nodejs"
+ ],
+ "notes": "Microsoft's own VS Code server (code serve-web) serves the same workbench page, hence the lower confidence. code-server (Coder) names itself in productConfiguration and does not match.",
+ "rules": [
+  {
+   "id": "openvscode-server:1",
+   "field": "body",
+   "match": "=\\\"/stable-[0-9a-f]{40}/static/resources/server/",
+   "and": [
+    {
+     "field": "body",
+     "match": "<meta id=\\\"vscode-workbench-web-configuration\\\""
+    }
+   ],
+   "confidence": 75,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/openvscode-server@sha256:5eec52a4cdcaa07959c345e3e946de6243a17da4839f87867cc51e55fdf1a130 (image build_version 1.109.5-ls219), plain GET on loopback: / is the VS Code web workbench, <meta id=\"vscode-workbench-web-configuration\"> with an empty productConfiguration, and loads its resources from /stable-<commit>/static/resources/server/",
+   "examples": [
+    {
+     "value": "<link rel=\"icon\" href=\"/stable-072586267e68ece9a47aa43f8c108e0dcbf44622/static/resources/server/favicon.ico\""
+    }
+   ]
+  }
+ ]
+}

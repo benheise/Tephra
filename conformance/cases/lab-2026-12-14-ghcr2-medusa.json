@@ -149,6 +149,34 @@
  },
  "expect": [
   {
+   "product": "jquery",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "jquery-ui",
+   "version": "1.10.4",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jqueryui:jquery_ui:1.10.4:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery-ui:7"
+   ]
+  },
+  {
    "product": "medusa",
    "version": "1.0.29",
    "version_conflict": false,

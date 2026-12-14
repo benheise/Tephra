@@ -1,0 +1,145 @@
+{
+ "name": "lab-2026-12-14-ls5-kasm",
+ "source": "Tephra lab 2026-12-14 (ls5): ghcr.io/linuxserver/kasm@sha256:2875a15670ad8065c85185716a22092220b7351dff1df87ded6dbedc2d26d836, run privileged with KASM_SETUP=true; GET of / over HTTPS on loopback, verifying the container's own self-signed certificate (its CN, the container hostname, resolved to 127.0.0.1; written here as kasm-lab). The setup token printed in the log is not used or kept.",
+ "options": {},
+ "http": {
+  "url": "https://kasm-lab:28004/",
+  "status": 200,
+  "headers": [
+   [
+    "X-Powered-By",
+    "Express"
+   ],
+   [
+    "Accept-Ranges",
+    "bytes"
+   ],
+   [
+    "Cache-Control",
+    "public, max-age=0"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=UTF-8"
+   ],
+   [
+    "Keep-Alive",
+    "timeout=5"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html>\n  <head>\n    <title>Kasm Wizard</title>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"stylesheet\" href=\"public/css/xterm.css\" />\n    <link rel=\"stylesheet\" href=\"public/css/terminal.css\" />\n    <link rel=\"stylesheet\" href=\"public/css/index.css\" />\n    <script src=\"public/js/xterm.js\"></script>\n    <script src=\"public/js/xterm-addon-fit.js\"></script>\n    <script src=\"public/js/jquery.js\"></script>\n    <script src=\"socket.io/socket.io.js\"></script>\n  </head>\n  <body>\n    <div id=\"titleBar\">\n      <img src=\"public/img/logo.svg\" id=\"logo\">\n      <div id=\"title\"></div>\n    </div>\n    <div id=\"spacing\"></div>\n    <div id=\"container\"></div>\n    <div id=\"terminal\"></div>\n    <script src=\"public/js/index.js\"></script>\n  </body>\n</html>\n"
+ },
+ "require": {
+  "kasm-workspaces": ""
+ },
+ "extracted": {
+  "header:accept-ranges": [
+   "bytes"
+  ],
+  "header:cache-control": [
+   "public, max-age=0"
+  ],
+  "header:content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "header:keep-alive": [
+   "timeout=5"
+  ],
+  "header:x-powered-by": [
+   "Express"
+  ],
+  "link": [
+   "public/css/xterm.css",
+   "public/css/terminal.css",
+   "public/css/index.css"
+  ],
+  "script": [
+   "public/js/xterm.js",
+   "public/js/xterm-addon-fit.js",
+   "public/js/jquery.js",
+   "socket.io/socket.io.js",
+   "public/js/index.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Kasm Wizard"
+  ],
+  "url": [
+   "https://kasm-lab:28004/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "express",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:expressjs:express:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:openjsf:express:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "express:1"
+   ]
+  },
+  {
+   "product": "jquery",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:7"
+   ]
+  },
+  {
+   "product": "kasm-workspaces",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "kasm-workspaces:1"
+   ]
+  },
+  {
+   "product": "nodejs",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:nodejs:node.js:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "socketio",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "socketio:3"
+   ]
+  }
+ ]
+}

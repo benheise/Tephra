@@ -1,0 +1,121 @@
+{
+ "name": "lab-2026-12-14-ls4-socket-proxy",
+ "source": "Tephra lab 2026-12-14 (ls4): ghcr.io/linuxserver/socket-proxy@sha256:0d164a964d46a6981b97fd82809175f7348720f43db7b54856aebbfbfb3c35f2, plain GET of / on loopback; probe GET /version; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27005/",
+  "status": 403,
+  "headers": [
+   [
+    "cache-control",
+    "no-cache"
+   ],
+   [
+    "content-type",
+    "text/html"
+   ]
+  ],
+  "body": "<html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>\n"
+ },
+ "probes": {
+  "/version": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "api-version",
+     "1.57"
+    ],
+    [
+     "content-type",
+     "application/json"
+    ],
+    [
+     "docker-experimental",
+     "false"
+    ],
+    [
+     "ostype",
+     "linux"
+    ],
+    [
+     "server",
+     "Docker/29.10.1 (linux)"
+    ]
+   ],
+   "body": "{\"Platform\":{\"Name\":\"Docker Engine - Community\"},\"Version\":\"29.10.1\",\"ApiVersion\":\"1.57\",\"MinAPIVersion\":\"1.40\",\"Os\":\"linux\",\"Arch\":\"amd64\",\"Components\":[{\"Name\":\"Engine\",\"Version\":\"29.10.1\",\"Details\":{\"ApiVersion\":\"1.57\",\"Arch\":\"amd64\",\"BuildTime\":\"2026-11-24T19:44:40.000000000+00:00\",\"Experimental\":\"false\",\"GitCommit\":\"54cd494\",\"GoVersion\":\"go1.27.4\",\"KernelVersion\":\"6.18.44-fc-v1607\",\"MinAPIVersion\":\"1.40\",\"Module\":\"github.com/moby/moby/v2\",\"ModuleVersion\":\"v2.0.0-beta.31+54cd494d0b39\",\"Os\":\"linux\"}},{\"Name\":\"containerd\",\"Version\":\"v2.4.2\",\"Details\":{\"GitCommit\":\"b7a25261e029d68978bbf290df0a62fc819b3c51\"}},{\"Name\":\"runc\",\"Version\":\"1.5.3\",\"Details\":{\"GitCommit\":\"v1.5.3-0-g46365c62\"}},{\"Name\":\"docker-init\",\"Version\":\"0.19.0\",\"Details\":{\"GitCommit\":\"de40ad0\"}}],\"GitCommit\":\"54cd494\",\"GoVersion\":\"go1.27.4\",\"KernelVersion\":\"6.18.44-fc-v1607\",\"BuildTime\":\"2026-11-24T19:44:40.000000000+00:00\"}\n"
+  }
+ },
+ "require": {
+  "docker-engine-api": "",
+  "haproxy": ""
+ },
+ "extracted": {
+  "header:cache-control": [
+   "no-cache"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "path:/version.header:api-version": [
+   "1.57"
+  ],
+  "path:/version.header:content-type": [
+   "application/json"
+  ],
+  "path:/version.header:docker-experimental": [
+   "false"
+  ],
+  "path:/version.header:ostype": [
+   "linux"
+  ],
+  "path:/version.header:server": [
+   "Docker/29.10.1 (linux)"
+  ],
+  "path:/version.status": [
+   "200"
+  ],
+  "status": [
+   "403"
+  ],
+  "url": [
+   "http://127.0.0.1:27005/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "docker-engine-api",
+   "version": "29.10.1",
+   "version_conflict": false,
+   "confidence": 100,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:docker:docker:29.10.1:*:*:*:*:*:*:*"
+   ],
+   "roles": [
+    "mgmt"
+   ],
+   "tags": [],
+   "rules": [
+    "docker-engine-api:2"
+   ]
+  },
+  {
+   "product": "haproxy",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 80,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:haproxy:haproxy:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [
+    "edge-appliance"
+   ],
+   "tags": [],
+   "rules": [
+    "haproxy:3"
+   ]
+  }
+ ]
+}

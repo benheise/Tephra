@@ -1,0 +1,33 @@
+{
+ "id": "nginx-ldap-auth",
+ "name": "nginx-ldap-auth",
+ "vendor": "NGINX",
+ "kind": "app",
+ "category": "Identity provider",
+ "website": "https://github.com/nginxinc/nginx-ldap-auth",
+ "implies": [
+  "python"
+ ],
+ "notes": "The reference LDAP authentication daemon for nginx's auth_request; what answers on the web port is its sample backend.",
+ "rules": [
+  {
+   "id": "nginx-ldap-auth:1",
+   "field": "body",
+   "match": "^Hello, world! Requested URL: ",
+   "and": [
+    {
+     "field": "header:server",
+     "match": "^BaseHTTP/"
+    }
+   ],
+   "confidence": 80,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/ldap-auth@sha256:798609a8a17191e95d824556b1951b565228aee2846e6304ab30876a72af771b (image build_version 3.4.8-ls19), plain GET on loopback: the login-page port (9000) runs nginx-ldap-auth's sample backend, which answers / with Hello, world! Requested URL: / and Server: BaseHTTP/0.6 Python/3.14.11",
+   "examples": [
+    {
+     "value": "Hello, world! Requested URL: /"
+    }
+   ]
+  }
+ ]
+}

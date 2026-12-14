@@ -1,0 +1,43 @@
+{
+ "id": "diskover",
+ "name": "diskover",
+ "vendor": "Diskover Data",
+ "kind": "app",
+ "category": "Web application",
+ "cpe": [
+  "cpe:2.3:a:diskoverdata:diskover"
+ ],
+ "website": "https://diskoverdata.com/",
+ "implies": [
+  "php"
+ ],
+ "rules": [
+  {
+   "id": "diskover:1",
+   "field": "body",
+   "match": "<p class=\\\"version\\\">v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) community edition",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/diskover@sha256:a1c8c6a24c2dacd479aa75f501ee0356c930a4d1b25508d591af6d955a7b05eb (image build_version v2.3.5-ls257) run against Elasticsearch 8.19 on a private network, plain GET on loopback: / redirects to login.php, whose page has <h1>diskover</h1> <p class=\"version\">v2.3.5 community edition",
+   "examples": [
+    {
+     "value": "<p class=\"version\">v2.3.5 community edition",
+     "version": "2.3.5"
+    }
+   ]
+  },
+  {
+   "id": "diskover:2",
+   "field": "link",
+   "match": "^css/diskover\\.css$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/diskover@sha256:a1c8c6a24c2dacd479aa75f501ee0356c930a4d1b25508d591af6d955a7b05eb (image build_version v2.3.5-ls257) run against Elasticsearch 8.19 on a private network, plain GET on loopback: login.php loads css/diskover.css and has <title>diskover ce &mdash; Login</title>",
+   "examples": [
+    {
+     "value": "css/diskover.css"
+    }
+   ]
+  }
+ ]
+}

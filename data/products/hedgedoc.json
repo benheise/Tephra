@@ -1,0 +1,43 @@
+{
+ "id": "hedgedoc",
+ "name": "HedgeDoc",
+ "vendor": "HedgeDoc",
+ "kind": "app",
+ "category": "Wiki",
+ "cpe": [
+  "cpe:2.3:a:hedgedoc:hedgedoc"
+ ],
+ "website": "https://hedgedoc.org/",
+ "implies": [
+  "nodejs"
+ ],
+ "rules": [
+  {
+   "id": "hedgedoc:1",
+   "field": "meta:application-name",
+   "match": "^HedgeDoc(?: - |$)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/hedgedoc@sha256:ea54232d0a44673a4ebac248083794588326060820bc4bc591a6a119acf3ab3c (image build_version 1.12.3-ls218) run against MariaDB 11.8 on a private network, plain GET on loopback: / has <meta name=\"application-name\" content=\"HedgeDoc - Ideas grow better together\">",
+   "examples": [
+    {
+     "value": "HedgeDoc - Ideas grow better together"
+    }
+   ]
+  },
+  {
+   "id": "hedgedoc:2",
+   "field": "body",
+   "match": "href=\\\"https://github\\.com/hedgedoc/hedgedoc/tree/(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\\\"",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/hedgedoc@sha256:ea54232d0a44673a4ebac248083794588326060820bc4bc591a6a119acf3ab3c (image build_version 1.12.3-ls218) run against MariaDB 11.8 on a private network, plain GET on loopback: the footer of / links the source of the running release, https://github.com/hedgedoc/hedgedoc/tree/1.12.3",
+   "examples": [
+    {
+     "value": "<a href=\"https://github.com/hedgedoc/hedgedoc/tree/1.12.3\" target=\"_blank\"",
+     "version": "1.12.3"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "pydio-cells",
+ "name": "Pydio Cells",
+ "vendor": "Abstrium",
+ "kind": "app",
+ "category": "File sharing",
+ "cpe": [
+  "cpe:2.3:a:abstrium:pydio_cells",
+  "cpe:2.3:a:pydio:cells"
+ ],
+ "website": "https://pydio.com/",
+ "rules": [
+  {
+   "id": "pydio-cells:1",
+   "field": "script",
+   "match": "(?:^|/)res/build/PydioInstall\\.js$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/pydio-cells@sha256:386a652b172a126fe4b5f6658b283ee1528fbf7b12dd78cb067c4c579890ab49 (image build_version v5.1.2-ls222) run with EXTERNALURL and SERVER_IP set, plain GET on loopback: port 8080 serves HTTPS only (plain HTTP gets Go's Client sent an HTTP request to an HTTPS server.); fetched verifying the container's own certificate (SAN pydio-cells), / is the installer, loading ./res/build/PydioInstall.js and res/css/pydio.css",
+   "examples": [
+    {
+     "value": "./res/build/PydioInstall.js"
+    }
+   ]
+  },
+  {
+   "id": "pydio-cells:2",
+   "field": "link",
+   "match": "(?:^|/)res/css/pydio\\.css$",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/pydio-cells@sha256:386a652b172a126fe4b5f6658b283ee1528fbf7b12dd78cb067c4c579890ab49 (image build_version v5.1.2-ls222) run with EXTERNALURL and SERVER_IP set, plain GET on loopback: the installer page loads res/css/pydio.css",
+   "examples": [
+    {
+     "value": "res/css/pydio.css"
+    }
+   ]
+  }
+ ]
+}

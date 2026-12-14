@@ -1,0 +1,42 @@
+{
+ "id": "planka",
+ "name": "PLANKA",
+ "vendor": "PLANKA",
+ "kind": "app",
+ "category": "Web application",
+ "cpe": [
+  "cpe:2.3:a:planka:planka"
+ ],
+ "website": "https://planka.app/",
+ "implies": [
+  "nodejs"
+ ],
+ "rules": [
+  {
+   "id": "planka:1",
+   "field": "meta:description",
+   "match": "^PLANKA is the kanban-style project mastering tool",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/planka@sha256:b076e9dd9d43a7839e28c635f086c7eba3f833df881067406d69c4569ee00291 (image build_version v2.3.1-ls88) run against PostgreSQL 16 on a private network, plain GET on loopback: / has <meta name=\"description\" content=\"PLANKA is the kanban-style project mastering tool for everyone\"> and <title>PLANKA</title>",
+   "examples": [
+    {
+     "value": "PLANKA is the kanban-style project mastering tool for everyone"
+    }
+   ]
+  },
+  {
+   "id": "planka:2",
+   "field": "title",
+   "match": "^PLANKA$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/planka@sha256:b076e9dd9d43a7839e28c635f086c7eba3f833df881067406d69c4569ee00291 (image build_version v2.3.1-ls88) run against PostgreSQL 16 on a private network, plain GET on loopback: / has <title>PLANKA</title>",
+   "examples": [
+    {
+     "value": "PLANKA"
+    }
+   ]
+  }
+ ]
+}

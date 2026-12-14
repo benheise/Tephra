@@ -1,0 +1,109 @@
+{
+ "name": "lab-2026-12-14-ls3-cops",
+ "source": "Tephra lab 2026-12-14 (ls3): ghcr.io/linuxserver/cops@sha256:b670eb3b5cacc8270eefe1731aeb3650fd1fdd7be32003cefeb072f05b248e33, plain GET of /check?err=1 on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:26005/check?err=1",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "nginx"
+   ],
+   [
+    "Content-Type",
+    "text/html;charset=utf-8"
+   ],
+   [
+    "X-Powered-By",
+    "PHP/8.5.13"
+   ],
+   [
+    "Strict-Transport-Security",
+    "max-age=63072000"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>COPS Configuration Check</title>\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"/templates/bootstrap2/styles/style-default.css\" media=\"screen\" />\n</head>\n<body>\n<div class=\"container\">\n    <header>\n        <div class=\"headcenter\">\n            <h1>COPS Configuration Check</h1>\n        </div>\n    </header>\n    <div id=\"content\" style=\"display: none;\"></div>\n    <section>\n        \n        <article class=\"frontpage\">\n            <h2>You've been redirected because COPS is not configured properly</h2>\n            <h4>Database error</h4>\n        </article>\n        <article class=\"frontpage\">\n            <h2>Check if PHP version is correct</h2>\n            <h4>OK (8.5.13)</h4>\n        </article>\n        <article class=\"frontpage\">\n            <h2>Check if GD is properly installed and loaded</h2>\n            <h4>OK</h4>\n        </article>\n        <article class=\"frontpage\">\n            <h2>Check if Sqlite is properly installed and loaded</h2>\n            <h4>OK</h4>\n        </article>\n        <article class=\"frontpage\">\n            <h2>Check if libxml is properly installed and loaded</h2>\n            <h4>OK</h4>\n        </article>\n        <article class=\"frontpage\">\n            <h2>Check if DOM is properly installed and loaded</h2>\n            <h4>OK</h4>\n        </article>\n        <article class=\"frontpage\">\n            <h2>Check if XMLWriter is properly installed and loaded</h2>\n            <h4>OK</h4>\n        </article>\n        <article class=\"frontpage\">\n            <h2>Check if Json is properly installed and loaded</h2>\n            <h4>OK</h4>\n        </article>\n        <article class=\"frontpage\">\n            <h2>Check if mbstring is properly installed and loaded</h2>\n            <h4>OK</h4>\n        </article>\n        <article class=\"frontpage\">\n            <h2>Check if intl is properly installed and loaded</h2>\n            <h4>OK</h4>\n        </article>\n        <article class=\"frontpage\">\n            <h2>Check if Normalizer class is properly installed and loaded</h2>\n            <h4>OK</h4>\n        </article>\n        <article class=\"frontpage\">\n            <h2>Check if zlib is properly installed and loaded</h2>\n            <h4>OK</h4>\n        </article>\n        <article class=\"frontpage\">\n            <h2>Check if session is properly installed and loaded (optional)</h2>\n            <h4>OK</h4>\n        </article>\n        <article class=\"frontpage\">\n            <h2>Check if the base URL looks OK</h2>\n            <h4>Base URL detected by the script: /<br>Full URL specified in $config['cops_full_url']: <br>REMOTE_ADDR: 172.17.0.1<br><br>SCRIPT_NAME: /index.php<br>HTTP_HOST: 127.0.0.1:26005<br>SERVER_NAME: 127.0.0.1<br>SERVER_ADDR: 172.17.0.6<br>SERVER_PORT: 80<br>REQUEST_SCHEME: http<br>REQUEST_URI: /check?err=1<br></h4>\n        </article>\n        <article class=\"frontpage\">\n            <h2>Check if the rendering will be done on client side or server side</h2>\n            <h4>Client side rendering</h4>\n            <h2>User agent detected</h2>\n            <h4>curl/8.5.0</h4>\n            <h2>Accept language detected</h2>\n            <h4> (locale: en)</h4>\n        </article>\n        \n        <article class=\"frontpage\">\n            <h2>Check if Calibre database path is not an URL</h2>\n            <h4> OK</h4>\n        </article>\n        <article class=\"frontpage\">\n            <h2>Check if Calibre database file exists and is readable</h2>\n            <h4> File /books/metadata.db not found,\nPlease check\n<ul>\n<li>Value of $config['calibre_directory'] in config/local.php <strong>(Does it end with a '/'?)</strong></li>\n<li>Value of <a href=\"https://php.net/manual/en/ini.core.php#ini.open-basedir\">open_basedir</a> in your php.ini</li>\n<li>The access rights of the Calibre Database</li>\n<li>Synology users please read <a href=\"https://github.com/seblucas/cops/wiki/Howto---Synology\">this</a></li>\n<li>Note that hosting your Calibre Library in /home is almost impossible due to access rights restriction</li>\n</ul></h4>\n        </article>\n    </section>\n    <footer></footer>\n</div>\n</body>\n</html>\n"
+ },
+ "require": {
+  "cops": ""
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html;charset=utf-8"
+  ],
+  "header:server": [
+   "nginx"
+  ],
+  "header:strict-transport-security": [
+   "max-age=63072000"
+  ],
+  "header:x-powered-by": [
+   "PHP/8.5.13"
+  ],
+  "link": [
+   "/templates/bootstrap2/styles/style-default.css"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1.0"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "COPS Configuration Check"
+  ],
+  "url": [
+   "http://127.0.0.1:26005/check?err=1"
+  ]
+ },
+ "expect": [
+  {
+   "product": "cops",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "cops:1",
+    "cops:2"
+   ]
+  },
+  {
+   "product": "nginx",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:nginx:nginx:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nginx:1",
+    "nginx:2"
+   ]
+  },
+  {
+   "product": "php",
+   "version": "8.5.13",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:php:php:8.5.13:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "php:1",
+    "php:5"
+   ]
+  }
+ ]
+}

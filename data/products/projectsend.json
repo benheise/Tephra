@@ -1,0 +1,29 @@
+{
+ "id": "projectsend",
+ "name": "ProjectSend",
+ "vendor": "ProjectSend",
+ "kind": "app",
+ "category": "File sharing",
+ "cpe": [
+  "cpe:2.3:a:projectsend:projectsend"
+ ],
+ "website": "https://www.projectsend.org/",
+ "implies": [
+  "php"
+ ],
+ "rules": [
+  {
+   "id": "projectsend:1",
+   "field": "title",
+   "match": "(?:^|[ ;])ProjectSend$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/projectsend@sha256:43aeb7f9fe01fdaf0455497be6de5df8ff7fcd9e48dc007c617c515871618b89 (image build_version r2098-ls12), plain GET on loopback: / redirects to install/make-config.php before setup, whose page has <title>Install &raquo; ProjectSend</title>",
+   "examples": [
+    {
+     "value": "Install &raquo; ProjectSend"
+    }
+   ]
+  }
+ ]
+}

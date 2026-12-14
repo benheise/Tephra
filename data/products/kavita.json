@@ -1,0 +1,32 @@
+{
+ "id": "kavita",
+ "name": "Kavita",
+ "vendor": "Kavita",
+ "kind": "app",
+ "category": "Media server",
+ "cpe": [
+  "cpe:2.3:a:kavitareader:kavita"
+ ],
+ "website": "https://www.kavitareader.com/",
+ "rules": [
+  {
+   "id": "kavita:1",
+   "field": "title",
+   "match": "^Kavita$",
+   "and": [
+    {
+     "field": "header:server",
+     "match": "^Kestrel$"
+    }
+   ],
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/kavita@sha256:34a50695f81be014ef905d54e16087cc27de270caf447d5be4e330e1394d9356 (image build_version v0.9.1.4-ls135), plain GET on loopback: / has <title>Kavita</title>, served with Server: Kestrel",
+   "examples": [
+    {
+     "value": "Kavita"
+    }
+   ]
+  }
+ ]
+}

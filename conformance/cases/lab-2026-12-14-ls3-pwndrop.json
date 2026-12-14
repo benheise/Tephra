@@ -1,0 +1,91 @@
+{
+ "name": "lab-2026-12-14-ls3-pwndrop",
+ "source": "Tephra lab 2026-12-14 (ls3): ghcr.io/linuxserver/pwndrop@sha256:9b08482680b00832b743cdb458afe77ecbf2ec2ea02d6c4d3122a987457c9ec1, plain GET of / on loopback; probe GET /pwndrop; cookie values (BCWL zeroed), CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:26020/",
+  "status": 302,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "Location",
+    "https://www.youtube.com/watch?v=oHg5SJYRHA0"
+   ]
+  ],
+  "body": "<a href=\"https://www.youtube.com/watch?v=oHg5SJYRHA0\">Found</a>.\n\n"
+ },
+ "probes": {
+  "/pwndrop": {
+   "url": "",
+   "status": 302,
+   "headers": [
+    [
+     "Content-Type",
+     "text/html; charset=utf-8"
+    ],
+    [
+     "Location",
+     "/"
+    ],
+    [
+     "Set-Cookie",
+     "BCWL=0000000000000000000000000000000000000000000000000000000000000000; Path=/; Expires=Sun, 14 Mar 2027 13:18:06 GMT; HttpOnly"
+    ]
+   ],
+   "body": "<a href=\"/\">Found</a>.\n\n"
+  }
+ },
+ "require": {
+  "pwndrop": ""
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:location": [
+   "https://www.youtube.com/watch?v=oHg5SJYRHA0"
+  ],
+  "path:/pwndrop.cookie": [
+   "BCWL"
+  ],
+  "path:/pwndrop.cookie:bcwl": [
+   "0000000000000000000000000000000000000000000000000000000000000000"
+  ],
+  "path:/pwndrop.header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "path:/pwndrop.header:location": [
+   "/"
+  ],
+  "path:/pwndrop.header:set-cookie": [
+   "BCWL=0000000000000000000000000000000000000000000000000000000000000000; Path=/; Expires=Sun, 14 Mar 2027 13:18:06 GMT; HttpOnly"
+  ],
+  "path:/pwndrop.status": [
+   "302"
+  ],
+  "status": [
+   "302"
+  ],
+  "url": [
+   "http://127.0.0.1:26020/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "pwndrop",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "pwndrop:1"
+   ]
+  }
+ ]
+}

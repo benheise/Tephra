@@ -1,0 +1,39 @@
+{
+ "id": "your-spotify",
+ "name": "Your Spotify",
+ "vendor": "Your Spotify",
+ "kind": "app",
+ "category": "Web application",
+ "cpe": [
+  "cpe:2.3:a:yooooomi:your_spotify"
+ ],
+ "website": "https://github.com/Yooooomi/your_spotify",
+ "rules": [
+  {
+   "id": "your-spotify:1",
+   "field": "meta:description",
+   "match": "^Keep track of your Spotify listening habits with Your Spotify\\.$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/your_spotify@sha256:a47c80c1aac94feb1856a9b52889c4dff744a1d9deb8594dc1d32a092bd74706 (image build_version 1.20.0-ls176) run against MongoDB 7 on a private network, plain GET on loopback: / has <meta name=\"description\" content=\"Keep track of your Spotify listening habits with Your Spotify.\"> and <title>Your Spotify</title>",
+   "examples": [
+    {
+     "value": "Keep track of your Spotify listening habits with Your Spotify."
+    }
+   ]
+  },
+  {
+   "id": "your-spotify:2",
+   "field": "title",
+   "match": "^Your Spotify$",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/your_spotify@sha256:a47c80c1aac94feb1856a9b52889c4dff744a1d9deb8594dc1d32a092bd74706 (image build_version 1.20.0-ls176) run against MongoDB 7 on a private network, plain GET on loopback: / has <title>Your Spotify</title>",
+   "examples": [
+    {
+     "value": "Your Spotify"
+    }
+   ]
+  }
+ ]
+}

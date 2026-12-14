@@ -1,0 +1,50 @@
+{
+ "id": "selkies",
+ "name": "Selkies",
+ "vendor": "Selkies Project",
+ "kind": "app",
+ "category": "Remote access",
+ "website": "https://github.com/selkies-project/selkies",
+ "notes": "Streams a desktop or a single application to the browser. LinuxServer.io builds about 100 desktop-app images on it; the page is the same whatever the app, whose name appears only in /manifest.json.",
+ "rules": [
+  {
+   "id": "selkies:1",
+   "field": "script",
+   "match": "(?:^|/)selkies-core\\.js$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 5): ghcr.io/linuxserver/webtop@sha256:3fd137ad9399d681ac43de5228bb42fae81446e91a6d959bbe6e0117c00e93e0 (image build_version bf936358-ls334), plain GET on loopback: / (port 3000) loads selkies-core.js and sets window.__SELKIES_DEFER_INITIALIZATION=!0, with <title>Selkies</title> (Firefox's image, ghcr.io/linuxserver/firefox@sha256:e4db95554e52cba380aa559ae1f928ffcae52280368b25cbe17e8a5ed2b4b650, serves the byte-identical page)",
+   "examples": [
+    {
+     "value": "selkies-core.js"
+    }
+   ]
+  },
+  {
+   "id": "selkies:2",
+   "field": "body",
+   "match": "window\\.__SELKIES_DEFER_INITIALIZATION=",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 5): ghcr.io/linuxserver/webtop@sha256:3fd137ad9399d681ac43de5228bb42fae81446e91a6d959bbe6e0117c00e93e0 (image build_version bf936358-ls334), plain GET on loopback: / has <script>window.__SELKIES_DEFER_INITIALIZATION=!0</script> (Firefox's image, ghcr.io/linuxserver/firefox@sha256:e4db95554e52cba380aa559ae1f928ffcae52280368b25cbe17e8a5ed2b4b650, serves the byte-identical page)",
+   "examples": [
+    {
+     "value": "<script>window.__SELKIES_DEFER_INITIALIZATION=!0</script>"
+    }
+   ]
+  },
+  {
+   "id": "selkies:3",
+   "field": "title",
+   "match": "^Selkies$",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 5): ghcr.io/linuxserver/webtop@sha256:3fd137ad9399d681ac43de5228bb42fae81446e91a6d959bbe6e0117c00e93e0 (image build_version bf936358-ls334), plain GET on loopback: / has <title>Selkies</title> (Firefox's image, ghcr.io/linuxserver/firefox@sha256:e4db95554e52cba380aa559ae1f928ffcae52280368b25cbe17e8a5ed2b4b650, serves the byte-identical page)",
+   "examples": [
+    {
+     "value": "Selkies"
+    }
+   ]
+  }
+ ]
+}

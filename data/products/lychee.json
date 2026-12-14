@@ -1,0 +1,31 @@
+{
+ "id": "lychee",
+ "name": "Lychee",
+ "vendor": "LycheeOrg",
+ "kind": "app",
+ "category": "Photo gallery",
+ "cpe": [
+  "cpe:2.3:a:lycheeorg:lychee"
+ ],
+ "website": "https://lycheeorg.dev/",
+ "implies": [
+  "laravel",
+  "php"
+ ],
+ "notes": "The configured gallery carries APP_NAME as its title.",
+ "rules": [
+  {
+   "id": "lychee:1",
+   "field": "body",
+   "match": "<h1 class=\\\"header__title\\\">Lychee-installer</h1>",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/lychee@sha256:97d87eb59c7bd5d60d277c5596b32a4277fd1eb96cb0ac305e303d4676b7624a (image build_version v7.13.1-ls92) run with DB_CONNECTION=sqlite, plain GET on loopback: / redirects to /install/admin before setup, whose page has <title>Lychee Installer</title> and <h1 class=\"header__title\">Lychee-installer</h1>",
+   "examples": [
+    {
+     "value": "<h1 class=\"header__title\">Lychee-installer</h1>"
+    }
+   ]
+  }
+ ]
+}

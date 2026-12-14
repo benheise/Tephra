@@ -1,0 +1,37 @@
+{
+ "id": "minisatip",
+ "name": "minisatip",
+ "vendor": "minisatip",
+ "kind": "app",
+ "category": "Media server",
+ "website": "https://github.com/catalinii/minisatip",
+ "rules": [
+  {
+   "id": "minisatip:1",
+   "field": "header:server",
+   "match": "^minisatip/v?(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "confidence": 100,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/minisatip@sha256:f71d9317f9e4bcb282ac5b72b39e98e7c4ce5f9649932980652e63e003afe492 (image build_version v2.0.227-ls758), plain GET on loopback: every response carries Server: minisatip/v2.0.227~c810d6f",
+   "examples": [
+    {
+     "value": "minisatip/v2.0.227~c810d6f",
+     "version": "2.0.227"
+    }
+   ]
+  },
+  {
+   "id": "minisatip:2",
+   "field": "title",
+   "match": "^Minisatip status$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/minisatip@sha256:f71d9317f9e4bcb282ac5b72b39e98e7c4ce5f9649932980652e63e003afe492 (image build_version v2.0.227-ls758), plain GET on loopback: the status page (port 8875) has <title>Minisatip status</title>",
+   "examples": [
+    {
+     "value": "Minisatip status"
+    }
+   ]
+  }
+ ]
+}

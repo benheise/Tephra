@@ -1,0 +1,40 @@
+{
+ "id": "znc",
+ "name": "ZNC",
+ "vendor": "ZNC",
+ "kind": "app",
+ "category": "Live chat",
+ "cpe": [
+  "cpe:2.3:a:znc:znc"
+ ],
+ "website": "https://znc.in/",
+ "rules": [
+  {
+   "id": "znc:1",
+   "field": "header:server",
+   "match": "^ZNC (?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)",
+   "confidence": 100,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/znc@sha256:c7beec7701f71c1dbb9616db0c59de468d69c4fe1101dc334585e588e0bbc5ce (image build_version znc-1.11.0-alpha1-ls192), plain GET on loopback: the web frontend (port 6501) answers with Server: ZNC 1.11.0-alpha1 - https://znc.in",
+   "examples": [
+    {
+     "value": "ZNC 1.11.0-alpha1 - https://znc.in",
+     "version": "1.11.0"
+    }
+   ]
+  },
+  {
+   "id": "znc:2",
+   "field": "title",
+   "match": "^ZNC - Web Frontend$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/znc@sha256:c7beec7701f71c1dbb9616db0c59de468d69c4fe1101dc334585e588e0bbc5ce (image build_version znc-1.11.0-alpha1-ls192), plain GET on loopback: / has <title>ZNC - Web Frontend</title> and sets the cookie 6501-SessionId",
+   "examples": [
+    {
+     "value": "ZNC - Web Frontend"
+    }
+   ]
+  }
+ ]
+}

@@ -1336,6 +1336,16 @@
    "evidence": "The overlapping text is the install folder, the top-level folder of the plugin's WordPress.org zip. Rule evidence: WordPress.org plugin directory: gutenberg 24.6.0 (https://downloads.wordpress.org/plugin/gutenberg.24.6.0.zip) unpacks to the top-level folder gutenberg/, so WordPress serves its files from /wp-content/plugins/gutenberg/",
    "reviewed": "2026-12-13"
   },
+  "ha-bridge:2": {
+   "patterns_sha256": "1383a80a61cc93eb0e61420f59d39bb4925b87f33ae5eeca4eea27bbef742604",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is the generic link prefix href=\"https://github.com/; the rest of the rule is the product's own repository link, as captured from its image in the lab. Rule evidence: Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/habridge@sha256:f7c2094e02b4f7645076832e545d0f3a1b3d0c02c1435e4f82ad232a1a40d4f4 (image build_version v5.4.1-ls237), plain GET on loopback: / links its own documentation, https://github.com/bwssytems/ha-bridge/blob/master/README.md",
+   "reviewed": "2026-12-14"
+  },
   "haproxy:1": {
    "patterns_sha256": "e7cd9ec2bff081ec8fbd2612862a4ff9e4b81b322545da54618c622093fdc2d9",
    "kinds": [
@@ -1357,6 +1367,16 @@
    "basis": "source",
    "evidence": "github.com/haproxy/haproxy at 29047276728e, src/stats-html.c:275-276: \"<body><h1><a href=\\\"\" PRODUCT_URL \"\\\" style=\\\"text-decoration: none;\\\">\" PRODUCT_NAME \"%s</a></h1>\" (the %s is the version string, shown unless stats hide-version); include/haproxy/version.h:30,54 PRODUCT_NAME \"HAProxy\" and PRODUCT_URL \"http://www.haproxy.org/\" (build settings), include/haproxy/defaults.h:381 STATS_VERSION_STRING \" version \" HAPROXY_VERSION \", released \" HAPROXY_DATE. The URL is matched loosely because it is a build setting",
    "reviewed": "2026-12-12"
+  },
+  "hedgedoc:2": {
+   "patterns_sha256": "07dd3d8aabae9a33f768503ab995e74d72877d9c85151320df5670f3108beb55",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is the generic link prefix href=\"https://github.com/; the rest of the rule is the product's own repository link, as captured from its image in the lab. Rule evidence: Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/hedgedoc@sha256:ea54232d0a44673a4ebac248083794588326060820bc4bc591a6a119acf3ab3c (image build_version 1.12.3-ls218) run against MariaDB 11.8 on a private network, plain GET on loopback: the footer of / links the source of the running relea",
+   "reviewed": "2026-12-14"
   },
   "heimdall-dashboard:1": {
    "patterns_sha256": "5322ad531d6dc88addb9bf9793688ded66d2b9d3c386a99fda574bf21d9adb17",
@@ -1661,6 +1681,16 @@
    "evidence": "github.com/jupyterhub/jupyterhub at 13ccd64dc984, jupyterhub/user.py:1140: server_version = resp.headers.get('X-JupyterHub-Version')",
    "reviewed": "2026-12-12"
   },
+  "kavita:1": {
+   "patterns_sha256": "42432bc98f2f03781f5efaa3196c6af21f8a786547f76373325934758ec51ba7",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is the Server value Kestrel, the rule's condition beside Kavita's title, as captured from its image in the lab. Rule evidence: Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/kavita@sha256:34a50695f81be014ef905d54e16087cc27de270caf447d5be4e330e1394d9356 (image build_version v0.9.1.4-ls135), plain GET on loopback: / has <title>Kavita</title>, served with Server: Kestrel",
+   "reviewed": "2026-12-14"
+  },
   "kestrel:1": {
    "patterns_sha256": "779a1597f307a12a7e102bacc7e6eac7d5d563a2fa23f70029aec053433c3569",
    "kinds": [
@@ -1701,6 +1731,26 @@
    "basis": "source",
    "evidence": "github.com/elastic/kibana at 33d87b20d26f, src/core/packages/rendering/server-internal/src/views/template.tsx:97: createElement('kbn-injected-metadata', { data: JSON.stringify(injectedMetadata) }); rendering_service.tsx:347-348 puts version: env.packageInfo.version first in injectedMetadata, and React escapes the attribute's quotes as &quot;",
    "reviewed": "2026-12-12"
+  },
+  "kimai:1": {
+   "patterns_sha256": "09693270e0a9865a9daef502af1150086d88efbbbfb2f8ff9eea3d1f89a870ee",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is Kimai's application-name meta value, as captured from its image in the lab. Rule evidence: Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/kimai@sha256:60c81effcc6ef6c0eb49d902fa6119517b4eeb2d6b677a6e8bfb5f1cbbf5eb1d (image build_version 2.74.0-ls221) run against MariaDB 11.8 on a private network, plain GET on loopback: / redirects to /en/login, whose page has <meta name=\"app",
+   "reviewed": "2026-12-14"
+  },
+  "kimai:2": {
+   "patterns_sha256": "5d90a79cb82e17f386f93f244146e30d2bcde7b5901ff2a9eca18b690cf1b782",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is Kimai's page title, as captured from its image in the lab. Rule evidence: Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/kimai@sha256:60c81effcc6ef6c0eb49d902fa6119517b4eeb2d6b677a6e8bfb5f1cbbf5eb1d (image build_version 2.74.0-ls221) run against MariaDB 11.8 on a private network, plain GET on loopback: /en/login has <title>Kimai</title>",
+   "reviewed": "2026-12-14"
   },
   "kong:5": {
    "patterns_sha256": "268036e992686c9556d81d6175a42fe40406886172b97536475a18f15554199b",
@@ -1955,6 +2005,16 @@
    "basis": "source",
    "evidence": "github.com/moodle/moodle at f9d73c4aefc3, public/lib/classes/output/core_renderer.php:205: $hook->add_html('<meta name=\"keywords\" content=\"moodle, ' . $this->page->title . '\" />' . \"\\n\");",
    "reviewed": "2026-12-12"
+  },
+  "mstream:2": {
+   "patterns_sha256": "67a3c4840b8890a312ee5eed51aa0d4fa62feece89d9c8815c5e27c2e38069e2",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is the generic link prefix href=\"https://github.com/; the rest of the rule is the product's own repository link, as captured from its image in the lab. Rule evidence: Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/mstream@sha256:fdf6c61c9f89593827f802c8ded8e53483363893c731a4f71974c7d8d4f6efe5 (image build_version v6.36.1-ls52) with its listen address set to 0.0.0.0 (the lab has no IPv6), plain GET on loopback: / links its repository, href=\"https://g",
+   "reviewed": "2026-12-14"
   },
   "mybb:2": {
    "patterns_sha256": "d3a5c38c9f3b167adda1aed29ee05657d30bfcec11ee386107e73c8906d5bed9",
@@ -2289,6 +2349,16 @@
    "evidence": "The overlapping text is the install folder, the top-level folder of the plugin's WordPress.org zip. Rule evidence: WordPress.org plugin directory: pixelyoursite 11.4.9 (https://downloads.wordpress.org/plugin/pixelyoursite.11.4.9.zip) unpacks to the top-level folder pixelyoursite/, so WordPress serves its files from /wp-content/plugins/pixelyoursite/",
    "reviewed": "2026-12-13"
   },
+  "planka:1": {
+   "patterns_sha256": "a0698115790e40bf59680860a72ccdf92e5bfe0bb7ab30a4410cafb812f570a2",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is PLANKA's meta description, as captured from its image in the lab. Rule evidence: Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/planka@sha256:b076e9dd9d43a7839e28c635f086c7eba3f833df881067406d69c4569ee00291 (image build_version v2.3.1-ls88) run against PostgreSQL 16 on a private network, plain GET on loopback: / has <meta name=\"description\" content=\"PLANKA is the k",
+   "reviewed": "2026-12-14"
+  },
   "plone:3": {
    "patterns_sha256": "d6c3294269ed26d55ff1d3eac39b0b32aff36a327a2680258359ca13a4cdec32",
    "kinds": [
@@ -2458,6 +2528,16 @@
    "basis": "source",
    "evidence": "github.com/rails/rails at 1bb275c5ef08, actionpack/lib/action_dispatch/middleware/templates/rescues/layout.erb:8: <title>Action Controller: Exception caught</title>",
    "reviewed": "2026-12-12"
+  },
+  "raneto:1": {
+   "patterns_sha256": "e3ba7ce677161ae552e1641c6e69c199ad66ec0359522677a0778c55ad9ba6bc",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is Raneto's own stylesheet path, /styles/raneto.css, as captured from its image in the lab. Rule evidence: Lab 2026-12-14 (LinuxServer.io batch 4): ghcr.io/linuxserver/raneto@sha256:18129e1b71dcbd049154119e43fe70155c7feb5b6b85ae33d734cd805f853a88 (image build_version 0.18.1-ls218), plain GET on loopback: / loads /styles/raneto.css; its title is the configurable site title, Raneto Docs by default",
+   "reviewed": "2026-12-14"
   },
   "red-hat-enterprise-linux:1": {
    "patterns_sha256": "f88ff6c1f365bc15e5a5138f65e9d6f5896e2302a9b1657c51da77a5d7402aa2",

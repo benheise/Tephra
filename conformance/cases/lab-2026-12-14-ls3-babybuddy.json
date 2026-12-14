@@ -1,0 +1,208 @@
+{
+ "name": "lab-2026-12-14-ls3-babybuddy",
+ "source": "Tephra lab 2026-12-14 (ls3): ghcr.io/linuxserver/babybuddy@sha256:e4a6ff421a83eebb4cb3e9f886dcb2c1ba3a9fe0216e355437c2ffd313eb7f0e, plain GET of /login/?next=/ on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:26003/login/?next=/",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "nginx"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "Cache-Control",
+    "max-age=0, no-cache, no-store, must-revalidate, private"
+   ],
+   [
+    "Vary",
+    "Cookie, Accept-Language, origin"
+   ],
+   [
+    "X-Frame-Options",
+    "DENY"
+   ],
+   [
+    "Content-Language",
+    "en-US"
+   ],
+   [
+    "X-Content-Type-Options",
+    "nosniff"
+   ],
+   [
+    "Referrer-Policy",
+    "same-origin"
+   ],
+   [
+    "Cross-Origin-Opener-Policy",
+    "same-origin"
+   ],
+   [
+    "Set-Cookie",
+    "csrftoken=redacted; expires=Mon, 13 Dec 2027 13:18:06 GMT; HttpOnly; Max-Age=31449600; Path=/; SameSite=Lax"
+   ],
+   [
+    "Strict-Transport-Security",
+    "max-age=63072000"
+   ]
+  ],
+  "body": "\n\n\n\n\n<!DOCTYPE html>\n<html lang=\"en-us\"\n      data-bs-theme=\"dark\"\n      dir=\"ltr\">\n    <head>\n        <meta charset=\"utf-8\" />\n        <title>\n            Login\n        | Baby Buddy</title>\n        <link rel=\"apple-touch-icon\"\n              sizes=\"180x180\"\n              href=\"/static/babybuddy/root/apple-touch-icon.bdc75cec89fa.png?v=20211218\" />\n        <link rel=\"apple-touch-startup-image\"\n              href=\"/static/babybuddy/root/apple-touch-startup-image.749726217484.png?v=20211218\" />\n        <link rel=\"icon\"\n              type=\"image/svg+xml\"\n              href=\"/static/babybuddy/root/favicon.12fe726d0bac.svg?v=20210925\" />\n        <link rel=\"manifest\"\n              crossorigin=\"use-credentials\"\n              href=\"/static/babybuddy/root/site.a51ddd8684c9.webmanifest?v=20211225\" />\n        <link rel=\"mask-icon\"\n              href=\"/static/babybuddy/root/safari-pinned-tab.e8c8ac2f55f5.svg?v=20211218\"\n              color=\"#37abe9\" />\n        <link rel=\"shortcut icon\"\n              href=\"/static/babybuddy/root/favicon.ee5ebcd40fb9.ico?v=20211218\" />\n        <link rel=\"stylesheet\" href=\"/static/babybuddy/css/app.95c283f32ea9.css\" />\n        <meta name=\"apple-mobile-web-app-capable\" content=\"yes\" />\n        <meta name=\"apple-mobile-web-app-title\" content=\"Baby Buddy\" />\n        <meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black\" />\n        <meta name=\"application-name\" content=\"Baby Buddy\" />\n        <meta name=\"mobile-web-app-capable\" content=\"yes\">\n        <meta name=\"msapplication-navbutton-color\" content=\"#37abe9\">\n        <meta name=\"msapplication-starturl\" content=\"/\">\n        <meta name=\"msapplication-TileColor\" content=\"#37abe9\" />\n        <meta name=\"theme-color\" content=\"#37abe9\" />\n        <meta name=\"viewport\"\n              content=\"width=device-width, initial-scale=1, shrink-to-fit=no\" />\n    </head>\n    <body>\n        \n        \n        \n    <div id=\"view-babybuddy:login\" class=\"container\">\n        <div class=\"text-center pt-3\">\n            <img src=\"/static/babybuddy/logo/icon-brand.32cbedf6aee3.png\"\n                 width=\"65\"\n                 height=\"65\"\n                 class=\"d-inline-block align-top\"\n                 alt=\"\">\n            <h1 class=\"d-none d-md-inline-block display-4 ms-2\">\n                <span class=\"text-primary\">Baby</span> Buddy\n            </h1>\n        </a>\n    </div>\n    <div class=\"p-4 rounded text-light\">\n        \n\n    \n    \n        \n    \n\n\n        \n    <form class=\"login-form\" method=\"post\" action=\"/login/\">\n        <input type=\"hidden\" name=\"csrfmiddlewaretoken\" value=\"redacted\">\n        <input type=\"hidden\" name=\"next\" value=\"/\">\n        <label class=\"visually-hidden\" for=\"username-input-group\">Username</label>\n        <div class=\"input-group mb-3 fade-in\">\n            <span class=\"input-group-text text-body-secondary\"><i class=\"icon-user\" aria-hidden=\"true\"></i></span>\n            <input type=\"text\" name=\"username\" autofocus autocapitalize=\"none\" autocomplete=\"username\" maxlength=\"150\" class=\"form-control\" placeholder=\"Username\" id=\"username-input-group\" name=\"username\" required>\n        </div>\n        <label class=\"visually-hidden\" for=\"password-input-group\">Password</label>\n        <div class=\"input-group mb-3 fade-in\">\n            <span class=\"input-group-text text-body-secondary\"><i class=\"icon-lock\" aria-hidden=\"true\"></i></span>\n            <input type=\"password\" name=\"password\" autocomplete=\"current-password\" class=\"form-control\" placeholder=\"Password\" id=\"password-input-group\" name=\"password\" required>\n        </div>\n        <button class=\"btn btn-primary w-100 fade-in\" type=\"submit\" name=\"login\">Login</button>\n    </form>\n    <div class=\"bg-faded text-center px-4 py-3 rounded-bottom\">\n        <a href=\"/reset/\" name=\"reset\">Forgot your password?</a>\n    </div>\n\n    </div>\n    </div>\n\n        <script src=\"/static/babybuddy/js/vendor.7606a4559e55.js\"></script>\n        <script src=\"/static/babybuddy/js/app.cc5385e727e0.js\"></script>\n        \n        \n    </body>\n</html>\n"
+ },
+ "require": {
+  "babybuddy": ""
+ },
+ "extracted": {
+  "cookie": [
+   "csrftoken"
+  ],
+  "cookie:csrftoken": [
+   "redacted"
+  ],
+  "header:cache-control": [
+   "max-age=0, no-cache, no-store, must-revalidate, private"
+  ],
+  "header:content-language": [
+   "en-US"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:cross-origin-opener-policy": [
+   "same-origin"
+  ],
+  "header:referrer-policy": [
+   "same-origin"
+  ],
+  "header:server": [
+   "nginx"
+  ],
+  "header:set-cookie": [
+   "csrftoken=redacted; expires=Mon, 13 Dec 2027 13:18:06 GMT; HttpOnly; Max-Age=31449600; Path=/; SameSite=Lax"
+  ],
+  "header:strict-transport-security": [
+   "max-age=63072000"
+  ],
+  "header:vary": [
+   "Cookie, Accept-Language, origin"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "header:x-frame-options": [
+   "DENY"
+  ],
+  "link": [
+   "/static/babybuddy/css/app.95c283f32ea9.css"
+  ],
+  "meta:apple-mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:apple-mobile-web-app-status-bar-style": [
+   "black"
+  ],
+  "meta:apple-mobile-web-app-title": [
+   "Baby Buddy"
+  ],
+  "meta:application-name": [
+   "Baby Buddy"
+  ],
+  "meta:mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:msapplication-navbutton-color": [
+   "#37abe9"
+  ],
+  "meta:msapplication-starturl": [
+   "/"
+  ],
+  "meta:msapplication-tilecolor": [
+   "#37abe9"
+  ],
+  "meta:theme-color": [
+   "#37abe9"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1, shrink-to-fit=no"
+  ],
+  "script": [
+   "/static/babybuddy/js/vendor.7606a4559e55.js",
+   "/static/babybuddy/js/app.cc5385e727e0.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Login | Baby Buddy"
+  ],
+  "url": [
+   "http://127.0.0.1:26003/login/?next=/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "babybuddy",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "babybuddy:1",
+    "babybuddy:2"
+   ]
+  },
+  {
+   "product": "django",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:djangoproject:django:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "django:1",
+    "django:2"
+   ]
+  },
+  {
+   "product": "nginx",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:nginx:nginx:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nginx:1",
+    "nginx:2"
+   ]
+  },
+  {
+   "product": "python",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "davos",
+ "name": "davos",
+ "vendor": "davos",
+ "kind": "app",
+ "category": "File sharing",
+ "website": "https://github.com/linuxserver/davos",
+ "implies": [
+  "java"
+ ],
+ "rules": [
+  {
+   "id": "davos:1",
+   "field": "meta:description",
+   "match": "^An automated FTP client for your home server$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/davos@sha256:3d623a05753ad37db517180a2b397add40984112751aa5aa54e14ba432a1f314 (image build_version 2.2.2-ls220), plain GET on loopback: / redirects to /schedules, whose page has <meta name=\"description\" content=\"An automated FTP client for your home server\"> and loads /css/davos.css",
+   "examples": [
+    {
+     "value": "An automated FTP client for your home server"
+    }
+   ]
+  },
+  {
+   "id": "davos:2",
+   "field": "link",
+   "match": "^/css/davos\\.css$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/davos@sha256:3d623a05753ad37db517180a2b397add40984112751aa5aa54e14ba432a1f314 (image build_version 2.2.2-ls220), plain GET on loopback: /schedules loads /css/davos.css and /js/davos.js",
+   "examples": [
+    {
+     "value": "/css/davos.css"
+    }
+   ]
+  }
+ ]
+}

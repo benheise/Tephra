@@ -1,0 +1,176 @@
+{
+ "name": "lab-2026-12-14-ls3-habridge",
+ "source": "Tephra lab 2026-12-14 (ls3): ghcr.io/linuxserver/habridge@sha256:f7c2094e02b4f7645076832e545d0f3a1b3d0c02c1435e4f82ad232a1a40d4f4, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:26009/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html"
+   ],
+   [
+    "Content-Encoding",
+    "gzip"
+   ],
+   [
+    "Server",
+    "Jetty(9.4.z-SNAPSHOT)"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html lang=\"en\" ng-app=\"habridge\">\n<head>\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <title>HA Bridge</title>\n    <link rel=\"shortcut icon\" href=\"img/favicon.ico?v=2\">\n    <link href=\"css/main.css\" rel=\"stylesheet\">\n    <link href=\"css/bootstrap.min.css\" rel=\"stylesheet\">\n    <link href=\"css/bootstrap-theme.min.css\" rel=\"stylesheet\">\n\t<link href=\"css/ngToast.min.css\" rel=\"stylesheet\">\n\t<link href=\"css/rzslider.min.css\" rel=\"stylesheet\">\n\t<link href=\"css/ngDialog.min.css\" rel=\"stylesheet\">\n\t<link href=\"css/ngDialog-theme-default.min.css\" rel=\"stylesheet\">\n\t<link href=\"css/scrollable-table.css\" rel=\"stylesheet\">\n\t<link href=\"css/strength-meter.min.css\" rel=\"stylesheet\">\n\t<link href=\"css/colorpicker.min.css\" rel=\"stylesheet\">\n\n\t<style id=\"compiled-css\" type=\"text/css\">\n\t\t.goToTop\n\t\t{\n\t\t\tposition: fixed;\n\t\t\twidth: 100px;\n\t\t\theight: 40px;\n\t\t\tbottom: 0;\n\t\t\tright: 0;\n\t\t\tz-index: 100000;\n\t\t\tcursor: pointer;\n\t\t\tmargin: 10px;\n\t\t\t-moz-opacity: 0.60;\n\t\t\topacity: .60;\n\t\t\tfilter: alpha(opacity=60);\n\t\t}\n\t</style>\n\t\n\t<!--[if lt IE 9]>\n    <script type=\"text/javascript\" src=\"js/html5shiv.min.js\"></script>\n    <script type=\"text/javascript\" src=\"js/respond.min.js\"></script>\n    <![endif]-->\n</head>\n<body>\n\t<toast></toast>\n\n\t<nav class=\"navbar navbar-inverse navbar-fixed-top\">\n\t\t<div class=\"container\" ng-controller=\"VersionController\">\n\t\t\t<div class=\"navbar-header\">\n\t\t\t\t<button type=\"button\" class=\"navbar-toggle collapsed\" data-toggle=\"collapse\" data-target=\".navbar-collapse\">\n\t\t\t\t\t<span class=\"sr-only\">Toggle navigation</span>\n\t\t\t\t\t<span class=\"icon-bar\"></span>\n\t\t\t\t\t<span class=\"icon-bar\"></span>\n\t\t\t\t\t<span class=\"icon-bar\"></span>\n\t\t\t\t</button>\n\t\t\t\t<a class=\"navbar-brand\" href=\"#\">HA Bridge</a>\n\t\t\t</div>\n\t\t\t<div id=\"navbar\" class=\"navbar-collapse collapse\">\n\t\t\t\t<ul class=\"nav navbar-nav\">\n\t\t\t\t\t<li class=\"active\"><a href=\"#\">Home</a></li>\n\t\t\t\t\t<li><a href=\"http://{{bridge.settings.myechourl}}\" target=\"_blank\">My Echo</a></li>\n\t\t\t\t\t<li class=\"dropdown\">\n\t\t\t\t\t\t<a id=\"dLabel1\" href=\"\" class=\"dropdown-toggle\" data-toggle=\"dropdown\" role=\"button\" aria-haspopup=\"true\" aria-expanded=\"false\">Help <span class=\"caret\"></span></a>\n\t\t\t\t\t\t<ul class=\"dropdown-menu\" aria-labelledby=\"dLabel\">\n\t\t\t\t\t\t\t<li><a href=\"https://github.com/bwssytems/ha-bridge/blob/master/README.md\" target=\"_blank\">Readme</a></li>\n\t\t\t\t\t\t\t<li><a href=\"https://github.com/bwssytems/ha-bridge/wiki/HA-Bridge-FAQs\" target=\"_blank\">FAQ</a></li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t</li>\n\t\t\t\t\t<li class=\"dropdown\">\n\t\t\t\t\t\t<a id=\"dLabel2\" href=\"\" class=\"dropdown-toggle\" data-toggle=\"dropdown\" role=\"button\" aria-haspopup=\"true\" aria-expanded=\"false\">About <span class=\"caret\"></span></a>\n\t\t\t\t\t\t<ul class=\"dropdown-menu\" aria-labelledby=\"dLabel\">\n\t\t\t\t\t\t\t<li><a href=\"http://www.bwssystems.com\" target=\"_blank\">Developed by BWS Systems</a></li>\n\t\t\t\t\t\t\t<li><a href=\"http://www.amazon.com/echo\" target=\"_blank\">Amazon Echo</a></li>\n\t\t\t\t\t\t\t<li><a href=\"\">HA Bridge Version {{bridge.habridgeversion.version}}</a></li>\n\t\t\t\t\t\t\t<li><center>\n\t\t\t\t\t\t\t\t<form action=\"https://www.paypal.com/cgi-bin/webscr\" method=\"post\" target=\"_top\">\n\t\t\t\t\t\t\t\t<input type=\"hidden\" name=\"cmd\" value=\"_s-xclick\">\n\t\t\t\t\t\t\t\t<input type=\"hidden\" name=\"encrypted\" value=\"-----BEGIN PKCS7-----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-----END PKCS7-----\n\t\t\t\t\t\t\t\t\">\n\t\t\t\t\t\t\t\t<input type=\"image\" src=\"https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif\" border=\"0\" name=\"submit\" alt=\"PayPal - The safer, easier way to pay online!\">\n\t\t\t\t\t\t\t\t<img alt=\"\" border=\"0\" src=\"https://www.paypalobjects.com/en_US/i/scr/pixel.gif\" width=\"1\" height=\"1\">\n\t\t\t\t\t\t\t\t</form>\n\t\t\t\t\t\t\t\t</center>\n\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t</li>\n\t\t\t\t\t<li><a href=\"#!/login\">Login/Logout</a></li>\n\t\t\t\t</ul>\n\t\t\t</div>\n\t\t</div>\n\t</nav>\n\n\t<div ng-view prerender-action=\"authorized()\">\n\t\n\t\n\t</div>\n\t<span class=\"goToTop\"> \n\t\t<button type=\"button\" class=\"btn btn-light\"><i class=\"glyphicon glyphicon-chevron-up\"></i> Back to Top</button>\n\t</span>\n\t<!-- <input type=\"button\"  class=\"goToTop\" value=\"Back to Top\"  style=\"display:none;background-color:blue\"  /> -->\n\n\t<script src=\"js/jquery-1.11.3.min.js\"></script>\n    <script src=\"js/angular.min.js\"></script>\n    <script src=\"js/angular-route.min.js\"></script>\n\t<script src=\"js/angular-sanitize.min.js\"></script>\n\t<script src=\"js/bootstrap.min.js\"></script>\n\t<script src=\"js/ngToast.min.js\"></script>\n\t<script src=\"js/rzslider.min.js\"></script>\n    <script src=\"js/ngDialog.min.js\"></script>\n    <script src=\"js/angular-scrollable-table.min.js\"></script>\n    <script src=\"js/strength-meter.min.js\"></script>\n    <script src=\"js/angular-base64.min.js\"></script>\n    <script src=\"js/angular-resource.min.js\"></script>\n    <script src=\"js/ngStorage.min.js\"></script>\n\t<script src=\"js/bootstrap-colorpicker-module.min.js\"></script>\n\t<script src=\"js/ng-file-upload-shim.min.js\"></script>\n\t<script src=\"js/ng-file-upload.min.js\"></script>\n    <script src=\"scripts/app.js\"></script>\n\t<script type=\"text/javascript\">\n\t\t$(window).load(function(){\n\t\t  \n\t\t  $(window).scroll(function () {\n\t\t\t\tif ($(this).scrollTop() > 100) {\n\t\t\t\t\t$('.goToTop').fadeIn();\n\t\t\t\t} else {\n\t\t\t\t\t$('.goToTop').fadeOut();\n\t\t\t\t}\n\t\t\t});\n\t\t\t$('.goToTop').click(function () {\n\t\t\t\t$(\"html, body\").animate({ scrollTop: 0 }, 1000);\n\t\t\t\treturn false;\n\t\t\t});\n\t\t\n\t\t});\n\t\t\n\t\t</script>\n\t<script>\n\t\t// tell the embed parent frame the height of the content\n\t\tif (window.parent && window.parent.parent){\n\t\t  window.parent.parent.postMessage([\"resultsFrame\", {\n\t\t\theight: document.body.getBoundingClientRect().height,\n\t\t\tslug: \"fvdrw83s\"\n\t\t  }], \"*\")\n\t\t}\n\t\n\t\t// always overwrite window.name, in case users try to set it manually\n\t\twindow.name = \"result\"\n\t  </script>\n\t</body>\n</html>"
+ },
+ "require": {
+  "ha-bridge": ""
+ },
+ "extracted": {
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:server": [
+   "Jetty(9.4.z-SNAPSHOT)"
+  ],
+  "link": [
+   "css/main.css",
+   "css/bootstrap.min.css",
+   "css/bootstrap-theme.min.css",
+   "css/ngToast.min.css",
+   "css/rzslider.min.css",
+   "css/ngDialog.min.css",
+   "css/ngDialog-theme-default.min.css",
+   "css/scrollable-table.css",
+   "css/strength-meter.min.css",
+   "css/colorpicker.min.css"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1"
+  ],
+  "meta:x-ua-compatible": [
+   "IE=edge"
+  ],
+  "script": [
+   "js/jquery-1.11.3.min.js",
+   "js/angular.min.js",
+   "js/angular-route.min.js",
+   "js/angular-sanitize.min.js",
+   "js/bootstrap.min.js",
+   "js/ngToast.min.js",
+   "js/rzslider.min.js",
+   "js/ngDialog.min.js",
+   "js/angular-scrollable-table.min.js",
+   "js/strength-meter.min.js",
+   "js/angular-base64.min.js",
+   "js/angular-resource.min.js",
+   "js/ngStorage.min.js",
+   "js/bootstrap-colorpicker-module.min.js",
+   "js/ng-file-upload-shim.min.js",
+   "js/ng-file-upload.min.js",
+   "scripts/app.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "HA Bridge"
+  ],
+  "url": [
+   "http://127.0.0.1:26009/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "angularjs",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:angularjs:angular.js:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:angularjs:angularjs:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "angularjs:3",
+    "angularjs:6"
+   ]
+  },
+  {
+   "product": "bootstrap",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "bootstrap:4",
+    "bootstrap:5"
+   ]
+  },
+  {
+   "product": "ha-bridge",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "ha-bridge:1",
+    "ha-bridge:2"
+   ]
+  },
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "jetty",
+   "version": "9.4.z-SNAPSHOT",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:eclipse:jetty:9.4.z-SNAPSHOT:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jetty:1",
+    "jetty:2"
+   ]
+  },
+  {
+   "product": "jquery",
+   "version": "1.11.3",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:1.11.3:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:3",
+    "jquery:5"
+   ]
+  }
+ ]
+}

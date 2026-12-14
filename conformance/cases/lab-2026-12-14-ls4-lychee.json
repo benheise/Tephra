@@ -1,0 +1,208 @@
+{
+ "name": "lab-2026-12-14-ls4-lychee",
+ "source": "Tephra lab 2026-12-14 (ls4): ghcr.io/linuxserver/lychee@sha256:97d87eb59c7bd5d60d277c5596b32a4277fd1eb96cb0ac305e303d4676b7624a, plain GET of /install/admin on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27012/install/admin",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "nginx"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "X-Powered-By",
+    "PHP/8.5.13"
+   ],
+   [
+    "Cache-Control",
+    "no-cache, private"
+   ],
+   [
+    "Content-Security-Policy",
+    "connect-src 'self' https://lycheeorg.dev/update.json https://www.sandbox.paypal.com https://www.paypal.com; form-action 'self'; frame-ancestors 'none'; img-src 'self' https://tile.openstreetmap.org/ https://tile.openstreetmap.de/ https://a.tile.openstreetmap.fr/osmfr/ https://b.tile.openstreetmap.fr/osmfr/ https://c.tile.openstreetmap.fr/osmfr/ https://a.osm.rrze.fau.de/osmhd/ https://b.osm.rrze.fau.de/osmhd/ https://c.osm.rrze.fau.de/osmhd/ https://www.paypalobjects.com data: blob:; media-src 'self' blob:; object-src 'self' blob:; script-src 'self' 'report-sample' 'wasm-unsafe-eval' 'unsafe-hashes' 'sha256-FdKE+KVp/tkYM5hwGXGeKZ1EmS4DJ8kbnsKo5YymNrc=' 'sha256-bY67+0U7yUmtjaisfHv+mZXHsAptKwcV1a4EacCUL5M=' 'sha256-fwPcZ6SFcvBLfJYjzlBRZfKzcidwsD4GPcmkVECbSKM=' 'sha256-FCPseLYJ4+r0Mbp93zyaq/x4zQEEPLgEectDgkA/V3A=' 'sha256-T0Fzr5h5zkZyE3QOpQ9anSTcWp19WQ14eO86qdlSdvA=' 'sha256-CL4mGy9ZhHM+PkLDZsWVuM25kEFBv3FXlmWe/O9Unmc=' 'sha256-/YUD5b5Ze0TEXHUw/Vl3MbJXEKRQ1Hg6jBoeNlyFnec=' 'sha256-hHvKTS0wUaMuiFMar2j4TbjYjlLQMR/c5b0bA9DLi6g=' https://www.dropbox.com/static/api/1/dropins.js https://js.mollie.com https://js.stripe.com https://www.paypal.com/sdk/js; style-src 'self' 'unsafe-inline'"
+   ],
+   [
+    "Permissions-Policy",
+    "accelerometer=(self), ambient-light-sensor=(self), attribution-reporting=*, autoplay=(self), bluetooth=(self), browsing-topics=*, camera=(self), compute-pressure=(self), cross-origin-isolated=(self), display-capture=(self), document-domain=*, encrypted-media=(self), fullscreen=(self), gamepad=(self), geolocation=(), gyroscope=(self), hid=(self), identity-credentials-get=(self), idle-detection=(self), local-fonts=(self), magnetometer=(self), microphone=(self), midi=(), otp-credentials=(self), payment=(self), picture-in-picture=*, publickey-credentials-create=(self), publickey-credentials-get=(self), screen-wake-lock=(self), serial=(self), speaker-selection=(self), storage-access=*, usb=(self), web-share=(self), window-management=(self), xr-spatial-tracking=(self)"
+   ],
+   [
+    "X-Content-Type-Options",
+    "nosniff"
+   ],
+   [
+    "X-Download-Options",
+    "noopen"
+   ],
+   [
+    "X-Frame-Options",
+    "deny"
+   ],
+   [
+    "X-Permitted-Cross-Domain-Policies",
+    "none"
+   ],
+   [
+    "X-XSS-Protection",
+    "1; mode=block"
+   ],
+   [
+    "Referrer-Policy",
+    "no-referrer"
+   ],
+   [
+    "Cross-Origin-Embedder-Policy",
+    "unsafe-none"
+   ],
+   [
+    "Cross-Origin-Opener-Policy",
+    "unsafe-none"
+   ],
+   [
+    "Cross-Origin-Resource-Policy",
+    "cross-origin"
+   ],
+   [
+    "Strict-Transport-Security",
+    "max-age=63072000"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n\t<head>\n\t\t<meta charset=\"utf-8\">\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t\t<title>Lychee Installer</title>\n\t\t<link rel=\"icon\" type=\"image/png\" href=\"http://127.0.0.1:27012/installer/assets/img/favicon/favicon-16x16.png\" sizes=\"16x16\"/>\n\t\t<link rel=\"icon\" type=\"image/png\" href=\"http://127.0.0.1:27012/installer/assets/img/favicon/favicon-32x32.png\" sizes=\"32x32\"/>\n\t\t<link rel=\"icon\" type=\"image/png\" href=\"http://127.0.0.1:27012/installer/assets/img/favicon/favicon-96x96.png\" sizes=\"96x96\"/>\n\t\t<link href=\"http://127.0.0.1:27012/installer/assets/css/style.css\" rel=\"stylesheet\"/>\n\t</head>\n\t<body>\n\t\t<div class=\"master\">\n\t\t\t<div class=\"box\">\n\t\t\t\t<div class=\"header\">\n\t\t\t\t\t<h1 class=\"header__title\">Lychee-installer</h1>\n\t\t\t\t</div>\n\t\t\t\t<ul class=\"step\">\n\t\t\t\t\t<li class=\"step__divider\"></li>\n\t\t\t\t\t<li class=\"step__item active\n\" title=\"Set Up admin account\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"http://127.0.0.1:27012/install/migrate\"><i class=\"step__icon fa fa-user\" aria-hidden=\"true\"></i></a>\n\t\t\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t<li class=\"step__divider\"></li>\n\t\t\t\t\t<li class=\"step__item \" title=\"Apply the database migration\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"http://127.0.0.1:27012/install/migrate\"><i class=\"step__icon fa fa-server\" aria-hidden=\"true\"></i></a>\n\t\t\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t<li class=\"step__divider\"></li>\n\t\t\t\t\t<li class=\"step__item \" title=\"Setting the environment\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"http://127.0.0.1:27012/install/env\"><i class=\"step__icon fa fa-cog\" aria-hidden=\"true\"></i></a>\n\t\t\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t<li class=\"step__divider\"></li>\n\t\t\t\t\t<li class=\"step__item \"  title=\"Checking Permissions\">\n\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"http://127.0.0.1:27012/install/perm\"><i class=\"step__icon fa fa-key\" aria-hidden=\"true\"></i></a>\n\t\t\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t<li class=\"step__divider\"></li>\n\t\t\t\t\t<li class=\"step__item \" title=\"Checking Requirements\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"http://127.0.0.1:27012/install/req\"><i class=\"step__icon fa fa-list\" aria-hidden=\"true\"></i></a>\n\t\t\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t<li class=\"step__divider\"></li>\n\t\t\t\t\t<li class=\"step__item \"  title=\"Welcome!\">\n\t\t\t\t\t<a href=\"http://127.0.0.1:27012/install\"><i class=\"step__icon fa fa-home\" aria-hidden=\"true\"></i></a>\n\t\t\t\t\t</li>\n\t\t\t\t\t<li class=\"step__divider\"></li>\n\t\t\t\t</ul>\n\t\t\t\t<div class=\"main\">\n\n\t\t\t\t\n\t\t\t\t\t\n\t\n\t<strong>Set up admin account.</strong><br/>\n\t<form method=\"post\" action=\"http://127.0.0.1:27012/install/admin\">\n\t\t\n\t\t<label for=\"username\">Username</label><input required type=\"text\" name=\"username\" id=\"username\">\n\t\t<label for=\"password\">Password</label><input required type=\"password\" name=\"password\" id=\"password\">\n\t\t<label for=\"password\">Confirm password</label><input required type=\"password\" name=\"password_confirmation\" id=\"password_confirmation\">\n\n\t\t<div class=\"buttons-container\">\n\t\t\t<button type=\"submit\" class=\"button float-right\" >\n\t\t\t\t<i class=\"fa fa-check fa-fw\" aria-hidden=\"true\"></i>\n\t\t\t\tCreate admin account\n\t\t\t\t<i class=\"fa fa-angle-double-right fa-fw\" aria-hidden=\"true\"></i>\n\t\t\t</button>\n\t\t</div>\n\t</form>\n\n\t\t\t</div>\n\t\t</div>\n\t</div>\n</body>\n</html>\n"
+ },
+ "require": {
+  "lychee": ""
+ },
+ "extracted": {
+  "header:cache-control": [
+   "no-cache, private"
+  ],
+  "header:content-security-policy": [
+   "connect-src 'self' https://lycheeorg.dev/update.json https://www.sandbox.paypal.com https://www.paypal.com; form-action 'self'; frame-ancestors 'none'; img-src 'self' https://tile.openstreetmap.org/ https://tile.openstreetmap.de/ https://a.tile.openstreetmap.fr/osmfr/ https://b.tile.openstreetmap.fr/osmfr/ https://c.tile.openstreetmap.fr/osmfr/ https://a.osm.rrze.fau.de/osmhd/ https://b.osm.rrze.fau.de/osmhd/ https://c.osm.rrze.fau.de/osmhd/ https://www.paypalobjects.com data: blob:; media-src 'self' blob:; object-src 'self' blob:; script-src 'self' 'report-sample' 'wasm-unsafe-eval' 'unsafe-hashes' 'sha256-FdKE+KVp/tkYM5hwGXGeKZ1EmS4DJ8kbnsKo5YymNrc=' 'sha256-bY67+0U7yUmtjaisfHv+mZXHsAptKwcV1a4EacCUL5M=' 'sha256-fwPcZ6SFcvBLfJYjzlBRZfKzcidwsD4GPcmkVECbSKM=' 'sha256-FCPseLYJ4+r0Mbp93zyaq/x4zQEEPLgEectDgkA/V3A=' 'sha256-T0Fzr5h5zkZyE3QOpQ9anSTcWp19WQ14eO86qdlSdvA=' 'sha256-CL4mGy9ZhHM+PkLDZsWVuM25kEFBv3FXlmWe/O9Unmc=' 'sha256-/YUD5b5Ze0TEXHUw/Vl3MbJXEKRQ1Hg6jBoeNlyFnec=' 'sha256-hHvKTS0wUaMuiFMar2j4TbjYjlLQMR/c5b0bA9DLi6g=' https://www.dropbox.com/static/api/1/dropins.js https://js.mollie.com https://js.stripe.com https://www.paypal.com/sdk/js; style-src 'self' 'unsafe-inline'"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:cross-origin-embedder-policy": [
+   "unsafe-none"
+  ],
+  "header:cross-origin-opener-policy": [
+   "unsafe-none"
+  ],
+  "header:cross-origin-resource-policy": [
+   "cross-origin"
+  ],
+  "header:permissions-policy": [
+   "accelerometer=(self), ambient-light-sensor=(self), attribution-reporting=*, autoplay=(self), bluetooth=(self), browsing-topics=*, camera=(self), compute-pressure=(self), cross-origin-isolated=(self), display-capture=(self), document-domain=*, encrypted-media=(self), fullscreen=(self), gamepad=(self), geolocation=(), gyroscope=(self), hid=(self), identity-credentials-get=(self), idle-detection=(self), local-fonts=(self), magnetometer=(self), microphone=(self), midi=(), otp-credentials=(self), payment=(self), picture-in-picture=*, publickey-credentials-create=(self), publickey-credentials-get=(self), screen-wake-lock=(self), serial=(self), speaker-selection=(self), storage-access=*, usb=(self), web-share=(self), window-management=(self), xr-spatial-tracking=(self)"
+  ],
+  "header:referrer-policy": [
+   "no-referrer"
+  ],
+  "header:server": [
+   "nginx"
+  ],
+  "header:strict-transport-security": [
+   "max-age=63072000"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "header:x-download-options": [
+   "noopen"
+  ],
+  "header:x-frame-options": [
+   "deny"
+  ],
+  "header:x-permitted-cross-domain-policies": [
+   "none"
+  ],
+  "header:x-powered-by": [
+   "PHP/8.5.13"
+  ],
+  "header:x-xss-protection": [
+   "1; mode=block"
+  ],
+  "link": [
+   "http://127.0.0.1:27012/installer/assets/css/style.css"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Lychee Installer"
+  ],
+  "url": [
+   "http://127.0.0.1:27012/install/admin"
+  ]
+ },
+ "expect": [
+  {
+   "product": "laravel",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:laravel:framework:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:laravel:laravel:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "lychee",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:lycheeorg:lychee:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "lychee:1"
+   ]
+  },
+  {
+   "product": "nginx",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:nginx:nginx:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nginx:1",
+    "nginx:2"
+   ]
+  },
+  {
+   "product": "php",
+   "version": "8.5.13",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:php:php:8.5.13:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "php:1",
+    "php:5"
+   ]
+  }
+ ]
+}

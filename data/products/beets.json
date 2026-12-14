@@ -1,0 +1,39 @@
+{
+ "id": "beets",
+ "name": "beets",
+ "vendor": "beets",
+ "kind": "app",
+ "category": "Media server",
+ "website": "https://beets.io/",
+ "implies": [
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "beets:1",
+   "field": "meta:description",
+   "match": "^the music geek.s media organizer$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/beets@sha256:76f171fd0fc6cef7f3893ce61048e2ea5dcd6e01170c4ade3f79a7298db6fcef (image build_version 2.15.0-ls365), plain GET on loopback: the web plugin's / has <meta name=\"description\" content=\"the music geek’s media organizer\"> and <title>beets</title>",
+   "examples": [
+    {
+     "value": "the music geek’s media organizer"
+    }
+   ]
+  },
+  {
+   "id": "beets:2",
+   "field": "link",
+   "match": "^/static/beets\\.css$",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/beets@sha256:76f171fd0fc6cef7f3893ce61048e2ea5dcd6e01170c4ade3f79a7298db6fcef (image build_version 2.15.0-ls365), plain GET on loopback: / loads /static/beets.css and /static/beets.js",
+   "examples": [
+    {
+     "value": "/static/beets.css"
+    }
+   ]
+  }
+ ]
+}

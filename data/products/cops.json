@@ -1,0 +1,40 @@
+{
+ "id": "cops",
+ "name": "COPS",
+ "vendor": "COPS",
+ "kind": "app",
+ "category": "Media server",
+ "website": "https://github.com/mikespub-org/seblucas-cops",
+ "implies": [
+  "php"
+ ],
+ "notes": "Calibre OPDS (and HTML) PHP Server. The configured catalogue page carries the library's own title.",
+ "rules": [
+  {
+   "id": "cops:1",
+   "field": "body",
+   "match": "<h2>You've been redirected because COPS is not configured properly</h2>",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/cops@sha256:b670eb3b5cacc8270eefe1731aeb3650fd1fdd7be32003cefeb072f05b248e33 (image build_version 4.6.1-ls25), plain GET on loopback: / redirects to /check?err=1 until a Calibre library is configured; that page has <title>COPS Configuration Check</title> and <h2>You've been redirected because COPS is not configured properly</h2>",
+   "examples": [
+    {
+     "value": "<h2>You've been redirected because COPS is not configured properly</h2>"
+    }
+   ]
+  },
+  {
+   "id": "cops:2",
+   "field": "title",
+   "match": "^COPS Configuration Check$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/cops@sha256:b670eb3b5cacc8270eefe1731aeb3650fd1fdd7be32003cefeb072f05b248e33 (image build_version 4.6.1-ls25), plain GET on loopback: /check?err=1 has <title>COPS Configuration Check</title>",
+   "examples": [
+    {
+     "value": "COPS Configuration Check"
+    }
+   ]
+  }
+ ]
+}

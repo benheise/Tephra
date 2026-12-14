@@ -11,14 +11,14 @@ the same layer at sites hundreds of kilometres apart.
 
 | | |
 |---|---|
-| `data/products/` | the library source: 1,092 products, 2,055 rules (2,200 in the build, with the generated CDN rules) |
+| `data/products/` | the library source: 1,130 products, 2,121 rules (2,267 in the build, with the generated CDN rules) |
 | `dist/tephra.json` | the built library consumers vendor (`tephra build`) |
 | `docs/SPEC.md` | the format, field vocabulary, regex dialect, matching and version rules: the contract |
 | `CLEAN-ROOM.md` | how rules are written and checked, and what may never be read |
 | `tephra/` | the reference engine, Go standard library only (Craton, Geophone, Tideline) |
 | `python/tephra.py` | the engine for Python, standard library only (Outcrop) |
 | `dotnet/Tephra.cs`, `Tephra.ps1` | the engine in C# 5 for Windows PowerShell 5.1 and PowerShell 7 (Hinterland) |
-| `conformance/` | 325 cases every engine must pass identically (docs in `conformance/README.md`) |
+| `conformance/` | 365 cases every engine must pass identically (docs in `conformance/README.md`) |
 | `cmd/tephra` | build, lint, CPE verification, conformance, match, explain, stats |
 | `tools/vendor.sh`, `tools/check_vendored.py` | vendoring into a consumer, and the consumer's CI check (`docs/VENDORING.md`) |
 | `tools/overlap/` | the CI-only overlap check against upstream sets (`CLEAN-ROOM.md`, section 5) |
@@ -99,8 +99,14 @@ and a vendoring path with a checksum check. What the seed is and is not:
 - **ghcr.io batch 2** (`docs/reports/lab-batch-ghcr-2-2026-12-14.md`): 20 more LinuxServer.io images (download
   managers, media tools, monitoring, backup, home automation). Neither tool named any of the 20 before; all 20 are now
   covered, 12 with a version. Across both batches the primary product was unknown to both tools on 36 of 38 images.
-- **Library now:** 1,092 products, 2,055 rules (2,200 built), 662 CPEs, all in the NVD dictionary. Basis: 469 `lab`,
-  249 `source`, 195 `npm`, 717 `docs`, 44 `observed`, 381 `unrecorded`. Every overlap finding on the new rules was
+- **The rest of the LinuxServer.io catalogue** (`docs/reports/lab-batches-linuxserver-2026-12-14.md`): 231 images,
+  sorted into web apps, web desktops (Selkies, KasmVNC), tools and non-HTTP services; worked through in batches until
+  no web app is left. Batch 3: 18 more web apps, none of them known to either tool before; `code-server:1` no longer
+  matches the VS Code workbench every VS Code web server shares. Batch 4: the last 19, 8 with a database on a private
+  network; 16 now covered, 2 with no signal tied to the product. Batch 5: the web desktops (Selkies, KClient for
+  KasmVNC, Kasm Workspaces). The catalogue is exhausted: 85 of its 90 web apps are covered.
+- **Library now:** 1,130 products, 2,121 rules (2,267 built), 677 CPEs, all in the NVD dictionary. Basis: 533 `lab`,
+  249 `source`, 198 `npm`, 716 `docs`, 44 `observed`, 381 `unrecorded`. Every overlap finding on the new rules was
   confirmed (`docs/reports/overlap-review-*-2026-12-13.md`).
 - **Gaps:** 7 products have no detection rule of their own (`tephra stats` lists them). Node.js and Spring Framework
   are only ever implied. Cisco IMC, Cisco ISE, Dell PowerEdge, Konica Minolta MFPs and Polycom phones have no
@@ -129,6 +135,6 @@ and a vendoring path with a checksum check. What the seed is and is not:
   first `tephra-v*` tag); Geophone's sidecar next.
 - **P2 content:** the Xenolith-ordered list, the 191 checklist names in the inventory report, the 44 queued version
   rules, and edge version rules, which need the appliances' own images (published hash tables are third-party data).
-- **More lab images:** further batches from ghcr.io (the rest of the LinuxServer.io catalogue and project images)
-  and unused official images, the main remaining source of self-hosted products with lab evidence. One batch, then
-  delete its containers and images (`docs/reports/lab-batch-ghcr-2-2026-12-14.md`).
+- **More lab images:** the LinuxServer.io catalogue is exhausted (`docs/reports/lab-batches-linuxserver-2026-12-14.md`).
+  Next sources: projects' own images on ghcr.io and unused official images. One batch, then delete its containers and
+  images.

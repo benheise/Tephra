@@ -1,0 +1,47 @@
+{
+ "id": "apprise-api",
+ "name": "Apprise API",
+ "vendor": "Apprise",
+ "kind": "app",
+ "category": "Web application",
+ "website": "https://github.com/caronc/apprise-api",
+ "implies": [
+  "django",
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "apprise-api:1",
+   "field": "meta:description",
+   "match": "^Apprise API - notification service API$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/apprise-api@sha256:fbc9c4aca70317881f93d0424b833ba1a65fba9fdcdc38e7c7934efc15707632 (image build_version v2.4.0-ls274), plain GET on loopback: / has <meta name=\"description\" content=\"Apprise API - notification service API\"> and <title>Apprise API</title>",
+   "examples": [
+    {
+     "value": "Apprise API - notification service API"
+    }
+   ]
+  },
+  {
+   "id": "apprise-api:2",
+   "field": "link",
+   "match": "/s/css/base\\.css\\?v=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)$",
+   "and": [
+    {
+     "field": "meta:description",
+     "match": "^Apprise API - notification service API$"
+    }
+   ],
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (LinuxServer.io batch 3): ghcr.io/linuxserver/apprise-api@sha256:fbc9c4aca70317881f93d0424b833ba1a65fba9fdcdc38e7c7934efc15707632 (image build_version v2.4.0-ls274), plain GET on loopback: / loads /s/css/base.css?v=2.4.0, tagged with the release (the bundled libraries carry their own versions, materialize.min.css?v=2.4.0 aside)",
+   "examples": [
+    {
+     "value": "/s/css/base.css?v=2.4.0",
+     "version": "2.4.0"
+    }
+   ]
+  }
+ ]
+}

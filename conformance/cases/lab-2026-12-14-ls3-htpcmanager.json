@@ -1,0 +1,253 @@
+{
+ "name": "lab-2026-12-14-ls3-htpcmanager",
+ "source": "Tephra lab 2026-12-14 (ls3): ghcr.io/linuxserver/htpcmanager@sha256:f3a6b42240a3d270c6dbf352b9957c82cad6df8c44966698c9f2261abad6e6a6, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:26011/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html;charset=utf-8"
+   ],
+   [
+    "Server",
+    "CherryPy/18.10.0"
+   ],
+   [
+    "X-Frame-Options",
+    "DENY"
+   ],
+   [
+    "X-Xss-Protection",
+    "1; mode=block"
+   ],
+   [
+    "Vary",
+    "Accept-Encoding"
+   ],
+   [
+    "Content-Encoding",
+    "gzip"
+   ]
+  ],
+  "body": "\n\n\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"robots\" content=\"noindex,nofollow\" />\n    <title>HTPC Manager</title>\n    <link href=\"/favicon.ico\" type=\"image/x-icon\" rel=\"icon\">\n    <link rel=\"apple-touch-icon\" href=\"/img/homescreen.png\">\n    <meta name=\"mobile-web-app-capable\" content=\"yes\">\n    <meta name=\"apple-mobile-web-app-capable\" content=\"yes\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no\">\n    <script type=\"text/javascript\">var WEBDIR=\"/\";</script>\n    <script type=\"text/javascript\">var ALLOWIFRAME=\"false\"</script>\n    <script type=\"text/javascript\">var JSLOGCONSOLE=\"0\"</script>\n    <script type=\"text/javascript\">var HIGHLIGHT_MENU=\"1\"</script>\n    <link href=\"/css/bootstrap-slider.css\" rel=\"stylesheet\">\n    <link href=\"/css/themes/onyx/bootstrap.min.css\" rel=\"stylesheet\">\n    <link href=\"/css/themes/onyx/bootstrap-responsive.min.css\" rel=\"stylesheet\">\n    <!--<link href=\"https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css\" rel=\"stylesheet\" integrity=\"sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u\" crossorigin=\"anonymous\">-->\n        <link href=\"/css/jquery-ui.min.css?v=1\" rel=\"stylesheet\">\n        <link href=\"/css/font-awesome.min.css\" rel=\"stylesheet\">\n        <link href=\"/css/filter.formatter.css?v=1\" rel=\"stylesheet\">\n        <link href=\"/css/fullcalendar.min.css\" rel=\"stylesheet\">\n        <link href=\"/css/datatables.min.css\" rel=\"stylesheet\">\n    <link href=\"/css/rg-icons.min.css?1797254286.5115852\" rel=\"stylesheet\">\n    <link href=\"/css/jquery.pnotify.default.css\" rel=\"stylesheet\">\n    <link href=\"/css/base.css?1797254286.5115852\" rel=\"stylesheet\">\n    <link href=\"/css/dash.css?1797254286.5115852\" rel=\"stylesheet\">\n</head>\n\n<body>\n<div class=\"navbar navbar-fixed-top navbar-inverse\">\n    <div class=\"navbar-inner\">\n        <div class=\"container-fluid\">\n            <a class=\"btn btn-navbar\" data-toggle=\"collapse\" data-target=\".nav-collapse\">\n                <i class=\"fa fa-bars fa-inverse\"></i>\n            </a>\n            <a href=\"/\"><i class=\"rg rg-htpc brand\"></i></a>\n            <div class=\"nav-collapse\">\n                <ul class=\"nav\" id=\"nav-menu\">\n                    <div class=\"mobile-search hidden-desktop visible-phone visible-tablet\">\n                            <form class=\"navbar-form pull-right disabled formsearch\">\n                            <input type=\"text\" name=\"query\" id=\"search\" class=\"span6 search\" accesskey=\"s\" autocapitalize=\"off\" placeholder=\"Search\">\n                        </form>\n                    </div>\n                    \n                    <!-- start phone tablet -->\n                    <li class=\"hidden-desktop visible-phone visible-tablet\">\n                        <a href=\"/about\"><i class=\"fa fa-info-circle fa-fw\"></i>  About</a>\n                    </li>\n                    <li class=\"hidden-desktop visible-phone visible-tablet\">\n                        <a href=\"/settings/\" id=\"btn-settings\"><i class=\"fa fa-cog fa-fw\"></i> Settings</a>\n                    </li>\n                    <li class=\"hidden-desktop visible-phone visible-tablet\">\n                        <a href=\"#\" class=\"btn-check-update\"><i class=\"fa fa-eye fa-fw\"></i> Check for update</a>\n                    </li>\n                    <li class=\"hidden-desktop visible-phone visible-tablet\">\n                        <a href=\"/log/\" id=\"btn-log\"><i class=\"fa fa-list fa-fw\"></i> Log</a>\n                    </li>\n                    <li class=\"hidden-desktop visible-phone visible-tablet divider\"></li>\n                    <li class=\"hidden-desktop visible-phone visible-tablet\">\n                        <a class=\"dash-edit\" href=\"#\"><i id=\"\" class=\"fa fa-arrows fa-fw\"></i> Edit Dash</a>\n                    </li>\n                    <!-- Didnt find a good way to add this in mobile/tablet view.\n                    <li class=\"hidden-desktop visible-phone visible-tablet\">\n                        <a href=\"#\" class=\"btn-menuorder\"><i class=\"fa fa-unsorted\"></i> Edit Menu</a>\n                    </li>\n                    -->\n                    <li class=\"hidden-desktop visible-phone visible-tablet divider\"></li>\n                    <li class=\"hidden-desktop visible-phone visible-tablet\">\n                        <a href=\"/restart\" class=\"ajax-confirm\" title=\"Restart HTPC Manager\"><i class=\"fa fa-refresh fa-fw\"></i> Restart</a>\n                    </li>\n                    <li class=\"hidden-desktop visible-phone visible-tablet\">\n                        <a href=\"/shutdown\" class=\"confirm\" title=\"Shutdown HTPC Manager\"><i class=\"fa fa-power-off fa-fw\"></i> Shutdown</a>\n                    </li>\n                </ul>\n                <!-- end phone tablet -->\n\n                <div class=\"pull-right hidden-tablet hidden-phone visible-desktop\">\n                    <form class=\"navbar-form pull-right disabled formsearch\" id=\"menu-search\">\n                    <input type=\"text\" name=\"query\" id=\"search\" class=\"span3 search\" accesskey=\"s\" placeholder=\"Search\">\n                        <div class=\"btn-group\" id=\"menu-settings\">\n                          <a class=\"btn dropdown-toggle\" data-hover=\"dropdown\" data-toggle=\"dropdown\" href=\"#\">\n                            <i class=\"fa fa-bars fa-inverse\"></i>\n                          </a>\n                          <ul class=\"dropdown-menu pull-right\">\n                            <li><a href=\"/about\"><i class=\"fa fa-info-circle fa-fw\"></i> About</a></li>\n                            <li><a href=\"/settings/\" id=\"btn-settings\"><i class=\"fa fa-cog fa-fw\"></i> Settings</a></li>\n                            <li><a href=\"#\" class=\"btn-check-update\"><i class=\"fa fa-eye fa-fw\"></i> Check for update</a></li>\n                            <li><a href=\"/log/\" id=\"btn-log\"><i class=\"fa fa-list fa-fw\"></i> Log</a></li>\n                            <li class=\"divider\"></li>\n                            <li><a href=\"/#edit\" class=\"dash-edit\"><i class=\"fa fa-arrows fa-fw\"></i> Edit Dash</a></li>\n                            <li><a href=\"#\" class=\"btn-menuorder\"><i class=\"fa fa-sort fa-fw\"></i> Edit Menu</a></li>\n                            <li class=\"divider\"></li>\n                            <li><a href=\"/restart\" class=\"ajax-confirm\" title=\"Restart HTPC Manager\"><i class=\"fa fa-refresh fa-fw\"></i> Restart</a></li>\n                            <li><a href=\"/shutdown\" class=\"confirm\" title=\"Shutdown HTPC Manager\"><i class=\"fa fa-power-off fa-fw\"></i> Shutdown</a></li>\n                          </ul>\n                        </div>\n                    </form>\n                    <div class=\"btn-group hide\" id=\"menu-editing\">\n                        <i id=\"menu-save\" class=\"btn btn-success fa fa-check fa-fw\" title=\"Save\"></i>\n                        <i id=\"menu-cancel\" class=\"btn btn-danger fa fa-times fa-fw\" title=\"Discard\"></i>\n                    </div>\n                </div>\n            </div>\n\n        </div>\n\n    </div>\n\n</div>\n\n\r\n\r\n<script>\r\n  if ( '0' == 'False' ) {\r\n\t\tvar dash_refresh_interval = 0; // type-cast to a number in case of bad values in the database.\r\n\t} else {\r\n\t\tvar dash_refresh_interval = 0;\r\n\t}\r\n</script>\r\n<div class=\"container-fluid dashboard\" id=\"dashboard\">\r\n    <div class=\"content\" id=\"dash-content\">\r\n    </div>\r\n</div>\r\n<div id=\"temp_holder\" class=\"hide\">\r\n\r\n            <div id=\"notConfigured\">\r\n                <div class=\"row-fluid\">\r\n                        <h1 class=\"page-header page-title\">\r\n                            Welcome\r\n                        </h1>\r\n                </div>\r\n                <div class=\"row-fluid\">\r\n                    <div class=\"span6\">\r\n                        <h2>Dashboard</h2>\r\n                        <p>This is the dashboard for all of your HTPC modules. You have not yet configured any dashboard modules.</p>\r\n                        <p>To show modules in the dashboard enable them and add your api configurations in the <a href=\"/settings\">HTPC Manager Settings</a>.</p>\r\n                    </div>\r\n                    <div class=\"span6\">\r\n                        <h2>Help</h2>\r\n                        <p>If you need help configuring HTPC Manager, visit the <a href=\"http://htpc.io/\" target=\"_blank\">htpc.io</a> website or the <a href=\"http://forum.kodi.tv/showthread.php?tid=221715&action=lastpost\" target=\"_blank\">kodi forum</a>.</p>\r\n                    </div>\r\n                </div>\r\n            </div>\r\n            <div class=\"row-fluid hide\" id=\"editButtons\">\r\n                <div class=\"span12 alignright\">\r\n                        <i id=\"dash-addRow\" class=\"btn btn-info fa fa-plus fa-fw\" title=\"Add row\"></i>\r\n                        <i id=\"dash-save\" class=\"btn btn-success fa fa-check fa-fw\" title=\"Save\"></i>\r\n                        <i id=\"dash-cancel\" class=\"btn btn-danger fa fa-times fa-fw\" title=\"Discard\"></i>\r\n                </div>\r\n            </div>\r\n</div>\r\n<script type=\"text/javascript\">\r\n    var modules = {};\r\n    if (0){\r\n        modules['dash_sickbeard'] = \"loadNextAired\";\r\n    }\r\n    if (0){\r\n        modules['dash_couchpotato'] = \"loadWantedMovies\";\r\n    }\r\n    if (0){\r\n        modules['dash_sabnzbd'] = \"loadDownloadHistory\";\r\n    }\r\n    if (0){\r\n        modules['dash_rec_music_old'] = \"loadRecentAlbumsOld\";\r\n    }\r\n    if (0){\r\n        modules['dash_rec_music'] = \"loadRecentAlbums\";\r\n    }\r\n    if (0){\r\n        modules['dash_rec_tv'] = \"loadRecentTVshows\";\r\n    }\r\n    if (0){\r\n        modules['dash_rec_tv_list'] = \"loadRecentTVshowsList\";\r\n    }\r\n    if (0){\r\n        modules['dash_rec_movies'] = \"loadRecentMovies\";\r\n    }\r\n    if (0){\r\n        modules['dash_rec_movies_list'] = \"loadRecentMoviesList\";\r\n    }\r\n    if (0){\r\n        modules['dash_sickrage'] = \"loadNextAiredSickrage\";\r\n    }\r\n    if (0){\r\n        modules['dash_sysinfo'] = \"loadsysinfo\";\r\n    }\r\n    if (0){\r\n        modules['dash_sonarr'] = \"loadsonarrCalendar\";\r\n    }\r\n    if (0){\r\n        modules['dash_radarr'] = \"loadRadarrCalendar\";\r\n    }\r\n    if (0){\r\n        modules['dash_rec_movies_plex'] = \"loadRecentMoviesPlex\";\r\n    }\r\n    if (0){\r\n        modules['dash_rec_tv_plex'] = \"loadRecentTVshowsPlex\";\r\n    }\r\n    if (0){\r\n        modules['dash_rec_music_plex'] = \"loadRecentAlbumsPlex\";\r\n    }\r\n    if (0){\r\n        modules['dash_nzbget'] = \"loadNZBGetDownloadHistory\";\r\n    }\r\n    if (0){\r\n        modules['dash_wanted_albums'] = \"loadWantedAlbums\";\r\n    }\r\n    if (0){\r\n        modules['dash_wanted_albums_list'] = \"loadWantedAlbumsList\";\r\n    }\r\n    if (0){\r\n        modules['dash_sonarr_calendar'] = \"dash_sonarr_calendar\";\r\n    }\r\n    if (0){\r\n        modules['dash_radarr_calendar'] = \"dash_radarr_calendar\";\r\n    }\r\n    if (0){\r\n        modules['dash_upcoming_albums_list'] = \"loadUpcomingAlbumsList\";\r\n    }\r\n    if (0){\r\n        modules['dash_ombi_movies'] = \"loadOmbiMovieRequests\";\r\n    }\r\n    if (0){\r\n        modules['dash_ombi_music'] = \"loadOmbiMusicRequests\";\r\n    }\r\n    if (0){\r\n        modules['dash_ombi_tv'] = \"loadOmbiTVRequests\";\r\n    }\r\n    if (0){\r\n        modules['dash_disks'] = \"loaddiskinfo\";\r\n    }\r\n    if (0){\r\n        modules['dash_smart'] = \"loadsmartinfo\";\r\n    }\r\n    if (0){\r\n        modules['dash_qbit'] = \"loadqbit\";\r\n    }\r\n    if (0){\r\n        modules['dash_uTorrent'] = \"loaduTorrent\";\r\n    }\r\n    dash_order = \"0\";\r\n</script>\r\n\n\n<div id=\"modal_dialog\" class=\"modal fade hide\">\n    <div class=\"modal-header\">\n        <button class=\"close\" data-dismiss=\"modal\">&times;</button>\n        <h3 class=\"modal-h3\"></h3>\n    </div>\n    <div class=\"modal-fanart modal-body\"></div>\n    <div class=\"modal-footer\"></div>\n</div>\n\n<script>\n    menus = {}\n    menu_order = \"0\";\n</script>\n    <script src=\"/js/libs/jquery.min.js?v=1\"></script>\n    <script src=\"/js/libs/jquery-ui.min.js?v=1\"></script>\n    <script type=\"text/javascript\" src=\"https://cdn.datatables.net/v/dt/dt-1.10.13/r-2.1.1/datatables.min.js\"></script>\n    <!-- Leave this until squeezebox is checked -->\n    <script src=\"/js/libs/jquery.cookie.min.js\"></script>\n    <script src=\"/js/libs/bootstrap.min.js\"></script>\n    <script src=\"/js/libs/holder.js\"></script>\n    <script src=\"/js/libs/moment.js\"></script>\n    <script src=\"/js/libs/jquery.ui.touch-punch.min.js\"></script>\n    <script src=\"/js/libs/fullcalendar.min.js\"></script>\n    <!-- Table sorter stuff  -->\n    <script src=\"/js/libs/jquery.tablesorter.combined.min.js?v=1\"></script>\n    <script src=\"/js/libs/parsers/parser-ignore-articles.js?v=1\"></script>\n    <!-- end tablesorter -->\n    <!-- DataTables -->\n    <script src=\"/js/libs/datatables.min.js\"></script>\n  <script src=\"/js/libs/re-bootstrap.min.js\"></script>\n<script src=\"/js/libs/jquery.raty.js?v=1\"></script>\n<script src=\"/js/libs/jquery.pnotify.min.js\"></script>\n<script src=\"/js/libs/jquery.pager.js\"></script>\n<script src=\"/js/libs/bootstrap-slider.js\"></script>\n<script src=\"/js/libs/ChartNew.min.js\"></script>\n<script src=\"/js/libs/download.js\"></script>\n<script src=\"/js/libs/jquery.treegrid.min.js\"></script>\n<script src=\"/js/libs/jquery.treegrid.bootstrap2.js\"></script>\n<script src=\"/js/default.js?1797254286.5115852\"></script>\n<script src=\"/js/dash.js?1797254286.5115852\"></script>\n</body>\n</html>\n"
+ },
+ "require": {
+  "fullcalendar": "",
+  "htpc-manager": ""
+ },
+ "extracted": {
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-type": [
+   "text/html;charset=utf-8"
+  ],
+  "header:server": [
+   "CherryPy/18.10.0"
+  ],
+  "header:vary": [
+   "Accept-Encoding"
+  ],
+  "header:x-frame-options": [
+   "DENY"
+  ],
+  "header:x-xss-protection": [
+   "1; mode=block"
+  ],
+  "link": [
+   "/css/bootstrap-slider.css",
+   "/css/themes/onyx/bootstrap.min.css",
+   "/css/themes/onyx/bootstrap-responsive.min.css",
+   "/css/jquery-ui.min.css?v=1",
+   "/css/font-awesome.min.css",
+   "/css/filter.formatter.css?v=1",
+   "/css/fullcalendar.min.css",
+   "/css/datatables.min.css",
+   "/css/rg-icons.min.css?1797254286.5115852",
+   "/css/jquery.pnotify.default.css",
+   "/css/base.css?1797254286.5115852",
+   "/css/dash.css?1797254286.5115852"
+  ],
+  "meta:apple-mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:robots": [
+   "noindex,nofollow"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no"
+  ],
+  "script": [
+   "/js/libs/jquery.min.js?v=1",
+   "/js/libs/jquery-ui.min.js?v=1",
+   "https://cdn.datatables.net/v/dt/dt-1.10.13/r-2.1.1/datatables.min.js",
+   "/js/libs/jquery.cookie.min.js",
+   "/js/libs/bootstrap.min.js",
+   "/js/libs/holder.js",
+   "/js/libs/moment.js",
+   "/js/libs/jquery.ui.touch-punch.min.js",
+   "/js/libs/fullcalendar.min.js",
+   "/js/libs/jquery.tablesorter.combined.min.js?v=1",
+   "/js/libs/parsers/parser-ignore-articles.js?v=1",
+   "/js/libs/datatables.min.js",
+   "/js/libs/re-bootstrap.min.js",
+   "/js/libs/jquery.raty.js?v=1",
+   "/js/libs/jquery.pnotify.min.js",
+   "/js/libs/jquery.pager.js",
+   "/js/libs/bootstrap-slider.js",
+   "/js/libs/ChartNew.min.js",
+   "/js/libs/download.js",
+   "/js/libs/jquery.treegrid.min.js",
+   "/js/libs/jquery.treegrid.bootstrap2.js",
+   "/js/default.js?1797254286.5115852",
+   "/js/dash.js?1797254286.5115852"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "HTPC Manager"
+  ],
+  "url": [
+   "http://127.0.0.1:26011/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "bootstrap",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "bootstrap:4",
+    "bootstrap:5"
+   ]
+  },
+  {
+   "product": "cherrypy",
+   "version": "18.10.0",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:cherrypy:cherrypy:18.10.0:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "cherrypy:1"
+   ]
+  },
+  {
+   "product": "datatables",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:datatables:datatables.net:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "datatables:3"
+   ]
+  },
+  {
+   "product": "fullcalendar",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "fullcalendar:1",
+    "fullcalendar:2"
+   ]
+  },
+  {
+   "product": "htpc-manager",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "htpc-manager:1"
+   ]
+  },
+  {
+   "product": "jquery",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:7"
+   ]
+  },
+  {
+   "product": "jquery-ui",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jqueryui:jquery_ui:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery-ui:4"
+   ]
+  },
+  {
+   "product": "moment",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:momentjs:moment:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "moment:6"
+   ]
+  },
+  {
+   "product": "python",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  }
+ ]
+}

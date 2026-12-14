@@ -1,0 +1,46 @@
+{
+ "id": "pairdrop",
+ "name": "PairDrop",
+ "vendor": "PairDrop",
+ "kind": "app",
+ "category": "File sharing",
+ "website": "https://pairdrop.net/",
+ "implies": [
+  "nodejs"
+ ],
+ "rules": [
+  {
+   "id": "pairdrop:1",
+   "field": "meta:application-name",
+   "match": "^PairDrop$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/pairdrop@sha256:3d885e7988e5b8ea2b0b13593e5ccce3a3d904f9d94bc65b049eb706936d84bf (image build_version v1.11.3-ls152), plain GET on loopback: / has <meta name=\"application-name\" content=\"PairDrop\">",
+   "examples": [
+    {
+     "value": "PairDrop"
+    }
+   ]
+  },
+  {
+   "id": "pairdrop:2",
+   "field": "body",
+   "match": "<div class=\\\"font-subheading\\\">v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)</div>",
+   "and": [
+    {
+     "field": "meta:application-name",
+     "match": "^PairDrop$"
+    }
+   ],
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/pairdrop@sha256:3d885e7988e5b8ea2b0b13593e5ccce3a3d904f9d94bc65b049eb706936d84bf (image build_version v1.11.3-ls152), plain GET on loopback: the about dialog in / has <div class=\"font-subheading\">v1.11.3</div>",
+   "examples": [
+    {
+     "value": "<div class=\"font-subheading\">v1.11.3</div>",
+     "version": "1.11.3"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "synclounge",
+ "name": "SyncLounge",
+ "vendor": "SyncLounge",
+ "kind": "app",
+ "category": "Media server",
+ "website": "https://synclounge.tv/",
+ "implies": [
+  "nodejs"
+ ],
+ "rules": [
+  {
+   "id": "synclounge:1",
+   "field": "body",
+   "match": "SyncLounge doesn't work properly without JavaScript",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/synclounge@sha256:5040e010487f9d4f6637c92334630c14a2872dcc590b8cb737a801f3bff9d4af (image build_version 5.2.35-ls186), plain GET on loopback: / has <title>SyncLounge</title> and <noscript><strong>We're sorry but SyncLounge doesn't work properly without JavaScript enabled",
+   "examples": [
+    {
+     "value": "<strong>We're sorry but SyncLounge doesn't work properly without JavaScript enabled. Please enable it to continue.</strong>"
+    }
+   ]
+  },
+  {
+   "id": "synclounge:2",
+   "field": "title",
+   "match": "^SyncLounge$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/synclounge@sha256:5040e010487f9d4f6637c92334630c14a2872dcc590b8cb737a801f3bff9d4af (image build_version 5.2.35-ls186), plain GET on loopback: / has <title>SyncLounge</title>",
+   "examples": [
+    {
+     "value": "SyncLounge"
+    }
+   ]
+  }
+ ]
+}

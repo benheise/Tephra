@@ -1,0 +1,80 @@
+{
+ "name": "lab-2026-12-14-ghcr2-tvheadend",
+ "source": "Tephra lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/tvheadend@sha256:989fd717b2b143b8861ab60c31053c1d3542368532af1d429e996fa61e4fc04b, plain GET of /extjs.html on loopback; cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:25016/extjs.html",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "HTS/tvheadend"
+   ],
+   [
+    "Cache-Control",
+    "no-cache"
+   ],
+   [
+    "Content-Encoding",
+    "gzip"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=UTF-8"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html>\n<head>\n<link rel=\"shortcut icon\" href=\"static/img/logo.png\" type=\"image/png\">\n<meta name=\"apple-itunes-app\" content=\"app-id=638900112\">\n<link rel=\"stylesheet\" type=\"text/css\" href=\"redir/theme.css\"/>\n<script type=\"text/javascript\" src=\"redir/locale.js\"></script>\n<script type=\"text/javascript\" src=\"static/tvh.js.gz\"></script>\n<script type=\"text/javascript\">\nExt.BLANK_IMAGE_URL = 'static/extjs/resources/images/default/s.gif';\nExt.onReady(tvheadend.app.init, tvheadend.app);\n</script>\n<style type=\"text/css\">\nhtml, body {\n\tfont:normal 12px verdana;\n\tmargin:0;\n\tpadding:0;\n\tborder:0 none;\n\toverflow:hidden;\n\theight:100%;\n}\n#systemlog {\n\tfont:normal 12px courier; font-weight: bold;\n}\np {\n\tmargin:5px;\n}\n</style>\n<title>Tvheadend</title>\n</head>\n<body>\n<div id=\"systemlog\"></div>\n</body></html>\n"
+ },
+ "require": {
+  "tvheadend": ""
+ },
+ "extracted": {
+  "header:cache-control": [
+   "no-cache"
+  ],
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "header:server": [
+   "HTS/tvheadend"
+  ],
+  "link": [
+   "redir/theme.css"
+  ],
+  "meta:apple-itunes-app": [
+   "app-id=638900112"
+  ],
+  "script": [
+   "redir/locale.js",
+   "static/tvh.js.gz"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Tvheadend"
+  ],
+  "url": [
+   "http://127.0.0.1:25016/extjs.html"
+  ]
+ },
+ "expect": [
+  {
+   "product": "tvheadend",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 100,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "tvheadend:1",
+    "tvheadend:2"
+   ]
+  }
+ ]
+}

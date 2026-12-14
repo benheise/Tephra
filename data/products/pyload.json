@@ -1,0 +1,57 @@
+{
+ "id": "pyload",
+ "name": "pyLoad",
+ "vendor": "pyLoad",
+ "kind": "app",
+ "category": "File sharing",
+ "cpe": [
+  "cpe:2.3:a:pyload-ng_project:pyload-ng",
+  "cpe:2.3:a:pyload:pyload"
+ ],
+ "website": "https://pyload.net/",
+ "implies": [
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "pyload:1",
+   "field": "header:server",
+   "match": "^pyLoad/(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "confidence": 100,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/pyload-ng@sha256:f94f1ee93ec3a0d7b14a7451f03e17d82fca2791e049786654ea7bbbc33c4517 (image build_version 0.5.0b3.dev102-ls268), plain GET on loopback: every response carries Server: pyLoad/0.5.0",
+   "examples": [
+    {
+     "value": "pyLoad/0.5.0",
+     "version": "0.5.0"
+    }
+   ]
+  },
+  {
+   "id": "pyload:2",
+   "field": "cookie",
+   "match": "^pyload_session_[0-9]+$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/pyload-ng@sha256:f94f1ee93ec3a0d7b14a7451f03e17d82fca2791e049786654ea7bbbc33c4517 (image build_version 0.5.0b3.dev102-ls268), plain GET on loopback: every response sets a cookie named pyload_session_<port> (pyload_session_8000)",
+   "examples": [
+    {
+     "value": "pyload_session_8000"
+    }
+   ]
+  },
+  {
+   "id": "pyload:3",
+   "field": "title",
+   "match": "^Login - pyLoad",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/pyload-ng@sha256:f94f1ee93ec3a0d7b14a7451f03e17d82fca2791e049786654ea7bbbc33c4517 (image build_version 0.5.0b3.dev102-ls268), plain GET on loopback: / redirects to /login?next=index, whose page has <title>Login - pyLoad </title>",
+   "examples": [
+    {
+     "value": "Login - pyLoad "
+    }
+   ]
+  }
+ ]
+}

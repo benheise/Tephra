@@ -1,0 +1,36 @@
+{
+ "id": "tvheadend",
+ "name": "Tvheadend",
+ "vendor": "Tvheadend",
+ "kind": "app",
+ "category": "Media server",
+ "website": "https://tvheadend.org/",
+ "rules": [
+  {
+   "id": "tvheadend:1",
+   "field": "header:server",
+   "match": "^HTS/tvheadend$",
+   "confidence": 100,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/tvheadend@sha256:989fd717b2b143b8861ab60c31053c1d3542368532af1d429e996fa61e4fc04b (image build_version 8837853a-ls288), plain GET on loopback: / answers 302 to extjs.html with Server: HTS/tvheadend",
+   "examples": [
+    {
+     "value": "HTS/tvheadend"
+    }
+   ]
+  },
+  {
+   "id": "tvheadend:2",
+   "field": "title",
+   "match": "^Tvheadend$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/tvheadend@sha256:989fd717b2b143b8861ab60c31053c1d3542368532af1d429e996fa61e4fc04b (image build_version 8837853a-ls288), plain GET on loopback: /extjs.html has <title>Tvheadend</title>",
+   "examples": [
+    {
+     "value": "Tvheadend"
+    }
+   ]
+  }
+ ]
+}

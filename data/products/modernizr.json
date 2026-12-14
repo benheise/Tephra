@@ -37,6 +37,20 @@
      "value": "/wp-content/themes/phlox/js/solo/modernizr-custom.min.js?ver=2.17.23"
     }
    ]
+  },
+  {
+   "id": "modernizr:4",
+   "field": "script",
+   "match": "(?:^|/)modernizr-(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:\\.min)?\\.js(?:[?#]|$)",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/mylar3@sha256:2aecfd36a677b596ff2ab41ffc508ee344ef04689828f1a385fcf2f9efe5ed71 (Mylar3 0.11.0), /home loads js/libs/modernizr-2.8.3.min.js, Modernizr under the versioned name HTML5 Boilerplate used",
+   "examples": [
+    {
+     "value": "js/libs/modernizr-2.8.3.min.js",
+     "version": "2.8.3"
+    }
+   ]
   }
  ]
 }

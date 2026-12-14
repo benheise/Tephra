@@ -1,0 +1,62 @@
+{
+ "name": "lab-2026-12-14-ghcr2-nzbget",
+ "source": "Tephra lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/nzbget@sha256:cb1044e2ae4ba95dd2f2b26b5501ee308880ec9ce94240b51110752e82106977, plain GET of / on loopback; cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:25012/",
+  "status": 401,
+  "headers": [
+   [
+    "WWW-Authenticate",
+    "Basic realm=\"NZBGet\""
+   ],
+   [
+    "Content-Type",
+    "text/plain"
+   ],
+   [
+    "Server",
+    "nzbget-26.3"
+   ]
+  ],
+  "body": ""
+ },
+ "require": {
+  "nzbget": "26.3"
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/plain"
+  ],
+  "header:server": [
+   "nzbget-26.3"
+  ],
+  "header:www-authenticate": [
+   "Basic realm=\"NZBGet\""
+  ],
+  "status": [
+   "401"
+  ],
+  "url": [
+   "http://127.0.0.1:25012/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "nzbget",
+   "version": "26.3",
+   "version_conflict": false,
+   "confidence": 100,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:nzbget:nzbget:26.3:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nzbget:1",
+    "nzbget:2"
+   ]
+  }
+ ]
+}

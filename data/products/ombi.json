@@ -1,0 +1,57 @@
+{
+ "id": "ombi",
+ "name": "Ombi",
+ "vendor": "Ombi",
+ "kind": "app",
+ "category": "Media server",
+ "cpe": [
+  "cpe:2.3:a:ombi:ombi"
+ ],
+ "website": "https://ombi.io/",
+ "rules": [
+  {
+   "id": "ombi:1",
+   "field": "body",
+   "match": "<app-ombi>",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/ombi@sha256:b779b2a5593bc3a79f51aa5a25bcb7b88cc321cf3d6189167b6e47a915ae1ddc (image build_version v4.53.10-ls281), plain GET on loopback: / is the Angular shell with <app-ombi></app-ombi> and <title>Ombi</title>, served with Server: Kestrel",
+   "examples": [
+    {
+     "value": "<app-ombi>     </app-ombi>"
+    }
+   ]
+  },
+  {
+   "id": "ombi:2",
+   "field": "title",
+   "match": "^Ombi$",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/ombi@sha256:b779b2a5593bc3a79f51aa5a25bcb7b88cc321cf3d6189167b6e47a915ae1ddc (image build_version v4.53.10-ls281), plain GET on loopback: / has <title>Ombi</title>",
+   "examples": [
+    {
+     "value": "Ombi"
+    }
+   ]
+  },
+  {
+   "id": "ombi:3",
+   "field": "path:/api/v1/Status/info.body",
+   "match": "^\\\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\\\"",
+   "version_only": true,
+   "probe": {
+    "path": "/api/v1/Status/info",
+    "when": "version"
+   },
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/ombi@sha256:b779b2a5593bc3a79f51aa5a25bcb7b88cc321cf3d6189167b6e47a915ae1ddc (image build_version v4.53.10-ls281), plain GET on loopback: GET /api/v1/Status/info returns the version as a JSON string, \"4.53.10\", without authentication",
+   "examples": [
+    {
+     "value": "\"4.53.10\"",
+     "version": "4.53.10"
+    }
+   ]
+  }
+ ]
+}

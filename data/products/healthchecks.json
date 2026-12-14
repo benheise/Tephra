@@ -1,0 +1,44 @@
+{
+ "id": "healthchecks",
+ "name": "Healthchecks",
+ "vendor": "Healthchecks",
+ "kind": "app",
+ "category": "Monitoring",
+ "cpe": [
+  "cpe:2.3:a:healthchecks:healthchecks"
+ ],
+ "website": "https://healthchecks.io/",
+ "implies": [
+  "django",
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "healthchecks:1",
+   "field": "body",
+   "match": "<li>[\\t\\n\\f\\r ]*Healthchecks v(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)[\\t\\n\\f\\r ]",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/healthchecks@sha256:5cfd84cb977047ca79e7aab04ae7f622dcc6b7fa8cd7ea4fb8d1bf2018d35497 (image build_version v5.0.3-ls375) run with SITE_ROOT and LISTEN_IPV6=false, plain GET on loopback: the login page's footer has <li>Healthchecks v5.0.3 (<a href=\"https://github.com/healthchecks/healthchecks\">github</a>, ...)</li>; its title carries the configurable site name (Log In - Mychecks)",
+   "examples": [
+    {
+     "value": "<li>\n                    Healthchecks v5.0.3\n                    (<a href=\"https://github.com/healthchecks/healthchecks\">github</a>,",
+     "version": "5.0.3"
+    }
+   ]
+  },
+  {
+   "id": "healthchecks:2",
+   "field": "link",
+   "match": "/static/css/tom-select\\.hc\\.css$",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/healthchecks@sha256:5cfd84cb977047ca79e7aab04ae7f622dcc6b7fa8cd7ea4fb8d1bf2018d35497 (image build_version v5.0.3-ls375) run with SITE_ROOT and LISTEN_IPV6=false, plain GET on loopback: the login page loads /static/css/tom-select.hc.css, Healthchecks' own theme for Tom Select",
+   "examples": [
+    {
+     "value": "/static/css/tom-select.hc.css"
+    }
+   ]
+  }
+ ]
+}

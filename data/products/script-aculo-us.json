@@ -9,5 +9,19 @@
    "script.aculo.us"
   ]
  },
- "rules": []
+ "rules": [
+  {
+   "id": "script-aculo-us:2",
+   "field": "script",
+   "match": "(?:^|/)scriptaculous\\.js(?:[?#]|$)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/smokeping@sha256:19f8588ebf5669c5b7487c16a8b2694a9c895a70e801709a9f3b8cacddcad9b8 (SmokePing 2.9.0), /smokeping/ loads js/scriptaculous/scriptaculous.js?load=builder,effects,dragdrop; the file in the image begins var Scriptaculous={Version:\"1.9.0\"",
+   "examples": [
+    {
+     "value": "js/scriptaculous/scriptaculous.js?load=builder,effects,dragdrop"
+    }
+   ]
+  }
+ ]
 }

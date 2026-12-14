@@ -1,0 +1,39 @@
+{
+ "id": "nzbhydra2",
+ "name": "NZBHydra 2",
+ "vendor": "NZBHydra 2",
+ "kind": "app",
+ "category": "Web application",
+ "website": "https://github.com/theotherp/nzbhydra2",
+ "implies": [
+  "java"
+ ],
+ "rules": [
+  {
+   "id": "nzbhydra2:1",
+   "field": "title",
+   "match": "^NZBHydra 2$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/nzbhydra2@sha256:fdaac2f6d2fc11e3d57da1200fd785433157d0678f120950522d4b0de66b4f24 (image build_version v9.4.0-ls120), plain GET on loopback: / has <title>NZBHydra 2</title>",
+   "examples": [
+    {
+     "value": "NZBHydra 2"
+    }
+   ]
+  },
+  {
+   "id": "nzbhydra2:2",
+   "field": "cookie",
+   "match": "^HYDRA-XSRF-TOKEN$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/nzbhydra2@sha256:fdaac2f6d2fc11e3d57da1200fd785433157d0678f120950522d4b0de66b4f24 (image build_version v9.4.0-ls120), plain GET on loopback: every response sets a cookie named HYDRA-XSRF-TOKEN",
+   "examples": [
+    {
+     "value": "HYDRA-XSRF-TOKEN"
+    }
+   ]
+  }
+ ]
+}

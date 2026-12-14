@@ -1,0 +1,122 @@
+{
+ "name": "lab-2026-12-14-ghcr2-thelounge",
+ "source": "Tephra lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/thelounge@sha256:a0f0419eff742407a0096fa7913fa879c9d30003f8e373a55e31f9d73c6b8695, plain GET of / on loopback; cookie values redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:25015/",
+  "status": 200,
+  "headers": [
+   [
+    "X-Content-Type-Options",
+    "nosniff"
+   ],
+   [
+    "Content-Security-Policy",
+    "block-all-mixed-content; default-src 'none'; base-uri 'none'; form-action 'self'; connect-src 'self' ws: wss:; style-src 'self' https: 'unsafe-inline'; script-src 'self'; worker-src 'self'; manifest-src 'self'; font-src 'self' https:; media-src 'self' https:; img-src 'self' data: https://user-images.githubusercontent.com"
+   ],
+   [
+    "Referrer-Policy",
+    "no-referrer"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n\t<head>\n\t\t<meta charset=\"utf-8\" />\n\t\t<meta\n\t\t\tname=\"viewport\"\n\t\t\tcontent=\"width=device-width, user-scalable=no, interactive-widget=resizes-content\"\n\t\t/>\n\t\t<link rel=\"preload\" as=\"script\" href=\"js/loading-error-handlers-56220324.js\" />\n\n\t\t<title>The Lounge</title>\n\n\t\t<!-- Browser tab icon -->\n\t\t<link\n\t\t\tid=\"favicon\"\n\t\t\trel=\"icon\"\n\t\t\tsizes=\"16x16 32x32 64x64\"\n\t\t\thref=\"favicon.ico\"\n\t\t\tdata-other=\"img/favicon-alerted.ico\"\n\t\t\ttype=\"image/x-icon\"\n\t\t/>\n\n\t\t<!-- Safari pinned tab icon -->\n\t\t<link rel=\"mask-icon\" href=\"img/icon-black-transparent-bg.svg\" color=\"#415364\" />\n\n\t\t<link rel=\"manifest\" href=\"thelounge.webmanifest\" />\n\n\t\t<!-- iPhone 4, iPhone 4s, iPhone 5, iPhone 5c, iPhone 5s, iPhone 6, iPhone 6s, iPhone 7, iPhone 7s, iPhone8 -->\n\t\t<link rel=\"apple-touch-icon\" sizes=\"120x120\" href=\"img/logo-grey-bg-120x120px.png\" />\n\t\t<!-- iPad and iPad mini @2x -->\n\t\t<link rel=\"apple-touch-icon\" sizes=\"152x152\" href=\"img/logo-grey-bg-152x152px.png\" />\n\t\t<!-- iPad Pro -->\n\t\t<link rel=\"apple-touch-icon\" sizes=\"167x167\" href=\"img/logo-grey-bg-167x167px.png\" />\n\t\t<!-- iPhone X, iPhone 8 Plus, iPhone 7 Plus, iPhone 6s Plus, iPhone 6 Plus -->\n\t\t<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"img/logo-grey-bg-180x180px.png\" />\n\n\t\t<!-- Windows 8/10 - Edge tiles -->\n\t\t<meta name=\"application-name\" content=\"The Lounge\" />\n\t\t<meta name=\"msapplication-TileColor\" content=\"#415364\" />\n\t\t<meta name=\"msapplication-square70x70logo\" content=\"img/logo-grey-bg-120x120px.png\" />\n\t\t<meta name=\"msapplication-square150x150logo\" content=\"img/logo-grey-bg-152x152px.png\" />\n\n\t\t<meta name=\"apple-mobile-web-app-capable\" content=\"yes\" />\n\t\t<meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black-translucent\" />\n\t\t<meta name=\"mobile-web-app-capable\" content=\"yes\" />\n\t\t<meta name=\"theme-color\" content=\"#415364\" />\n\t\t<script type=\"module\" crossorigin src=\"./assets/index-DkKtmj7M.js\"></script>\n\t\t<link rel=\"modulepreload\" crossorigin href=\"./assets/rolldown-runtime-Cyuzqnbw.js\">\n\t\t<link rel=\"modulepreload\" crossorigin href=\"./assets/emoji-BmhKwlOn.js\">\n\t\t<link rel=\"modulepreload\" crossorigin href=\"./assets/vendor-C_LwJMwU.js\">\n\t\t<link rel=\"stylesheet\" crossorigin href=\"./assets/index-sODcR3vw.css\">\n\t\t<link id=\"theme\" rel=\"stylesheet\" href=\"themes/default.css\" data-server-theme=\"default\">\n\t<style id=\"user-specified-css\"></style>\n\t</head>\n\t<body class=\"public\" data-transports=\"[&quot;polling&quot;,&quot;websocket&quot;]\">\n\t\t<div id=\"app\"></div>\n\t\t<div id=\"loading\">\n\t\t\t<div class=\"window\">\n\t\t\t\t<div id=\"loading-status-container\">\n\t\t\t\t\t<img\n\t\t\t\t\t\tsrc=\"img/logo-vertical-transparent-bg.svg\"\n\t\t\t\t\t\tclass=\"logo\"\n\t\t\t\t\t\talt=\"\"\n\t\t\t\t\t\twidth=\"256\"\n\t\t\t\t\t\theight=\"170\"\n\t\t\t\t\t/>\n\t\t\t\t\t<img\n\t\t\t\t\t\tsrc=\"img/logo-vertical-transparent-bg-inverted.svg\"\n\t\t\t\t\t\tclass=\"logo-inverted\"\n\t\t\t\t\t\talt=\"\"\n\t\t\t\t\t\twidth=\"256\"\n\t\t\t\t\t\theight=\"170\"\n\t\t\t\t\t/>\n\t\t\t\t\t<noscript\n\t\t\t\t\t\t><p>\n\t\t\t\t\t\t\tThe Lounge requires a modern browser with JavaScript enabled.\n\t\t\t\t\t\t</p></noscript\n\t\t\t\t\t>\n\t\t\t\t\t<p id=\"loading-page-message\" style=\"display: none\">Loading the app…</p>\n\t\t\t\t</div>\n\t\t\t\t<div id=\"loading-reload-container\">\n\t\t\t\t\t<p id=\"loading-slow\">\n\t\t\t\t\t\tThis is taking longer than it should, there might be connectivity issues.\n\t\t\t\t\t</p>\n\t\t\t\t\t<button id=\"loading-reload\" class=\"btn\">Reload page</button>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t\t<script src=\"js/loading-error-handlers-56220324.js\"></script>\n\t</body>\n</html>\n"
+ },
+ "require": {
+  "thelounge": ""
+ },
+ "extracted": {
+  "header:content-security-policy": [
+   "block-all-mixed-content; default-src 'none'; base-uri 'none'; form-action 'self'; connect-src 'self' ws: wss:; style-src 'self' https: 'unsafe-inline'; script-src 'self'; worker-src 'self'; manifest-src 'self'; font-src 'self' https:; media-src 'self' https:; img-src 'self' data: https://user-images.githubusercontent.com"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:referrer-policy": [
+   "no-referrer"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "link": [
+   "js/loading-error-handlers-56220324.js",
+   "./assets/rolldown-runtime-Cyuzqnbw.js",
+   "./assets/emoji-BmhKwlOn.js",
+   "./assets/vendor-C_LwJMwU.js",
+   "./assets/index-sODcR3vw.css",
+   "themes/default.css"
+  ],
+  "meta:apple-mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:apple-mobile-web-app-status-bar-style": [
+   "black-translucent"
+  ],
+  "meta:application-name": [
+   "The Lounge"
+  ],
+  "meta:mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:msapplication-square150x150logo": [
+   "img/logo-grey-bg-152x152px.png"
+  ],
+  "meta:msapplication-square70x70logo": [
+   "img/logo-grey-bg-120x120px.png"
+  ],
+  "meta:msapplication-tilecolor": [
+   "#415364"
+  ],
+  "meta:theme-color": [
+   "#415364"
+  ],
+  "meta:viewport": [
+   "width=device-width, user-scalable=no, interactive-widget=resizes-content"
+  ],
+  "script": [
+   "./assets/index-DkKtmj7M.js",
+   "js/loading-error-handlers-56220324.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "The Lounge"
+  ],
+  "url": [
+   "http://127.0.0.1:25015/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "nodejs",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:nodejs:node.js:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "thelounge",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "thelounge:1",
+    "thelounge:2"
+   ]
+  }
+ ]
+}

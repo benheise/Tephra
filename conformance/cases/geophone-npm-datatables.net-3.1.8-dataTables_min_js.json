@@ -36,7 +36,7 @@
    "product": "datatables",
    "version": "3.1.8",
    "version_conflict": false,
-   "confidence": 85,
+   "confidence": 90,
    "implied": false,
    "cpe": [
     "cpe:2.3:a:datatables:datatables.net:3.1.8:*:*:*:*:*:*:*"
@@ -44,7 +44,8 @@
    "roles": [],
    "tags": [],
    "rules": [
-    "datatables:1"
+    "datatables:1",
+    "datatables:3"
    ]
   }
  ]

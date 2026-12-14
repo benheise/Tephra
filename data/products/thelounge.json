@@ -1,0 +1,39 @@
+{
+ "id": "thelounge",
+ "name": "The Lounge",
+ "vendor": "The Lounge",
+ "kind": "app",
+ "category": "Live chat",
+ "website": "https://thelounge.chat/",
+ "implies": [
+  "nodejs"
+ ],
+ "rules": [
+  {
+   "id": "thelounge:1",
+   "field": "meta:application-name",
+   "match": "^The Lounge$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/thelounge@sha256:a0f0419eff742407a0096fa7913fa879c9d30003f8e373a55e31f9d73c6b8695 (image build_version v4.5.2-ls237), plain GET on loopback: / has <meta name=\"application-name\" content=\"The Lounge\"> and <title>The Lounge</title>",
+   "examples": [
+    {
+     "value": "The Lounge"
+    }
+   ]
+  },
+  {
+   "id": "thelounge:2",
+   "field": "title",
+   "match": "^The Lounge$",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/thelounge@sha256:a0f0419eff742407a0096fa7913fa879c9d30003f8e373a55e31f9d73c6b8695 (image build_version v4.5.2-ls237), plain GET on loopback: / has <title>The Lounge</title>",
+   "examples": [
+    {
+     "value": "The Lounge"
+    }
+   ]
+  }
+ ]
+}

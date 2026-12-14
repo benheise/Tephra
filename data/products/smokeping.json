@@ -1,0 +1,43 @@
+{
+ "id": "smokeping",
+ "name": "SmokePing",
+ "vendor": "Tobias Oetiker",
+ "kind": "app",
+ "category": "Monitoring",
+ "cpe": [
+  "cpe:2.3:a:smokeping:smokeping"
+ ],
+ "website": "https://oss.oetiker.ch/smokeping/",
+ "implies": [
+  "perl"
+ ],
+ "rules": [
+  {
+   "id": "smokeping:1",
+   "field": "body",
+   "match": ">SmokePing-(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)</[Aa]> by ",
+   "confidence": 100,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/smokeping@sha256:19f8588ebf5669c5b7487c16a8b2694a9c895a70e801709a9f3b8cacddcad9b8 (image build_version 2.9.0-r0-ls194), plain GET on loopback: /smokeping/ ends with <A HREF=\"https://oss.oetiker.ch/smokeping/counter.cgi/2.009000\">SmokePing-2.9.0</A> by <A HREF=\"https://tobi.oetiker.ch/\">Tobi&nbsp;Oetiker</A>",
+   "examples": [
+    {
+     "value": "<A HREF=\"https://oss.oetiker.ch/smokeping/counter.cgi/2.009000\">SmokePing-2.9.0</A> by ",
+     "version": "2.9.0"
+    }
+   ]
+  },
+  {
+   "id": "smokeping:2",
+   "field": "link",
+   "match": "(?:^|/)css/smokeping-screen\\.css$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/smokeping@sha256:19f8588ebf5669c5b7487c16a8b2694a9c895a70e801709a9f3b8cacddcad9b8 (image build_version 2.9.0-r0-ls194), plain GET on loopback: /smokeping/ loads css/smokeping-screen.css, css/smokeping-print.css and js/smokeping.js",
+   "examples": [
+    {
+     "value": "css/smokeping-screen.css"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "name": "lab-2026-12-14-ghcr2-overseerr",
+ "source": "Tephra lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/overseerr@sha256:53a1b839ffa81f139e1552840772bff8a5d13f5c78a69cce22458b9a6cd0844d, plain GET of /setup on loopback; probe GET /api/v1/status; cookie values redacted; body cut after </head> (the rest is the app's inline data)",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:25006/setup",
+  "status": 200,
+  "headers": [
+   [
+    "X-Powered-By",
+    "Next.js"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "Cache-Control",
+    "private, no-cache, no-store, max-age=0, must-revalidate"
+   ],
+   [
+    "Vary",
+    "Accept-Encoding"
+   ],
+   [
+    "Content-Encoding",
+    "gzip"
+   ]
+  ],
+  "body": "<!DOCTYPE html><html><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"initial-scale=1, viewport-fit=cover, width=device-width\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32x32.png\"/><link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicon-16x16.png\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-2048-2732.jpg\" media=\"(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-2732-2048.jpg\" media=\"(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-1668-2388.jpg\" media=\"(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-2388-1668.jpg\" media=\"(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-1536-2048.jpg\" media=\"(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-2048-1536.jpg\" media=\"(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-1668-2224.jpg\" media=\"(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-2224-1668.jpg\" media=\"(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-1620-2160.jpg\" media=\"(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-2160-1620.jpg\" media=\"(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-1284-2778.jpg\" media=\"(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-2778-1284.jpg\" media=\"(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-1170-2532.jpg\" media=\"(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-2532-1170.jpg\" media=\"(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-1125-2436.jpg\" media=\"(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-2436-1125.jpg\" media=\"(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-1242-2688.jpg\" media=\"(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-2688-1242.jpg\" media=\"(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-828-1792.jpg\" media=\"(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-1792-828.jpg\" media=\"(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-1242-2208.jpg\" media=\"(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-2208-1242.jpg\" media=\"(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-750-1334.jpg\" media=\"(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-1334-750.jpg\" media=\"(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-640-1136.jpg\" media=\"(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)\"/><link rel=\"apple-touch-startup-image\" href=\"/apple-splash-1136-640.jpg\" media=\"(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)\"/><meta name=\"apple-mobile-web-app-capable\" content=\"yes\"/><meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black-translucent\"/><link rel=\"manifest\" href=\"/site.webmanifest\" crossorigin=\"use-credentials\"/><meta name=\"apple-mobile-web-app-title\" content=\"Overseerr\"/><meta name=\"description\" content=\"Request and Media Discovery Application\"/><meta name=\"format-detection\" content=\"telephone=no\"/><meta name=\"mobile-web-app-capable\" content=\"yes\"/><meta name=\"theme-color\" content=\"#1f2937\"/><meta name=\"application-name\" content=\"Overseerr\"/><title>Setup - Overseerr</title><meta name=\"next-head-count\" content=\"4\"/><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"/><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin /><link rel=\"preload\" href=\"/_next/static/css/78aa0f725a4d5ec5.css\" as=\"style\"/><link rel=\"stylesheet\" href=\"/_next/static/css/78aa0f725a4d5ec5.css\" data-n-g=\"\"/><noscript data-n-css=\"\"></noscript><script defer=\"\" nomodule=\"\" src=\"/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js\"></script><script src=\"/_next/static/chunks/webpack-c939380823dba470.js\" defer=\"\"></script><script src=\"/_next/static/chunks/framework-6a24ea55bfe2d3c0.js\" defer=\"\"></script><script src=\"/_next/static/chunks/main-a0d77ee65511e9c3.js\" defer=\"\"></script><script src=\"/_next/static/chunks/pages/_app-eb3698c28b43bdc9.js\" defer=\"\"></script><script src=\"/_next/static/chunks/29107295-f5d3d9a71e7e292a.js\" defer=\"\"></script><script src=\"/_next/static/chunks/82580-083afe29c931d13c.js\" defer=\"\"></script><script src=\"/_next/static/chunks/23157-bf3768a7dd43930c.js\" defer=\"\"></script><script src=\"/_next/static/chunks/7258-c7024b1a1aac82a6.js\" defer=\"\"></script><script src=\"/_next/static/chunks/14990-7ae40cfe5bd0782a.js\" defer=\"\"></script><script src=\"/_next/static/chunks/67576-c69b97d74789987e.js\" defer=\"\"></script><script src=\"/_next/static/chunks/10217-344ec7ca062dd260.js\" defer=\"\"></script><script src=\"/_next/static/chunks/7789-754445be208ad08b.js\" defer=\"\"></script><script src=\"/_next/static/chunks/90093-3e744d67d5576295.js\" defer=\"\"></script><script src=\"/_next/static/chunks/pages/setup-44967692083c0c11.js\" defer=\"\"></script><script src=\"/_next/static/ByVzY0JmY5751dYS4451W/_buildManifest.js\" defer=\"\"></script><script src=\"/_next/static/ByVzY0JmY5751dYS4451W/_ssgManifest.js\" defer=\"\"></script><style data-href=\"https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap\">@font-face{font-family:'Inter';font-style:normal;font-weight:100;font-display:swap;src:url(https://fonts.gstatic.com/l/font?kit=UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyeMZs&skey=c491285d6722e4fa&v=v20) format('woff')}@font-face{font-family:'Inter';font-style:normal;font-weight:200;font-display:swap;src:url(https://fonts.gstatic.com/l/font?kit=UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyfMZs&skey=c491285d6722e4fa&v=v20) format('woff')}@font-face{font-family:'Inter';font-style:normal;font-weight:300;font-display:swap;src:url(https://fonts.gstatic.com/l/font?kit=UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZs&skey=c491285d6722e4fa&v=v20) format('woff')}@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(https://fonts.gstatic.com/l/font?kit=UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZs&skey=c491285d6722e4fa&v=v20) format('woff')}@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(https://fonts.gstatic.com/l/font?kit=UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZs&skey=c491285d6722e4fa&v=v20) format('woff')}@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(https://fonts.gstatic.com/l/font?kit=UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZs&skey=c491285d6722e4fa&v=v20) format('woff')}@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(https://fonts.gstatic.com/l/font?kit=UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZs&skey=c491285d6722e4fa&v=v20) format('woff')}@font-face{font-family:'Inter';font-style:normal;font-weight:800;font-display:swap;src:url(https://fonts.gstatic.com/l/font?kit=UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYMZs&skey=c491285d6722e4fa&v=v20) format('woff')}@font-face{font-family:'Inter';font-style:normal;font-weight:900;font-display:swap;src:url(https://fonts.gstatic.com/l/font?kit=UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuBWYMZs&skey=c491285d6722e4fa&v=v20) format('woff')}@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7W0Q5n-wU.woff2) format('woff2');unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7W0Q5n-wU.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7W0Q5n-wU.woff2) format('woff2');unicode-range:U+1F00-1FFF}@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7W0Q5n-wU.woff2) format('woff2');unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7W0Q5n-wU.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7W0Q5n-wU.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style></head>"
+ },
+ "probes": {
+  "/api/v1/status": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "X-Powered-By",
+     "Express"
+    ],
+    [
+     "Content-Type",
+     "application/json; charset=utf-8"
+    ]
+   ],
+   "body": "{\"version\":\"1.35.0\",\"commitTag\":\"v1.35.0\",\"updateAvailable\":false,\"commitsBehind\":0,\"restartRequired\":false}"
+  }
+ },
+ "require": {
+  "overseerr": "1.35.0"
+ },
+ "extracted": {
+  "header:cache-control": [
+   "private, no-cache, no-store, max-age=0, must-revalidate"
+  ],
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:vary": [
+   "Accept-Encoding"
+  ],
+  "header:x-powered-by": [
+   "Next.js"
+  ],
+  "link": [
+   "/_next/static/css/78aa0f725a4d5ec5.css",
+   "/_next/static/css/78aa0f725a4d5ec5.css"
+  ],
+  "meta:apple-mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:apple-mobile-web-app-status-bar-style": [
+   "black-translucent"
+  ],
+  "meta:apple-mobile-web-app-title": [
+   "Overseerr"
+  ],
+  "meta:application-name": [
+   "Overseerr"
+  ],
+  "meta:description": [
+   "Request and Media Discovery Application"
+  ],
+  "meta:format-detection": [
+   "telephone=no"
+  ],
+  "meta:mobile-web-app-capable": [
+   "yes"
+  ],
+  "meta:next-head-count": [
+   "4"
+  ],
+  "meta:theme-color": [
+   "#1f2937"
+  ],
+  "meta:viewport": [
+   "initial-scale=1, viewport-fit=cover, width=device-width"
+  ],
+  "path:/api/v1/status.header:content-type": [
+   "application/json; charset=utf-8"
+  ],
+  "path:/api/v1/status.header:x-powered-by": [
+   "Express"
+  ],
+  "path:/api/v1/status.status": [
+   "200"
+  ],
+  "script": [
+   "/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js",
+   "/_next/static/chunks/webpack-c939380823dba470.js",
+   "/_next/static/chunks/framework-6a24ea55bfe2d3c0.js",
+   "/_next/static/chunks/main-a0d77ee65511e9c3.js",
+   "/_next/static/chunks/pages/_app-eb3698c28b43bdc9.js",
+   "/_next/static/chunks/29107295-f5d3d9a71e7e292a.js",
+   "/_next/static/chunks/82580-083afe29c931d13c.js",
+   "/_next/static/chunks/23157-bf3768a7dd43930c.js",
+   "/_next/static/chunks/7258-c7024b1a1aac82a6.js",
+   "/_next/static/chunks/14990-7ae40cfe5bd0782a.js",
+   "/_next/static/chunks/67576-c69b97d74789987e.js",
+   "/_next/static/chunks/10217-344ec7ca062dd260.js",
+   "/_next/static/chunks/7789-754445be208ad08b.js",
+   "/_next/static/chunks/90093-3e744d67d5576295.js",
+   "/_next/static/chunks/pages/setup-44967692083c0c11.js",
+   "/_next/static/ByVzY0JmY5751dYS4451W/_buildManifest.js",
+   "/_next/static/ByVzY0JmY5751dYS4451W/_ssgManifest.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Setup - Overseerr"
+  ],
+  "url": [
+   "http://127.0.0.1:25006/setup"
+  ]
+ },
+ "expect": [
+  {
+   "product": "google-fonts",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "google-fonts:1"
+   ]
+  },
+  {
+   "product": "nextjs",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:vercel:next.js:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nextjs:1",
+    "nextjs:3",
+    "nextjs:4"
+   ]
+  },
+  {
+   "product": "nodejs",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:nodejs:node.js:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "overseerr",
+   "version": "1.35.0",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "overseerr:1",
+    "overseerr:2",
+    "overseerr:3"
+   ]
+  },
+  {
+   "product": "react",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:facebook:react:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "highcharts",
+ "name": "Highcharts",
+ "vendor": "Highsoft",
+ "kind": "app",
+ "category": "JavaScript library",
+ "cpe": [
+  "cpe:2.3:a:highcharts:highcharts"
+ ],
+ "website": "https://www.highcharts.com/",
+ "npm": "highcharts",
+ "rules": [
+  {
+   "id": "highcharts:1",
+   "field": "script",
+   "match": "(?:^|/)highcharts(?:\\.src)?\\.js(?:[?#]|$)",
+   "confidence": 90,
+   "basis": "npm",
+   "evidence": "npm highcharts 12.1.2: highcharts.js and highcharts.src.js at the package root; seen in the lab 2026-12-14 on Domoticz (ghcr.io/linuxserver/domoticz@sha256:db5939da7ee7979a2a29ac455f5bee6646d59ef32f3ea20a3be0d77667ef8428) as js/highcharts/highcharts.js",
+   "examples": [
+    {
+     "value": "js/highcharts/highcharts.js"
+    }
+   ]
+  }
+ ]
+}

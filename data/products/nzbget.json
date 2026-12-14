@@ -1,0 +1,40 @@
+{
+ "id": "nzbget",
+ "name": "NZBGet",
+ "vendor": "NZBGet",
+ "kind": "app",
+ "category": "File sharing",
+ "cpe": [
+  "cpe:2.3:a:nzbget:nzbget"
+ ],
+ "website": "https://nzbget.com/",
+ "rules": [
+  {
+   "id": "nzbget:1",
+   "field": "header:server",
+   "match": "^nzbget-(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)$",
+   "confidence": 100,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/nzbget@sha256:cb1044e2ae4ba95dd2f2b26b5501ee308880ec9ce94240b51110752e82106977 (image build_version v26.3-ls276), plain GET on loopback: / answers 401 with Server: nzbget-26.3 and WWW-Authenticate: Basic realm=\"NZBGet\"",
+   "examples": [
+    {
+     "value": "nzbget-26.3",
+     "version": "26.3"
+    }
+   ]
+  },
+  {
+   "id": "nzbget:2",
+   "field": "header:www-authenticate",
+   "match": "^Basic realm=\\\"NZBGet\\\"$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/nzbget@sha256:cb1044e2ae4ba95dd2f2b26b5501ee308880ec9ce94240b51110752e82106977 (image build_version v26.3-ls276), plain GET on loopback: / answers 401 with WWW-Authenticate: Basic realm=\"NZBGet\"",
+   "examples": [
+    {
+     "value": "Basic realm=\"NZBGet\""
+    }
+   ]
+  }
+ ]
+}

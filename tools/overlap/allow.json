@@ -1743,6 +1743,26 @@
    "evidence": "LaunchDarkly docs, 'Using LaunchDarkly with Salesforce Lightning Web Components' (launchdarkly.com/docs/guides/sdk/lightning-web-components): download the SDK from https://unpkg.com/launchdarkly-js-client-sdk@<VERSION>/dist/ldclient.min.js; the JavaScript SDK reference names launchdarkly-js-client-sdk as the pre-4.x package and documents the script-tag method",
    "reviewed": "2026-12-12"
   },
+  "librespeed:1": {
+   "patterns_sha256": "5f4b777aebfd2be6862805d75f935f0b3aee2b99da648edd3731a8d09abdfff8",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is LibreSpeed's page title, as captured from its image in the lab. Rule evidence: Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/librespeed@sha256:6ff77dd4cc8cacc098fee686fcf3aeeb73fac5a701d51a0e992ff55e23f626fb (image build_version v6.3.2-ls307), plain GET on loopback: / has <title>LibreSpeed</title>",
+   "reviewed": "2026-12-14"
+  },
+  "librespeed:2": {
+   "patterns_sha256": "bcd3b03c4eacce218432c1653442561c4a8bf23d600af7c442963173d15b010e",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is LibreSpeed's page title (the rule's title condition beside design-switch.js), as captured from its image in the lab. Rule evidence: Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/librespeed@sha256:6ff77dd4cc8cacc098fee686fcf3aeeb73fac5a701d51a0e992ff55e23f626fb (image build_version v6.3.2-ls307), plain GET on loopback: / loads design-switch.js, which picks LibreSpeed's classic or new UI, beside <title>LibreSpeed</title>",
+   "reviewed": "2026-12-14"
+  },
   "linkedin-insight:1": {
    "patterns_sha256": "b0117acdb53345fae92509e35c405de7c85fb51bea46677810ea55c7a0b87d32",
    "kinds": [
@@ -1814,6 +1834,16 @@
    "basis": "source",
    "evidence": "github.com/mattermost/mattermost at 99a6ff71429c, webapp/channels/src/root.html:10: <title>Mattermost</title>",
    "reviewed": "2026-12-12"
+  },
+  "medusa:3": {
+   "patterns_sha256": "4ce205feb2625afb550cc1bd2b0c475ba3040bf8295b0c027a7906134cd49884",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is the generic dotted-version pattern ^(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)$; the rule applies it to Medusa's own X-Medusa-Server header, as captured from its image in the lab. Rule evidence: Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/medusa@sha256:abed70ce2f9a508a5ae38b50b1153d3121ac12ebbd8c5ffcbc1ae183582931ad (image build_version v1.0.29-ls303), plain GET on loopback: GET /api/v2/config/main without a token answers 401 {\"error\": \"No authorization token.\"} with the header X-",
+   "reviewed": "2026-12-14"
   },
   "metabase:1": {
    "patterns_sha256": "7d93e2cfbd6517b022e3c703ac3e03dce020d89a1f5b52c4215ee0d6a08357ee",
@@ -2771,6 +2801,16 @@
    "basis": "source",
    "evidence": "github.com/apache/superset at 9275e26c793f, superset/config.py:526: APP_NAME = \"Superset\" (the page title is the Flask-AppBuilder app name)",
    "reviewed": "2026-12-12"
+  },
+  "synclounge:1": {
+   "patterns_sha256": "d386ff77d32ff87f8aa8a238a71b54c70040d10ded9516f6bd257f43f08d40cb",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is the noscript sentence of Vue CLI's page template (\"We're sorry but <app> doesn't work properly without JavaScript enabled\"), with SyncLounge's name, as captured from its image in the lab. Rule evidence: Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/synclounge@sha256:5040e010487f9d4f6637c92334630c14a2872dcc590b8cb737a801f3bff9d4af (image build_version 5.2.35-ls186), plain GET on loopback: / has <title>SyncLounge</title> and <noscript><strong>We're sorry but SyncLounge doesn't work properly w",
+   "reviewed": "2026-12-14"
   },
   "syncthing:1": {
    "patterns_sha256": "0429c7b25846e78df7a09b21e52922f66bf04a0f4fa70d706483bd17207a96e8",

@@ -1,0 +1,59 @@
+{
+ "id": "mylar3",
+ "name": "Mylar3",
+ "vendor": "Mylar3",
+ "kind": "app",
+ "category": "Media server",
+ "website": "https://github.com/mylar3/mylar3",
+ "implies": [
+  "python"
+ ],
+ "rules": [
+  {
+   "id": "mylar3:1",
+   "field": "meta:description",
+   "match": "^Mylar 'default' interface",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/mylar3@sha256:2aecfd36a677b596ff2ab41ffc508ee344ef04689828f1a385fcf2f9efe5ed71 (image build_version v0.11.0-ls284), plain GET on loopback: / redirects to /home, whose page has <meta name=\"description\" content=\"Mylar 'default' interface - made by Elmar Kouwenhoven\"> and <title>Mylar - Home</title>",
+   "examples": [
+    {
+     "value": "Mylar 'default' interface - made by Elmar Kouwenhoven"
+    }
+   ]
+  },
+  {
+   "id": "mylar3:2",
+   "field": "title",
+   "match": "^Mylar - ",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/mylar3@sha256:2aecfd36a677b596ff2ab41ffc508ee344ef04689828f1a385fcf2f9efe5ed71 (image build_version v0.11.0-ls284), plain GET on loopback: /home has <title>Mylar - Home</title>",
+   "examples": [
+    {
+     "value": "Mylar - Home"
+    }
+   ]
+  },
+  {
+   "id": "mylar3:3",
+   "field": "body",
+   "match": "Version: <em>[\\t\\n\\f\\r ]*v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "and": [
+    {
+     "field": "title",
+     "match": "^Mylar - "
+    }
+   ],
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/mylar3@sha256:2aecfd36a677b596ff2ab41ffc508ee344ef04689828f1a385fcf2f9efe5ed71 (image build_version v0.11.0-ls284), plain GET on loopback: the footer of /home shows Version: <em> v0.11.0",
+   "examples": [
+    {
+     "value": "Version: <em>\n                                    v0.11.0",
+     "version": "0.11.0"
+    }
+   ]
+  }
+ ]
+}

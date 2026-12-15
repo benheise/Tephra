@@ -21,7 +21,7 @@
    "id": "fortinac:1",
    "field": "title",
    "match": "\\bFortiNAC\\b",
-   "confidence": 90,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

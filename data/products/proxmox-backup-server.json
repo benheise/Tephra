@@ -20,7 +20,7 @@
    "id": "proxmox-backup-server:1",
    "field": "title",
    "match": "Proxmox Backup Server",
-   "confidence": 95,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

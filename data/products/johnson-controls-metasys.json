@@ -21,7 +21,7 @@
    "id": "johnson-controls-metasys:1",
    "field": "title",
    "match": "\\bMetasys\\b",
-   "confidence": 90,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

@@ -1,0 +1,52 @@
+{
+ "name": "neg-2026-12-15-podman-compat-version",
+ "source": "constructed for the 2026-12-15 adversarial review (not a capture): a /version body in the shape of Podman's Docker-compatible endpoint (containers/podman pkg/api/handlers/compat/version.go)",
+ "notes": "Podman answers Docker's /version with its own version; it is not Docker",
+ "options": {},
+ "http": {
+  "url": "http://host.example/",
+  "status": 404,
+  "headers": [
+   [
+    "Content-Type",
+    "text/plain"
+   ]
+  ],
+  "body": "Not Found"
+ },
+ "probes": {
+  "/version": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "Content-Type",
+     "application/json"
+    ]
+   ],
+   "body": "{\"Platform\":{\"Name\":\"linux/amd64/fedora-41\"},\"Components\":[{\"Name\":\"Podman Engine\",\"Version\":\"5.2.2\",\"Details\":{\"APIVersion\":\"5.2.2\"}},{\"Name\":\"Conmon\",\"Version\":\"conmon version 2.1.12\"}],\"Version\":\"5.2.2\",\"ApiVersion\":\"1.41\",\"MinAPIVersion\":\"1.24\",\"Os\":\"linux\",\"Arch\":\"amd64\"}\n"
+  }
+ },
+ "require": {},
+ "absent": [
+  "docker-engine-api"
+ ],
+ "extracted": {
+  "header:content-type": [
+   "text/plain"
+  ],
+  "path:/version.header:content-type": [
+   "application/json"
+  ],
+  "path:/version.status": [
+   "200"
+  ],
+  "status": [
+   "404"
+  ],
+  "url": [
+   "http://host.example/"
+  ]
+ },
+ "expect": []
+}

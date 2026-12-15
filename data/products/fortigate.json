@@ -61,7 +61,7 @@
    "id": "fortigate:5",
    "field": "title",
    "match": "\\bFortiGate\\b",
-   "confidence": 90,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],
@@ -75,7 +75,7 @@
    "id": "fortigate:6",
    "field": "body",
    "match": "/remote/login|/remote/logincheck|ftnt-fortinet",
-   "confidence": 85,
+   "confidence": 60,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
    "legacy": [

@@ -38,7 +38,7 @@
    "id": "qnap-qts:3",
    "field": "title",
    "match": "\\bQNAP\\b",
-   "confidence": 85,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

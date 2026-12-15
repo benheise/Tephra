@@ -59,7 +59,7 @@ Lists (`roles`, `cpe`, `implies`) are kept sorted. Two products should not share
 | `decode` | no | `base64`: the value is base64 text and the pattern runs on its decoding (section 7) |
 | `version` | no | version template (section 8). Default: `{v}` when the pattern has a group `v`; otherwise no version |
 | `version_only` | no | the rule never detects the product; it only gives a version to a product another rule detected or that is implied |
-| `confidence` | no | 1-100, default 85. Not on version-only rules |
+| `confidence` | no | 1-100, default 85. Not on version-only rules. One unanchored `title` or `body` pattern with no condition says a page mentions the product, not that it is the product: keep it at 70 or below unless the evidence shows the product's own markup, and at 60 or below when the rule's evidence is not recorded (lint) |
 | `roles` | no | roles this rule shows, added to the product's (the FortiGate rules on `/remote/login` add `vpn-portal`) |
 | `tags` | no | facts about the response: `default-page`, `default-cert` |
 | `probe` | for `path:` fields | the fixed path a sensor requests: `{"path", "when": "identify"\|"version", "follow_redirects": 0-3, "ports_hint": [...]}` |
@@ -212,7 +212,8 @@ For an observation and options (`include_unverified`, default false):
 6. Then, all against the same set: a product whose `requires` names a product not in the set is removed, and every
    product an `excludes` names is removed.
 7. Each remaining product gives one detection: `product`, `version`, `version_conflict`, `confidence`, `implied`,
-   `cpe` (each stem with the version, section 8), `roles` (the product's and its fired rules', sorted), `tags`
+   `cpe` (each stem with the version, section 8; without a version when `version_conflict` is set, because two
+   sources of the same rank disagree and a wrong version makes a wrong vulnerability match), `roles` (the product's and its fired rules', sorted), `tags`
    (sorted), `rules` (the IDs of every rule that contributed, sorted), and `evidence` (text, not compared across
    engines). Detections are sorted by product ID; lists are sorted by byte order.
 
@@ -226,7 +227,8 @@ characters, and only `A-Z a-z 0-9 + / - _ =`. `-` and `_` become `+` and `/`, tr
 
 - A template is literal text and `{group}` references, optionally `{group|int}` (leading zeros removed; `06` -> `6`,
   `00` -> `0`). A group that did not take part gives the empty string. The result is trimmed.
-- A version must match `^[0-9][0-9A-Za-z.+_~()-]{0,63}$` (parentheses for Cisco IOS releases such as `15.2(7)E8`).
+- Full stops at the end of a version are dropped (`9.0.1.` at the end of a sentence is `9.0.1`). A version must
+  then match `^[0-9][0-9A-Za-z.+_~()-]{0,63}$` (parentheses for Cisco IOS releases such as `15.2(7)E8`).
   Anything else is dropped; the detection stands without it.
 - A template without a reference is a version written into the rule (a favicon's `2.0+`).
 - Each hit has a rank: 3 for a version captured by a detection rule, 2 for one captured by a version-only rule,

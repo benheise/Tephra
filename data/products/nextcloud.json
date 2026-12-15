@@ -46,7 +46,7 @@
    "id": "nextcloud:4",
    "field": "title",
    "match": "\\bNextcloud\\b",
-   "confidence": 90,
+   "confidence": 60,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
    "legacy": [

@@ -1,0 +1,103 @@
+{
+ "name": "neg-2026-12-15-tomee-behind-apache",
+ "source": "constructed for the 2026-12-15 adversarial review (not a capture): a TomEE page served through Apache httpd",
+ "notes": "TomEE does not rule out the Apache httpd in front of it",
+ "options": {},
+ "http": {
+  "url": "http://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html"
+   ],
+   [
+    "Server",
+    "Apache/2.4.49 (Unix)"
+   ]
+  ],
+  "body": "<html><head><title>Apache Tomcat (TomEE)/10.1.44 (10.1.2)</title></head><body></body></html>"
+ },
+ "require": {
+  "apache-httpd": "2.4.49",
+  "tomee": "10.1.2"
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:server": [
+   "Apache/2.4.49 (Unix)"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Apache Tomcat (TomEE)/10.1.44 (10.1.2)"
+  ],
+  "url": [
+   "http://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "apache-httpd",
+   "version": "2.4.49",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "apache-httpd:1",
+    "apache-httpd:2"
+   ]
+  },
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "tomcat",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 60,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:apache:tomcat:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [
+    "default-page"
+   ],
+   "rules": [
+    "tomcat:4"
+   ]
+  },
+  {
+   "product": "tomee",
+   "version": "10.1.2",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:apache:tomee:10.1.2:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "tomee:2"
+   ]
+  }
+ ]
+}

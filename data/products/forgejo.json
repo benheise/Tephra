@@ -63,7 +63,7 @@
    "id": "forgejo:5",
    "field": "body",
    "match": "<html\\b[^>]{0,512}\\bdata-theme=\"forgejo-",
-   "confidence": 90,
+   "confidence": 60,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
    "examples": [

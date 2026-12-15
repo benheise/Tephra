@@ -1,0 +1,76 @@
+{
+ "name": "neg-2026-12-15-docker-distro-build",
+ "source": "constructed for the 2026-12-15 adversarial review (not a capture): a /version body in the shape of moby's VersionResponse as a distribution builds it, components first",
+ "notes": "the daemon's version is the Version before ApiVersion (20.10.24), not the first Version in the body (a component's) and not docker-init's 0.19.0; the packager's +dfsg1 is left out",
+ "options": {},
+ "http": {
+  "url": "http://host.example/",
+  "status": 404,
+  "headers": [
+   [
+    "Content-Type",
+    "text/plain"
+   ]
+  ],
+  "body": "404 page not found"
+ },
+ "probes": {
+  "/version": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "Content-Type",
+     "application/json"
+    ],
+    [
+     "Server",
+     "Docker/20.10.24+dfsg1 (linux)"
+    ]
+   ],
+   "body": "{\"Platform\":{\"Name\":\"\"},\"Components\":[{\"Name\":\"Engine\",\"Version\":\"20.10.24+dfsg1\",\"Details\":{\"ApiVersion\":\"1.41\"}},{\"Name\":\"containerd\",\"Version\":\"1.6.20~ds1\"},{\"Name\":\"runc\",\"Version\":\"1.1.5+ds1\"},{\"Name\":\"docker-init\",\"Version\":\"0.19.0\"}],\"Version\":\"20.10.24+dfsg1\",\"ApiVersion\":\"1.41\",\"MinAPIVersion\":\"1.12\",\"Os\":\"linux\",\"Arch\":\"amd64\"}\n"
+  }
+ },
+ "require": {
+  "docker-engine-api": "20.10.24"
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/plain"
+  ],
+  "path:/version.header:content-type": [
+   "application/json"
+  ],
+  "path:/version.header:server": [
+   "Docker/20.10.24+dfsg1 (linux)"
+  ],
+  "path:/version.status": [
+   "200"
+  ],
+  "status": [
+   "404"
+  ],
+  "url": [
+   "http://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "docker-engine-api",
+   "version": "20.10.24",
+   "version_conflict": false,
+   "confidence": 100,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:docker:docker:20.10.24:*:*:*:*:*:*:*"
+   ],
+   "roles": [
+    "mgmt"
+   ],
+   "tags": [],
+   "rules": [
+    "docker-engine-api:2"
+   ]
+  }
+ ]
+}

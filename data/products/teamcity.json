@@ -57,7 +57,7 @@
    "id": "teamcity:5",
    "field": "title",
    "match": "\\bTeamCity\\b",
-   "confidence": 85,
+   "confidence": 60,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
    "legacy": [

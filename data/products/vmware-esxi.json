@@ -36,7 +36,7 @@
    "id": "vmware-esxi:3",
    "field": "title",
    "match": "VMware ESXi",
-   "confidence": 95,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

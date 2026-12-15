@@ -86,24 +86,18 @@
   {
    "id": "grafana:7",
    "field": "path:/api/health.body",
-   "match": "\"version\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\"(?P<v>[0-9.]+)",
-   "and": [
-    {
-     "field": "path:/api/health.body",
-     "match": "\"database\""
-    }
-   ],
+   "match": "\"database\"[\\t\\n\\f\\r ]{0,8}:[\\t\\n\\f\\r ]{0,8}\"(?:ok|failing)\"[\\t\\n\\f\\r ]{0,8},[\\t\\n\\f\\r ]{0,8}\"version\"[\\t\\n\\f\\r ]{0,8}:[\\t\\n\\f\\r ]{0,8}\"(?P<v>[0-9]+(?:\\.[0-9]+)+)",
    "confidence": 100,
    "probe": {
     "path": "/api/health",
     "when": "identify"
    },
    "basis": "source",
-   "evidence": "github.com/grafana/grafana at d7c37f0bb063, pkg/api/http_server.go:801-821: type healthResponse struct { Database string `json:\"database\"`; Version string `json:\"version,omitempty\"` ... }; apiHealthHandler serves it at /api/health",
+   "evidence": "github.com/grafana/grafana at d7c37f0bb063, pkg/api/http_server.go:801-821: type healthResponse struct { Database string `json:\"database\"`; Version string `json:\"version,omitempty\"` ... }; apiHealthHandler serves it at /api/health; at e6d478b the same file (lines 803-858) sets Database to \"ok\" or \"failing\" and writes the struct with json.MarshalIndent, so \"version\" follows \"database\" directly (Version and Commit are left out when anonymous users may not see the version). A health endpoint of another product with a \"database\" and a \"version\" key is not Grafana's",
    "examples": [
     {
-     "value": "{\"database\":\"ok\",\"version\":\"12.3.0\",\"commit\":\"abc\"}",
-     "version": "12.3.0"
+     "value": "{\n  \"database\": \"ok\",\n  \"version\": \"12.3.1\",\n  \"commit\": \"0123abcd\"\n}",
+     "version": "12.3.1"
     }
    ],
    "legacy": [

@@ -33,11 +33,12 @@
   {
    "id": "docker-engine-api:2",
    "field": "path:/version.body",
-   "match": "\"Version\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\"(?P<v>[0-9.]+)\"",
+   "match": "\"Version\"[\\t\\n\\f\\r ]{0,8}:[\\t\\n\\f\\r ]{0,8}\"(?P<v>[0-9]+(?:\\.[0-9]+)+)[^\"]{0,40}\"[\\t\\n\\f\\r ]{0,8},[\\t\\n\\f\\r ]{0,8}\"ApiVersion\"",
    "and": [
     {
      "field": "path:/version.body",
-     "match": "\"ApiVersion\""
+     "match": "\"Name\"[\\t\\n\\f\\r ]{0,8}:[\\t\\n\\f\\r ]{0,8}\"Podman Engine\"",
+     "not": true
     }
    ],
    "confidence": 100,
@@ -49,11 +50,15 @@
     "when": "identify"
    },
    "basis": "lab",
-   "evidence": "Lab 2026-12-12: Docker Engine - Community 29.10.1 (the lab host daemon): GET /version answers {\"Platform\":{\"Name\":\"Docker Engine - Community\"},\"Version\":\"29.10.1\",\"ApiVersion\":\"1.57\",...}",
+   "evidence": "Lab 2026-12-12: Docker Engine - Community 29.10.1 (the lab host daemon): GET /version answers {\"Platform\":{\"Name\":\"Docker Engine - Community\"},\"Version\":\"29.10.1\",\"ApiVersion\":\"1.57\",...}. The daemon's version is the Version field directly before ApiVersion (moby/moby at 30f94a5, api/types/system/version_response.go:10-13: Version string; APIVersion string `json:\"ApiVersion\"`), while Components, each with a Version of its own (containerd, runc, docker-init), come before it in older releases and after it in this one, so the first \"Version\" in the body is not reliably the daemon's. A packager's suffix (+dfsg1, -ce) is left out of the version. Podman's Docker-compatible endpoint answers the same shape with a component named \"Podman Engine\" (containers/podman at 743e50d, pkg/api/handlers/compat/version.go:55) and is not Docker",
    "examples": [
     {
-     "value": "{\"Platform\":{\"Name\":\"Docker Engine - Community\"},\"Version\":\"29.10.1\",\"ApiVersion\":\"1.57\",\"MinAPIVersion\":\"1.40\"}",
-     "version": "29.10.1"
+     "value": "{\"Platform\":{\"Name\":\"Docker Engine - Community\"},\"Version\":\"29.10.2\",\"ApiVersion\":\"1.57\",\"MinAPIVersion\":\"1.44\"",
+     "version": "29.10.2"
+    },
+    {
+     "value": "{\"Components\":[{\"Name\":\"Engine\",\"Version\":\"20.10.24+dfsg1\"},{\"Name\":\"containerd\",\"Version\":\"1.6.20~ds1\"},{\"Name\":\"docker-init\",\"Version\":\"0.19.0\"}],\"Version\":\"20.10.24+dfsg1\",\"ApiVersion\":\"1.41\"",
+     "version": "20.10.24"
     }
    ],
    "legacy": [

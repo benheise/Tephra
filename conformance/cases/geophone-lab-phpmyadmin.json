@@ -236,8 +236,7 @@
    "confidence": 95,
    "implied": false,
    "cpe": [
-    "cpe:2.3:a:apache:http_server:2.4.71:*:*:*:*:*:*:*",
-    "cpe:2.3:a:oracle:http_server:2.4.71:*:*:*:*:*:*:*"
+    "cpe:2.3:a:apache:http_server:2.4.71:*:*:*:*:*:*:*"
    ],
    "roles": [],
    "tags": [],
@@ -339,7 +338,7 @@
    "product": "phpmyadmin",
    "version": "5.2.3",
    "version_conflict": false,
-   "confidence": 95,
+   "confidence": 85,
    "implied": false,
    "cpe": [
     "cpe:2.3:a:phpmyadmin:phpmyadmin:5.2.3:*:*:*:*:*:*:*"

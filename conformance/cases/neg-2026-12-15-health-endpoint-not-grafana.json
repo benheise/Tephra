@@ -1,0 +1,52 @@
+{
+ "name": "neg-2026-12-15-health-endpoint-not-grafana",
+ "source": "constructed for the 2026-12-15 adversarial review (not a capture): a generic /api/health answer of another application",
+ "notes": "a health endpoint with a database and a version key is not Grafana's unless it has Grafana's values and order",
+ "options": {},
+ "http": {
+  "url": "http://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/plain"
+   ]
+  ],
+  "body": "ok"
+ },
+ "probes": {
+  "/api/health": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "Content-Type",
+     "application/json"
+    ]
+   ],
+   "body": "{\"status\":\"healthy\",\"database\":\"up\",\"version\":\"3.2.1\"}"
+  }
+ },
+ "require": {},
+ "absent": [
+  "grafana"
+ ],
+ "extracted": {
+  "header:content-type": [
+   "text/plain"
+  ],
+  "path:/api/health.header:content-type": [
+   "application/json"
+  ],
+  "path:/api/health.status": [
+   "200"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "http://host.example/"
+  ]
+ },
+ "expect": []
+}

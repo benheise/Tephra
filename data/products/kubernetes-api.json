@@ -24,7 +24,7 @@
    "id": "kubernetes-api:1",
    "field": "body",
    "match": "\"kind\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\"Status\"(?s:.){0,300}\"apiVersion\"|system:anonymous",
-   "confidence": 90,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

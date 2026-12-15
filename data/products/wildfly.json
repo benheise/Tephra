@@ -5,7 +5,6 @@
  "kind": "app",
  "category": "Application server",
  "cpe": [
-  "cpe:2.3:a:redhat:jboss_enterprise_application_platform",
   "cpe:2.3:a:redhat:wildfly"
  ],
  "website": "https://www.wildfly.org/",

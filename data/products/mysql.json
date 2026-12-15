@@ -25,11 +25,16 @@
      "field": "banner.mysql",
      "match": "MariaDB",
      "not": true
+    },
+    {
+     "field": "banner.mysql",
+     "match": "-TiDB-",
+     "not": true
     }
    ],
    "confidence": 85,
    "basis": "lab",
-   "evidence": "Lab 2026-12-12: mysql:8.4 (mysql@sha256:32e5836cf9530d670b55a27114f647c7d6bca27efacb87b47f83b41e7362c378): the protocol-10 handshake on port 3306 carries the server version string 8.4.13",
+   "evidence": "Lab 2026-12-12: mysql:8.4 (mysql@sha256:32e5836cf9530d670b55a27114f647c7d6bca27efacb87b47f83b41e7362c378): the protocol-10 handshake on port 3306 carries the server version string 8.4.13. Not TiDB: its handshake states a MySQL compatibility version, then its own (pingcap/tidb at 4819097, pkg/parser/mysql/const.go:30-59: ServerVersion = \"8.0.11\" + \"-TiDB-\" + the TiDB release), and MySQL's advisories for 8.0.11 do not apply to it",
    "examples": [
     {
      "value": "8.4.13",

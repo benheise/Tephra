@@ -52,7 +52,7 @@
    "id": "jira:3",
    "field": "title",
    "match": "\\b(?:JIRA|Jira)\\b",
-   "confidence": 75,
+   "confidence": 60,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
    "legacy": [
@@ -63,7 +63,7 @@
    "id": "jira:4",
    "field": "body",
    "match": "data-name=\"jira\" data-version=\"(?P<v>[0-9.]+)\"",
-   "confidence": 95,
+   "confidence": 60,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
    "legacy": [

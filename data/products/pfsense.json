@@ -45,7 +45,7 @@
    "id": "pfsense:3",
    "field": "title",
    "match": "\\bpfSense\\b",
-   "confidence": 95,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

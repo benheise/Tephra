@@ -468,6 +468,10 @@
    "checked": "2026-12-15",
    "names": 26
   },
+  "cpe:2.3:a:citrix:xenserver": {
+   "checked": "2026-12-15",
+   "names": 26
+  },
   "cpe:2.3:a:ckeditor:ckeditor": {
    "checked": "2026-12-15",
    "names": 140
@@ -1784,13 +1788,6 @@
     "cpe:2.3:a:owncloud:owncloud_server"
    ]
   },
-  "cpe:2.3:a:owncloud:owncloud_client": {
-   "checked": "2026-12-15",
-   "names": 173,
-   "deprecated_by": [
-    "cpe:2.3:a:owncloud:owncloud_desktop_client"
-   ]
-  },
   "cpe:2.3:a:owncloud:owncloud_server": {
    "checked": "2026-12-15",
    "names": 518
@@ -2804,14 +2801,6 @@
    "names": 6572,
    "deprecated_by": [
     "cpe:2.3:o:mcafee:endpoint_security_for_linux_threat_prevention"
-   ]
-  },
-  "cpe:2.3:o:mcafee:endpoint_security_for_linux_threat_prevention": {
-   "checked": "2026-12-15",
-   "names": 21,
-   "deprecated": true,
-   "deprecated_by": [
-    "cpe:2.3:a:mcafee:endpoint_security_for_linux_threat_prevention"
    ]
   },
   "cpe:2.3:o:mikrotik:routeros": {

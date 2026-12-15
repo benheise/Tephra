@@ -101,7 +101,7 @@
    "product": "java",
    "version": "",
    "version_conflict": false,
-   "confidence": 90,
+   "confidence": 85,
    "implied": true,
    "cpe": [],
    "roles": [],
@@ -112,7 +112,7 @@
    "product": "keycloak",
    "version": "",
    "version_conflict": false,
-   "confidence": 90,
+   "confidence": 85,
    "implied": false,
    "cpe": [
     "cpe:2.3:a:redhat:keycloak:*:*:*:*:*:*:*:*"

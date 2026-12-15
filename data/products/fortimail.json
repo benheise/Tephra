@@ -21,7 +21,7 @@
    "id": "fortimail:1",
    "field": "title",
    "match": "\\bFortiMail\\b",
-   "confidence": 90,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

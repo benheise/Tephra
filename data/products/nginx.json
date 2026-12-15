@@ -59,7 +59,7 @@
    "id": "nginx:4",
    "field": "body",
    "match": "<center>nginx/(?P<v>[0-9.]+)</center>",
-   "confidence": 95,
+   "confidence": 60,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
    "examples": [

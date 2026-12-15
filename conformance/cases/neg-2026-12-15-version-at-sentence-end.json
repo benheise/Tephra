@@ -1,0 +1,60 @@
+{
+ "name": "neg-2026-12-15-version-at-sentence-end",
+ "source": "constructed for the 2026-12-15 adversarial review (not a capture): a page that names a version at the end of a sentence",
+ "notes": "a version's trailing full stop is not part of it",
+ "options": {},
+ "http": {
+  "url": "http://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html"
+   ]
+  ],
+  "body": "<html><body><h3>Apache Tomcat/9.0.1.</h3></body></html>"
+ },
+ "require": {
+  "tomcat": "9.0.1"
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "http://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "tomcat",
+   "version": "9.0.1",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:apache:tomcat:9.0.1:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "tomcat:2",
+    "tomcat:5"
+   ]
+  }
+ ]
+}

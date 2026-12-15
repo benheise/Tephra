@@ -16,7 +16,7 @@
    "id": "ad-cs-web-enrollment:1",
    "field": "title",
    "match": "Microsoft Active Directory Certificate Services",
-   "confidence": 100,
+   "confidence": 60,
    "roles": [
     "pki-enrollment"
    ],

@@ -16,7 +16,7 @@
    "id": "foreman-red-hat-satellite:1",
    "field": "title",
    "match": "^Foreman$|Red Hat Satellite",
-   "confidence": 85,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

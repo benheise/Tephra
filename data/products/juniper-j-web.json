@@ -25,7 +25,7 @@
    "id": "juniper-j-web:1",
    "field": "title",
    "match": "J-Web|Juniper Networks Web Management",
-   "confidence": 90,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

@@ -39,7 +39,7 @@
    "id": "pgadmin:3",
    "field": "title",
    "match": "pgAdmin",
-   "confidence": 90,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

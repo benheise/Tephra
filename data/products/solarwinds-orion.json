@@ -39,7 +39,7 @@
    "id": "solarwinds-orion:3",
    "field": "title",
    "match": "SolarWinds Orion|Orion Platform",
-   "confidence": 95,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

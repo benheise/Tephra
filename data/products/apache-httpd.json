@@ -5,8 +5,7 @@
  "kind": "app",
  "category": "Web server",
  "cpe": [
-  "cpe:2.3:a:apache:http_server",
-  "cpe:2.3:a:oracle:http_server"
+  "cpe:2.3:a:apache:http_server"
  ],
  "website": "https://httpd.apache.org/",
  "eol": "apache-http-server",
@@ -67,7 +66,7 @@
    "id": "apache-httpd:3",
    "field": "title",
    "match": "^Apache2 (?:Ubuntu|Debian) Default Page",
-   "confidence": 90,
+   "confidence": 60,
    "tags": [
     "default-page"
    ],
@@ -81,7 +80,7 @@
    "id": "apache-httpd:4",
    "field": "title",
    "match": "^(?:Test Page for the (?:Apache )?HTTP Server|HTTP Server Test Page)",
-   "confidence": 85,
+   "confidence": 60,
    "tags": [
     "default-page"
    ],
@@ -95,7 +94,7 @@
    "id": "apache-httpd:5",
    "field": "body",
    "match": "<address>Apache/(?P<v>[0-9]+(?:\\.[0-9]+){0,5})[^<0-9][^<]{0,200}Server at",
-   "confidence": 95,
+   "confidence": 60,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
    "legacy": [

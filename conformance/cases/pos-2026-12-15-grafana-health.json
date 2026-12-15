@@ -1,0 +1,69 @@
+{
+ "name": "pos-2026-12-15-grafana-health",
+ "source": "constructed for the 2026-12-15 adversarial review (not a capture): an /api/health answer as grafana/grafana pkg/api/http_server.go writes it (healthResponse, json.MarshalIndent)",
+ "notes": "the counterpart of the negative case: Grafana's own shape is read, with its version",
+ "options": {},
+ "http": {
+  "url": "http://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/plain"
+   ]
+  ],
+  "body": "ok"
+ },
+ "probes": {
+  "/api/health": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "Content-Type",
+     "application/json"
+    ]
+   ],
+   "body": "{\n  \"database\": \"ok\",\n  \"version\": \"12.3.1\",\n  \"commit\": \"0123abcd4567\"\n}"
+  }
+ },
+ "require": {
+  "grafana": "12.3.1"
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/plain"
+  ],
+  "path:/api/health.header:content-type": [
+   "application/json"
+  ],
+  "path:/api/health.status": [
+   "200"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "http://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "grafana",
+   "version": "12.3.1",
+   "version_conflict": false,
+   "confidence": 100,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:grafana:grafana:12.3.1:*:*:*:*:*:*:*"
+   ],
+   "roles": [
+    "monitoring"
+   ],
+   "tags": [],
+   "rules": [
+    "grafana:7"
+   ]
+  }
+ ]
+}

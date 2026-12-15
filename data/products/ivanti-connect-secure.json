@@ -50,7 +50,7 @@
    "id": "ivanti-connect-secure:4",
    "field": "title",
    "match": "Pulse Connect Secure|Ivanti Connect Secure|Pulse Secure",
-   "confidence": 95,
+   "confidence": 60,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
    "legacy": [
@@ -61,7 +61,7 @@
    "id": "ivanti-connect-secure:5",
    "field": "body",
    "match": "/dana-na/",
-   "confidence": 90,
+   "confidence": 60,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
    "legacy": [

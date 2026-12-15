@@ -12,9 +12,6 @@
   "java",
   "tomcat"
  ],
- "excludes": [
-  "apache-httpd"
- ],
  "rules": [
   {
    "id": "tomee:1",

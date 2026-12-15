@@ -9,7 +9,8 @@
  ],
  "appliance": true,
  "cpe": [
-  "cpe:2.3:a:ui:unifi"
+  "cpe:2.3:a:ui:unifi",
+  "cpe:2.3:a:ui:unifi_network_application"
  ],
  "legacy": {
   "hinterland": [
@@ -21,7 +22,7 @@
    "id": "ubiquiti-unifi:1",
    "field": "title",
    "match": "UniFi Network|UniFi OS|^UniFi",
-   "confidence": 90,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

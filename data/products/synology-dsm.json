@@ -31,7 +31,7 @@
    "id": "synology-dsm:2",
    "field": "title",
    "match": "\\bSynology\\b|DiskStation",
-   "confidence": 85,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

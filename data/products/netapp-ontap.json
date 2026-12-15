@@ -21,7 +21,7 @@
    "id": "netapp-ontap:1",
    "field": "title",
    "match": "NetApp|ONTAP System Manager|OnCommand System Manager",
-   "confidence": 85,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

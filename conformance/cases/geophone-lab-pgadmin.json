@@ -145,7 +145,7 @@
    "product": "pgadmin",
    "version": "9.20",
    "version_conflict": false,
-   "confidence": 90,
+   "confidence": 85,
    "implied": false,
    "cpe": [
     "cpe:2.3:a:pgadmin:pgadmin_4:9.20:*:*:*:*:*:*:*"

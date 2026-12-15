@@ -16,7 +16,7 @@
    "id": "nutanix-prism:1",
    "field": "title",
    "match": "\\bNutanix\\b",
-   "confidence": 85,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

@@ -60,7 +60,7 @@
    "id": "adminer:5",
    "field": "title",
    "match": "\\bAdminer\\b",
-   "confidence": 90,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

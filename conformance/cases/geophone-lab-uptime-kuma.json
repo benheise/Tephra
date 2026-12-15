@@ -73,7 +73,7 @@
    "product": "uptime-kuma",
    "version": "",
    "version_conflict": false,
-   "confidence": 90,
+   "confidence": 85,
    "implied": false,
    "cpe": [
     "cpe:2.3:a:uptime-kuma_project:uptime-kuma:*:*:*:*:*:*:*:*",

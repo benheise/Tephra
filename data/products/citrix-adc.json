@@ -95,7 +95,7 @@
    "id": "citrix-adc:8",
    "field": "title",
    "match": "Citrix Gateway|NetScaler Gateway|NetScaler AAA|Citrix ADC",
-   "confidence": 90,
+   "confidence": 60,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
    "legacy": [
@@ -106,7 +106,7 @@
    "id": "citrix-adc:9",
    "field": "body",
    "match": "/vpn/index\\.html|/logon/LogonPoint/",
-   "confidence": 85,
+   "confidence": 60,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
    "legacy": [

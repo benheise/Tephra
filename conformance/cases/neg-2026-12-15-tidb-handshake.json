@@ -1,0 +1,17 @@
+{
+ "name": "neg-2026-12-15-tidb-handshake",
+ "source": "constructed for the 2026-12-15 adversarial review (not a capture): a MySQL-protocol handshake version as pingcap/tidb builds it (ServerVersion)",
+ "notes": "TiDB states MySQL's protocol version, then its own: it is not MySQL 8.0.11",
+ "options": {},
+ "port": 4000,
+ "observation": {
+  "banner.mysql": [
+   "8.0.11-TiDB-v7.5.1"
+  ]
+ },
+ "require": {},
+ "absent": [
+  "mysql"
+ ],
+ "expect": []
+}

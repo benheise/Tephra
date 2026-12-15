@@ -137,7 +137,7 @@
    "product": "tomcat",
    "version": "9.0.125",
    "version_conflict": false,
-   "confidence": 95,
+   "confidence": 85,
    "implied": false,
    "cpe": [
     "cpe:2.3:a:apache:tomcat:9.0.125:*:*:*:*:*:*:*"

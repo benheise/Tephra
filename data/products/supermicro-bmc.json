@@ -18,7 +18,7 @@
    "id": "supermicro-bmc:1",
    "field": "title",
    "match": "Supermicro",
-   "confidence": 80,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

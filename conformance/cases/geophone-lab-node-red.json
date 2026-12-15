@@ -73,7 +73,7 @@
    "product": "node-red",
    "version": "",
    "version_conflict": false,
-   "confidence": 90,
+   "confidence": 85,
    "implied": false,
    "cpe": [
     "cpe:2.3:a:nodered:node-red:*:*:*:*:*:*:*:*"
@@ -92,7 +92,7 @@
    "product": "nodejs",
    "version": "",
    "version_conflict": false,
-   "confidence": 90,
+   "confidence": 85,
    "implied": true,
    "cpe": [
     "cpe:2.3:a:nodejs:node.js:*:*:*:*:*:*:*:*"

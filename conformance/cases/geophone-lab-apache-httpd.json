@@ -52,8 +52,7 @@
    "confidence": 95,
    "implied": false,
    "cpe": [
-    "cpe:2.3:a:apache:http_server:2.4.72:*:*:*:*:*:*:*",
-    "cpe:2.3:a:oracle:http_server:2.4.72:*:*:*:*:*:*:*"
+    "cpe:2.3:a:apache:http_server:2.4.72:*:*:*:*:*:*:*"
    ],
    "roles": [],
    "tags": [],

@@ -113,7 +113,7 @@ and a vendoring path with a checksum check. What the seed is and is not:
   without evidence or from docs now have lab evidence.
 - **Library now:** 1,144 products, 2,144 rules (2,290 built), 689 CPEs, all in the NVD dictionary. Basis: 563 `lab`,
   249 `source`, 198 `npm`, 713 `docs`, 44 `observed`, 377 `unrecorded`. Every overlap finding on the new rules was
-  confirmed (`docs/reports/overlap-review-*-2026-12-13.md`).
+  confirmed (`docs/reports/overlap-review-*.md`; 495 allowances).
 - **Gaps:** 7 products have no detection rule of their own (`tephra stats` lists them). Node.js and Spring Framework
   are only ever implied. Cisco IMC, Cisco ISE, Dell PowerEdge, Konica Minolta MFPs and Polycom phones have no
   primary evidence we can get (no image, source or vendor document showing a response). 419 products have no vendor

@@ -1,0 +1,68 @@
+{
+ "name": "lab-2026-12-15-off1-kapacitor",
+ "source": "Tephra lab 2026-12-15 (off1): mirror.gcr.io/library/kapacitor@sha256:058826592fef490b7f998fa371f42958495e2c68e700c362cebb405d646352b3, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27003/",
+  "status": 404,
+  "headers": [
+   [
+    "Content-Encoding",
+    "gzip"
+   ],
+   [
+    "Content-Type",
+    "application/json; charset=utf-8"
+   ],
+   [
+    "Request-Id",
+    "f0371e02-f849-11f1-8052-8a69ba2d21c4"
+   ],
+   [
+    "X-Kapacitor-Version",
+    "1.8.9"
+   ]
+  ],
+  "body": "{\n    \"error\": \"Not Found\",\n    \"message\": \"Not Found\"\n}"
+ },
+ "require": {
+  "kapacitor": "1.8.9"
+ },
+ "extracted": {
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-type": [
+   "application/json; charset=utf-8"
+  ],
+  "header:request-id": [
+   "f0371e02-f849-11f1-8052-8a69ba2d21c4"
+  ],
+  "header:x-kapacitor-version": [
+   "1.8.9"
+  ],
+  "status": [
+   "404"
+  ],
+  "url": [
+   "http://127.0.0.1:27003/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "kapacitor",
+   "version": "1.8.9",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [
+    "monitoring"
+   ],
+   "tags": [],
+   "rules": [
+    "kapacitor:1"
+   ]
+  }
+ ]
+}

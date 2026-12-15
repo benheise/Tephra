@@ -1,0 +1,25 @@
+{
+ "id": "eggdrop",
+ "name": "Eggdrop",
+ "vendor": "Eggheads Development Team",
+ "kind": "app",
+ "category": "Unclassified",
+ "website": "https://www.eggheads.org/",
+ "notes": "An IRC bot. Its telnet party line (3333 in the image) greets with the bot's name and Eggdrop's version. NVD's eggheads CPEs are for the Docker image, not Eggdrop.",
+ "rules": [
+  {
+   "id": "eggdrop:1",
+   "field": "banner",
+   "match": "\\(Eggdrop v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\(C\\) 1997 Robey Pointer",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O1): mirror.gcr.io/library/eggdrop@sha256:36b28efa056a7b8377e1af9a8306b1dc2072f8bf66dcc6f512582ded6d8e59e5 (Eggdrop 1.10.2) run with NICK=LabBot and SERVER=127.0.0.1 (no IRC network contacted), connected to the port and read what the server sent first, nothing written: the telnet party line on port 3333 sends a Telnet option (IAC WILL STATUS), then LabBot  (Eggdrop v1.10.2 (C) 1997 Robey Pointer (C) 1999-2025 Eggheads Development Team) and Please enter your handle.",
+   "examples": [
+    {
+     "value": "...\n\n\n\nLabBot  (Eggdrop v1.10.2 (C) 1997 Robey Pointer (C) 1999-2025 Eggheads Development Team)\n\n\n\nPlease enter your handle.\n\n",
+     "version": "1.10.2"
+    }
+   ]
+  }
+ ]
+}

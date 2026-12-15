@@ -57,6 +57,19 @@
      "value": "<html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
     }
    ]
+  },
+  {
+   "id": "haproxy:4",
+   "field": "body",
+   "match": "^<html><body><h1>503 Service Unavailable</h1>\\nNo server is available to handle this request\\.",
+   "confidence": 80,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O1): mirror.gcr.io/library/haproxy@sha256:963e56e93ee970ee2d1c88fe32664d274259e3b21ade20c3a87f98a30f410290 (HAProxy 3.5.0) run with a minimal lab haproxy.cfg (a stats frontend, and a frontend whose backend server is down), plain GET on loopback: a frontend (port 8080) whose only server is down answers / with HAProxy's built-in 503 page, <html><body><h1>503 Service Unavailable</h1> No server is available to handle this request.",
+   "examples": [
+    {
+     "value": "<html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>"
+    }
+   ]
   }
  ]
 }

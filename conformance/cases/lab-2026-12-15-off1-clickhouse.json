@@ -1,0 +1,78 @@
+{
+ "name": "lab-2026-12-15-off1-clickhouse",
+ "source": "Tephra lab 2026-12-15 (off1): mirror.gcr.io/library/clickhouse@sha256:12ea7595c47438b3c01e7171d1c06d413d6b676c31ea0d5adbf2425d668fc217, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27001/",
+  "status": 200,
+  "headers": [
+   [
+    "X-ClickHouse-Summary",
+    "{\"read_rows\":\"0\",\"read_bytes\":\"0\",\"written_rows\":\"0\",\"written_bytes\":\"0\",\"total_rows_to_read\":\"0\",\"result_rows\":\"0\",\"result_bytes\":\"0\",\"elapsed_ns\":\"83622\",\"memory_usage\":\"0\"}"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=UTF-8"
+   ],
+   [
+    "Vary",
+    "Accept-Encoding"
+   ],
+   [
+    "Content-Encoding",
+    "zstd"
+   ],
+   [
+    "X-ClickHouse-Exception-Tag",
+    "mukylmuuftuogmpt"
+   ]
+  ],
+  "body": "Ok.\n"
+ },
+ "require": {
+  "clickhouse": ""
+ },
+ "extracted": {
+  "header:content-encoding": [
+   "zstd"
+  ],
+  "header:content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "header:vary": [
+   "Accept-Encoding"
+  ],
+  "header:x-clickhouse-exception-tag": [
+   "mukylmuuftuogmpt"
+  ],
+  "header:x-clickhouse-summary": [
+   "{\"read_rows\":\"0\",\"read_bytes\":\"0\",\"written_rows\":\"0\",\"written_bytes\":\"0\",\"total_rows_to_read\":\"0\",\"result_rows\":\"0\",\"result_bytes\":\"0\",\"elapsed_ns\":\"83622\",\"memory_usage\":\"0\"}"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "http://127.0.0.1:27001/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "clickhouse",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:clickhouse:clickhouse:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:yandex:clickhouse:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [
+    "data-store"
+   ],
+   "tags": [],
+   "rules": [
+    "clickhouse:1"
+   ]
+  }
+ ]
+}

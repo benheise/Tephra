@@ -1,0 +1,105 @@
+{
+ "name": "lab-2026-12-15-off1-flink",
+ "source": "Tephra lab 2026-12-15 (off1): mirror.gcr.io/library/flink@sha256:e8682efa4e1a27bc5ede22867656d7837c364b08d52fc89962ce92892c7b181a, plain GET of / on loopback; probe GET /config; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27002/",
+  "status": 200,
+  "headers": [
+   [
+    "content-type",
+    "text/html"
+   ],
+   [
+    "cache-control",
+    "private, max-age=300"
+   ]
+  ],
+  "body": "<!--\n  ~ Licensed to the Apache Software Foundation (ASF) under one\n  ~ or more contributor license agreements.  See the NOTICE file\n  ~ distributed with this work for additional information\n  ~ regarding copyright ownership.  The ASF licenses this file\n  ~ to you under the Apache License, Version 2.0 (the\n  ~ \"License\"); you may not use this file except in compliance\n  ~ with the License.  You may obtain a copy of the License at\n  ~\n  ~     http://www.apache.org/licenses/LICENSE-2.0\n  ~\n  ~ Unless required by applicable law or agreed to in writing, software\n  ~ distributed under the License is distributed on an \"AS IS\" BASIS,\n  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n  ~ See the License for the specific language governing permissions and\n  ~ limitations under the License.\n  -->\n\n<!DOCTYPE html>\n<html lang=\"en\" data-beasties-container>\n  <head>\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <title>Apache Flink Web Dashboard</title>\n    <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"assets/favicon/apple-touch-icon.png\">\n    <link rel=\"icon\" type=\"image/png\" href=\"assets/favicon/favicon-32x32.png\" sizes=\"32x32\">\n    <link rel=\"icon\" type=\"image/png\" href=\"assets/favicon/favicon-16x16.png\" sizes=\"16x16\">\n    <link rel=\"manifest\" href=\"assets/favicon/manifest.json\">\n    <link rel=\"mask-icon\" href=\"assets/favicon/safari-pinned-tab.svg\" color=\"#aa1919\">\n    <link rel=\"shortcut icon\" href=\"assets/favicon/favicon.ico\">\n    <meta name=\"msapplication-config\" content=\"assets/favicon/browserconfig.xml\">\n    <meta name=\"theme-color\" content=\"#ffffff\">\n    <base href=\"./\">\n  <style>html,body{width:100%;height:100%}*,*:before,*:after{box-sizing:border-box}html{font-family:sans-serif;line-height:1.15;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;-ms-overflow-style:scrollbar;-webkit-tap-highlight-color:rgba(0,0,0,0)}body{margin:0;color:#000000d9;font-size:14px;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",Segoe UI Symbol,\"Noto Color Emoji\";font-variant:tabular-nums;line-height:1.5715;background-color:#fff;font-feature-settings:\"tnum\"}html{--antd-wave-shadow-color:#1890ff;--scroll-bar:0}*{box-sizing:border-box;margin:0;padding:0;outline:none}</style><link rel=\"stylesheet\" href=\"styles.25112ea718f4efbe.css\" media=\"print\" onload=\"this.media='all'\"><noscript><link rel=\"stylesheet\" href=\"styles.25112ea718f4efbe.css\"></noscript></head>\n  <body>\n    <flink-root></flink-root>\n  <script src=\"runtime.4566396745ff82fc.js\" type=\"module\"></script><script src=\"polyfills.1949c25680eb0bb2.js\" type=\"module\"></script><script src=\"main.a877f62051d76ab2.js\" type=\"module\"></script></body>\n</html>\n"
+ },
+ "probes": {
+  "/config": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "content-type",
+     "application/json; charset=UTF-8"
+    ],
+    [
+     "access-control-allow-origin",
+     "*"
+    ]
+   ],
+   "body": "{\"refresh-interval\":3000,\"timezone-name\":\"Coordinated Universal Time\",\"timezone-offset\":0,\"flink-version\":\"2.3.1\",\"flink-revision\":\"ae887b4 @ 2026-11-26T08:29:51+01:00\",\"features\":{\"web-submit\":true,\"web-cancel\":true,\"web-rescale\":false,\"web-history\":false}}"
+  }
+ },
+ "require": {
+  "apache-flink": "2.3.1"
+ },
+ "extracted": {
+  "header:cache-control": [
+   "private, max-age=300"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "link": [
+   "styles.25112ea718f4efbe.css",
+   "styles.25112ea718f4efbe.css"
+  ],
+  "meta:msapplication-config": [
+   "assets/favicon/browserconfig.xml"
+  ],
+  "meta:theme-color": [
+   "#ffffff"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1"
+  ],
+  "meta:x-ua-compatible": [
+   "IE=edge"
+  ],
+  "path:/config.header:access-control-allow-origin": [
+   "*"
+  ],
+  "path:/config.header:content-type": [
+   "application/json; charset=UTF-8"
+  ],
+  "path:/config.status": [
+   "200"
+  ],
+  "script": [
+   "runtime.4566396745ff82fc.js",
+   "polyfills.1949c25680eb0bb2.js",
+   "main.a877f62051d76ab2.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Apache Flink Web Dashboard"
+  ],
+  "url": [
+   "http://127.0.0.1:27002/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "apache-flink",
+   "version": "2.3.1",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:apache:flink:2.3.1:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "apache-flink:1",
+    "apache-flink:2"
+   ]
+  }
+ ]
+}

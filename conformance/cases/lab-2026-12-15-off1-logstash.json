@@ -1,0 +1,68 @@
+{
+ "name": "lab-2026-12-15-off1-logstash",
+ "source": "Tephra lab 2026-12-15 (off1): mirror.gcr.io/library/logstash@sha256:60be486d4cf722a63a5051694ac5e6c81a20f60eb9b7266e525cfbbba48cb0ba, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27004/",
+  "status": 200,
+  "headers": [
+   [
+    "content-type",
+    "application/json"
+   ],
+   [
+    "x-content-type-options",
+    "nosniff"
+   ]
+  ],
+  "body": "{\"host\":\"8b66f10177d4\",\"version\":\"9.5.7\",\"http_address\":\"0.0.0.0:9600\",\"id\":\"514918df-3377-4592-93ca-2eb9a5b269d9\",\"name\":\"8b66f10177d4\",\"ephemeral_id\":\"b006abe2-8da5-4e54-b7be-4fe961ed1324\",\"snapshot\":false,\"status\":\"green\",\"pipeline\":{\"workers\":2,\"batch_size\":125,\"batch_delay\":50},\"build_date\":\"2026-11-18T21:34:35+00:00\",\"build_sha\":\"569076168f1c79674face65ab2fecf296250fe0d\",\"build_snapshot\":false}"
+ },
+ "require": {
+  "logstash": "9.5.7"
+ },
+ "extracted": {
+  "header:content-type": [
+   "application/json"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "http://127.0.0.1:27004/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "logstash",
+   "version": "9.5.7",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:elastic:logstash:9.5.7:*:*:*:*:*:*:*",
+    "cpe:2.3:a:elasticsearch:logstash:9.5.7:*:*:*:*:*:*:*"
+   ],
+   "roles": [
+    "monitoring"
+   ],
+   "tags": [],
+   "rules": [
+    "logstash:1"
+   ]
+  }
+ ]
+}

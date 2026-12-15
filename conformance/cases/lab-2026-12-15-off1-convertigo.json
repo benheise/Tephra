@@ -1,0 +1,124 @@
+{
+ "name": "lab-2026-12-15-off1-convertigo",
+ "source": "Tephra lab 2026-12-15 (off1): convertigo@sha256:a6c79541e477b267b28f37d5dce56fdd0b9388141a277a2bdb3996a06b42ffe7, plain GET of / on loopback; probe GET /convertigo/api; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27006/",
+  "status": 200,
+  "headers": [
+   [
+    "Accept-Ranges",
+    "bytes"
+   ],
+   [
+    "Content-Type",
+    "text/html"
+   ]
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html>\n<html>\n  <head>\n    <meta http-equiv=\"content-type\" content=\"text/html; charset=UTF-8\" />\n    <meta http-equiv=\"refresh\" content=\"0; url=/convertigo/index.html\" />\n    <title>Redirection</title>\n    <meta name=\"robots\" content=\"noindex,follow\" />\n  </head>\n  <body>\n    <p><a href=\"/convertigo/index.html\">Redirection</a></p>\n  </body>\n</html>"
+ },
+ "probes": {
+  "/convertigo/api": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "X-Content-Type-Options",
+     "nosniff"
+    ],
+    [
+     "Referrer-Policy",
+     "strict-origin-when-cross-origin"
+    ],
+    [
+     "Set-Cookie",
+     "JSESSIONID=redacted; Path=/; HttpOnly"
+    ],
+    [
+     "Content-Type",
+     "application/json;charset=UTF-8"
+    ]
+   ],
+   "body": "{\n  \"swagger\" : \"2.0\",\n  \"info\" : {\n    \"description\" : \"Find here all deployed projects\",\n    \"version\" : \"8.4.8\",\n    \"title\" : \"Convertigo OAS2 REST API\",\n    \"contact\" : { }\n  },\n  \"host\" : \"127.0.0.1:27006\",\n  \"basePath\" : \"/convertigo/api\",\n  \"tags\" : [ ],\n  \"schemes\" : [ \"http\" ],\n  \"consumes\" : [ \"multipart/form-data\", \"application/x-www-form-urlencoded\", \"application/json\", \"application/xml\" ],\n  \"produces\" : [ \"application/json\", \"application/xml\" ],\n  \"paths\" : { },\n  \"definitions\" : { }\n}"
+  }
+ },
+ "require": {
+  "convertigo": "8.4.8"
+ },
+ "extracted": {
+  "header:accept-ranges": [
+   "bytes"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "meta:content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "meta:refresh": [
+   "0; url=/convertigo/index.html"
+  ],
+  "meta:robots": [
+   "noindex,follow"
+  ],
+  "path:/convertigo/api.cookie": [
+   "JSESSIONID"
+  ],
+  "path:/convertigo/api.cookie:jsessionid": [
+   "redacted"
+  ],
+  "path:/convertigo/api.header:content-type": [
+   "application/json;charset=UTF-8"
+  ],
+  "path:/convertigo/api.header:referrer-policy": [
+   "strict-origin-when-cross-origin"
+  ],
+  "path:/convertigo/api.header:set-cookie": [
+   "JSESSIONID=redacted; Path=/; HttpOnly"
+  ],
+  "path:/convertigo/api.header:x-content-type-options": [
+   "nosniff"
+  ],
+  "path:/convertigo/api.status": [
+   "200"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Redirection"
+  ],
+  "url": [
+   "http://127.0.0.1:27006/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "convertigo",
+   "version": "8.4.8",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:convertigo:convertigo:8.4.8:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "convertigo:1",
+    "convertigo:2"
+   ]
+  },
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "name": "lab-2026-12-15-off1-satosa",
+ "source": "Tephra lab 2026-12-15 (off1): satosa@sha256:a85c446b77fea0ea0437c4d80dac6b3a9ffaaccdbbd4311cb37f3fc5553ff174, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27102/",
+  "status": 404,
+  "headers": [
+   [
+    "Server",
+    "gunicorn"
+   ],
+   [
+    "Content-Type",
+    "text/html"
+   ]
+  ],
+  "body": "Couldn't find the page you asked for!"
+ },
+ "require": {
+  "satosa": ""
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:server": [
+   "gunicorn"
+  ],
+  "status": [
+   "404"
+  ],
+  "url": [
+   "http://127.0.0.1:27102/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "gunicorn",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:gunicorn:gunicorn:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "gunicorn:1",
+    "gunicorn:2"
+   ]
+  },
+  {
+   "product": "python",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "satosa",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 80,
+   "implied": false,
+   "cpe": [],
+   "roles": [
+    "idp"
+   ],
+   "tags": [],
+   "rules": [
+    "satosa:1"
+   ]
+  }
+ ]
+}

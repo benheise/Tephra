@@ -1,0 +1,35 @@
+{
+ "id": "geonetwork",
+ "name": "GeoNetwork",
+ "vendor": "OSGeo",
+ "kind": "app",
+ "category": "Maps",
+ "cpe": [
+  "cpe:2.3:a:osgeo:geonetwork"
+ ],
+ "website": "https://geonetwork-opensource.org/",
+ "implies": [
+  "java"
+ ],
+ "notes": "Served under /geonetwork; / is Tomcat's 404. The site information service the UI reads is public and names the platform and its version.",
+ "rules": [
+  {
+   "id": "geonetwork:1",
+   "field": "path:/geonetwork/srv/eng/info?type=site.body",
+   "match": "<platform>[\\t\\n\\f\\r ]*<name>geonetwork</name>[\\t\\n\\f\\r ]*<version>(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)</version>",
+   "confidence": 95,
+   "probe": {
+    "path": "/geonetwork/srv/eng/info?type=site",
+    "when": "identify"
+   },
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O2): mirror.gcr.io/library/geonetwork@sha256:61cd7cbecedaf421b4c78a0596ea5a0a26e7924b1ea34ad91a74e4d4cb76ff16 (GeoNetwork 4.4.13 on Tomcat 9.0.125) run with GN_CONFIG_PROPERTIES pointing at an Elasticsearch 8.19.26 (single node, security off) on a private network, as documented, plain GET on loopback: / answers Tomcat 9.0.125's 404; /geonetwork redirects (302) to /geonetwork/srv/eng/catalog.search (<title>My GeoNetwork catalogue</title>); /geonetwork/srv/eng/info?type=site answers XML <info><site><name>My GeoNetwork catalogue</name>...<platform><name>geonetwork</name><version>4.4.13</version><subVersion>0</subVersion></platform></site>...</info>",
+   "examples": [
+    {
+     "value": "<platform>\n      <name>geonetwork</name>\n      <version>4.4.13</version>\n      <subVersion>0</subVersion>\n    </platform>",
+     "version": "4.4.13"
+    }
+   ]
+  }
+ ]
+}

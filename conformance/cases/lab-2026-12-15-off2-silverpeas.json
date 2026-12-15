@@ -1,0 +1,166 @@
+{
+ "name": "lab-2026-12-15-off2-silverpeas",
+ "source": "Tephra lab 2026-12-15 (off2): mirror.gcr.io/library/silverpeas@sha256:43e91637e36a2ce33895889b57333e9075a336a71b5d8253812f900128c60a6a, plain GET of / on loopback; probe GET /silverpeas/ following its one redirect (302 to /silverpeas/defaultLogin.jsp on the same host); cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27302/",
+  "status": 404,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html"
+   ]
+  ],
+  "body": "<html><head><title>Error</title></head><body>404 - Not Found</body></html>"
+ },
+ "probes": {
+  "/silverpeas/": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "Cache-control",
+     "no-store"
+    ],
+    [
+     "X-Powered-By",
+     "JSP/2.3"
+    ],
+    [
+     "Set-Cookie",
+     "JSESSIONID=redacted; path=/silverpeas; HttpOnly"
+    ],
+    [
+     "X-XSS-Protection",
+     "1"
+    ],
+    [
+     "x-ua-compatible",
+     "ie=edge"
+    ],
+    [
+     "Pragma",
+     "no-cache"
+    ],
+    [
+     "X-Frame-Options",
+     "SAMEORIGIN"
+    ],
+    [
+     "Content-Security-Policy",
+     "default-src 'self' blob: mailto:  https: spwebdav:  ws://127.0.0.1:27302 ; script-src 'self' blob: 'unsafe-inline' 'unsafe-eval'  https: spwebdav: https://apis.google.com; style-src 'self' 'unsafe-inline'  https: spwebdav: https://fonts.googleapis.com; style-src-elem 'self' blob: 'unsafe-inline' https://fonts.googleapis.com"
+    ],
+    [
+     "Access-Control-Allow-Origin",
+     "http://127.0.0.1:27302"
+    ],
+    [
+     "X-Content-Type-Options",
+     "nosniff"
+    ],
+    [
+     "Content-Type",
+     "text/html;charset=UTF-8"
+    ],
+    [
+     "Content-Language",
+     "en-"
+    ]
+   ],
+   "body": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"><html xml:lang='en' xmlns='http://www.w3.org/1999/xhtml'>\n<head><title>___/ Silverpeas&#8482; - Collaborative platform _________________________________________</title><script type='text/javascript' language='Javascript'>window.webContext='/silverpeas';</script><script type='text/javascript' src='/silverpeas/util/javaScript/polyfill/unorm-min.648.js' language='Javascript'></script><script type='text/javascript' src='/silverpeas/util/javaScript/polyfill/array.generics.min.648.js' language='Javascript'></script><script type='text/javascript' src='/silverpeas/util/javaScript/polyfill/es6-promise.min.648.js' language='Javascript'></script><script type='text/javascript' src='/silverpeas/util/javaScript/polyfill/classList.min.648.js' language='Javascript'></script><script type='text/javascript' language='Javascript'>window.EVENT_SOURCE_POLYFILL_ACTIVATED=(typeof window.EventSource === 'undefined');</script><script type='text/javascript' src='/silverpeas/util/javaScript/polyfill/eventsource.min.648.js' language='Javascript'></script><script type='text/javascript' src='/silverpeas/util/javaScript/polyfill/customEventIEPolyfill.min.648.js' language='Javascript'></script><script type='text/javascript' src='/silverpeas/util/javaScript/polyfill/eventListenerIEPolyfill.min.648.js' language='Javascript'></script><script type='text/javascript' src='/silverpeas/util/javaScript/polyfill/silverpeas-polyfills-min.648.js' language='Javascript'></script><script type='text/javascript' src='/silverpeas/util/javaScript/polyfill/silverpeas-fscreen-min.648.js' language='Javascript'></script><link href='/silverpeas/util/styleSheets/jquery/ui-lightness/jquery-ui.min.648.css' type='text/css' rel='stylesheet'/><script type='text/javascript' src='/silverpeas/util/javaScript/jquery/jquery-3.3.1.min.648.js' language='Javascript'></script><script type='text/javascript' language='Javascript'>jQuery.migrateTrace = true;</script><script type='text/javascript' language='Javascript'>jQuery.migrateMute = true;</script><script type='text/javascript' src='/silverpeas/util/javaScript/jquery/jquery-migrate-3.0.1.min.648.js' language='Javascript'></script><script type='text/javascript' src='/silverpeas/util/javaScript/jquery/jquery-ui.min.648.js' language='Javascript'></script><script type='text/javascript' src='/silverpeas/util/javaScript/jquery/jquery.json-2.3.min.648.js' language='Javascript'></script><script type='text/javascript' src='/silverpeas/util/javaScript/i18n.properties-min.648.js' language='Javascript'></script><script type='text/javascript' src='/silverpeas/util/javaScript/silverpeas-jquery-min.648.js' language='Javascript'></script><script type='text/javascript' src='/silverpeas/util/javaScript//silverpeas-min.648.js' language='Javascript'></script><script type='text/javascript' src='/silverpeas/util/javaScript//silverpeas-i18n-min.648.js' language='Javascript'></script><script type='text/javascript' src='/silverpeas/util/javaScript/silverpeas-tkn.js?tkn1=9bb099d7-3690-43f3-b492-3d4e1328a91d&tkn2=MzI5ZTE0OWItNTRkZC00NjQyLWFlNDUtZTIzMDBkZTI5NGE3&_=1797315320599' language='Javascript'></script><script type='text/javascript' language='Javascript'>function applyTokenSecurity(targetContainerSelector){if(typeof setTokens === 'function'){setTokens(targetContainerSelector);}}function applyTokenSecurityOnMenu(){if(typeof setTokens === 'function'){setTokens('#menubar-creation-actions');}}</script>\n  <link rel=\"icon\" href=\"/silverpeas/util/icons/favicon.ico\" />\n  <link type=\"text/css\" rel=\"stylesheet\" href=\"/silverpeas/style.css\"/>\n  \n  <script type=\"text/javascript\">\n    // Public domain cookie code written by:\n    // Bill Dortch, hIdaho Design\n    // (bdortch@netw.com)\n    function getCookieVal(offset) {\n      let endstr = document.cookie.indexOf(\";\", offset);\n      if (endstr === -1) {\n        endstr = document.cookie.length;\n      }\n      return decodeURIComponent(document.cookie.substring(offset, endstr));\n    }\n\n    function GetCookie(name) {\n      let arg = name + \"=\";\n      let alen = arg.length;\n      let clen = document.cookie.length;\n      let i = 0;\n      while (i < clen) {\n        let j = i + alen;\n        if (document.cookie.substring(i, j) === arg)\n          return getCookieVal(j);\n        i = document.cookie.indexOf(\" \", i) + 1;\n        if (i === 0) break;\n      }\n\n      return null;\n    }\n\n    function checkForm() {\n      $(\"form\").submit();\n    }\n\n    function welcome() {\n      location.href = '/silverpeas/';\n    }\n\n    function loginQuestion() {\n      let form = document.getElementById(\"formLogin\");\n      if (form.elements[\"Login\"].value.length === 0) {\n        alert('Please enter your login');\n      } else {\n        form.action = '/silverpeas/CredentialsServlet/LoginQuestion';\n        form.submit();\n      }\n    }\n\n    function resetPassword() {\n      let form = document.getElementById(\"formLogin\");\n      if (form.elements[\"Login\"].value.length === 0) {\n        alert('Please enter your login');\n      } else {\n        form.action = '/silverpeas/CredentialsServlet/ForgotPassword';\n        form.submit();\n      }\n    }\n\n    function newRegistration() {\n      let form = document.getElementById(\"formLogin\");\n      form.action = '/silverpeas/CredentialsServlet/NewRegistration';\n      form.submit();\n    }\n\n    $(document).ready(function() {\n      $(\"#DomainId\").on(\"keypress\", function(event) {\n        if (event.keyCode === 13) {\n          checkForm();\n        }\n      });\n    });\n  </script>\n  <meta name=\"viewport\" content=\"initial-scale=1.0\"/>\n</head>\n<body>\n<form id=\"formLogin\" action=\"/silverpeas/AuthenticationServlet\" method=\"post\" accept-charset=\"UTF-8\">\n  \n  \n  <div class=\"page\"> <!-- Centrage horizontal des elements (960px) -->\n    <div class=\"titre\">Intranet</div>\n    <div id=\"background\"> <!-- image de fond du formulaire -->\n      <div class=\"cadre\">\n        <div id=\"header\" style=\"display: table; width: 100%\">\n          <div style=\"display: table-cell\">\n            <a href=\"javascript:welcome()\"><img src=\"/silverpeas/images/logo.jpg\" class=\"logo\" alt=\"logo\"/></a>\n          </div>\n          <div class=\"information\" style=\"display: table-cell; width: 100%; text-align: right\">\n            \n            \n            \n              \n              \n                Log-on screen\n              \n            \n            \n          </div>\n          <div class=\"clear\"></div>\n        </div>\n\n        <div id=\"login-extra-content\">\n          \n        </div>\n\n        <p>\n          <label><span>Login</span><input type=\"text\" name=\"Login\" id=\"Login\"/></label>\n        </p>\n\n        <p>\n          <label><span>Password</span><input type=\"password\" name=\"Password\" id=\"Password\" autocomplete=\"off\"/></label>\n        </p>\n        \n          \n            <input class=\"noDisplay\" type=\"hidden\" name=\"DomainId\" value=\"0\"/>\n          \n          \n          \n        \n        <p>\n          <input type=\"submit\" style=\"width:0; height:0; border:0; padding:0\"/>\n          <a href=\"#\" class=\"submitWithOneDomain\" onclick=\"checkForm()\"><span><span>LOG IN</span></span></a>\n        </p>\n\n        \n        <p>\n          <span class=\"forgottenPwd\">\n          \n            <a href=\"javascript:resetPassword()\">Give me a new password...</a>\n          \n          </span>\n        \n      </div>\n    </div>\n    <div id=\"copyright\">&copy; 2001-2025 <a href=\"https://www.silverpeas.com\" target=\"_blank\">Silverpeas</a> - All rights reserved</div>\n  </div>\n</form>\n<!-- Fin class=\"page\" -->\n\n<script type=\"text/javascript\">\n  const domainId = null;\n\n  /* Si le domainId n'est pas dans la requete, alors recuperation depuis le cookie */\n  if (GetCookie(\"defaultDomain\")) {\n    \n  }\n\n  if (GetCookie(\"svpLogin\")) {\n    document.getElementById(\"Login\").value = GetCookie(\"svpLogin\").toString();\n  }\n\n  document.getElementById(\"formLogin\").Password.value = '';\n  document.getElementById(\"formLogin\").Login.focus();\n</script>\n\n</body>\n</html>\n"
+  }
+ },
+ "require": {
+  "silverpeas": ""
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html"
+  ],
+  "path:/silverpeas/.cookie": [
+   "JSESSIONID"
+  ],
+  "path:/silverpeas/.cookie:jsessionid": [
+   "redacted"
+  ],
+  "path:/silverpeas/.header:access-control-allow-origin": [
+   "http://127.0.0.1:27302"
+  ],
+  "path:/silverpeas/.header:cache-control": [
+   "no-store"
+  ],
+  "path:/silverpeas/.header:content-language": [
+   "en-"
+  ],
+  "path:/silverpeas/.header:content-security-policy": [
+   "default-src 'self' blob: mailto:  https: spwebdav:  ws://127.0.0.1:27302 ; script-src 'self' blob: 'unsafe-inline' 'unsafe-eval'  https: spwebdav: https://apis.google.com; style-src 'self' 'unsafe-inline'  https: spwebdav: https://fonts.googleapis.com; style-src-elem 'self' blob: 'unsafe-inline' https://fonts.googleapis.com"
+  ],
+  "path:/silverpeas/.header:content-type": [
+   "text/html;charset=UTF-8"
+  ],
+  "path:/silverpeas/.header:pragma": [
+   "no-cache"
+  ],
+  "path:/silverpeas/.header:set-cookie": [
+   "JSESSIONID=redacted; path=/silverpeas; HttpOnly"
+  ],
+  "path:/silverpeas/.header:x-content-type-options": [
+   "nosniff"
+  ],
+  "path:/silverpeas/.header:x-frame-options": [
+   "SAMEORIGIN"
+  ],
+  "path:/silverpeas/.header:x-powered-by": [
+   "JSP/2.3"
+  ],
+  "path:/silverpeas/.header:x-ua-compatible": [
+   "ie=edge"
+  ],
+  "path:/silverpeas/.header:x-xss-protection": [
+   "1"
+  ],
+  "path:/silverpeas/.status": [
+   "200"
+  ],
+  "path:/silverpeas/.title": [
+   "___/ Silverpeas™ - Collaborative platform _________________________________________"
+  ],
+  "status": [
+   "404"
+  ],
+  "title": [
+   "Error"
+  ],
+  "url": [
+   "http://127.0.0.1:27302/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "silverpeas",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:silverpeas:silverpeas:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "silverpeas:1"
+   ]
+  }
+ ]
+}

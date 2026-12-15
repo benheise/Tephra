@@ -29,12 +29,17 @@
   {
    "id": "kibana:1",
    "field": "header:kbn-name",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O2): mirror.gcr.io/library/kibana@sha256:264a21d2a7ecfb026e87b79b19633784b5faecaf13c9ae22e9441b9e850f1bd6 (Kibana 9.5.7) run with ELASTICSEARCH_HOSTS pointing at an Elasticsearch 9.5.7 (single node, security off) on a private network, plain GET on loopback: every response of port 5601, among them / (302 to /spaces/enter), /spaces/enter (302 to /app/home) and /app/home (200), carries kbn-name: <the container's hostname>; no response carries kbn-version. Earlier basis docs: vendor documentation or documented default behaviour (Geophone basis docs)",
+   "examples": [
+    {
+     "value": "19d58e1bfbd3"
+    }
+   ],
    "legacy": [
     "hinterland:b:kbn-name"
-   ],
-   "confidence": 95
+   ]
   },
   {
    "id": "kibana:2",
@@ -46,16 +51,26 @@
   {
    "id": "kibana:3",
    "field": "header:kbn-license-sig",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O2): mirror.gcr.io/library/kibana@sha256:264a21d2a7ecfb026e87b79b19633784b5faecaf13c9ae22e9441b9e850f1bd6 (Kibana 9.5.7) run with ELASTICSEARCH_HOSTS pointing at an Elasticsearch 9.5.7 (single node, security off) on a private network, plain GET on loopback: the same responses carry kbn-license-sig: <a 64-hex-digit signature>. Earlier basis docs: vendor documentation or documented default behaviour (Geophone basis docs)",
+   "examples": [
+    {
+     "value": "a96f239ab8022744eae296ac4819aceeba8d1731500f2c793ae500c79fbb27f3"
+    }
+   ]
   },
   {
    "id": "kibana:6",
    "field": "title",
    "match": "^(?:Kibana|Elastic)$",
    "confidence": 85,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O2): mirror.gcr.io/library/kibana@sha256:264a21d2a7ecfb026e87b79b19633784b5faecaf13c9ae22e9441b9e850f1bd6 (Kibana 9.5.7) run with ELASTICSEARCH_HOSTS pointing at an Elasticsearch 9.5.7 (single node, security off) on a private network, plain GET on loopback: / redirects twice to /app/home, whose <title> is Elastic. Earlier basis unrecorded: Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "Elastic"
+    }
+   ],
    "legacy": [
     "hinterland:b:t-kibana"
    ]

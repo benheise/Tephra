@@ -1,0 +1,244 @@
+{
+ "name": "lab-2026-12-15-off2-postfixadmin",
+ "source": "Tephra lab 2026-12-15 (off2): mirror.gcr.io/library/postfixadmin@sha256:c673c44559bfc1290096839342beca76b7f1137a2cfbaacbc3261facbbe17ce6, plain GET of /login.php on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27205/login.php",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "Apache/2.4.71 (Debian)"
+   ],
+   [
+    "X-Powered-By",
+    "PHP/8.4.28"
+   ],
+   [
+    "Set-Cookie",
+    "postfixadmin_session=redacted; path=/; HttpOnly; SameSite=Strict"
+   ],
+   [
+    "Cache-Control",
+    "no-store, no-cache, must-revalidate"
+   ],
+   [
+    "Pragma",
+    "no-cache"
+   ],
+   [
+    "X-Frame-Options",
+    "DENY"
+   ],
+   [
+    "Content-Security-Policy",
+    "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:"
+   ],
+   [
+    "Cache-Control",
+    "post-check=0, pre-check=0"
+   ],
+   [
+    "Vary",
+    "Accept-Encoding"
+   ],
+   [
+    "Content-Encoding",
+    "gzip"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=UTF-8"
+   ]
+  ],
+  "body": "<!doctype html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"/>\n\n        <meta http-equiv='Content-Security-Policy' content=\"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; \"/>\n\n    <title>Postfix Admin - 127.0.0.1:27205</title>\n    <link rel=\"shortcut icon\" href=\"images/favicon.ico\"/>\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"css/bootstrap.css\"/>\n    \n    <!-- needed for datetimepicker -->\n    <script src=\"jquery-3.7.0.min.js\"></script>\n    <script src=\"css/bootstrap-3.4.1-dist/js/moment-with-locales.min.js\"></script>\n    <script src=\"css/bootstrap-3.4.1-dist/js/bootstrap.min.js\"></script>\n    <script src=\"css/bootstrap-3.4.1-dist/js/bootstrap-datetimepicker.min.js\"></script>\n</head>\n<body class=\"lang-en page-login \">\n<div class=\"container\" style=\"min-width: 80%; \" role=\"main\"><!-- flash_error.tpl -->\n<nav class=\"navbar navbar-default navbar-fixed-top\">\n    <div class=\"container\">\n        <div class=\"navbar-header\">\n            <a class=\"navbar-brand\" href='main.php'><img id=\"login_header_logo\" src=\"images/logo-default.png\"\n                                                         alt=\"Logo\"/></a>\n                    </div>\n    </div>\n</nav>\n\n<div id=\"login\" class=\"container\">\n\n    <h2 class=\"h2\">Mail admins login here to administer your domain.</h2>\n\n    <div class=\"well\">\n\n        <form name=\"frmLogin\" method=\"post\" action=\"\" role=\"form\" class=\"form-signin\">\n            <input type=\"hidden\" name=\"token\" value=\"ef520516f4dd8f8975c63b56e8d7a751\"/>\n            <div class=\"form-group\">\n                <label for=\"fUsername\">Login (email):</label>\n                <input class=\"form-control\" type=\"text\" name=\"fUsername\" id=\"fUsername\"/>\n            </div>\n            <div class=\"form-group\">\n                <label for=\"fPassword\">Password:</label>\n                <input class=\"form-control\" type=\"password\" name=\"fPassword\" id=\"fPassword\"/>\n            </div>\n                        <div class=\"form-group\">\n                <label for=lang>Language:</label>\n                <select id=\"lang\" name=\"lang\" xml:lang=\"en\" dir=\"ltr\"><option value='bg'>&#1041;&#1098;&#1083;&#1075;&#1072;&#1088;&#1089;&#1082;&#1080; - Bulgarian</option><option value='ca'>Catal&agrave; - Catalan</option><option value='cn'>&#20013;&#25991; - Chinese simplified (gb2312)</option><option value='tw'>&#20013;&#25991; - Chinese traditional</option><option value='cs'>&#268;esky - Czech</option><option value='da'>Dansk - Danish</option><option value='de'>Deutsch - German</option><option value='en' selected=\"selected\">English</option><option value='es'>Espa&ntilde;ol - Spanish</option><option value='et'>Eesti - Estonian</option><option value='eu'>Euskara - Basque</option><option value='fi'>Suomi - Finnish</option><option value='fo'>Faroese</option><option value='fr'>Fran&ccedil;ais - French</option><option value='hr'>Hrvatski - Croatian</option><option value='hu'>Magyar - Hungarian</option><option value='gl'>Galego - Galician</option><option value='is'>Icelandic</option><option value='it'>Italiano - Italian</option><option value='ja'>&#26085;&#26412;&#35486; - Japanese</option><option value='lt'>Lietuvi&#371; - Lithuanian</option><option value='mk'>Macedonian - Macedonian</option><option value='nl'>Nederlands - Dutch</option><option value='nb'>Norsk (bokm&#229;l) - Norwegian (bokm&#229;l)</option><option value='nn'>Norsk (nynorsk) - Norwegian (nynorsk)</option><option value='pl'>Polski - Polish</option><option value='pt-br'>Portugu&ecirc;s - Brazilian portuguese</option><option value='pt-pt'>Portugu&ecirc;s - European portuguese</option><option value='ro'>Limba Rom&acirc;n&#259; - Romanian</option><option value='ru'>&#1056;&#1091;&#1089;&#1089;&#1082;&#1080;&#1081; - Russian</option><option value='sk'>Sloven&#269;ina - Slovak</option><option value='sl'>Sloven&scaron;&#269;ina - Slovenian</option><option value='sv'>Svenska - Swedish</option><option value='tr'>T&uuml;rk&ccedil;e - Turkish</option><option value='ua'>&#1059;&#1082;&#1088;&#1072;&#1111;&#1085;&#1089;&#1100;&#1082;&#1072; - Ukrainian</option></select>\n            </div>\n            <div class=\"text-center\">\n                <button class=\"btn btn-primary btn-lg\" type=\"submit\" name=\"submit\" value=\"Login\"><span class=\"glyphicon glyphicon-log-in\"\n                                                    \t\taria-hidden=\"true\"></span> Login</button>\n            </div>\n        </form>\n                    <br/>\n            <div class=\"text-center\">\n                <a href=\"users/\">Users click here to login to the user section.</a>\n            </div>\n            </div>\n    <script type=\"text/javascript\">\n        document.frmLogin.fUsername.focus();\n    </script>\n</div>\n</div><!-- footer.tpl -->\n<footer class=\"footer\">\n    <div class=\"container text-center\">\n                                <a target=\"_blank\" rel=\"noopener\" href=\"https://github.com/postfixadmin/postfixadmin/\">PostfixAdmin</a>\n                            &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;\n            <a href=\"http://change-this-to-your.domain.tld\" rel=\"noopener\">Return to change-this-to-your.domain.tld</a>\n            </div>\n</footer>\n</body>\n</html>\n\n"
+ },
+ "require": {
+  "postfixadmin": ""
+ },
+ "extracted": {
+  "cookie": [
+   "postfixadmin_session"
+  ],
+  "cookie:postfixadmin_session": [
+   "redacted"
+  ],
+  "header:cache-control": [
+   "no-store, no-cache, must-revalidate",
+   "post-check=0, pre-check=0"
+  ],
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-security-policy": [
+   "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:"
+  ],
+  "header:content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "header:pragma": [
+   "no-cache"
+  ],
+  "header:server": [
+   "Apache/2.4.71 (Debian)"
+  ],
+  "header:set-cookie": [
+   "postfixadmin_session=redacted; path=/; HttpOnly; SameSite=Strict"
+  ],
+  "header:vary": [
+   "Accept-Encoding"
+  ],
+  "header:x-frame-options": [
+   "DENY"
+  ],
+  "header:x-powered-by": [
+   "PHP/8.4.28"
+  ],
+  "link": [
+   "css/bootstrap.css"
+  ],
+  "meta:content-security-policy": [
+   "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; "
+  ],
+  "meta:content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1"
+  ],
+  "meta:x-ua-compatible": [
+   "IE=edge"
+  ],
+  "script": [
+   "jquery-3.7.0.min.js",
+   "css/bootstrap-3.4.1-dist/js/moment-with-locales.min.js",
+   "css/bootstrap-3.4.1-dist/js/bootstrap.min.js",
+   "css/bootstrap-3.4.1-dist/js/bootstrap-datetimepicker.min.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Postfix Admin - 127.0.0.1:27205"
+  ],
+  "url": [
+   "http://127.0.0.1:27205/login.php"
+  ]
+ },
+ "expect": [
+  {
+   "product": "apache-httpd",
+   "version": "2.4.71",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:apache:http_server:2.4.71:*:*:*:*:*:*:*",
+    "cpe:2.3:a:oracle:http_server:2.4.71:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "apache-httpd:1",
+    "apache-httpd:2"
+   ]
+  },
+  {
+   "product": "bootstrap",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "bootstrap:4",
+    "bootstrap:5"
+   ]
+  },
+  {
+   "product": "debian-linux",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 70,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:o:debian:debian_linux:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "debian-linux:1"
+   ]
+  },
+  {
+   "product": "jquery",
+   "version": "3.7.0",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:jquery:jquery:3.7.0:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jquery:3",
+    "jquery:5"
+   ]
+  },
+  {
+   "product": "moment",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:momentjs:moment:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "moment:6"
+   ]
+  },
+  {
+   "product": "php",
+   "version": "8.4.28",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:php:php:8.4.28:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "php:1",
+    "php:5"
+   ]
+  },
+  {
+   "product": "postfixadmin",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:postfixadmin_project:postfixadmin:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [
+    "mail",
+    "mgmt"
+   ],
+   "tags": [],
+   "rules": [
+    "postfixadmin:1",
+    "postfixadmin:2"
+   ]
+  }
+ ]
+}

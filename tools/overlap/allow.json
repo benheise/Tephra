@@ -556,6 +556,16 @@
    "evidence": "github.com/contao/contao at e80fd6bbd8bd, core-bundle/contao/templates/page/layout.html.twig:12: <meta name=\"generator\" content=\"Contao Open Source CMS\">",
    "reviewed": "2026-12-12"
   },
+  "convertigo:1": {
+   "patterns_sha256": "80c041a84af2c631a95ddbf28ebf5e34ef82a1d8fce90b5837b46fc894952f94",
+   "kinds": [
+    "shared-literal"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The overlapping text is part of the meta refresh that Convertigo's / answers, <meta http-equiv=\"refresh\" content=\"0; url=/convertigo/index.html\" />, which the rule matches as captured from its image in the lab. Rule evidence: Lab 2026-12-15 (official images batch O1): docker.io/library/convertigo@sha256:a6c79541e477b267b28f37d5dce56fdd0b9388141a277a2bdb3996a06b42ffe7 (Convertigo 8.4.8) run with its defaults, plain GET on loopback: / (port 28080) answers 200 with <title>Redirection</title> and <meta http-equiv=\"refresh\" content=\"0; url=/convertigo/index.html\" />",
+   "reviewed": "2026-12-15"
+  },
   "cookieyes:1": {
    "patterns_sha256": "b16573ea7ca58b4352a1c0684d5e3b26bc9016206f75f739c087f69b6254b588",
    "kinds": [
@@ -1681,6 +1691,16 @@
    "evidence": "github.com/jupyterhub/jupyterhub at 13ccd64dc984, jupyterhub/user.py:1140: server_version = resp.headers.get('X-JupyterHub-Version')",
    "reviewed": "2026-12-12"
   },
+  "kapacitor:1": {
+   "patterns_sha256": "5614ead0f28e1dc1afd87e25f4fe121ecf2a8535b4ff0ae93a3a8d55347becfb",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The pattern is the generic shape of a header whose whole value is a three-part version, which any version header shares; the field, X-Kapacitor-Version, and its value 1.8.9 are as captured from Kapacitor's image in the lab. Rule evidence: Lab 2026-12-15 (official images batch O1): mirror.gcr.io/library/kapacitor@sha256:058826592fef490b7f998fa371f42958495e2c68e700c362cebb405d646352b3 (Kapacitor OSS 1.8.9) run with KAPACITOR_INFLUXDB_0_ENABLED=false (its documented setting; with the default it waits for an InfluxDB on localhost before opening the API), plain GET on loopback: every response of the HTTP API (port 9092) carries X-Kapacitor-Version: 1.8.9, among them / (404 with a JSON error) and /kapacitor/v1/ping (204)",
+   "reviewed": "2026-12-15"
+  },
   "kavita:1": {
    "patterns_sha256": "42432bc98f2f03781f5efaa3196c6af21f8a786547f76373325934758ec51ba7",
    "kinds": [
@@ -2620,6 +2640,16 @@
    "basis": "lab",
    "evidence": "The overlapping text is RethinkDB's console title (the rule's title condition), as captured from its image in the lab. Rule evidence: Lab 2026-12-13 (hold-out run 2): mirror.gcr.io/library/rethinkdb@sha256:2a19a4d4a7351fba859bdd02fb3d8e0ec942104c618fe4585707ddaf4470e6a7 (image RETHINKDB_PACKAGE_VERSION=2.4.4~0bookworm), plain GET on loopback: the console loads its own cluster-min.js?v=2.4.4 and cluster.css?v=2.4.4, tagged with the",
    "reviewed": "2026-12-13"
+  },
+  "rocketchat:3": {
+   "patterns_sha256": "94f6d279c06ff46224304b8fd3c1e1a3c74d4d67b059ff0e069e2e571cc9c96b",
+   "kinds": [
+    "identical"
+   ],
+   "action": "confirmed",
+   "basis": "lab",
+   "evidence": "The pattern is the generic JSON key \"version\":\"<major.minor[.patch]>\", read here from the body of Rocket.Chat's /api/info with the condition \"success\":true, as captured from its image in the lab. Rule evidence: Lab 2026-12-15 (official images batch O2): mirror.gcr.io/library/rocket.chat@sha256:8841d59aec519e9ea0790fa915f0b3e1d2349a736a231a2121ca866501d44ec9 (Rocket.Chat 9.1.0) run with MONGO_URL and MONGO_OPLOG_URL pointing at a one-member MongoDB 8 replica set on a private network, plain GET on loopback: /api/info answers without a session {\"workspaceUrl\":\"localhost:3000\",\"hashedWorkspaceUrl\":...,\"version\":\"9.1\",\"minimumClientVersions\":{...},\"supportedVersions\":{...},\"cloudWorkspaceId\":\"\",\"success\":true}: the major and minor release only (the image is 9.1.0)",
+   "reviewed": "2026-12-15"
   },
   "rstudio-server:1": {
    "patterns_sha256": "25ee3030f6c5c88fef49f53a8dae05ccb7a2d5e9104a9dbe13a169fc2fa6c252",

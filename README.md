@@ -52,7 +52,7 @@ A new rule needs a `basis` and `evidence` (CLEAN-ROOM.md). A new CPE needs `teph
 NVD CPE dictionary feed. A rule that changes detections changes conformance output: run `conformance -update` and
 check the diff is what you meant.
 
-## Status (2026-12-13)
+## Status (2026-12-15)
 
 P0 from the handoff brief: the spec, schema-by-lint, CPE verification, three engines passing one conformance corpus,
 and a vendoring path with a checksum check. What the seed is and is not:
@@ -105,9 +105,15 @@ and a vendoring path with a checksum check. What the seed is and is not:
   matches the VS Code workbench every VS Code web server shares. Batch 4: the last 19, 8 with a database on a private
   network; 16 now covered, 2 with no signal tied to the product. Batch 5: the web desktops (Selkies, KClient for
   KasmVNC, Kasm Workspaces). The catalogue is exhausted: 85 of its 90 web apps are covered.
-- **Library now:** 1,130 products, 2,121 rules (2,267 built), 677 CPEs, all in the NVD dictionary. Basis: 533 `lab`,
-  249 `source`, 198 `npm`, 716 `docs`, 44 `observed`, 381 `unrecorded`. Every overlap finding on the new rules was
-  confirmed (`docs/reports/overlap-review-*-2026-12-13.md`).
+- **The Docker Official Images catalogue** (`docs/reports/lab-batches-official-2026-12-15.md`): all 141 entries of
+  `docker-library/official-images` accounted for. The 24 with a web interface or a greeting that earlier sweeps hadn't
+  run were run here. Before, Tephra named 9 of their primary products and Hinterland 10; neither knew 14 of them. Tephra
+  now names 23, 17 with a version; MongoDB 9 no longer answers HTTP on its driver port. 14 products were added (among
+  them ClickHouse, Logstash, KrakenD, Percona Server, Apache Storm, GeoNetwork and Silverpeas). 7 rules imported
+  without evidence or from docs now have lab evidence.
+- **Library now:** 1,144 products, 2,144 rules (2,290 built), 689 CPEs, all in the NVD dictionary. Basis: 563 `lab`,
+  249 `source`, 198 `npm`, 713 `docs`, 44 `observed`, 377 `unrecorded`. Every overlap finding on the new rules was
+  confirmed (`docs/reports/overlap-review-*.md`; 495 allowances).
 - **Gaps:** 7 products have no detection rule of their own (`tephra stats` lists them). Node.js and Spring Framework
   are only ever implied. Cisco IMC, Cisco ISE, Dell PowerEdge, Konica Minolta MFPs and Polycom phones have no
   primary evidence we can get (no image, source or vendor document showing a response). 419 products have no vendor

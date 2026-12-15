@@ -1,0 +1,47 @@
+{
+ "id": "postfixadmin",
+ "name": "Postfix Admin",
+ "vendor": "PostfixAdmin Project",
+ "kind": "app",
+ "category": "Mail server",
+ "roles": [
+  "mail",
+  "mgmt"
+ ],
+ "cpe": [
+  "cpe:2.3:a:postfixadmin_project:postfixadmin"
+ ],
+ "website": "https://postfixadmin.github.io/postfixadmin/",
+ "implies": [
+  "php"
+ ],
+ "notes": "The login page shows no version.",
+ "rules": [
+  {
+   "id": "postfixadmin:1",
+   "field": "cookie",
+   "match": "^postfixadmin_session$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O2): mirror.gcr.io/library/postfixadmin@sha256:c673c44559bfc1290096839342beca76b7f1137a2cfbaacbc3261facbbe17ce6 (Postfix Admin 4.0.7) run with its defaults (the SQLite fallback), plain GET on loopback: / redirects (302, Location: login.php) to login.php, which sets postfixadmin_session=<id>; path=/; HttpOnly; SameSite=Strict",
+   "examples": [
+    {
+     "value": "postfixadmin_session"
+    }
+   ]
+  },
+  {
+   "id": "postfixadmin:2",
+   "field": "title",
+   "match": "^Postfix ?Admin - ",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O2): mirror.gcr.io/library/postfixadmin@sha256:c673c44559bfc1290096839342beca76b7f1137a2cfbaacbc3261facbbe17ce6 (Postfix Admin 4.0.7) run with its defaults (the SQLite fallback), plain GET on loopback: login.php has <title>Postfix Admin - 127.0.0.1:27205</title> (the product's name, then the host the page was asked for)",
+   "examples": [
+    {
+     "value": "Postfix Admin - 127.0.0.1:27205"
+    }
+   ]
+  }
+ ]
+}

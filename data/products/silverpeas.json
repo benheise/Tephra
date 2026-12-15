@@ -1,0 +1,35 @@
+{
+ "id": "silverpeas",
+ "name": "Silverpeas",
+ "vendor": "Silverpeas",
+ "kind": "app",
+ "category": "Collaboration",
+ "cpe": [
+  "cpe:2.3:a:silverpeas:silverpeas"
+ ],
+ "website": "https://www.silverpeas.org/",
+ "implies": [
+  "java"
+ ],
+ "notes": "Served under /silverpeas; / is the application server's own 404. The login page shows no version (its asset names end in a dot-less form of it, 648 for 6.4.8, which is ambiguous once a part has two digits).",
+ "rules": [
+  {
+   "id": "silverpeas:1",
+   "field": "path:/silverpeas/.body",
+   "match": "<title>_+/ Silverpeas",
+   "confidence": 95,
+   "probe": {
+    "path": "/silverpeas/",
+    "when": "identify",
+    "follow_redirects": 1
+   },
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O2): mirror.gcr.io/library/silverpeas@sha256:43e91637e36a2ce33895889b57333e9075a336a71b5d8253812f900128c60a6a (Silverpeas 6.4.8 on WildFly 26.1.3) run with a PostgreSQL on a private network (DB_SERVER and DB_PASSWORD, as documented), plain GET on loopback: / answers WildFly's 404 page (<html><head><title>Error</title></head><body>404 - Not Found</body></html>); /silverpeas/ redirects (302) to http://<host>/silverpeas/defaultLogin.jsp, whose <title> is ___/ Silverpeas&#8482; - Collaborative platform ___ (X-Powered-By: JSP/2.3, JSESSIONID with path=/silverpeas)",
+   "examples": [
+    {
+     "value": "<title>___/ Silverpeas&#8482; - Collaborative platform _________________________________________</title>"
+    }
+   ]
+  }
+ ]
+}

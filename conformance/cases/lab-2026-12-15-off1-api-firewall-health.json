@@ -1,0 +1,66 @@
+{
+ "name": "lab-2026-12-15-off1-api-firewall-health",
+ "source": "Tephra lab 2026-12-15 (off1): api-firewall@sha256:2657a476548195ac170b668c1220ea503766a322674a1397d821a194c5f9791f, plain GET of / on loopback; probe GET /v1/liveness; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27109/",
+  "status": 404,
+  "headers": [
+   [
+    "Content-Type",
+    "text/plain; charset=utf-8"
+   ]
+  ],
+  "body": "Unsupported path"
+ },
+ "probes": {
+  "/v1/liveness": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "Content-Type",
+     "application/json"
+    ]
+   ],
+   "body": "{\"status\":\"up\",\"build\":\"0.9.6\",\"host\":\"23db87e725a4\"}"
+  }
+ },
+ "require": {
+  "wallarm-api-firewall": "0.9.6"
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/plain; charset=utf-8"
+  ],
+  "path:/v1/liveness.header:content-type": [
+   "application/json"
+  ],
+  "path:/v1/liveness.status": [
+   "200"
+  ],
+  "status": [
+   "404"
+  ],
+  "url": [
+   "http://127.0.0.1:27109/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "wallarm-api-firewall",
+   "version": "0.9.6",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [
+    "waf"
+   ],
+   "tags": [],
+   "rules": [
+    "wallarm-api-firewall:1"
+   ]
+  }
+ ]
+}

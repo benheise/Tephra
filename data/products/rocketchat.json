@@ -22,18 +22,52 @@
    "id": "rocketchat:1",
    "field": "title",
    "match": "^Rocket\\.Chat$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O2): mirror.gcr.io/library/rocket.chat@sha256:8841d59aec519e9ea0790fa915f0b3e1d2349a736a231a2121ca866501d44ec9 (Rocket.Chat 9.1.0) run with MONGO_URL and MONGO_OPLOG_URL pointing at a one-member MongoDB 8 replica set on a private network, plain GET on loopback: / (port 3000, X-Powered-By: Express) has <title>Rocket.Chat</title> and <meta name=\"application-name\" content=\"Rocket.Chat\">. Earlier basis docs: vendor documentation or documented default behaviour (Geophone basis docs)",
+   "examples": [
+    {
+     "value": "Rocket.Chat"
+    }
+   ]
   },
   {
    "id": "rocketchat:2",
    "field": "title",
    "match": "Rocket\\.Chat",
    "confidence": 90,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O2): mirror.gcr.io/library/rocket.chat@sha256:8841d59aec519e9ea0790fa915f0b3e1d2349a736a231a2121ca866501d44ec9 (Rocket.Chat 9.1.0) run with MONGO_URL and MONGO_OPLOG_URL pointing at a one-member MongoDB 8 replica set on a private network, plain GET on loopback: / has <title>Rocket.Chat</title>. Earlier basis unrecorded: Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "examples": [
+    {
+     "value": "Rocket.Chat"
+    }
+   ],
    "legacy": [
     "hinterland:b:t-rocketchat"
+   ]
+  },
+  {
+   "id": "rocketchat:3",
+   "field": "path:/api/info.body",
+   "match": "\"version\":\"(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)\"",
+   "and": [
+    {
+     "field": "path:/api/info.body",
+     "match": "\"success\":true"
+    }
+   ],
+   "version_only": true,
+   "probe": {
+    "path": "/api/info",
+    "when": "version"
+   },
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O2): mirror.gcr.io/library/rocket.chat@sha256:8841d59aec519e9ea0790fa915f0b3e1d2349a736a231a2121ca866501d44ec9 (Rocket.Chat 9.1.0) run with MONGO_URL and MONGO_OPLOG_URL pointing at a one-member MongoDB 8 replica set on a private network, plain GET on loopback: /api/info answers without a session {\"workspaceUrl\":\"localhost:3000\",\"hashedWorkspaceUrl\":...,\"version\":\"9.1\",\"minimumClientVersions\":{...},\"supportedVersions\":{...},\"cloudWorkspaceId\":\"\",\"success\":true}: the major and minor release only (the image is 9.1.0)",
+   "examples": [
+    {
+     "value": "{\"workspaceUrl\":\"localhost:3000\",\"hashedWorkspaceUrl\":\"79cbb35a3d5a3cef4d68411a1e238ad8e1b6cef432a17fd243454377972c7247\",\"version\":\"9.1\",\"minimumClientVersions\":{\"desktop\":\"3.9.6\",\"mobile\":\"4.39.0\"}",
+     "version": "9.1"
+    }
    ]
   }
  ]

@@ -1,0 +1,48 @@
+{
+ "id": "apache-storm",
+ "name": "Apache Storm",
+ "vendor": "Apache",
+ "kind": "app",
+ "category": "Data science",
+ "cpe": [
+  "cpe:2.3:a:apache:storm"
+ ],
+ "website": "https://storm.apache.org/",
+ "implies": [
+  "java"
+ ],
+ "notes": "The UI (8080) is served by Jetty; its REST API's cluster summary is public by default and gives the release.",
+ "rules": [
+  {
+   "id": "apache-storm:1",
+   "field": "title",
+   "match": "^Storm UI$",
+   "confidence": 85,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O2): mirror.gcr.io/library/storm@sha256:dcfd119d2a1151d11401de309ceb840b288df912ba718589d7eabd6014d93dce (Storm 3.2.0) run as storm ui, with a ZooKeeper and a storm nimbus on a private network, plain GET on loopback: / (port 8080, Server: Jetty(12.1.14)) has <title>Storm UI</title> and loads /dist/main.bundle.js?_ts=<build time>",
+   "examples": [
+    {
+     "value": "Storm UI"
+    }
+   ]
+  },
+  {
+   "id": "apache-storm:2",
+   "field": "path:/api/v1/cluster/summary.body",
+   "match": "\"stormVersion\":\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\"",
+   "version_only": true,
+   "probe": {
+    "path": "/api/v1/cluster/summary",
+    "when": "version"
+   },
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O2): mirror.gcr.io/library/storm@sha256:dcfd119d2a1151d11401de309ceb840b288df912ba718589d7eabd6014d93dce (Storm 3.2.0) run as storm ui, with a ZooKeeper and a storm nimbus on a private network, plain GET on loopback: /api/v1/cluster/summary answers {\"stormVersion\":\"3.2.0\",...,\"stormVersionInfo\":{...,\"version\":\"3.2.0\",\"branch\":\"v3.2.0\",...}}",
+   "examples": [
+    {
+     "value": "{\"stormVersion\":\"3.2.0\",\"fragmentedCpu\":0.0,\"executorsTotal\":0",
+     "version": "3.2.0"
+    }
+   ]
+  }
+ ]
+}

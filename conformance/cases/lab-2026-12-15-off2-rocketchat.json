@@ -1,0 +1,283 @@
+{
+ "name": "lab-2026-12-15-off2-rocketchat",
+ "source": "Tephra lab 2026-12-15 (off2): mirror.gcr.io/library/rocket.chat@sha256:8841d59aec519e9ea0790fa915f0b3e1d2349a736a231a2121ca866501d44ec9, plain GET of / on loopback; probe GET /api/info; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27207/",
+  "status": 200,
+  "headers": [
+   [
+    "X-Instance-ID",
+    "c0c7e29a-76c7-4ef0-8d83-c5409066ad7d"
+   ],
+   [
+    "X-XSS-Protection",
+    "1"
+   ],
+   [
+    "X-Content-Type-Options",
+    "nosniff"
+   ],
+   [
+    "X-Frame-Options",
+    "sameorigin"
+   ],
+   [
+    "Content-Security-Policy",
+    "default-src 'self' https://cdn.zapier.com; connect-src *; font-src 'self' https://cdn.zapier.com data:; frame-src *; img-src * data: blob:; media-src * data:; script-src 'self' 'unsafe-eval' 'sha256-jqxtvDkBbRAl9Hpqv68WdNOieepg8tJSYu1xIy7zT34=' 'sha256-aui5xYk3Lu1dQcnsPlNZI+qDTdfzdUv3fzsw80VLJgw=' https://cdn.zapier.com https://zapier.com; style-src 'self' 'unsafe-inline' https://cdn.zapier.com"
+   ],
+   [
+    "Access-Control-Allow-Origin",
+    "*"
+   ],
+   [
+    "X-Powered-By",
+    "Express"
+   ],
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "Vary",
+    "Accept-Encoding"
+   ],
+   [
+    "Content-Encoding",
+    "gzip"
+   ]
+  ],
+  "body": "<!DOCTYPE html>\n<html>\n<head>\n\n\n\n<base href=\"/\">\n<meta name=\"rc-message-parser-max-length\" content=\"10000\" />\n<meta http-equiv=\"content-language\" content=\"\"><meta name=\"language\" content=\"\">\n\n\t\t<link rel=\"icon\" sizes=\"16x16\" type=\"image/png\" href=/assets/favicon_16.png />\n\t\t<link rel=\"icon\" sizes=\"32x32\" type=\"image/png\" href=/assets/favicon_32.png />\n\t\t\t<link rel=\"icon\" sizes=\"any\" type=\"image/svg+xml\" href=/assets/favicon.svg />\n<script id=\"scripts\" type=\"text/javascript\" src=\"/scripts_5b78a9a0ebbbbb75eda23b4e12a60813ca1e257a.js\"></script>\n<meta property=\"fb:app_id\" content=\"\">\n<meta name=\"robots\" content=\"INDEX,FOLLOW\">\n<meta name=\"google-site-verification\" content=\"\">\n<link rel=\"stylesheet\" crossorigin href=\"/bundle/vendor-IcYuzuiE.css\">\n<link rel=\"stylesheet\" crossorigin href=\"/bundle/vite-BlxrcuHh.css\">\n<link rel=\"stylesheet\" crossorigin href=\"/bundle/tamagui-zero-674248fa.css\">\n<link rel=\"modulepreload\" crossorigin href=\"/bundle/rolldown-runtime-CmP3EOai.js\">\n<link rel=\"modulepreload\" crossorigin href=\"/bundle/vendor-B5L1j1Xe.js\">\n<link rel=\"modulepreload\" crossorigin href=\"/bundle/vite-B8-PxSMF.js\">\n<script type=\"module\" crossorigin src=\"/bundle/index-D0OxPGzC.js\"></script>\n<meta name=\"msvalidate.01\" content=\"\">\n<title>Rocket.Chat</title><meta name=\"application-name\" content=\"Rocket.Chat\"><meta name=\"apple-mobile-web-app-title\" content=\"Rocket.Chat\">\n<meta name=\"referrer\" content=\"same-origin\" />\n</head>\n<body>\n\n<noscript style=\"color: white; text-align:center\">\n\tYou need to enable JavaScript to run this app.\n</noscript>\n<div id=\"react-root\">\n\t<div class=\"page-loading\" role=\"alert\" aria-busy=\"true\" aria-live=\"polite\" aria-label=\"loading\">\n\t\t<div class=\"loading__animation\">\n\t\t\t<div class=\"loading__animation__bounce\"></div>\n\t\t\t<div class=\"loading__animation__bounce\"></div>\n\t\t\t<div class=\"loading__animation__bounce\"></div>\n\t\t</div>\n\t</div>\n</div>\n\n<style id='css-variables'> :root {}</style>\n\n  <script type=\"text/javascript\" src=\"/meteor_runtime_config.js?hash=bef2a8ceb77c9083e27ce0ed2b2ad8d0d4136db3\"></script>\n\n  <script type=\"text/javascript\" src=\"/b714b2a1a5349129e70452a8ca829d053226ada3.js?meteor_js_resource=true\"></script>\n\n\n\n</body>\n</html>"
+ },
+ "probes": {
+  "/api/info": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "X-Instance-ID",
+     "c0c7e29a-76c7-4ef0-8d83-c5409066ad7d"
+    ],
+    [
+     "X-XSS-Protection",
+     "1"
+    ],
+    [
+     "X-Content-Type-Options",
+     "nosniff"
+    ],
+    [
+     "X-Frame-Options",
+     "sameorigin"
+    ],
+    [
+     "Content-Security-Policy",
+     "default-src 'self' https://cdn.zapier.com; connect-src *; font-src 'self' https://cdn.zapier.com data:; frame-src *; img-src * data: blob:; media-src * data:; script-src 'self' 'unsafe-eval' 'sha256-jqxtvDkBbRAl9Hpqv68WdNOieepg8tJSYu1xIy7zT34=' 'sha256-aui5xYk3Lu1dQcnsPlNZI+qDTdfzdUv3fzsw80VLJgw=' https://cdn.zapier.com https://zapier.com; style-src 'self' 'unsafe-inline' https://cdn.zapier.com"
+    ],
+    [
+     "access-control-allow-headers",
+     "Origin, X-Requested-With, Content-Type, Accept, X-User-Id, X-Auth-Token, x-visitor-token, Authorization"
+    ],
+    [
+     "access-control-allow-origin",
+     "*"
+    ],
+    [
+     "cache-control",
+     "no-store"
+    ],
+    [
+     "content-type",
+     "application/json"
+    ],
+    [
+     "pragma",
+     "no-cache"
+    ]
+   ],
+   "body": "{\"workspaceUrl\":\"localhost:3000\",\"hashedWorkspaceUrl\":\"79cbb35a3d5a3cef4d68411a1e238ad8e1b6cef432a17fd243454377972c7247\",\"version\":\"9.1\",\"minimumClientVersions\":{\"desktop\":\"3.9.6\",\"mobile\":\"4.39.0\"},\"supportedVersions\":{\"signed\":\"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lc3RhbXAiOiIyMDI2LTEyLTAzVDE3OjA1OjU5LjA5ODAwNTIyMVoiLCJtZXNzYWdlcyI6W3sicmVtYWluaW5nRGF5cyI6MTUsInRpdGxlIjoidmVyc2lvbl91bnN1cHBvcnRlZF94X2RheXNfcmVtYWluaW5nX3RpdGxlIiwic3VidGl0bGUiOiJ2ZXJzaW9uX3Vuc3VwcG9ydGVkX3hfZGF5c19yZW1haW5pbmdfc3VidGl0bGUiLCJkZXNjcmlwdGlvbiI6InZlcnNpb25fdW5zdXBwb3J0ZWRfeF9kYXlzX3JlbWFpbmluZ19ib2R5IiwidHlwZSI6ImluZm8iLCJyb2xlcyI6WyJhZG1pbiJdLCJwYXJhbXMiOnsibWluaW11bVN1cHBvcnRlZFZlcnNpb24iOiI4LjUuMCJ9LCJsaW5rIjoiIn0seyJyZW1haW5pbmdEYXlzIjoxLCJ0aXRsZSI6InZlcnNpb25fdW5zdXBwb3J0ZWRfZmluYWxfZGF5X3JlbWFpbmluZ190aXRsZSIsInN1YnRpdGxlIjoidmVyc2lvbl91bnN1cHBvcnRlZF9maW5hbF9kYXlfc3VidGl0bGUiLCJkZXNjcmlwdGlvbiI6InZlcnNpb25fdW5zdXBwb3J0ZWRfZmluYWxfZGF5X2JvZHkiLCJ0eXBlIjoiaW5mbyIsInJvbGVzIjpbImFkbWluIl0sInBhcmFtcyI6eyJtaW5pbXVtU3VwcG9ydGVkVmVyc2lvbiI6IjguNS4wIn0sImxpbmsiOiIifV0sInZlcnNpb25zIjpbeyJ2ZXJzaW9uIjoiOS4wLjAiLCJzZWN1cml0eSI6ZmFsc2UsImluZm9VcmwiOiJodHRwczovL2dpdGh1Yi5jb20vUm9ja2V0Q2hhdC9Sb2NrZXQuQ2hhdC9yZWxlYXNlcy90YWcvOS4wLjAiLCJleHBpcmF0aW9uIjoiMjAyNy0wNS0zMVQyMzo1OTo1OS45OTlaIiwicmVsZWFzZVR5cGUiOiJzdGFibGUiLCJsdHMiOmZhbHNlfSx7InZlcnNpb24iOiI4LjYuMCIsInNlY3VyaXR5IjpmYWxzZSwiaW5mb1VybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9Sb2NrZXRDaGF0L1JvY2tldC5DaGF0L3JlbGVhc2VzL3RhZy84LjYuMCIsImV4cGlyYXRpb24iOiIyMDI3LTAxLTMxVDIzOjU5OjU5Ljk5OVoiLCJyZWxlYXNlVHlwZSI6InN0YWJsZSIsImx0cyI6ZmFsc2V9LHsidmVyc2lvbiI6IjguNi4xIiwic2VjdXJpdHkiOmZhbHNlLCJpbmZvVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1JvY2tldENoYXQvUm9ja2V0LkNoYXQvcmVsZWFzZXMvdGFnLzguNi4xIiwiZXhwaXJhdGlvbiI6IjIwMjctMDEtMzFUMjM6NTk6NTkuOTk5WiIsInJlbGVhc2VUeXBlIjoic3RhYmxlIiwibHRzIjpmYWxzZX0seyJ2ZXJzaW9uIjoiOC42LjIiLCJzZWN1cml0eSI6ZmFsc2UsImluZm9VcmwiOiJodHRwczovL2dpdGh1Yi5jb20vUm9ja2V0Q2hhdC9Sb2NrZXQuQ2hhdC9yZWxlYXNlcy90YWcvOC42LjIiLCJleHBpcmF0aW9uIjoiMjAyNy0wMS0zMVQyMzo1OTo1OS45OTlaIiwicmVsZWFzZVR5cGUiOiJzdGFibGUiLCJsdHMiOmZhbHNlfSx7InZlcnNpb24iOiI4LjYuMyIsInNlY3VyaXR5IjpmYWxzZSwiaW5mb1VybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9Sb2NrZXRDaGF0L1JvY2tldC5DaGF0L3JlbGVhc2VzL3RhZy84LjYuMyIsImV4cGlyYXRpb24iOiIyMDI3LTAxLTMxVDIzOjU5OjU5Ljk5OVoiLCJyZWxlYXNlVHlwZSI6InN0YWJsZSIsImx0cyI6ZmFsc2V9LHsidmVyc2lvbiI6IjguNi40Iiwic2VjdXJpdHkiOmZhbHNlLCJpbmZvVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1JvY2tldENoYXQvUm9ja2V0LkNoYXQvcmVsZWFzZXMvdGFnLzguNi40IiwiZXhwaXJhdGlvbiI6IjIwMjctMDEtMzFUMjM6NTk6NTkuOTk5WiIsInJlbGVhc2VUeXBlIjoic3RhYmxlIiwibHRzIjpmYWxzZX0seyJ2ZXJzaW9uIjoiOC43LjAiLCJzZWN1cml0eSI6ZmFsc2UsImluZm9VcmwiOiJodHRwczovL2dpdGh1Yi5jb20vUm9ja2V0Q2hhdC9Sb2NrZXQuQ2hhdC9yZWxlYXNlcy90YWcvOC43LjAiLCJleHBpcmF0aW9uIjoiMjAyNy0wMi0yOFQyMzo1OTo1OS45OTlaIiwicmVsZWFzZVR5cGUiOiJzdGFibGUiLCJsdHMiOmZhbHNlfSx7InZlcnNpb24iOiI4LjcuMSIsInNlY3VyaXR5IjpmYWxzZSwiaW5mb1VybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9Sb2NrZXRDaGF0L1JvY2tldC5DaGF0L3JlbGVhc2VzL3RhZy84LjcuMSIsImV4cGlyYXRpb24iOiIyMDI3LTAyLTI4VDIzOjU5OjU5Ljk5OVoiLCJyZWxlYXNlVHlwZSI6InN0YWJsZSIsImx0cyI6ZmFsc2V9LHsidmVyc2lvbiI6IjguNy4yIiwic2VjdXJpdHkiOmZhbHNlLCJpbmZvVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1JvY2tldENoYXQvUm9ja2V0LkNoYXQvcmVsZWFzZXMvdGFnLzguNy4yIiwiZXhwaXJhdGlvbiI6IjIwMjctMDItMjhUMjM6NTk6NTkuOTk5WiIsInJlbGVhc2VUeXBlIjoic3RhYmxlIiwibHRzIjpmYWxzZX0seyJ2ZXJzaW9uIjoiOC44LjAiLCJzZWN1cml0eSI6ZmFsc2UsImluZm9VcmwiOiJodHRwczovL2dpdGh1Yi5jb20vUm9ja2V0Q2hhdC9Sb2NrZXQuQ2hhdC9yZWxlYXNlcy90YWcvOC44LjAiLCJleHBpcmF0aW9uIjoiMjAyNy0wMy0zMVQyMzo1OTo1OS45OTlaIiwicmVsZWFzZVR5cGUiOiJzdGFibGUiLCJsdHMiOmZhbHNlfSx7InZlcnNpb24iOiI4LjguMSIsInNlY3VyaXR5IjpmYWxzZSwiaW5mb1VybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9Sb2NrZXRDaGF0L1JvY2tldC5DaGF0L3JlbGVhc2VzL3RhZy84LjguMSIsImV4cGlyYXRpb24iOiIyMDI3LTAzLTMxVDIzOjU5OjU5Ljk5OVoiLCJyZWxlYXNlVHlwZSI6InN0YWJsZSIsImx0cyI6ZmFsc2V9LHsidmVyc2lvbiI6IjguOC4yIiwic2VjdXJpdHkiOmZhbHNlLCJpbmZvVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1JvY2tldENoYXQvUm9ja2V0LkNoYXQvcmVsZWFzZXMvdGFnLzguOC4yIiwiZXhwaXJhdGlvbiI6IjIwMjctMDMtMzFUMjM6NTk6NTkuOTk5WiIsInJlbGVhc2VUeXBlIjoic3RhYmxlIiwibHRzIjpmYWxzZX0seyJ2ZXJzaW9uIjoiOS4wLjAiLCJzZWN1cml0eSI6ZmFsc2UsImluZm9VcmwiOiJodHRwczovL2dpdGh1Yi5jb20vUm9ja2V0Q2hhdC9Sb2NrZXQuQ2hhdC9yZWxlYXNlcy90YWcvOS4wLjAiLCJleHBpcmF0aW9uIjoiMjAyNy0wNS0zMVQyMzo1OTo1OS45OTlaIiwicmVsZWFzZVR5cGUiOiJzdGFibGUiLCJsdHMiOmZhbHNlfSx7InZlcnNpb24iOiI4LjUuMCIsInNlY3VyaXR5IjpmYWxzZSwiaW5mb1VybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9Sb2NrZXRDaGF0L1JvY2tldC5DaGF0L3JlbGVhc2VzL3RhZy84LjUuMCIsImV4cGlyYXRpb24iOiIyMDI3LTA2LTMwVDIzOjU5OjU5Ljk5OVoiLCJyZWxlYXNlVHlwZSI6InN0YWJsZSIsImx0cyI6dHJ1ZX0seyJ2ZXJzaW9uIjoiOC41LjEiLCJzZWN1cml0eSI6ZmFsc2UsImluZm9VcmwiOiJodHRwczovL2dpdGh1Yi5jb20vUm9ja2V0Q2hhdC9Sb2NrZXQuQ2hhdC9yZWxlYXNlcy90YWcvOC41LjEiLCJleHBpcmF0aW9uIjoiMjAyNy0wNi0zMFQyMzo1OTo1OS45OTlaIiwicmVsZWFzZVR5cGUiOiJzdGFibGUiLCJsdHMiOnRydWV9LHsidmVyc2lvbiI6IjguNS4yIiwic2VjdXJpdHkiOmZhbHNlLCJpbmZvVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1JvY2tldENoYXQvUm9ja2V0LkNoYXQvcmVsZWFzZXMvdGFnLzguNS4yIiwiZXhwaXJhdGlvbiI6IjIwMjctMDYtMzBUMjM6NTk6NTkuOTk5WiIsInJlbGVhc2VUeXBlIjoic3RhYmxlIiwibHRzIjp0cnVlfSx7InZlcnNpb24iOiI4LjUuMyIsInNlY3VyaXR5IjpmYWxzZSwiaW5mb1VybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9Sb2NrZXRDaGF0L1JvY2tldC5DaGF0L3JlbGVhc2VzL3RhZy84LjUuMyIsImV4cGlyYXRpb24iOiIyMDI3LTA2LTMwVDIzOjU5OjU5Ljk5OVoiLCJyZWxlYXNlVHlwZSI6InN0YWJsZSIsImx0cyI6dHJ1ZX0seyJ2ZXJzaW9uIjoiOC41LjQiLCJzZWN1cml0eSI6ZmFsc2UsImluZm9VcmwiOiJodHRwczovL2dpdGh1Yi5jb20vUm9ja2V0Q2hhdC9Sb2NrZXQuQ2hhdC9yZWxlYXNlcy90YWcvOC41LjQiLCJleHBpcmF0aW9uIjoiMjAyNy0wNi0zMFQyMzo1OTo1OS45OTlaIiwicmVsZWFzZVR5cGUiOiJzdGFibGUiLCJsdHMiOnRydWV9LHsidmVyc2lvbiI6IjguNS41Iiwic2VjdXJpdHkiOmZhbHNlLCJpbmZvVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1JvY2tldENoYXQvUm9ja2V0LkNoYXQvcmVsZWFzZXMvdGFnLzguNS41IiwiZXhwaXJhdGlvbiI6IjIwMjctMDYtMzBUMjM6NTk6NTkuOTk5WiIsInJlbGVhc2VUeXBlIjoic3RhYmxlIiwibHRzIjp0cnVlfSx7InZlcnNpb24iOiI4LjkuMCIsInNlY3VyaXR5IjpmYWxzZSwiaW5mb1VybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9Sb2NrZXRDaGF0L1JvY2tldC5DaGF0L3JlbGVhc2VzL3RhZy84LjkuMCIsImV4cGlyYXRpb24iOiIyMDI3LTEwLTMxVDIzOjU5OjU5Ljk5OVoiLCJyZWxlYXNlVHlwZSI6InN0YWJsZSIsImx0cyI6dHJ1ZX0seyJ2ZXJzaW9uIjoiOC45LjEiLCJzZWN1cml0eSI6ZmFsc2UsImluZm9VcmwiOiJodHRwczovL2dpdGh1Yi5jb20vUm9ja2V0Q2hhdC9Sb2NrZXQuQ2hhdC9yZWxlYXNlcy90YWcvOC45LjEiLCJleHBpcmF0aW9uIjoiMjAyNy0xMC0zMVQyMzo1OTo1OS45OTlaIiwicmVsZWFzZVR5cGUiOiJzdGFibGUiLCJsdHMiOnRydWV9LHsidmVyc2lvbiI6IjkuMS4wIiwic2VjdXJpdHkiOmZhbHNlLCJpbmZvVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1JvY2tldENoYXQvUm9ja2V0LkNoYXQvcmVsZWFzZXMvdGFnLzkuMS4wIiwiZXhwaXJhdGlvbiI6IjIwMjctMDYtMzBUMjM6NTk6NTkuOTk5WiIsInJlbGVhc2VUeXBlIjoiZHJhZnQiLCJsdHMiOmZhbHNlfSx7InZlcnNpb24iOiI5LjIuMC1kZXZlbG9wIiwic2VjdXJpdHkiOmZhbHNlLCJpbmZvVXJsIjoiIiwiZXhwaXJhdGlvbiI6IjIwMjctMDEtMTBUMTc6MDU6NTkuMTAxMDc3NzQxWiIsInJlbGVhc2VUeXBlIjoiZGV2ZWxvcCIsImx0cyI6ZmFsc2V9LHsidmVyc2lvbiI6IjkuMS4wLXJjLjUiLCJzZWN1cml0eSI6ZmFsc2UsImluZm9VcmwiOiJodHRwczovL2dpdGh1Yi5jb20vUm9ja2V0Q2hhdC9Sb2NrZXQuQ2hhdC9yZWxlYXNlcy90YWcvOS4xLjAtcmMuNSIsImV4cGlyYXRpb24iOiIyMDI3LTAxLTEwVDE3OjA1OjU5LjEwMTkzNjYwN1oiLCJyZWxlYXNlVHlwZSI6ImNhbmRpZGF0ZSIsImx0cyI6ZmFsc2V9XSwiZXhjZXB0aW9ucyI6e30sImkxOG4iOnsiZW4iOnsidmVyc2lvbl91bnN1cHBvcnRlZF9maW5hbF9kYXlfYm9keSI6IlRoaXMgd29ya3NwYWNlIGlzIHJ1bm5pbmcgYW4gdW5zdXBwb3J0ZWQgdmVyc2lvbiBvZiBSb2NrZXQuQ2hhdCAodnt7aW5zdGFuY2VfdmVyc2lvbn19KS4gQSB3b3Jrc3BhY2UgYWRtaW4gbmVlZHMgdG8gdXBkYXRlIHRvIGEgbmV3ZXIgc3VwcG9ydGVkIHZlcnNpb24gdG8gcHJldmVudCBjdXRvZmYuIFBsZWFzZSBjaGVjazogaHR0cHM6Ly9nby5yb2NrZXQuY2hhdC9pL3N1cHBvcnRlZC12ZXJzaW9ucyIsInZlcnNpb25fdW5zdXBwb3J0ZWRfZmluYWxfZGF5X3N1YnRpdGxlIjoiRGVza3RvcCBhbmQgbW9iaWxlIGFwcCBhY2Nlc3MgdG8ge3tpbnN0YW5jZV9kb21haW59fSB3aWxsIGJlIGN1dCBvZmYgdG9kYXkuIiwidmVyc2lvbl91bnN1cHBvcnRlZF9maW5hbF9kYXlfdGl0bGUiOiJXb3Jrc3BhY2UgdmVyc2lvbiB1bnN1cHBvcnRlZCIsInZlcnNpb25fdW5zdXBwb3J0ZWRfeF9kYXlzX3JlbWFpbmluZ19ib2R5IjoiVGhpcyB3b3Jrc3BhY2UgaXMgcnVubmluZyBhIHZlcnNpb24gb2YgUm9ja2V0LkNoYXQgKHZ7e2luc3RhbmNlX3ZlcnNpb259fSkgdGhhdCB3aWxsIHNvb24gYmUgdW5zdXBwb3J0ZWQuIEEgd29ya3NwYWNlIGFkbWluIG5lZWRzIHRvIHVwZGF0ZSB0byBhIG5ld2VyIHN1cHBvcnRlZCB2ZXJzaW9uIHRvIHByZXZlbnQgY3V0b2ZmLiBQbGVhc2UgY2hlY2s6IGh0dHBzOi8vZ28ucm9ja2V0LmNoYXQvaS9zdXBwb3J0ZWQtdmVyc2lvbnMiLCJ2ZXJzaW9uX3Vuc3VwcG9ydGVkX3hfZGF5c19yZW1haW5pbmdfc3VidGl0bGUiOiJEZXNrdG9wIGFuZCBtb2JpbGUgYXBwIGFjY2VzcyB0byB7e2luc3RhbmNlX2RvbWFpbn19IHdpbGwgYmUgY3V0IG9mZiBpbiB7e3JlbWFpbmluZ19kYXlzfX0gZGF5KHMpLiIsInZlcnNpb25fdW5zdXBwb3J0ZWRfeF9kYXlzX3JlbWFpbmluZ190aXRsZSI6IldvcmtzcGFjZSB2ZXJzaW9uIHN1cHBvcnQgZW5kaW5nIn0sImVzIjp7InZlcnNpb25fdW5zdXBwb3J0ZWRfZmluYWxfZGF5X2JvZHkiOiJFc3RlIHdvcmtzcGFjZSBlc3TDoSB1c2FuZG8gdW5hIHZlcnNpw7NuIGRlIFJvY2tldC5DaGF0IHF1ZSB5YSBubyB0aWVuZSBzb3BvcnRlICh2e3tpbnN0YW5jZV92ZXJzaW9ufX0pLiBVbiBhZG1pbmlzdHJhZG9yIHRpZW5lIHF1ZSBhY3R1YWxpemFyIGEgdW5hIHZlcnNpw7NuIG3DoXMgcmVjaWVudGUgcGFyYSBldml0YXIgbGEgZGVzY29uZXhpw7NuLiBDb25zdWx0YTogaHR0cHM6Ly9nby5yb2NrZXQuY2hhdC9pL3N1cHBvcnRlZC12ZXJzaW9ucyIsInZlcnNpb25fdW5zdXBwb3J0ZWRfZmluYWxfZGF5X3N1YnRpdGxlIjoiRWwgYWNjZXNvIGEgbGFzIGFwbGljYWNpb25lcyBtw7N2aWxlcyB5IGRlIGVzY3JpdG9yaW8gcGFyYSB7e2luc3RhbmNlX2RvbWFpbn19IHNlIGNvcnRhcsOhIGhveS4iLCJ2ZXJzaW9uX3Vuc3VwcG9ydGVkX2ZpbmFsX2RheV90aXRsZSI6IlZlcnNpw7NuIGRlbCB3b3Jrc3BhY2Ugbm8gc29wb3J0YWRhIiwidmVyc2lvbl91bnN1cHBvcnRlZF94X2RheXNfcmVtYWluaW5nX2JvZHkiOiJFc3RlIHdvcmtzcGFjZSBlc3TDoSB1c2FuZG8gdW5hIHZlcnNpw7NuIGRlIFJvY2tldC5DaGF0ICh2e3tpbnN0YW5jZV92ZXJzaW9ufX0pIHF1ZSBwcm9udG8gZGVqYXLDoSBkZSB0ZW5lciBzb3BvcnRlLiBVbiBhZG1pbmlzdHJhZG9yIHRpZW5lIHF1ZSBhY3R1YWxpemFyIGEgdW5hIHZlcnNpw7NuIG3DoXMgcmVjaWVudGUgcGFyYSBldml0YXIgbGEgZGVzY29uZXhpw7NuLiBDb25zdWx0YTogaHR0cHM6Ly9nby5yb2NrZXQuY2hhdC9pL3N1cHBvcnRlZC12ZXJzaW9ucyIsInZlcnNpb25fdW5zdXBwb3J0ZWRfeF9kYXlzX3JlbWFpbmluZ19zdWJ0aXRsZSI6IkVsIGFjY2VzbyBhIGxhcyBhcGxpY2FjaW9uZXMgbcOzdmlsZXMgeSBkZSBlc2NyaXRvcmlvIHBhcmEge3tpbnN0YW5jZV9kb21haW59fSBzZSBjb3J0YXLDoSBlbiB7e3JlbWFpbmluZ19kYXlzfX0gZMOtYShzKS4iLCJ2ZXJzaW9uX3Vuc3VwcG9ydGVkX3hfZGF5c19yZW1haW5pbmdfdGl0bGUiOiJGaW4gZGUgc29wb3J0ZSBkZSBsYSB2ZXJzacOzbiBkZWwgd29ya3NwYWNlIn0sInB0LUJSIjp7InZlcnNpb25fdW5zdXBwb3J0ZWRfZmluYWxfZGF5X2JvZHkiOiJFc3RlIHdvcmtzcGFjZSBlc3TDoSBleGVjdXRhbmRvIHVtYSB2ZXJzw6NvIG7Do28gc3Vwb3J0YWRhIGRvIFJvY2tldC5DaGF0ICh2e3tpbnN0YW5jZV92ZXJzaW9ufX0pLiBVbSBhZG1pbmlzdHJhZG9yIGRvIHdvcmtzcGFjZSBkZXZlIGF0dWFsaXphciBwYXJhIHVtYSB2ZXJzw6NvIG1haXMgcmVjZW50ZSBwYXJhIGV2aXRhciBvIGNvcnRlLiBDb25zdWx0ZTogaHR0cHM6Ly9nby5yb2NrZXQuY2hhdC9pL3N1cHBvcnRlZC12ZXJzaW9ucyIsInZlcnNpb25fdW5zdXBwb3J0ZWRfZmluYWxfZGF5X3N1YnRpdGxlIjoiTyBhY2Vzc28gYW9zIGFwbGljYXRpdm9zIGRlc2t0b3AgZSBtb2JpbGUgc2Vyw6EgaW50ZXJyb21waWRvIHBhcmEge3tpbnN0YW5jZV9kb21haW59fSBob2plLiIsInZlcnNpb25fdW5zdXBwb3J0ZWRfZmluYWxfZGF5X3RpdGxlIjoiVmVyc8OjbyBkbyB3b3Jrc3BhY2UgbsOjbyBzdXBvcnRhZGEiLCJ2ZXJzaW9uX3Vuc3VwcG9ydGVkX3hfZGF5c19yZW1haW5pbmdfYm9keSI6IkVzdGUgd29ya3NwYWNlIGVzdMOhIGV4ZWN1dGFuZG8gdW1hIHZlcnPDo28gZG8gUm9ja2V0LkNoYXQgKHZ7e2luc3RhbmNlX3ZlcnNpb259fSkgcXVlIGVtIGJyZXZlIHBlcmRlcsOhIG8gc3Vwb3J0ZS4gVW0gYWRtaW5pc3RyYWRvciBkbyB3b3Jrc3BhY2UgZGV2ZSBhdHVhbGl6YXIgcGFyYSB1bWEgdmVyc8OjbyBtYWlzIHJlY2VudGUgcGFyYSBldml0YXIgbyBjb3J0ZS4gQ29uc3VsdGU6IGh0dHBzOi8vZ28ucm9ja2V0LmNoYXQvaS9zdXBwb3J0ZWQtdmVyc2lvbnMiLCJ2ZXJzaW9uX3Vuc3VwcG9ydGVkX3hfZGF5c19yZW1haW5pbmdfc3VidGl0bGUiOiJPIGFjZXNzbyBhb3MgYXBsaWNhdGl2b3MgZGVza3RvcCBlIG1vYmlsZSBzZXLDoSBpbnRlcnJvbXBpZG8gcGFyYSB7e2luc3RhbmNlX2RvbWFpbn19IGVtIHt7cmVtYWluaW5nX2RheXN9fSBkaWEocykuIiwidmVyc2lvbl91bnN1cHBvcnRlZF94X2RheXNfcmVtYWluaW5nX3RpdGxlIjoiRmltIGRvIHN1cG9ydGUgZGEgdmVyc8OjbyBkbyB3b3Jrc3BhY2UifX0sImVuZm9yY2VtZW50U3RhcnREYXRlIjoiMjAyMy0xMi0xNVQwMDowMDowMFoifQ.b6ICHBWvMb1cfHB1cwMKblvl-UfPyJAwk2ryjSgLthFsJGCNAlVngOxn40qyoMQIYtaxwIxC3dtW6oa2nEApVoYrRkADvELBOVvt1TP-BvKP86iy7sYQATG_0ceDRV7BM5RPdhkU36AxqHUBI5unnJaj8aYm0Usv0M79SJG6x31o1VbHl0SxO1bU_OlU2L8grFEsO4e6Erv2xlfF3ZdSgVjrVxvAQoUZuHJghHBYDx8dAEKDorW_8AqgLbprbB-oQj3UVwVR2IjYH85uVasTVXTUdwPK3LyPPx8p7anlFJltSFQvo7-Ot-HeV2onOMjsl-lDJ9ug5PyNYOuoY5R0aw\"},\"cloudWorkspaceId\":\"\",\"success\":true}"
+  }
+ },
+ "require": {
+  "rocketchat": "9.1"
+ },
+ "extracted": {
+  "header:access-control-allow-origin": [
+   "*"
+  ],
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-security-policy": [
+   "default-src 'self' https://cdn.zapier.com; connect-src *; font-src 'self' https://cdn.zapier.com data:; frame-src *; img-src * data: blob:; media-src * data:; script-src 'self' 'unsafe-eval' 'sha256-jqxtvDkBbRAl9Hpqv68WdNOieepg8tJSYu1xIy7zT34=' 'sha256-aui5xYk3Lu1dQcnsPlNZI+qDTdfzdUv3fzsw80VLJgw=' https://cdn.zapier.com https://zapier.com; style-src 'self' 'unsafe-inline' https://cdn.zapier.com"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:vary": [
+   "Accept-Encoding"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "header:x-frame-options": [
+   "sameorigin"
+  ],
+  "header:x-instance-id": [
+   "c0c7e29a-76c7-4ef0-8d83-c5409066ad7d"
+  ],
+  "header:x-powered-by": [
+   "Express"
+  ],
+  "header:x-xss-protection": [
+   "1"
+  ],
+  "link": [
+   "/bundle/vendor-IcYuzuiE.css",
+   "/bundle/vite-BlxrcuHh.css",
+   "/bundle/tamagui-zero-674248fa.css",
+   "/bundle/rolldown-runtime-CmP3EOai.js",
+   "/bundle/vendor-B5L1j1Xe.js",
+   "/bundle/vite-B8-PxSMF.js"
+  ],
+  "meta:apple-mobile-web-app-title": [
+   "Rocket.Chat"
+  ],
+  "meta:application-name": [
+   "Rocket.Chat"
+  ],
+  "meta:content-language": [
+   ""
+  ],
+  "meta:fb:app_id": [
+   ""
+  ],
+  "meta:google-site-verification": [
+   ""
+  ],
+  "meta:language": [
+   ""
+  ],
+  "meta:msvalidate.01": [
+   ""
+  ],
+  "meta:rc-message-parser-max-length": [
+   "10000"
+  ],
+  "meta:referrer": [
+   "same-origin"
+  ],
+  "meta:robots": [
+   "INDEX,FOLLOW"
+  ],
+  "path:/api/info.header:access-control-allow-headers": [
+   "Origin, X-Requested-With, Content-Type, Accept, X-User-Id, X-Auth-Token, x-visitor-token, Authorization"
+  ],
+  "path:/api/info.header:access-control-allow-origin": [
+   "*"
+  ],
+  "path:/api/info.header:cache-control": [
+   "no-store"
+  ],
+  "path:/api/info.header:content-security-policy": [
+   "default-src 'self' https://cdn.zapier.com; connect-src *; font-src 'self' https://cdn.zapier.com data:; frame-src *; img-src * data: blob:; media-src * data:; script-src 'self' 'unsafe-eval' 'sha256-jqxtvDkBbRAl9Hpqv68WdNOieepg8tJSYu1xIy7zT34=' 'sha256-aui5xYk3Lu1dQcnsPlNZI+qDTdfzdUv3fzsw80VLJgw=' https://cdn.zapier.com https://zapier.com; style-src 'self' 'unsafe-inline' https://cdn.zapier.com"
+  ],
+  "path:/api/info.header:content-type": [
+   "application/json"
+  ],
+  "path:/api/info.header:pragma": [
+   "no-cache"
+  ],
+  "path:/api/info.header:x-content-type-options": [
+   "nosniff"
+  ],
+  "path:/api/info.header:x-frame-options": [
+   "sameorigin"
+  ],
+  "path:/api/info.header:x-instance-id": [
+   "c0c7e29a-76c7-4ef0-8d83-c5409066ad7d"
+  ],
+  "path:/api/info.header:x-xss-protection": [
+   "1"
+  ],
+  "path:/api/info.status": [
+   "200"
+  ],
+  "script": [
+   "/scripts_5b78a9a0ebbbbb75eda23b4e12a60813ca1e257a.js",
+   "/bundle/index-D0OxPGzC.js",
+   "/meteor_runtime_config.js?hash=bef2a8ceb77c9083e27ce0ed2b2ad8d0d4136db3",
+   "/b714b2a1a5349129e70452a8ca829d053226ada3.js?meteor_js_resource=true"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Rocket.Chat"
+  ],
+  "url": [
+   "http://127.0.0.1:27207/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "express",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:expressjs:express:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:openjsf:express:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "express:1"
+   ]
+  },
+  {
+   "product": "meteor",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:meteor:meteor:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "nodejs",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [
+    "cpe:2.3:a:nodejs:node.js:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "rocketchat",
+   "version": "9.1",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:rocket.chat:rocket.chat:9.1:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "rocketchat:1",
+    "rocketchat:2",
+    "rocketchat:3"
+   ]
+  }
+ ]
+}

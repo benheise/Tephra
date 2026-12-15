@@ -1,0 +1,181 @@
+{
+ "name": "lab-2026-12-15-off2-storm-ui",
+ "source": "Tephra lab 2026-12-15 (off2): mirror.gcr.io/library/storm@sha256:dcfd119d2a1151d11401de309ceb840b288df912ba718589d7eabd6014d93dce, plain GET of / on loopback; probe GET /api/v1/cluster/summary; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27210/",
+  "status": 200,
+  "headers": [
+   [
+    "Server",
+    "Jetty(12.1.14)"
+   ],
+   [
+    "Vary",
+    "Origin"
+   ],
+   [
+    "Vary",
+    "Origin"
+   ],
+   [
+    "Cache-Control",
+    "no-cache"
+   ],
+   [
+    "Content-Type",
+    "text/html"
+   ],
+   [
+    "Accept-Ranges",
+    "bytes"
+   ]
+  ],
+  "body": "\n<html><head>\n    <!--\n     Licensed to the Apache Software Foundation (ASF) under one or more\n     contributor license agreements.  See the NOTICE file distributed with\n     this work for additional information regarding copyright ownership.\n     The ASF licenses this file to You under the Apache License, Version 2.0\n     (the \"License\"); you may not use this file except in compliance with\n     the License.  You may obtain a copy of the License at\n\n         http://www.apache.org/licenses/LICENSE-2.0\n\n     Unless required by applicable law or agreed to in writing, software\n     distributed under the License is distributed on an \"AS IS\" BASIS,\n     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n     See the License for the specific language governing permissions and\n     limitations under the License.\n    -->\n<meta charset=\"UTF-8\">\n<script>!function(){var m=document.cookie.match(/(?:^|;\\s*)stormTheme=([^;]*)/);var t=m?decodeURIComponent(m[1]):null;if(!t)t=window.matchMedia&&window.matchMedia(\"(prefers-color-scheme:dark)\").matches?\"dark\":\"light\";document.documentElement.setAttribute(\"data-bs-theme\",t)}()</script>\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Storm UI</title>\n<link href=\"/dist/main.bundle.css?_ts=2026-11-07T20:05:17Z\" rel=\"stylesheet\" type=\"text/css\">\n<script src=\"/dist/main.bundle.js?_ts=2026-11-07T20:05:17Z\" type=\"text/javascript\"></script>\n</head>\n<body>\n<div class=\"container-fluid\">\n  <div class=\"row\">\n    <div id=\"ui-title\" class=\"col-md-9\"></div>\n    <div id=\"ui-user\" class=\"col-md-2\"></div>\n  </div>\n  <div class=\"row\">\n    <div class=\"col-md-12\">\n      <h2>Cluster Summary</h2>\n      <div id=\"cluster-summary\"></div>\n    </div>\n  </div>\n  <div class=\"row\">\n     <div class=\"col-md-12\">\n        <h2>Nimbus Summary</h2>\n        <div id=\"nimbus-summary\"></div>\n     </div>\n  </div>\n  <div class=\"row\">\n    <div class=\"col-md-12\">\n      <h2 id=\"cluster-resources-header\">Cluster Resources</h2>\n      <div id=\"cluster-resources\"></div>\n    </div>\n  </div>\n  <div class=\"row\">\n    <div class=\"col-md-12\">\n      <h2>Owner Summary</h2>\n      <div id=\"owner-summary\"></div>\n    </div>\n  </div>\n  <div class=\"row\">\n    <div class=\"col-md-12\">\n      <h2>Topology Summary</h2>\n      <div id=\"topology-summary\"></div>\n    </div>\n  </div>\n  <div class=\"row\">\n    <div class=\"col-md-12\">\n      <h2>Supervisor Summary</h2>\n      <div id=\"supervisor-summary\"></div>\n    </div>\n  </div>\n  <div class=\"row\">\n    <div class=\"col-md-12\">\n      <h2>Nimbus Configuration</h2>\n      <div id=\"nimbus-configuration\"></div>\n    </div>\n  </div>\n  <div class=\"row\">\n    <div class=\"col-md-12\">\n      <div id=\"json-response-error\"></div>\n    </div>\n  </div>\n  <div>\n    <p id=\"page-rendered-at-timestamp\"></p>\n  </div>\n</div>\n</body>\n<script>\n\nfunction jsError(other) {\n    try {\n      other();\n    } catch (err) {\n      getStatic(\"/templates/json-error-template.html\", function(template) {\n        $(\"#json-response-error\").append(Mustache.render($(template).filter(\"#json-error-template\").html(),{error: \"JS Error\", errorMessage: err}));\n      });\n    }\n}\n\n$(document).ajaxStop($.unblockUI);\n$(document).ajaxStart(function(){\n    $.blockUI({ message: '<img src=\"images/spinner.gif\" /> <h3>Loading summary...</h3>'});\n});\n$(document).ready(function() {\n    $.ajaxSetup({\n        \"error\":function(jqXHR,textStatus,response) {\n            var errorJson = jQuery.parseJSON(jqXHR.responseText);\n            getStatic(\"/templates/json-error-template.html\", function(template) {\n                $(\"#json-response-error\").append(Mustache.render($(template).filter(\"#json-error-template\").html(),errorJson));\n            });\n        }\n    });\n\n    $.getJSON(\"/api/v1/cluster/configuration\",function(responseClusterConfig,status,jqXHR) {\n        $.extend( $.fn.dataTable.defaults, {\n          stateSave: true,\n          lengthMenu: [[20,40,60,100,-1], [20, 40, 60, 100, \"All\"]],\n          pageLength: responseClusterConfig[\"ui.pagination\"]\n        });\n\n        var uiUser = $(\"#ui-user\");\n        var uiTitle = $(\"#ui-title\");\n        var clusterSummary = $(\"#cluster-summary\");\n        var clusterResources = $(\"#cluster-resources\");\n        var nimbusSummary = $(\"#nimbus-summary\");\n        var ownerSummary = $(\"#owner-summary\");\n        var topologySummary = $(\"#topology-summary\");\n        var supervisorSummary = $(\"#supervisor-summary\");\n        var config = $(\"#nimbus-configuration\");\n\t\t\t\t\n        setStormUITitle(uiTitle, responseClusterConfig);\n\n        getStatic(\"/templates/index-page-template.html\", function(indexTemplate) {\n            $.getJSON(\"/api/v1/cluster/summary\",function(response,status,jqXHR) {\n                getStatic(\"/templates/user-template.html\", function(template) {\n                    jsError(function() {\n                        uiUser.append(Mustache.render($(template).filter(\"#user-template\").html(),response));\n                        $('#ui-user [data-bs-toggle=\"tooltip\"]').tooltip()\n                    });\n                });\n\n                jsError(function() {\n                    clusterSummary.append(Mustache.render($(indexTemplate).filter(\"#cluster-summary-template\").html(),response));\n                    $('#cluster-summary [data-bs-toggle=\"tooltip\"]').tooltip();\n                    $('#cluster-summary [data-storm-toggle=\"details\"]').each(function(index) {\n                        var details = $(this).find('[toggle=\"details\"]')\n                        details.hide()\n                        $(this).find('[toggle=\"link\"]').on(\"click\", function() {\n                            details.toggle(500);\n                        });\n                    });\n                });\n\n                jsError(function() {\n                    clusterResources.append(Mustache.render($(indexTemplate).filter(\"#cluster-resources-template\").html(),response));\n                    $('#cluster-resources [data-bs-toggle=\"tooltip\"]').tooltip();\n                });\n\n                jsError(function() {\n                    var displayResource = response[\"schedulerDisplayResource\"];\n                    $('#cluster-resources [data-bs-toggle=\"tooltip\"]').tooltip();\n                    if (!displayResource){\n                        $('#cluster-resources-header').hide();\n                        $('#cluster-resources').hide();\n                    };\n                });\n            });\n\n            $.getJSON(\"/api/v1/nimbus/summary\",function(response,status,jqXHR) {\n                jsError(function() {\n                    nimbusSummary.append(Mustache.render($(indexTemplate).filter(\"#nimbus-summary-template\").html(),response));\n                    //host, port, isLeader, version, uptime\n                    dtAutoPage(\"#nimbus-summary-table\", {\n                      columnDefs: [\n                        {type: \"num\", targets: [1]},\n                        {type: \"time-str\", targets: [4]}\n                      ]\n                    });\n                    $('#nimbus-summary [data-bs-toggle=\"tooltip\"]').tooltip();\n                });\n            });\n\n            $.getJSON(\"/api/v1/owner-resources\", function(response, status, jqXHR) {\n                jsError(function() {\n                    ownerSummary.append(Mustache.render($(indexTemplate).filter(\"#owner-summary-template\").html(), response));\n                    makeOwnerSummaryTable(response, '#owner-summary-table', '#owner-summary');\n                });\n            });\n\n            $.getJSON(\"/api/v1/topology/summary\",function(response,status,jqXHR) {\n                jsError(function() {\n                    topologySummary.append(Mustache.render($(indexTemplate).filter(\"#topology-summary-template\").html(),response));\n                    //name, owner, status, uptime, num workers, num executors, num tasks, replication count, assigned total mem, assigned total cpu, scheduler info\n                    dtAutoPage(\"#topology-summary-table\", {\n                      columnDefs: [\n                        {type: \"num\", targets: [4, 5, 6, 7, 8, 9], render: renderIntegerWithCommas},\n                        {type: \"time-str\", targets: [3]}\n                      ]\n                    });\n                    $('#topology-summary [data-bs-toggle=\"tooltip\"]').tooltip();\n                });\n            });\n\n            $.getJSON(\"/api/v1/supervisor/summary\",function(response,status,jqXHR) {\n                jsError(function() {\n                    supervisorSummary.append(Mustache.render($(indexTemplate).filter(\"#supervisor-summary-template\").html(),response));\n                    //id, host, uptime, slots, used slots, avail slots, used mem, version, blacklisted\n                    dtAutoPage(\"#supervisor-summary-table\", {\n                      columnDefs: [\n                        {type: \"num\", targets: [3, 4]},\n                        {type: \"num\", targets: [6], render: renderIntegerWithCommas},\n                        {type: \"time-str\", targets: [2]}\n                      ]\n                    });\n                    $('#supervisor-summary [data-bs-toggle=\"tooltip\"]').tooltip();\n                });\n            });\n\n            jsError(function() {\n                var formattedResponse = formatConfigData(responseClusterConfig);\n                config.append(Mustache.render($(indexTemplate).filter(\"#configuration-template\").html(),formattedResponse));\n                $('#nimbus-configuration-table td').jsonFormatter();\n                //key, value\n                dtAutoPage(\"#nimbus-configuration-table\", {});\n                $('#nimbus-configuration [data-bs-toggle=\"tooltip\"]').tooltip();\n            });\n        });\n    });\n  });\n\n  getPageRenderedTimestamp(\"page-rendered-at-timestamp\");\n\n</script>\n</html>\n"
+ },
+ "probes": {
+  "/api/v1/cluster/summary": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "Server",
+     "Jetty(12.1.14)"
+    ],
+    [
+     "Vary",
+     "Origin"
+    ],
+    [
+     "Cache-Control",
+     "no-cache, no-store"
+    ],
+    [
+     "Access-Control-Allow-Origin",
+     "*"
+    ],
+    [
+     "X-Content-Type-Options",
+     "nosniff"
+    ],
+    [
+     "Access-Control-Allow-Headers",
+     "Content-Type, Access-Control-Allow-Headers, Access-Controler-Allow-Origin, X-Requested-By, X-Csrf-Token, Authorization, X-Requested-With"
+    ],
+    [
+     "Content-Type",
+     "application/json;charset=utf-8"
+    ]
+   ],
+   "body": "{\"stormVersion\":\"3.2.0\",\"fragmentedCpu\":0.0,\"executorsTotal\":0,\"totalMem\":0.0,\"availCpu\":0.0,\"slotsTotal\":0,\"stormVersionInfo\":{\"date\":\"2026-09-17T20:17Z\",\"srcChecksum\":\"Unknown\",\"version\":\"3.2.0\",\"branch\":\"v3.2.0\",\"revision\":\"98ce70603d9f7fa28725c5cf41af92ebea9a38b1\"},\"slotsUsed\":0,\"bugtracker-url\":null,\"topologies\":0,\"totalCpu\":0.0,\"cpuAssignedPercentUtil\":\"0.0\",\"availMem\":0.0,\"slotsFree\":0,\"memAssignedPercentUtil\":\"0.0\",\"availGenerics\":\"\",\"totalGenerics\":\"\",\"central-log-url\":null,\"user\":null,\"fragmentedMem\":0.0,\"tasksTotal\":0,\"schedulerDisplayResource\":false,\"supervisors\":0}"
+  }
+ },
+ "require": {
+  "apache-storm": "3.2.0"
+ },
+ "extracted": {
+  "header:accept-ranges": [
+   "bytes"
+  ],
+  "header:cache-control": [
+   "no-cache"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:server": [
+   "Jetty(12.1.14)"
+  ],
+  "header:vary": [
+   "Origin",
+   "Origin"
+  ],
+  "link": [
+   "/dist/main.bundle.css?_ts=2026-11-07T20:05:17Z"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1"
+  ],
+  "path:/api/v1/cluster/summary.header:access-control-allow-headers": [
+   "Content-Type, Access-Control-Allow-Headers, Access-Controler-Allow-Origin, X-Requested-By, X-Csrf-Token, Authorization, X-Requested-With"
+  ],
+  "path:/api/v1/cluster/summary.header:access-control-allow-origin": [
+   "*"
+  ],
+  "path:/api/v1/cluster/summary.header:cache-control": [
+   "no-cache, no-store"
+  ],
+  "path:/api/v1/cluster/summary.header:content-type": [
+   "application/json;charset=utf-8"
+  ],
+  "path:/api/v1/cluster/summary.header:server": [
+   "Jetty(12.1.14)"
+  ],
+  "path:/api/v1/cluster/summary.header:vary": [
+   "Origin"
+  ],
+  "path:/api/v1/cluster/summary.header:x-content-type-options": [
+   "nosniff"
+  ],
+  "path:/api/v1/cluster/summary.status": [
+   "200"
+  ],
+  "script": [
+   "/dist/main.bundle.js?_ts=2026-11-07T20:05:17Z"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Storm UI"
+  ],
+  "url": [
+   "http://127.0.0.1:27210/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "apache-storm",
+   "version": "3.2.0",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:apache:storm:3.2.0:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "apache-storm:1",
+    "apache-storm:2"
+   ]
+  },
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "jetty",
+   "version": "12.1.14",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:eclipse:jetty:12.1.14:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jetty:1",
+    "jetty:2"
+   ]
+  }
+ ]
+}

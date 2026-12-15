@@ -1,0 +1,171 @@
+{
+ "name": "lab-2026-12-15-off2-kibana",
+ "source": "Tephra lab 2026-12-15 (off2): mirror.gcr.io/library/kibana@sha256:264a21d2a7ecfb026e87b79b19633784b5faecaf13c9ae22e9441b9e850f1bd6, plain GET of /app/home on loopback; cookie values, CSRF tokens and keys redacted; body cut 300 characters into <kbn-injected-metadata> (the page is 274 KB, nearly all of it that element's data attribute)",
+ "notes": "The sensor reaches /app/home from / through two redirects (/ -> /spaces/enter -> /app/home), whose Location values are given as observations; every response in the chain carries the same kbn-name and kbn-license-sig.",
+ "options": {},
+ "observation": {
+  "location": [
+   "/spaces/enter",
+   "/app/home"
+  ]
+ },
+ "http": {
+  "url": "http://127.0.0.1:27202/app/home",
+  "status": 200,
+  "headers": [
+   [
+    "set-cookie",
+    "KBN_LOCALE=redacted; Path=/; Max-Age=31536000; SameSite=Lax; HttpOnly"
+   ],
+   [
+    "x-content-type-options",
+    "nosniff"
+   ],
+   [
+    "referrer-policy",
+    "strict-origin-when-cross-origin"
+   ],
+   [
+    "permissions-policy",
+    "camera=(), display-capture=(), fullscreen=(self \"https://play.vidyard.com\"), geolocation=(self), microphone=(), web-share=()"
+   ],
+   [
+    "cross-origin-opener-policy",
+    "same-origin"
+   ],
+   [
+    "content-security-policy",
+    "script-src 'report-sample' 'self'; worker-src 'report-sample' 'self' blob:; style-src 'report-sample' 'self' 'unsafe-inline'; object-src 'report-sample' 'none'; form-action 'report-sample' 'self'"
+   ],
+   [
+    "content-security-policy-report-only",
+    "default-src 'report-sample' 'none'; font-src 'report-sample' 'self'; img-src 'report-sample' 'self' data: tiles.maps.elastic.co; connect-src 'report-sample' 'self' telemetry.elastic.co telemetry-staging.elastic.co feeds.elastic.co tiles.maps.elastic.co vector.maps.elastic.co; script-src 'report-sample' 'self'; worker-src 'report-sample' 'self' blob:; style-src 'report-sample' 'self' 'unsafe-inline'; object-src 'report-sample' 'none'"
+   ],
+   [
+    "kbn-name",
+    "19d58e1bfbd3"
+   ],
+   [
+    "kbn-license-sig",
+    "a96f239ab8022744eae296ac4819aceeba8d1731500f2c793ae500c79fbb27f3"
+   ],
+   [
+    "content-type",
+    "text/html; charset=utf-8"
+   ],
+   [
+    "cache-control",
+    "private, no-cache, no-store, must-revalidate"
+   ],
+   [
+    "vary",
+    "accept-encoding"
+   ],
+   [
+    "content-encoding",
+    "gzip"
+   ]
+  ],
+  "body": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\"/><meta name=\"viewport\" content=\"width=device-width\"/><title>Elastic</title><style>\n        \n        @font-face {\n          font-family: 'Elastic UI Numeric';\n          font-style: normal;\n          font-weight: 100 900;\n          src: url('/283a70653526/ui/fonts/elastic_ui_numeric/ElasticUINumeric-Variable.woff2') format('woff2');\n          unicode-range: U+20, U+24-25, U+28-29, U+2B-2F, U+30-3A, U+A0, U+202F, U+2212;\n        }\n\n        @font-face {\n          font-family: 'Inter';\n          font-style: normal;\n          font-weight: 100;\n          src: url('/283a70653526/ui/fonts/inter/Inter-Thin.woff2') format('woff2');\n        }\n\n        @font-face {\n          font-family: 'Inter';\n          font-style: italic;\n          font-weight: 100;\n          src: url('/283a70653526/ui/fonts/inter/Inter-ThinItalic.woff2') format('woff2');\n        }\n\n        @font-face {\n          font-family: 'Inter';\n          font-style: normal;\n          font-weight: 200;\n          src: url('/283a70653526/ui/fonts/inter/Inter-ExtraLight.woff2') format('woff2');\n        }\n\n        @font-face {\n          font-family: 'Inter';\n          font-style: italic;\n          font-weight: 200;\n          src: url('/283a70653526/ui/fonts/inter/Inter-ExtraLightItalic.woff2') format('woff2');\n        }\n\n        @font-face {\n          font-family: 'Inter';\n          font-style: normal;\n          font-weight: 300;\n          src: url('/283a70653526/ui/fonts/inter/Inter-Light.woff2') format('woff2');\n        }\n\n        @font-face {\n          font-family: 'Inter';\n          font-style: italic;\n          font-weight: 300;\n          src: url('/283a70653526/ui/fonts/inter/Inter-LightItalic.woff2') format('woff2');\n        }\n\n        @font-face {\n          font-family: 'Inter';\n          font-style: normal;\n          font-weight: 400;\n          src: url('/283a70653526/ui/fonts/inter/Inter-Regular.woff2') format('woff2');\n        }\n\n        @font-face {\n          font-family: 'Inter';\n          font-style: italic;\n          font-weight: 400;\n          src: url('/283a70653526/ui/fonts/inter/Inter-Italic.woff2') format('woff2');\n        }\n\n        @font-face {\n          font-family: 'Inter';\n          font-style: normal;\n          font-weight: 500;\n          src: url('/283a70653526/ui/fonts/inter/Inter-Medium.woff2') format('woff2');\n        }\n\n        @font-face {\n          font-family: 'Inter';\n          font-style: italic;\n          font-weight: 500;\n          src: url('/283a70653526/ui/fonts/inter/Inter-MediumItalic.woff2') format('woff2');\n        }\n\n        @font-face {\n          font-family: 'Inter';\n          font-style: normal;\n          font-weight: 600;\n          src: url('/283a70653526/ui/fonts/inter/Inter-SemiBold.woff2') format('woff2');\n        }\n\n        @font-face {\n          font-family: 'Inter';\n          font-style: italic;\n          font-weight: 600;\n          src: url('/283a70653526/ui/fonts/inter/Inter-SemiBoldItalic.woff2') format('woff2');\n        }\n\n        @font-face {\n          font-family: 'Inter';\n          font-style: normal;\n          font-weight: 700;\n          src: url('/283a70653526/ui/fonts/inter/Inter-Bold.woff2') format('woff2');\n        }\n\n        @font-face {\n          font-family: 'Inter';\n          font-style: italic;\n          font-weight: 700;\n          src: url('/283a70653526/ui/fonts/inter/Inter-BoldItalic.woff2') format('woff2');\n        }\n\n        @font-face {\n          font-family: 'Inter';\n          font-style: normal;\n          font-weight: 800;\n          src: url('/283a70653526/ui/fonts/inter/Inter-ExtraBold.woff2') format('woff2');\n        }\n\n        @font-face {\n          font-family: 'Inter';\n          font-style: italic;\n          font-weight: 800;\n          src: url('/283a70653526/ui/fonts/inter/Inter-ExtraBoldItalic.woff2') format('woff2');\n        }\n\n        @font-face {\n          font-family: 'Inter';\n          font-style: normal;\n          font-weight: 900;\n          src: url('/283a70653526/ui/fonts/inter/Inter-Black.woff2') format('woff2');\n        }\n\n        @font-face {\n          font-family: 'Inter';\n          font-style: italic;\n          font-weight: 900;\n          src: url('/283a70653526/ui/fonts/inter/Inter-BlackItalic.woff2') format('woff2');\n        }\n\n        @font-face {\n          font-family: 'Roboto Mono';\n          font-style: normal;\n          font-weight: 400;\n          src: local('Roboto Mono'), local('RobotoMono-Regular'), url('/283a70653526/ui/fonts/roboto_mono/RobotoMono-Regular.ttf') format('woff2');\n          unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n        }\n\n        @font-face {\n          font-family: 'Roboto Mono';\n          font-style: italic;\n          font-weight: 400;\n          src: local('Roboto Mono Italic'), local('RobotoMono-Italic'), url('/283a70653526/ui/fonts/roboto_mono/RobotoMono-Italic.ttf') format('ttf');\n          unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n        }\n\n        @font-face {\n          font-family: 'Roboto Mono';\n          font-style: normal;\n          font-weight: 700;\n          src: local('Roboto Mono Bold'), local('RobotoMono-Bold'), url('/283a70653526/ui/fonts/roboto_mono/RobotoMono-Bold.ttf') format('woff2');\n          unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n        }\n\n        @font-face {\n          font-family: 'Roboto Mono';\n          font-style: italic;\n          font-weight: 700;\n          src: local('Roboto Mono Bold Italic'), local('RobotoMono-BoldItalic'), url('/283a70653526/ui/fonts/roboto_mono/RobotoMono-BoldItalic.ttf') format('woff2');\n          unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n        }\n      </style><link rel=\"alternate icon\" type=\"image/png\" href=\"/283a70653526/ui/favicons/favicon.png\"/><link rel=\"icon\" type=\"image/svg+xml\" href=\"/283a70653526/ui/favicons/favicon.svg\"/><meta name=\"theme-color\" content=\"#ffffff\"/><meta name=\"color-scheme\" content=\"light dark\"/><meta name=\"eui-global\"/><meta name=\"emotion\"/><link rel=\"stylesheet\" type=\"text/css\" href=\"/283a70653526/bundles/kbn-ui-shared-deps-src/kbn-ui-shared-deps-src.css\"/><link rel=\"stylesheet\" type=\"text/css\" href=\"/283a70653526/ui/legacy_styles.css\"/><script src=\"/283a70653526/ui/bootstrap_system_theme_borealis.js\"></script><meta name=\"add-styles-here\"/><meta name=\"add-scripts-here\"/><meta name=\"eui-utilities\"/></head><body><kbn-csp data=\"{&quot;strictCsp&quot;:true}\"></kbn-csp><kbn-prototype-hardening data=\"{&quot;hardenPrototypes&quot;:true}\"></kbn-prototype-hardening><kbn-injected-metadata data=\"{&quot;version&quot;:&quot;9.5.7&quot;,&quot;buildNumber&quot;:108789,&quot;branch&quot;:&quot;9.5&quot;,&quot;basePath&quot;:&quot;&quot;,&quot;serverBasePath&quot;:&quot;&quot;,&quot;spaceId&quot;:&quot;default&quot;,&quot;assetsHrefBase&quot;:&quot;/283a70653526&quot;"
+ },
+ "require": {
+  "kibana": "9.5.7"
+ },
+ "extracted": {
+  "cookie": [
+   "KBN_LOCALE"
+  ],
+  "cookie:kbn_locale": [
+   "redacted"
+  ],
+  "header:cache-control": [
+   "private, no-cache, no-store, must-revalidate"
+  ],
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-security-policy": [
+   "script-src 'report-sample' 'self'; worker-src 'report-sample' 'self' blob:; style-src 'report-sample' 'self' 'unsafe-inline'; object-src 'report-sample' 'none'; form-action 'report-sample' 'self'"
+  ],
+  "header:content-security-policy-report-only": [
+   "default-src 'report-sample' 'none'; font-src 'report-sample' 'self'; img-src 'report-sample' 'self' data: tiles.maps.elastic.co; connect-src 'report-sample' 'self' telemetry.elastic.co telemetry-staging.elastic.co feeds.elastic.co tiles.maps.elastic.co vector.maps.elastic.co; script-src 'report-sample' 'self'; worker-src 'report-sample' 'self' blob:; style-src 'report-sample' 'self' 'unsafe-inline'; object-src 'report-sample' 'none'"
+  ],
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "header:cross-origin-opener-policy": [
+   "same-origin"
+  ],
+  "header:kbn-license-sig": [
+   "a96f239ab8022744eae296ac4819aceeba8d1731500f2c793ae500c79fbb27f3"
+  ],
+  "header:kbn-name": [
+   "19d58e1bfbd3"
+  ],
+  "header:permissions-policy": [
+   "camera=(), display-capture=(), fullscreen=(self \"https://play.vidyard.com\"), geolocation=(self), microphone=(), web-share=()"
+  ],
+  "header:referrer-policy": [
+   "strict-origin-when-cross-origin"
+  ],
+  "header:set-cookie": [
+   "KBN_LOCALE=redacted; Path=/; Max-Age=31536000; SameSite=Lax; HttpOnly"
+  ],
+  "header:vary": [
+   "accept-encoding"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "link": [
+   "/283a70653526/bundles/kbn-ui-shared-deps-src/kbn-ui-shared-deps-src.css",
+   "/283a70653526/ui/legacy_styles.css"
+  ],
+  "meta:color-scheme": [
+   "light dark"
+  ],
+  "meta:theme-color": [
+   "#ffffff"
+  ],
+  "meta:viewport": [
+   "width=device-width"
+  ],
+  "meta:x-ua-compatible": [
+   "IE=edge,chrome=1"
+  ],
+  "script": [
+   "/283a70653526/ui/bootstrap_system_theme_borealis.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Elastic"
+  ],
+  "url": [
+   "http://127.0.0.1:27202/app/home"
+  ]
+ },
+ "expect": [
+  {
+   "product": "kibana",
+   "version": "9.5.7",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:elastic:kibana:9.5.7:*:*:*:*:*:*:*"
+   ],
+   "roles": [
+    "monitoring"
+   ],
+   "tags": [],
+   "rules": [
+    "kibana:1",
+    "kibana:3",
+    "kibana:6",
+    "kibana:7"
+   ]
+  }
+ ]
+}

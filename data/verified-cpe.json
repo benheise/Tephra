@@ -153,6 +153,10 @@
    "checked": "2026-12-15",
    "names": 262
   },
+  "cpe:2.3:a:apache:storm": {
+   "checked": "2026-12-15",
+   "names": 56
+  },
   "cpe:2.3:a:apache:struts": {
    "checked": "2026-12-15",
    "names": 215
@@ -767,6 +771,10 @@
   "cpe:2.3:a:erlang:erlang\\/otp": {
    "checked": "2026-12-15",
    "names": 569
+  },
+  "cpe:2.3:a:espocrm:espocrm": {
+   "checked": "2026-12-15",
+   "names": 304
   },
   "cpe:2.3:a:ewww:image_optimizer": {
    "checked": "2026-12-15",
@@ -1918,6 +1926,10 @@
   "cpe:2.3:a:postfix:postfix": {
    "checked": "2026-12-15",
    "names": 403
+  },
+  "cpe:2.3:a:postfixadmin_project:postfixadmin": {
+   "checked": "2026-12-15",
+   "names": 31
   },
   "cpe:2.3:a:postgresql:postgresql": {
    "checked": "2026-12-15",

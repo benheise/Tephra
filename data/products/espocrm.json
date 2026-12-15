@@ -1,0 +1,43 @@
+{
+ "id": "espocrm",
+ "name": "EspoCRM",
+ "vendor": "EspoCRM",
+ "kind": "app",
+ "category": "CRM",
+ "cpe": [
+  "cpe:2.3:a:espocrm:espocrm"
+ ],
+ "website": "https://www.espocrm.com/",
+ "implies": [
+  "php"
+ ],
+ "notes": "The page shows no version; the API's About needs a session. The title follows the instance's application name.",
+ "rules": [
+  {
+   "id": "espocrm:1",
+   "field": "script",
+   "match": "(?:^|/)client/lib/espo-main\\.js(?:[?#]|$)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O2): mirror.gcr.io/library/espocrm@sha256:51780d5b8f1b441d196ceb9c1e2f8fbf96482ffd3bb3c03c048e6fb21d2171af (EspoCRM 10.1.6) run with a MariaDB on a private network and the documented ESPOCRM_DATABASE_* and ESPOCRM_ADMIN_* settings, plain GET on loopback: / (port 80) loads client/lib/espo.js?r=<timestamp> and client/lib/espo-main.js?r=<timestamp>, and client/css/espo/espo.css",
+   "examples": [
+    {
+     "value": "client/lib/espo-main.js?r=1797314318"
+    }
+   ]
+  },
+  {
+   "id": "espocrm:2",
+   "field": "title",
+   "match": "^EspoCRM$",
+   "confidence": 80,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O2): mirror.gcr.io/library/espocrm@sha256:51780d5b8f1b441d196ceb9c1e2f8fbf96482ffd3bb3c03c048e6fb21d2171af (EspoCRM 10.1.6) run with a MariaDB on a private network and the documented ESPOCRM_DATABASE_* and ESPOCRM_ADMIN_* settings, plain GET on loopback: / has <title>EspoCRM</title> and <meta name=\"description\" content=\"EspoCRM – Open Source CRM application.\">",
+   "examples": [
+    {
+     "value": "EspoCRM"
+    }
+   ]
+  }
+ ]
+}

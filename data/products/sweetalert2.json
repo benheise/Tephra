@@ -14,7 +14,7 @@
    "field": "js",
    "match": "\\* sweetalert2 v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-sweetalert2-11.10.5-sweetalert2_all_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/sweetalert2-11.10.5-sweetalert2_all_min_js.json: npm:sweetalert2@11.10.5 dist/sweetalert2.all.min.js, captured 2026-12-11"
   },
   {
    "id": "sweetalert2:2",

@@ -23,7 +23,7 @@
    "field": "header:server",
    "match": "(?i)^gunicorn(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-pgadmin.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/pgadmin.json: lab:mirror.gcr.io/dpage/pgadmin4@sha256:be5b963a2c81bef2aef121e88d0258842b9594f096d83eb95ab6b11f071e1077, captured 2026-12-11"
   },
   {
    "id": "gunicorn:2",

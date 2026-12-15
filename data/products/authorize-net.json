@@ -12,15 +12,15 @@
    "id": "authorize-net:1",
    "field": "script",
    "match": "//js\\.authorize\\.net/v1/Accept\\.js",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "authorize-net:2",
    "field": "script",
    "match": "//jstest\\.authorize\\.net/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   }
  ]
 }

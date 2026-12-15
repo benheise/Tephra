@@ -26,8 +26,8 @@
    "id": "gitlab:1",
    "field": "cookie",
    "match": "^_gitlab_session$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded",
    "legacy": [
     "hinterland:b:c-gitlab"
    ],
@@ -49,8 +49,9 @@
    "id": "gitlab:3",
    "field": "body",
    "match": "gon\\.gitlab_url[\\t\\n\\f\\r ]*=[\\t\\n\\f\\r ]*\"",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "gitlab:4",

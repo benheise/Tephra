@@ -23,14 +23,14 @@
    "id": "drupal:1",
    "field": "header:x-generator",
    "match": "^Drupal (?P<v>[0-9]+(?:\\.[0-9]+)*)",
-   "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'lab' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "drupal:2",
    "field": "header:x-drupal-cache",
-   "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone",
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'lab' but names no source for this rule; per-rule evidence not recorded",
    "legacy": [
     "hinterland:b:drupal-cache"
    ],
@@ -39,15 +39,15 @@
   {
    "id": "drupal:3",
    "field": "header:x-drupal-dynamic-cache",
-   "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'lab' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "drupal:4",
    "field": "meta:generator",
    "match": "^Drupal (?P<v>[0-9]+(?:\\.[0-9]+)*)",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-drupal.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/drupal.json: lab:mirror.gcr.io/library/drupal@sha256:7e3565776a5b9b362eefc448367941126f6c43871c4ba6c4553ea1f36200c15c, captured 2026-12-11"
   },
   {
    "id": "drupal:5",
@@ -55,14 +55,14 @@
    "match": "/core/misc/drupal\\.js\\?v=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "version_only": true,
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-drupal.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/drupal.json: lab:mirror.gcr.io/library/drupal@sha256:7e3565776a5b9b362eefc448367941126f6c43871c4ba6c4553ea1f36200c15c, captured 2026-12-11"
   },
   {
    "id": "drupal:6",
    "field": "body",
    "match": "data-drupal-selector=\"",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-drupal.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/drupal.json: lab:mirror.gcr.io/library/drupal@sha256:7e3565776a5b9b362eefc448367941126f6c43871c4ba6c4553ea1f36200c15c, captured 2026-12-11"
   },
   {
    "id": "drupal:7",

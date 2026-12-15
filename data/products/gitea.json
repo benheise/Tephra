@@ -23,7 +23,7 @@
    "field": "cookie",
    "match": "^i_like_gitea$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone",
+   "evidence": "Conformance case geophone-lab-gitea.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/gitea.json: lab:mirror.gcr.io/gitea/gitea@sha256:aa90e8f00b755b0d665214ab9c14447ea44d3190dbe6b6d0cb46cd9c4f55d309, captured 2026-12-11",
    "legacy": [
     "hinterland:b:c-gitea"
    ],
@@ -34,7 +34,7 @@
    "field": "body",
    "match": "Powered by Gitea(?:[\\t\\n\\f\\r ]+Version:[\\t\\n\\f\\r ]*(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-gitea.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/gitea.json: lab:mirror.gcr.io/gitea/gitea@sha256:aa90e8f00b755b0d665214ab9c14447ea44d3190dbe6b6d0cb46cd9c4f55d309, captured 2026-12-11"
   },
   {
    "id": "gitea:3",
@@ -53,8 +53,8 @@
    "field": "body",
    "match": "\"appVer\":[\\t\\n\\f\\r ]*\"(?P<v>[0-9]+(?:\\.[0-9]+)+)",
    "version_only": true,
-   "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'lab' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "gitea:5",
@@ -62,7 +62,7 @@
    "match": ">Powered by Gitea</a>[\\t\\n\\f\\r ]*<span>[\\t\\n\\f\\r ]*Version:[\\t\\n\\f\\r ]*(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)",
    "version_only": true,
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-gitea.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/gitea.json: lab:mirror.gcr.io/gitea/gitea@sha256:aa90e8f00b755b0d665214ab9c14447ea44d3190dbe6b6d0cb46cd9c4f55d309, captured 2026-12-11"
   },
   {
    "id": "gitea:6",

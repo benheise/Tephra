@@ -14,14 +14,14 @@
    "field": "js",
    "match": "\\* core-js (?P<v>3\\.[0-9]+\\.[0-9]+)[\\t\\n\\f\\r ]+\\* \\xA9",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-core-js-bundle-3.35.1-minified_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/core-js-bundle-3.35.1-minified_js.json: npm:core-js-bundle@3.35.1 minified.js, captured 2026-12-11"
   },
   {
    "id": "core-js:2",
    "field": "js",
    "match": "version:\"(?P<v>3\\.[0-9]+\\.[0-9]+)\",mode:\"(?:global|pure)\",copyright:\"\\xA9",
-   "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'npm' but names no source for this rule; per-rule evidence not recorded"
   }
  ]
 }

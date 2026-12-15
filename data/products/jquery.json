@@ -22,7 +22,7 @@
    "field": "js",
    "match": "/\\*! jQuery v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.]+)?) (?:\\| \\(c\\) |jquery\\.com \\| )",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-jquery-1.12.4-jquery_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/jquery-1.12.4-jquery_min_js.json: npm:jquery@1.12.4 dist/jquery.min.js, captured 2026-12-11"
   },
   {
    "id": "jquery:2",
@@ -41,15 +41,15 @@
    "id": "jquery:3",
    "field": "script",
    "match": "jquery[.-](?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:\\.slim)?(?:\\.min)?\\.js",
-   "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "basis": "lab",
+   "evidence": "Conformance case geophone-lab-gogs.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/gogs.json: lab:mirror.gcr.io/gogs/gogs@sha256:ad893b78298754fe83010b3fa3cfe6b3f6cf42dfb8944fdb42c9a75e7420056b, captured 2026-12-11"
   },
   {
    "id": "jquery:4",
    "field": "script",
    "match": "//code\\.jquery\\.com/jquery-(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)(?:\\.slim)?(?:\\.min)?\\.js",
-   "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'npm' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "jquery:5",

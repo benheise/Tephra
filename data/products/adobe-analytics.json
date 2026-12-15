@@ -12,22 +12,23 @@
    "id": "adobe-analytics:1",
    "field": "script",
    "match": "//[0-9A-Za-z_.-]+\\.2o7\\.net/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "adobe-analytics:2",
    "field": "script",
    "match": "//[0-9A-Za-z_.-]+\\.omtrdc\\.net/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "adobe-analytics:3",
    "field": "body",
    "match": "\\bs_code\\.js\\b|AppMeasurement(?:\\.min)?\\.js",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   }
  ]
 }

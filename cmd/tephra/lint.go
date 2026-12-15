@@ -80,6 +80,8 @@ func (v *Vocabulary) fieldKind(f string) (string, bool, bool) {
 	return f, d.Multiline != nil && *d.Multiline, true
 }
 
+var evidenceLocator = regexp.MustCompile(`https?://|sha256:|\b[0-9a-f]{7,40}\b|[0-9]+\.[0-9]+|\.[a-z]{1,5}:[0-9]+|[A-Za-z0-9_-]+\.(?:json|go|py|js|ts|tsx|jsx|vue|php|java|jsp|rb|erb|html|htm|twig|tpl|css|md|txt|xml|yml|yaml|toml|ini|cfg|properties|c|h|cs|cshtml|aspx|rs|kt|pl|lua|sh|ps1|conf)\b|\b[a-z0-9-]+\.(?:com|org|net|io|dev|me|co|gov|edu)\b|\b20[0-9]{2}-[0-9]{2}-[0-9]{2}\b|[Cc]onformance case `)
+
 // pathOK is the rule for fixed probe paths: absolute, printable ASCII with no space, no dot segments, no //, no
 // fragment, 200 characters. A query is allowed (a sensor sends the path as written).
 func pathOK(p string) string {
@@ -512,6 +514,15 @@ func lintRule(res *lintResult, vocab *Vocabulary, p *tephra.Product, r *tephra.R
 	}
 	if _, ok := vocab.Basis[r.Basis]; !ok {
 		res.err(rid, "basis %q is not in spec/vocabulary.json", r.Basis)
+	}
+	// Evidence has to point at something a reader can open (CLEAN-ROOM.md, section 2): a URL or host, an image
+	// digest, a commit, a file, a version of the thing looked at, or a conformance case. A rule that cannot say is
+	// `unrecorded`, which says so honestly.
+	if r.Basis != "unrecorded" && r.Basis != "docs" && r.Evidence != "" && !evidenceLocator.MatchString(r.Evidence) {
+		res.err(rid, "evidence for basis %q names nothing to check (a URL, a digest, a commit, a file, a version or a conformance case): record it, or use basis unrecorded", r.Basis)
+	}
+	if r.Basis == "docs" && !strings.Contains(r.Evidence, "http") { // a named document is accepted, but the rule is a URL
+		res.warn(rid, "docs evidence without a URL")
 	}
 	if r.Evidence == "" {
 		res.err(rid, "evidence missing")

@@ -31,8 +31,9 @@
    "id": "wp-super-cache:3",
    "field": "body",
    "match": "<!-- (?:Dynamic page generated|Cached page generated) by WP-Super-Cache",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   }
  ]
 }

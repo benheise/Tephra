@@ -20,14 +20,14 @@
    "field": "header:server",
    "match": "(?i)^squid(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-squid.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/squid.json: lab:ubuntu/squid@sha256:6a097f68bae708cedbabd6188d68c7e2e7a38cedd05a176e1cc0ba29e3bbe029, captured 2026-12-11"
   },
   {
    "id": "squid:2",
    "field": "header:via",
    "match": "(?i)\\(squid(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?\\)",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-squid.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/squid.json: lab:ubuntu/squid@sha256:6a097f68bae708cedbabd6188d68c7e2e7a38cedd05a176e1cc0ba29e3bbe029, captured 2026-12-11"
   },
   {
    "id": "squid:3",

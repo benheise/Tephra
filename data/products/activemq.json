@@ -38,7 +38,7 @@
    "field": "header:www-authenticate",
    "match": "(?i)realm=\"ActiveMQRealm\"",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-activemq.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/activemq.json: lab:mirror.gcr.io/apache/activemq-classic@sha256:75852a6d357991028e58e7c32a7dd190cb36802568236cf3cd189d2350033be1, captured 2026-12-11"
   }
  ]
 }

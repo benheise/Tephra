@@ -24,7 +24,7 @@
    "field": "title",
    "match": "^Uptime Kuma$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-uptime-kuma.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/uptime-kuma.json: lab:mirror.gcr.io/louislam/uptime-kuma@sha256:70233f4acb5163fd2a59a49909cf01e44415cecff13dba69e3a86647a2919f83, captured 2026-12-11"
   },
   {
    "id": "uptime-kuma:2",

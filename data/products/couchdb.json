@@ -23,7 +23,7 @@
    "field": "header:server",
    "match": "^CouchDB/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-couchdb.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/couchdb.json: lab:mirror.gcr.io/library/couchdb@sha256:0ba6b4b8dd823232185fa2c7de04634b925be62f97c9b7cbece7dd9119470e17, captured 2026-12-11"
   },
   {
    "id": "couchdb:2",

@@ -19,28 +19,29 @@
    "field": "js",
    "match": "version:[\\t\\n\\f\\r ]{0,20}\"(?P<v>1[5-9]\\.[0-9]+\\.[0-9]+)(?:[^\"0-9][^\"]{0,60})?\",[\\t\\n\\f\\r ]{0,20}rendererPackageName:[\\t\\n\\f\\r ]{0,20}\"react-dom\"",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-react-dom-16.14.0-react-dom_production_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/react-dom-16.14.0-react-dom_production_min_js.json: npm:react-dom@16.14.0 umd/react-dom.production.min.js, captured 2026-12-11"
   },
   {
    "id": "react:2",
    "field": "js",
    "match": "@license React[\\t\\n\\f\\r ]+\\* react(?:-dom)?\\.production(?:\\.min)?\\.js",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-react-18.3.1-react_production_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/react-18.3.1-react_production_min_js.json: npm:react@18.3.1 umd/react.production.min.js, captured 2026-12-11"
   },
   {
    "id": "react:3",
    "field": "js",
    "match": "\\.version[\\t\\n\\f\\r ]*=[\\t\\n\\f\\r ]*\"(?P<v>1[5-9]\\.[0-9]+\\.[0-9]+)\"[\\t\\n\\f\\r ;]*\\}\\);[\\t\\n\\f\\r ]*\\}\\)\\(\\);",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-react-18.3.1-react_production_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/react-18.3.1-react_production_min_js.json: npm:react@18.3.1 umd/react.production.min.js, captured 2026-12-11"
   },
   {
    "id": "react:4",
    "field": "body",
    "match": "\\bdata-reactroot\\b",
-   "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'npm' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "react:5",

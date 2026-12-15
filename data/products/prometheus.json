@@ -35,8 +35,8 @@
    "id": "prometheus:2",
    "field": "title",
    "match": "^Prometheus$",
-   "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'lab' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "prometheus:3",

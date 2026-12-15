@@ -19,15 +19,16 @@
    "id": "matomo:1",
    "field": "script",
    "match": "/(?:matomo|piwik)\\.js(?:\\?|$)",
-   "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'lab' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "matomo:2",
    "field": "body",
    "match": "_paq\\.push\\(\\[[\\'\"]setTrackerUrl",
-   "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'lab' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "matomo:3",
@@ -46,7 +47,7 @@
    "field": "title",
    "match": "^(?:Matomo|Piwik).*$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-matomo.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/matomo.json: lab:mirror.gcr.io/library/matomo@sha256:c910520f0006f49d7e7679dfcd22f9e593b237c0a3761a7a6dbb20ed6b710e3b, captured 2026-12-11"
   }
  ]
 }

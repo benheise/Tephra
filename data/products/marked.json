@@ -22,7 +22,7 @@
    "field": "js",
    "match": "\\* marked v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) - a markdown parser",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-marked-18.4.1-marked_umd_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/marked-18.4.1-marked_umd_js.json: npm:marked@18.4.1 lib/marked.umd.js, captured 2026-12-11"
   }
  ]
 }

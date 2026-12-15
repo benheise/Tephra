@@ -18,7 +18,7 @@
    "field": "js",
    "match": "CodeMirror\\.version ?= ?\"(?P<v>5\\.[0-9]+\\.[0-9]+)\"",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-codemirror-5.58.3-codemirror_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/codemirror-5.58.3-codemirror_js.json: npm:codemirror@5.58.3 lib/codemirror.js, captured 2026-12-11"
   }
  ]
 }

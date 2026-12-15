@@ -23,7 +23,7 @@
    "field": "title",
    "match": "^Portainer$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-portainer.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/portainer.json: lab:mirror.gcr.io/portainer/portainer-ce@sha256:5511b5ce4f5d40edc4cacb639e1e901cb13483caebbe921fd8b2818bfe556d6a, captured 2026-12-11"
   },
   {
    "id": "portainer:2",

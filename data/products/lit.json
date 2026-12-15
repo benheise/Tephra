@@ -14,7 +14,7 @@
    "field": "js",
    "match": "litHtmlVersions[^)]{0,48}\\)\\.push\\(\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\"\\)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-lit-html-2.8.0-lit-html_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/lit-html-2.8.0-lit-html_js.json: npm:lit-html@2.8.0 lit-html.js, captured 2026-12-11"
   }
  ]
 }

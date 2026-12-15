@@ -24,7 +24,7 @@
    "field": "cookie",
    "match": "^_redmine_session$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone",
+   "evidence": "Conformance case geophone-lab-redmine.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/redmine.json: lab:mirror.gcr.io/library/redmine@sha256:fe0cf9a87d286d1a213298e2e592903b20724dd573b39622570b315853b0fd4a, captured 2026-12-11",
    "legacy": [
     "hinterland:b:c-redmine"
    ],

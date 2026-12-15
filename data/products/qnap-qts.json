@@ -24,15 +24,16 @@
    "id": "qnap-qts:1",
    "field": "body",
    "match": "<title>QTS</title>|<title>QNAP[^<]*</title>",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "qnap-qts:2",
    "field": "url",
    "match": "/cgi-bin/QTSLogin\\.html",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "qnap-qts:3",

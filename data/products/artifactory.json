@@ -24,8 +24,8 @@
   {
    "id": "artifactory:1",
    "field": "header:x-artifactory-id",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded",
    "legacy": [
     "hinterland:b:artifactory-id"
    ],
@@ -35,8 +35,8 @@
    "id": "artifactory:2",
    "field": "header:x-jfrog-version",
    "match": "Artifactory/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "artifactory:4",

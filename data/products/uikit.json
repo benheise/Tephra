@@ -14,14 +14,14 @@
    "field": "js",
    "match": "/\\*! UIkit (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\| https://www\\.getuikit\\.com",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-uikit-3.17.11-uikit_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/uikit-3.17.11-uikit_min_js.json: npm:uikit@3.17.11 dist/js/uikit.min.js, captured 2026-12-11"
   },
   {
    "id": "uikit:2",
    "field": "css",
    "match": "/\\*! UIkit (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\| https://www\\.getuikit\\.com",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-uikit-3.17.11-uikit_min_css.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/uikit-3.17.11-uikit_min_css.json: npm:uikit@3.17.11 dist/css/uikit.min.css, captured 2026-12-11"
   }
  ]
 }

@@ -18,15 +18,15 @@
    "id": "ember:1",
    "field": "body",
    "match": "<meta name=\"[a-z0-9-]+/config/environment\" content=\"%7B",
-   "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "basis": "lab",
+   "evidence": "Conformance case geophone-lab-consul.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/consul.json: lab:mirror.gcr.io/hashicorp/consul@sha256:a88c5e1c766c8060c70310127b045ab9073b97e7bbeb81da63906c8e23738e04, captured 2026-12-11"
   },
   {
    "id": "ember:2",
    "field": "js",
    "match": "@overview[\\t\\n\\f\\r ]+Ember - JavaScript Application Framework(?s:.){0,700}?@version[\\t\\n\\f\\r ]+(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-ember-source-5.12.0-ember_prod_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/ember-source-5.12.0-ember_prod_js.json: npm:ember-source@5.12.0 dist/ember.prod.js, captured 2026-12-11"
   }
  ]
 }

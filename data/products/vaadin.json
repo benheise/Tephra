@@ -19,8 +19,9 @@
    "id": "vaadin:1",
    "field": "body",
    "match": "window\\.Vaadin\\b|vaadinBootstrap\\.js|/VAADIN/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   }
  ]
 }

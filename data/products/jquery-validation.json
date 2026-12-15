@@ -21,7 +21,7 @@
    "field": "js",
    "match": "/\\*! jQuery Validation Plugin - v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) - ",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-jquery-validation-1.19.5-jquery_validate_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/jquery-validation-1.19.5-jquery_validate_min_js.json: npm:jquery-validation@1.19.5 dist/jquery.validate.min.js, captured 2026-12-11"
   }
  ]
 }

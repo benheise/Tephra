@@ -26,8 +26,9 @@
    "id": "firebase:2",
    "field": "body",
    "match": "[0-9A-Za-z_-]\\.firebaseapp\\.com",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   }
  ]
 }

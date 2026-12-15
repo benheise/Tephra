@@ -22,15 +22,15 @@
    "id": "tornado:1",
    "field": "header:server",
    "match": "^TornadoServer(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "lab",
+   "evidence": "Conformance case lab-2026-12-14-ghcr2-medusa.json, which this rule fires on: Tephra lab 2026-12-14 (ghcr.io batch 2): ghcr.io/linuxserver/medusa@sha256:abed70ce2f9a508a5ae38b50b1153d3121ac12ebbd8c5ffcbc1ae183582931ad, plain GET of /home/ on loopback; probe GET /api/v2/config/main; cookie values redacted"
   },
   {
    "id": "tornado:2",
    "field": "cookie:_xsrf",
    "match": "^2\\|[0-9a-f]{8}\\|",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "tornado:3",

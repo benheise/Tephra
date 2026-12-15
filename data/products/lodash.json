@@ -22,7 +22,7 @@
    "field": "js",
    "match": "@license[\\t\\n\\f\\r ]{1,20}\\*?[\\t\\n\\f\\r ]{0,20}Lodash",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-lodash-4.17.15-lodash_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/lodash-4.17.15-lodash_js.json: npm:lodash@4.17.15 lodash.js, captured 2026-12-11"
   },
   {
    "id": "lodash:2",
@@ -30,7 +30,7 @@
    "match": "=\"(?P<v>4\\.[0-9]+\\.[0-9]+)\",[0-9A-Za-z_$]+=200,[0-9A-Za-z_$]+=\"Unsupported core-js use",
    "version_only": true,
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-lodash-4.17.21-lodash_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/lodash-4.17.21-lodash_min_js.json: npm:lodash@4.17.21 lodash.min.js, captured 2026-12-11"
   },
   {
    "id": "lodash:3",
@@ -38,7 +38,7 @@
    "match": "var VERSION = '(?P<v>4\\.[0-9]+\\.[0-9]+)';",
    "version_only": true,
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-lodash-4.17.15-lodash_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/lodash-4.17.15-lodash_js.json: npm:lodash@4.17.15 lodash.js, captured 2026-12-11"
   },
   {
    "id": "lodash:4",
@@ -46,14 +46,14 @@
    "match": "\\.VERSION=\"(?P<v>4\\.[0-9]+\\.[0-9]+)\",[0-9A-Za-z_$]+\\(\"bind bindKey curry",
    "version_only": true,
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-lodash-4.17.15-lodash_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/lodash-4.17.15-lodash_min_js.json: npm:lodash@4.17.15 lodash.min.js, captured 2026-12-11"
   },
   {
    "id": "lodash:5",
    "field": "script",
    "match": "/lodash(?:\\.js)?/(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/lodash(?:\\.min)?\\.js",
-   "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'npm' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "lodash:7",

@@ -14,15 +14,15 @@
    "id": "openlayers:1",
    "field": "script",
    "match": "/ol(?:\\.min)?\\.js(?:\\?|$)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "openlayers:2",
    "field": "css",
    "match": "\\.ol-(?:viewport|zoom|attribution)\\b",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   }
  ]
 }

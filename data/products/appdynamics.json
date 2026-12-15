@@ -15,15 +15,16 @@
    "id": "appdynamics:1",
    "field": "script",
    "match": "//cdn\\.appdynamics\\.com/adrum/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "appdynamics:2",
    "field": "body",
    "match": "window\\[[\\'\"]adrum-start-time[\\'\"]\\]",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   }
  ]
 }

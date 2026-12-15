@@ -34,8 +34,9 @@
    "id": "odoo:2",
    "field": "body",
    "match": "<script[^>]{0,512}>[\\t\\n\\f\\r ]{0,200}var odoo = \\{",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "odoo:3",

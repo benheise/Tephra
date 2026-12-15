@@ -15,7 +15,7 @@
    "field": "js",
    "match": "\\.version=\"(?P<v>1\\.[0-9]+\\.[0-9]+)\"\\}\\),(?:ace\\.)?define\\(",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-ace-builds-1.32.6-ace_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/ace-builds-1.32.6-ace_js.json: npm:ace-builds@1.32.6 src-min/ace.js, captured 2026-12-11"
   }
  ]
 }

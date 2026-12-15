@@ -21,14 +21,14 @@
    "field": "header:x-powered-by",
    "match": "(?i)\\bPHP/?(?P<v>[0-9]+(?:\\.[0-9]+)+)?",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-adminer.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/adminer.json: lab:mirror.gcr.io/library/adminer@sha256:ca19a3992ca910769482874ddea3420da330232d29b36586ee3a78e0766dbfa5, captured 2026-12-11"
   },
   {
    "id": "php:2",
    "field": "header:server",
    "match": "(?i)\\bPHP/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
-   "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'lab' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "php:3",

@@ -22,7 +22,7 @@
    "field": "js",
    "match": "/\\*![\\t\\n\\f\\r ]*DataTables (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)[\\t\\n\\f\\r ]",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-datatables.net-1.10.25-jquery_dataTables_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/datatables.net-1.10.25-jquery_dataTables_min_js.json: npm:datatables.net@1.10.25 js/jquery.dataTables.min.js, captured 2026-12-11"
   },
   {
    "id": "datatables:2",

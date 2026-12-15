@@ -23,7 +23,7 @@
    "field": "header:docker-distribution-api-version",
    "match": "^registry/2\\.0$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-docker-registry.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/docker-registry.json: lab:registry@sha256:a3d8aaa63ed8681a604f1dea0aa03f100d5895b6a58ace528858a7b332415373, captured 2026-12-11"
   },
   {
    "id": "docker-registry:2",

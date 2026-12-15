@@ -41,7 +41,7 @@
    "field": "body",
    "match": "<h3>Apache Tomcat/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-tomcat.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/tomcat.json: lab:tomcat@sha256:943cc45903a8e6022bcaba2e35e9a18d257309de08e146276b8335022b5469e0, captured 2026-12-11"
   },
   {
    "id": "tomcat:3",

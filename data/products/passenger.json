@@ -20,15 +20,15 @@
    "id": "passenger:1",
    "field": "header:server",
    "match": "Phusion_Passenger(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "passenger:2",
    "field": "header:x-powered-by",
    "match": "Phusion Passenger(?: \\(mod_rails/mod_rack\\))?(?: (?P<v>[0-9]+(?:\\.[0-9]+)+))?",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "passenger:3",

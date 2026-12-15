@@ -13,15 +13,15 @@
    "id": "modernizr:1",
    "field": "js",
    "match": "/\\*! modernizr (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\(Custom Build\\)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "modernizr:2",
    "field": "js",
    "match": "\\* Modernizr v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "modernizr:3",

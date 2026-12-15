@@ -19,7 +19,7 @@
    "field": "js",
    "match": "@license[\\t\\n\\f\\r ]+handlebars v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-handlebars-4.0.12-handlebars_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/handlebars-4.0.12-handlebars_min_js.json: npm:handlebars@4.0.12 dist/handlebars.min.js, captured 2026-12-11"
   }
  ]
 }

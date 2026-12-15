@@ -18,7 +18,7 @@
    "field": "js",
    "match": "@license DOMPurify (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-dompurify-2.4.7-purify_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/dompurify-2.4.7-purify_js.json: npm:dompurify@2.4.7 dist/purify.js, captured 2026-12-11"
   }
  ]
 }

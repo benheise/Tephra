@@ -13,15 +13,15 @@
    "id": "sentry:1",
    "field": "script",
    "match": "//browser\\.sentry-cdn\\.com/(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "sentry:2",
    "field": "script",
    "match": "//js\\.sentry-cdn\\.com/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   }
  ]
 }

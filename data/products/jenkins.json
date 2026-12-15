@@ -29,13 +29,13 @@
    "field": "header:x-jenkins",
    "match": "^(?P<v>[0-9]+(?:\\.[0-9]+)+)",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-jenkins.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/jenkins.json: lab:mirror.gcr.io/jenkins/jenkins@sha256:161ec15b027ea80911256552191034bf2aaede1aa39dd06ca1fef60d9b585be5, captured 2026-12-11"
   },
   {
    "id": "jenkins:2",
    "field": "header:x-hudson",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone",
+   "evidence": "Conformance case geophone-lab-jenkins.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/jenkins.json: lab:mirror.gcr.io/jenkins/jenkins@sha256:161ec15b027ea80911256552191034bf2aaede1aa39dd06ca1fef60d9b585be5, captured 2026-12-11",
    "legacy": [
     "hinterland:b:hudson"
    ],
@@ -45,8 +45,8 @@
    "id": "jenkins:3",
    "field": "title",
    "match": "^Sign in \\[Jenkins\\]$",
-   "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'lab' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "jenkins:4",

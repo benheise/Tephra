@@ -26,15 +26,16 @@
    "id": "weblogic:1",
    "field": "url",
    "match": "/console/login/LoginForm\\.jsp",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "weblogic:2",
    "field": "body",
    "match": "<TITLE>Error 404--Not Found</TITLE>(?s:.){0,400}From RFC 2068",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "weblogic:3",

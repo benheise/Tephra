@@ -26,14 +26,14 @@
    "field": "cookie",
    "match": "^phpMyAdmin$|^pma_",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-phpmyadmin.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/phpmyadmin.json: lab:mirror.gcr.io/library/phpmyadmin@sha256:fdc649bd0f1aeef696807e6fe26fb727ccb82aea8505cf2740719b0132ab4fcd, captured 2026-12-11"
   },
   {
    "id": "phpmyadmin:2",
    "field": "title",
    "match": "^phpMyAdmin$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-phpmyadmin.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/phpmyadmin.json: lab:mirror.gcr.io/library/phpmyadmin@sha256:fdc649bd0f1aeef696807e6fe26fb727ccb82aea8505cf2740719b0132ab4fcd, captured 2026-12-11"
   },
   {
    "id": "phpmyadmin:3",
@@ -41,7 +41,7 @@
    "match": "js/(?:dist/)?[0-9A-Za-z_/.-]{1,200}\\.js\\?v=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "version_only": true,
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-phpmyadmin.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/phpmyadmin.json: lab:mirror.gcr.io/library/phpmyadmin@sha256:fdc649bd0f1aeef696807e6fe26fb727ccb82aea8505cf2740719b0132ab4fcd, captured 2026-12-11"
   },
   {
    "id": "phpmyadmin:4",

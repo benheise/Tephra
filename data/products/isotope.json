@@ -13,8 +13,8 @@
    "id": "isotope:1",
    "field": "js",
    "match": "\\* Isotope PACKAGED v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
-   "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'npm' but names no source for this rule; per-rule evidence not recorded"
   }
  ]
 }

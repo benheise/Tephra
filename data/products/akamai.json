@@ -17,8 +17,8 @@
   {
    "id": "akamai:2",
    "field": "header:x-akamai-transformed",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded",
    "legacy": [
     "hinterland:b:akamai-hdr"
    ],
@@ -28,8 +28,8 @@
    "id": "akamai:3",
    "field": "cookie",
    "match": "^ak_bmsc$|^bm_sv$|^_abck$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "akamai:4",

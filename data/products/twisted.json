@@ -20,8 +20,8 @@
    "id": "twisted:1",
    "field": "header:server",
    "match": "^TwistedWeb(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "lab",
+   "evidence": "Conformance case lab-2026-12-13-ghcr1-deluge.json, which this rule fires on: Tephra lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/deluge@sha256:425e63d573960ebe8d81a2cf2e6eaa4bfb70968ad71642099c2b4b832243ed75, plain GET of / on loopback; API keys and tokens zeroed, cookie values redacted"
   }
  ]
 }

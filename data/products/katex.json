@@ -19,7 +19,7 @@
    "field": "js",
    "match": "\\{version:\"(?P<v>0\\.[0-9]+\\.[0-9]+)\",render:",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-katex-0.16.9-katex_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/katex-0.16.9-katex_min_js.json: npm:katex@0.16.9 dist/katex.min.js, captured 2026-12-11"
   }
  ]
 }

@@ -1,0 +1,70 @@
+{
+ "name": "engine-html-unclosed",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "an unclosed comment stays (its title is read); a tag whose quoted string never closes is not a tag, and the scan goes on inside it (its script is read)",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html"
+   ]
+  ],
+  "body": "<!-- never closed <title>Delta Panel</title><meta name=x content=\"<script src=/js/sigma.js>"
+ },
+ "require": {
+  "delta": "",
+  "sigma": ""
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html"
+  ],
+  "script": [
+   "/js/sigma.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Delta Panel"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "delta",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [
+    "mgmt"
+   ],
+   "tags": [
+    "default-page"
+   ],
+   "rules": [
+    "delta:1"
+   ]
+  },
+  {
+   "product": "sigma",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "sigma:2"
+   ]
+  }
+ ]
+}

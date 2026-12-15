@@ -84,7 +84,9 @@ them. `spec/vocabulary.json` lists the field names; this is also the draft of Ti
   (case kept): `path:/OA_HTML/AppsLogin.status`, `path:/api/version.header:x-version`. Sensors must not add
   `path:` fields for a response whose body equals the host's soft-404 baseline.
 - Values of single-line fields hold no line break. Multi-line fields: `body`, `js`, `css`, `robots`, `banner`,
-  `snmp.sysdescr` and `path:<p>.body|js|css`.
+  `snmp.sysdescr` and `path:<p>.body|js|css`. The engines' HTTP extraction keeps to this: in a header, meta, script
+  or link value each CR and LF becomes a space, and the value is then trimmed. A sensor that fills fields itself
+  does the same.
 - `body` is at most 1 MiB; sensors cap it, engines never truncate.
 - Join keys (`cert.sha256`, `ssh.hostkey.sha256`, `snmp.engineid`) identify one machine. Rules rarely read them;
   P3 adds the list of values that look unique but are not.
@@ -97,17 +99,26 @@ Sensors that hold an HTTP response can let the engine extract fields (`ExtractHT
 1. Each header adds `P header:<lower-case name>` = the value trimmed. A `Set-Cookie` value's part before the first
    `;` is split at its first `=`: the trimmed name (if not empty) goes to `P cookie`, the trimmed value to
    `P cookie:<lower-case name>`. The request's `Cookie` pairs, when the sensor has them, are added the same way.
-2. `P status` = the status code; `url` = the final URL (page only).
-3. The media type is the first `Content-Type` header's value up to `;`, trimmed and lower-cased. A JavaScript
+2. `P status` = the status code; `url` = the final URL (page only). A response with a 3xx status adds the value
+   of its first `Location` header, when not empty, as `P location`: the first is where a client goes. (A sensor
+   that follows redirects adds the earlier hops' values to `location` itself, since the engine sees only the
+   response it is given, and must not add this response's value a second time.)
+3. The media type is the first `Content-Type` header's value up to `;`, trimmed and lower-cased; the first header
+   decides even when its value is empty. A JavaScript
    response (`application/javascript`, `text/javascript`, `application/x-javascript`, `application/ecmascript`,
    `text/ecmascript`, or a path ending `.js` with no, `text/plain` or `application/octet-stream` type) adds its body
    as `P js` and, for the page, its URL as `script`. `text/css` adds `P css`. Anything else adds `P body`, and for
    the page the HTML fields below; for a probe, only `P title`.
-4. HTML fields come from the body with comments (`(?s)<!--.*?-->`) removed:
-   - `title`: group 1 of the first `(?is)<title(?:[\t\n\f\r ][^>]*)?>(.*?)</title`, entities decoded, runs of
-     `[ \t\n\v\f\r]` replaced by one space, trimmed; added when not empty.
-   - each match of `(?i)<(meta|script|link)([\t\n\f\r ](?:[^>"']|"[^"]*"|'[^']*')*)?/?>`, at most 128 of each
-     tag. Attributes are matched in group 2 with
+4. HTML fields come from the body with comments removed: each `<!--` up to the next `-->` after it. An unclosed
+   `<!--` stays, with what follows it.
+   - `title`: the text of the first title element, entities decoded, runs of `[ \t\n\v\f\r]` replaced by one
+     space, trimmed; added when not empty. A title element is `<title>`, or `<title`, one of `[\t\n\f\r ]` and
+     anything up to the next `>`; its text runs to the next `</title`.
+   - each `meta`, `script` and `link` tag, at most 128 of each. A tag is `<`, the name, then `>` or `/>`, or one of
+     `[\t\n\f\r ]` and attribute text up to the first `>` outside quotes. In attribute text a `"` or `'` opens a
+     string that ends at the next same quote. A tag whose string never closes, or that no `>` ends, is not a tag:
+     the scan goes on from the character after its `<`, so a tag written inside it is still read. Attributes are
+     matched in the attribute text with
      ``([A-Za-z_:][-A-Za-z0-9_:.]*)(?:[\t\n\f\r ]*=[\t\n\f\r ]*(?:"([^"]*)"|'([^']*)'|([^\t\n\f\r "'=<>`]+)))?``;
      names are lower-cased and the first occurrence of a name wins.
      - `meta`: key = `name`, else `property`, else `http-equiv`; skipped without a key or without a `content`
@@ -115,8 +126,18 @@ Sensors that hold an HTTP response can let the engine extract fields (`ExtractHT
      - `script`: a non-empty `src`, entities decoded, adds `script`.
      - `link`: a non-empty `href` whose `rel` (lower-cased, white space collapsed) contains the word `stylesheet`,
        `preload` or `modulepreload` adds `link`, entities decoded.
-   This is regular-expression extraction, not an HTML parser: a tag written inside a script's text is read too.
-   The engines agree on it exactly, which is the point.
+
+   Tag names (`title`, `meta`, `script`, `link`) match in either case, ASCII letters only. Meta keys and meta,
+   script and link values are single-line values (CR and LF become spaces, then trimmed).
+
+   This is text scanning, not an HTML parser: a tag written inside a script's text is read too. The engines agree
+   on it exactly, which is the point. The comment, title and tag rules are the languages of the patterns
+   `(?s)<!--.*?-->`, `(?is)<title(?:[\t\n\f\r ][^>]*)?>(.*?)</title` and
+   `(?i)<(meta|script|link)([\t\n\f\r ](?:[^>"']|"[^"]*"|'[^']*')*)?/?>` with ASCII-only case, and each engine's
+   tests compare its scanner with them. An engine must not run them as patterns over a page: a backtracking engine
+   takes quadratic time on a page of unclosed comments, titles or tags (about 40 seconds for 80 KB). The scanners
+   are linear: the tag scanner remembers the quotes from which a tag cannot close, so a failed tag is not read
+   again.
 5. Entities decoded: `&amp;` `&lt;` `&gt;` `&quot;` `&apos;` `&nbsp;` (U+00A0) and numeric references (`&#NN;`,
    `&#xHH;`); an invalid number becomes U+FFFD. Other named entities stay as written.
 6. *Trimmed* means ASCII white space only (space, tab, LF, VT, FF, CR): Go, .NET and Python disagree about the
@@ -138,18 +159,33 @@ Patterns must mean the same thing in Go's RE2, .NET and Python's `re`. `tephra l
 - Not allowed: lookaround, backreferences, atomic groups and possessive quantifiers (RE2 lacks them), `\A \z \Z`,
   `\Q...\E`, `\p{..}`, POSIX classes, `\x{...}`, `{,n}`, `-[` inside a class (.NET class subtraction), `\b` inside a
   class, repeat counts above 1000.
-- `$` on a multi-line field needs `(?m)`: without it Go matches only at the very end, while .NET and Python also
-  match before a final newline. Single-line values hold no newline, so `$` is safe there.
+- `$` is the very end of the value, unless `(?m)` starts the pattern (then it is also the end of each line). Go
+  reads it so; the Python engine compiles such a `$` as `\Z` and the .NET engine as `\z`, because their own `$` also
+  matches before a final newline. On a multi-line field a `$` needs `(?m)` all the same (lint): a body rarely ends
+  where a pattern wants it to. `(?m)` only as a global flag: a scoped `(?m:...)` is not allowed.
+- No `\xHH` above `7F` under `(?i)`: Go and .NET fold Latin-1 letters, Python does not.
 - No nested quantifiers whose body can match the same text several ways (`(a+)+`, `(?:a*b*)*`): RE2 runs in linear
   time, .NET and Python backtrack. A body with a mandatory single character at its top level, as in
   `(?:\.[0-9]+)+`, is fine.
 - A pattern must not match the empty string (omit `match` to test presence) or start with `.*`.
 
-Matching is leftmost-first search (not anchored unless the pattern says so). Known residual differences, avoided
-in rules and kept out of fixtures: under `(?i)` a few non-ASCII letters fold onto ASCII ones in Go and .NET but not
-in Python (`re.ASCII`), and .NET counts characters outside the Basic Multilingual Plane as two for `.` and
-repetition counts. The .NET engine also stops a match after 200 ms (counted as no match); the lint makes that a
-safeguard rather than a behaviour.
+Matching is leftmost-first search (not anchored unless the pattern says so).
+
+`(?i)` ignores the case of ASCII letters only. Python does that by itself (`re.ASCII`). Go and .NET would also fold
+a few other letters onto ASCII ones (U+212A KELVIN SIGN onto `k`, U+017F LONG S onto `s`, and in .NET U+0130 and
+U+0131 onto `i`), and what a host sends is not ours to keep free of them. So those engines match on a copy of the
+value in which these letters are replaced by characters of the same length that fold onto nothing (Go: U+FFFD and
+U+0180; .NET: U+FFFD), and read what a pattern captured from the value itself. A pattern is ASCII, so it cannot
+tell the copy from the value in any other way.
+
+One residual difference remains, kept out of rules and fixtures: .NET counts a character outside the Basic
+Multilingual Plane as two for `.` and for repetition counts.
+
+The .NET engine stops a match after 200 ms. A match that times out counts as no match, and a condition that
+times out without a match fails its rule, `not` or not. `Library.Match(o, includeUnverified, out timeouts)` gives
+the number of timeouts: above zero, a detection may be missing, and the sensor records the observation as
+incomplete. Go's engine is linear and needs no limit. Python's has none: until every pattern is shown to run in
+linear time (a lint gate is planned), a Python sensor is exposed to a slow pattern on a large hostile value.
 
 ## 6. Matching
 
@@ -222,5 +258,11 @@ every case with the prefilter on and off.
   `data/`. A new field that changes which products are detected needs engine support in all three engines and a
   conformance case, in the same pull request.
 - Changing what an existing field means, or the matching rules above, is `tephra/2`. Engines read one format.
+  A fix that makes the engines agree where they differed, or keep to what this document already said, stays
+  `tephra/1`: the end-of-value `$`, ASCII-only `(?i)` and tag names, single-line values without line breaks, the
+  first `Content-Type`, and `location` from a 3xx response (2026-12) changed results only on input the engines
+  read differently before.
+- A library that is damaged does not load, in any engine: no products, a `null` product, rule or condition, a
+  value of the wrong type, a product or rule ID used twice, or (Go) data after the library.
 - The vocabulary grows by pull request: a new field, role, tag or category is added to `spec/vocabulary.json`
   with the first rule that uses it.

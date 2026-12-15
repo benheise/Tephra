@@ -13,10 +13,13 @@ if (-not ('TephraEngine.ConformanceCase' -as [type])) {
 
 $suites = @(@('dist/tephra.json', 'conformance/cases'), @('conformance/engine/library.json', 'conformance/engine/cases'))
 $failures = 0; $total = 0
+foreach ($e in [TephraEngine.SelfTest]::Run()) { Write-Output "FAIL self-test: $e"; $failures++ }
 foreach ($s in $suites) {
     $lib = [TephraEngine.Library]::Load((Join-Path $Root $s[0]))
     foreach ($e in $lib.TestExamples()) { Write-Output "FAIL $($s[0]) $e"; $failures++ }
-    foreach ($f in Get-ChildItem -LiteralPath (Join-Path $Root $s[1]) -Filter *.json | Sort-Object Name) {
+    $files = @(Get-ChildItem -LiteralPath (Join-Path $Root $s[1]) -Filter *.json | Sort-Object Name)
+    if ($files.Count -eq 0) { Write-Output "FAIL $($s[1]): no cases"; $failures++ }
+    foreach ($f in $files) {
         $total++
         $case = [TephraEngine.Json]::Parse([IO.File]::ReadAllText($f.FullName, [Text.Encoding]::UTF8))
         $obs = [TephraEngine.ConformanceCase]::Observe($case)
@@ -28,6 +31,7 @@ foreach ($s in $suites) {
         $want = [TephraEngine.ConformanceCase]::Canon($case['expect'])
         $ext = [TephraEngine.ConformanceCase]::Extracted($case, $obs)
         $wantExt = if ($case.ContainsKey('extracted')) { [TephraEngine.ConformanceCase]::Canon($case['extracted']) } else { 'null' }
+        foreach ($e in [TephraEngine.ConformanceCase]::CheckRequire($case, $lib.Match($obs, $unv))) { Write-Output "FAIL $($f.Name): $e"; $failures++ }
         if ($got -ne $raw) { Write-Output "FAIL $($f.Name): the prefilter changed the result"; $failures++ }
         if ($got -ne $want) { Write-Output "FAIL $($f.Name): detections differ`n  got  $got`n  want $want"; $failures++ }
         $emptyExt = @('null', '{}')
@@ -37,4 +41,5 @@ foreach ($s in $suites) {
     }
 }
 Write-Output ("{0} case(s), {1} failure(s), {2} regex timeout(s); PowerShell {3}" -f $total, $failures, [TephraEngine.Library]::Timeouts, $PSVersionTable.PSVersion)
-if ($failures -gt 0) { exit 1 }
+# a timeout is a detection that may be missing: the conformance run must not have one
+if ($failures -gt 0 -or [TephraEngine.Library]::Timeouts -gt 0) { exit 1 }

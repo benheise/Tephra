@@ -1,0 +1,42 @@
+{
+ "name": "engine-ascii-case-only",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "(?i) and tag names ignore the case of ASCII letters only: U+017F (long s) and U+212A (Kelvin sign) are not s and k, in a rule or in a tag name",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html"
+   ],
+   [
+    "X-Tau",
+    "tau deſK"
+   ]
+  ],
+  "body": "<html><head><ſcript src=\"/js/sigma.js\"></ſcript><linK rel=\"stylesheet\" href=\"/rho/1.2/rho.css\"></head></html>"
+ },
+ "require": {},
+ "absent": [
+  "tau",
+  "sigma",
+  "rho"
+ ],
+ "extracted": {
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:x-tau": [
+   "tau deſK"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": []
+}

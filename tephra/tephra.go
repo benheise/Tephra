@@ -162,6 +162,9 @@ func parse(r io.Reader, strict bool) (*Library, error) {
 	if err := dec.Decode(&lib); err != nil {
 		return nil, fmt.Errorf("tephra: %w", err)
 	}
+	if _, err := dec.Token(); err != io.EOF {
+		return nil, fmt.Errorf("tephra: data after the library")
+	}
 	if lib.Format != Format {
 		return nil, fmt.Errorf("tephra: library format %q, this engine reads %q", lib.Format, Format)
 	}
@@ -175,8 +178,11 @@ func (lib *Library) compile() error {
 	lib.byID = map[string]*Product{}
 	lib.rules = nil
 	ruleIDs := map[string]bool{}
+	if len(lib.Products) == 0 {
+		return fmt.Errorf("tephra: the library has no products")
+	}
 	for _, p := range lib.Products {
-		if p.ID == "" {
+		if p == nil || p.ID == "" {
 			return fmt.Errorf("tephra: a product has no id")
 		}
 		if lib.byID[p.ID] != nil {
@@ -184,6 +190,9 @@ func (lib *Library) compile() error {
 		}
 		lib.byID[p.ID] = p
 		for _, r := range p.Rules {
+			if r == nil || r.ID == "" {
+				return fmt.Errorf("tephra: a rule of %s has no id", p.ID)
+			}
 			if ruleIDs[r.ID] {
 				return fmt.Errorf("tephra: duplicate rule %q", r.ID)
 			}
@@ -218,7 +227,7 @@ func (r *Rule) compile() error {
 		}
 	}
 	for _, c := range r.And {
-		if c.Field == "" {
+		if c == nil || c.Field == "" {
 			return fmt.Errorf("a condition has no field")
 		}
 		if c.Match != "" {
@@ -358,6 +367,45 @@ func Fold(s string) string {
 	return b.String()
 }
 
+// FoldSafe makes (?i) fold ASCII letters only, as the specification says and as Python does with re.ASCII: Go folds
+// two other letters onto ASCII ones (U+212A KELVIN SIGN onto k, U+017F LATIN SMALL LETTER LONG S onto s), so they
+// are replaced by characters of the same encoded length that fold onto nothing. A pattern is ASCII (with \xHH for
+// Latin-1), so it cannot tell the replacement from the original in any other way, and a match's offsets in the
+// result are its offsets in s.
+func FoldSafe(s string) string {
+	if !strings.ContainsAny(s, "\u212a\u017f") {
+		return s
+	}
+	return foldSafe.Replace(s)
+}
+
+var foldSafe = strings.NewReplacer("\u212a", "\ufffd", "\u017f", "\u0180")
+
+// matchView is the observation as the patterns see it: FoldSafe applied to every value. It is o itself when no
+// value needs it.
+func (o *Observation) matchView() *Observation {
+	changed := false
+	for _, vals := range o.Fields {
+		for _, v := range vals {
+			if strings.ContainsAny(v, "\u212a\u017f") {
+				changed = true
+			}
+		}
+	}
+	if !changed {
+		return o
+	}
+	out := &Observation{Port: o.Port, Fields: make(map[string][]string, len(o.Fields))}
+	for k, vals := range o.Fields {
+		safe := make([]string, len(vals))
+		for i, v := range vals {
+			safe[i] = FoldSafe(v)
+		}
+		out.Fields[k] = safe
+	}
+	return out
+}
+
 // UsePrefilter is switched off by tests that check the prefilter changes nothing.
 var UsePrefilter = true
 
@@ -394,23 +442,26 @@ type hit struct {
 	ev      string
 }
 
-// fire applies a rule to an observation: whether it fires, the version it gives and the evidence.
-func (r *Rule) fire(o *Observation, folded map[string][]string) (bool, string, string) {
+// fire applies a rule to an observation: whether it fires, the version it gives and the evidence. view is
+// o.matchView(): patterns run on its values, and what they capture is read from o's.
+func (r *Rule) fire(o, view *Observation, folded map[string][]string) (bool, string, string) {
 	vals, ok := o.Fields[r.Field]
 	if !ok {
 		return false, "", ""
 	}
+	seen := view.Fields[r.Field]
 	for i, v := range vals {
 		var m []string
 		if r.re == nil {
 			m = []string{v}
 		} else {
+			text := seen[i]
 			if r.Decode == "base64" {
 				d, ok := DecodeBase64(v)
 				if !ok {
 					continue
 				}
-				v = d
+				v, text = d, FoldSafe(d)
 			} else if UsePrefilter && len(r.Prefilter) > 0 {
 				f := folded[r.Field]
 				if f == nil {
@@ -434,11 +485,18 @@ func (r *Rule) fire(o *Observation, folded map[string][]string) (bool, string, s
 					continue
 				}
 			}
-			if m = r.re.FindStringSubmatch(v); m == nil {
+			loc := r.re.FindStringSubmatchIndex(text)
+			if loc == nil {
 				continue
 			}
+			m = make([]string, len(loc)/2)
+			for g := range m {
+				if loc[2*g] >= 0 {
+					m[g] = v[loc[2*g]:loc[2*g+1]]
+				}
+			}
 		}
-		if !r.condsOK(o) {
+		if !r.condsOK(view) {
 			return false, "", ""
 		}
 		ver := ""
@@ -483,6 +541,7 @@ func truncate(s string, n int) string {
 func (lib *Library) Match(o *Observation, opt Options) []Detection {
 	folded := map[string][]string{}
 	hits := map[string][]hit{}
+	view := o.matchView()
 	for _, r := range lib.rules {
 		if r.Unverified && !opt.IncludeUnverified {
 			continue
@@ -490,7 +549,7 @@ func (lib *Library) Match(o *Observation, opt Options) []Detection {
 		if len(r.Ports) > 0 && !containsInt(r.Ports, o.Port) {
 			continue
 		}
-		ok, ver, ev := r.fire(o, folded)
+		ok, ver, ev := r.fire(o, view, folded)
 		if !ok {
 			continue
 		}
@@ -723,7 +782,7 @@ func (lib *Library) TestExamples() []string {
 			o := &Observation{Fields: map[string][]string{r.Field: {ex.Value}}}
 			saved := r.And
 			r.And = nil
-			ok, ver, _ := r.fire(o, map[string][]string{})
+			ok, ver, _ := r.fire(o, o.matchView(), map[string][]string{})
 			r.And = saved
 			switch {
 			case !ok:
@@ -743,6 +802,7 @@ func (lib *Library) TestExamples() []string {
 func (lib *Library) Explain(o *Observation, opt Options) []string {
 	var lines []string
 	tried, skipped := 0, 0
+	view := o.matchView()
 	for _, r := range lib.rules {
 		if r.Unverified && !opt.IncludeUnverified {
 			skipped++
@@ -752,12 +812,12 @@ func (lib *Library) Explain(o *Observation, opt Options) []string {
 			skipped++
 			continue
 		}
-		vals, ok := o.Fields[r.Field]
-		if !ok {
+		vals, ok := view.Fields[r.Field]
+		if !ok || len(vals) == 0 {
 			continue
 		}
 		tried++
-		fired, ver, ev := r.fire(o, map[string][]string{})
+		fired, ver, ev := r.fire(o, view, map[string][]string{})
 		if fired {
 			what := r.product.ID
 			if ver != "" {
@@ -773,10 +833,12 @@ func (lib *Library) Explain(o *Observation, opt Options) []string {
 		if r.re != nil {
 			for _, v := range vals {
 				if r.Decode == "base64" {
-					if _, ok := DecodeBase64(v); !ok {
+					d, ok := DecodeBase64(v)
+					if !ok {
 						why = "base64 decoding failed"
 						continue
 					}
+					v = FoldSafe(d)
 				}
 				if r.re.MatchString(v) {
 					why = "condition not met"

@@ -1,0 +1,77 @@
+{
+ "name": "engine-location-redirect",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "a 3xx response adds the value of its first Location header (trimmed) as location, and a probe's as path:<p>.location; a second Location header is not where a client goes",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 302,
+  "headers": [
+   [
+    "Location",
+    " /sigma/login "
+   ],
+   [
+    "Location",
+    "/sigma/other"
+   ]
+  ],
+  "body": ""
+ },
+ "probes": {
+  "/sigma": {
+   "url": "",
+   "status": 301,
+   "headers": [
+    [
+     "location",
+     "/sigma/home"
+    ]
+   ],
+   "body": ""
+  }
+ },
+ "require": {
+  "sigma": ""
+ },
+ "extracted": {
+  "header:location": [
+   "/sigma/login",
+   "/sigma/other"
+  ],
+  "location": [
+   "/sigma/login"
+  ],
+  "path:/sigma.header:location": [
+   "/sigma/home"
+  ],
+  "path:/sigma.location": [
+   "/sigma/home"
+  ],
+  "path:/sigma.status": [
+   "301"
+  ],
+  "status": [
+   "302"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "sigma",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "sigma:3",
+    "sigma:4"
+   ]
+  }
+ ]
+}

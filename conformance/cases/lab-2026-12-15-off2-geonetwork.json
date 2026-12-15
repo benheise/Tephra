@@ -1,0 +1,153 @@
+{
+ "name": "lab-2026-12-15-off2-geonetwork",
+ "source": "Tephra lab 2026-12-15 (off2): mirror.gcr.io/library/geonetwork@sha256:61cd7cbecedaf421b4c78a0596ea5a0a26e7924b1ea34ad91a74e4d4cb76ff16, plain GET of / on loopback; probe GET /geonetwork/srv/eng/info?type=site; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27304/",
+  "status": 404,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html;charset=utf-8"
+   ],
+   [
+    "Content-Language",
+    "en"
+   ]
+  ],
+  "body": "<!doctype html><html lang=\"en\"><head><title>HTTP Status 404 – Not Found</title><style type=\"text/css\">body {font-family:Tahoma,Arial,sans-serif;} h1, h2, h3, b {color:white;background-color:#525D76;} h1 {font-size:22px;} h2 {font-size:16px;} h3 {font-size:14px;} p {font-size:12px;} a {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style></head><body><h1>HTTP Status 404 – Not Found</h1><hr class=\"line\" /><p><b>Type</b> Status Report</p><p><b>Description</b> The origin server did not find a current representation for the target resource or is not willing to disclose that one exists.</p><hr class=\"line\" /><h3>Apache Tomcat/9.0.125</h3></body></html>"
+ },
+ "probes": {
+  "/geonetwork/srv/eng/info?type=site": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "Set-Cookie",
+     "XSRF-TOKEN=redacted; Path=/geonetwork"
+    ],
+    [
+     "X-Frame-Options",
+     "SAMEORIGIN"
+    ],
+    [
+     "Content-Security-Policy",
+     "frame-ancestors 'self'"
+    ],
+    [
+     "Set-Cookie",
+     "JSESSIONID=redacted; Path=/geonetwork; HttpOnly"
+    ],
+    [
+     "Pragma",
+     "no-cache"
+    ],
+    [
+     "Cache-Control",
+     "no-cache"
+    ],
+    [
+     "Content-Type",
+     "application/xml;charset=UTF-8"
+    ]
+   ],
+   "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<info>\r\n  <site>\r\n    <name>My GeoNetwork catalogue</name>\r\n    <organization>My organization</organization>\r\n    <siteId>9273841d-5b83-440c-a90b-5cb392a55156</siteId>\r\n    <platform>\r\n      <name>geonetwork</name>\r\n      <version>4.4.13</version>\r\n      <subVersion>0</subVersion>\r\n    </platform>\r\n  </site>\r\n  <env>\r\n    <baseURL>/geonetwork</baseURL>\r\n    <node>srv</node>\r\n  </env>\r\n</info>\r\n\r\n"
+  }
+ },
+ "require": {
+  "geonetwork": "4.4.13"
+ },
+ "extracted": {
+  "header:content-language": [
+   "en"
+  ],
+  "header:content-type": [
+   "text/html;charset=utf-8"
+  ],
+  "path:/geonetwork/srv/eng/info?type=site.cookie": [
+   "XSRF-TOKEN",
+   "JSESSIONID"
+  ],
+  "path:/geonetwork/srv/eng/info?type=site.cookie:jsessionid": [
+   "redacted"
+  ],
+  "path:/geonetwork/srv/eng/info?type=site.cookie:xsrf-token": [
+   "redacted"
+  ],
+  "path:/geonetwork/srv/eng/info?type=site.header:cache-control": [
+   "no-cache"
+  ],
+  "path:/geonetwork/srv/eng/info?type=site.header:content-security-policy": [
+   "frame-ancestors 'self'"
+  ],
+  "path:/geonetwork/srv/eng/info?type=site.header:content-type": [
+   "application/xml;charset=UTF-8"
+  ],
+  "path:/geonetwork/srv/eng/info?type=site.header:pragma": [
+   "no-cache"
+  ],
+  "path:/geonetwork/srv/eng/info?type=site.header:set-cookie": [
+   "XSRF-TOKEN=redacted; Path=/geonetwork",
+   "JSESSIONID=redacted; Path=/geonetwork; HttpOnly"
+  ],
+  "path:/geonetwork/srv/eng/info?type=site.header:x-frame-options": [
+   "SAMEORIGIN"
+  ],
+  "path:/geonetwork/srv/eng/info?type=site.status": [
+   "200"
+  ],
+  "status": [
+   "404"
+  ],
+  "title": [
+   "HTTP Status 404 – Not Found"
+  ],
+  "url": [
+   "http://127.0.0.1:27304/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "geonetwork",
+   "version": "4.4.13",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:osgeo:geonetwork:4.4.13:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "geonetwork:1"
+   ]
+  },
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "tomcat",
+   "version": "9.0.125",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:apache:tomcat:9.0.125:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "tomcat:2",
+    "tomcat:5"
+   ]
+  }
+ ]
+}

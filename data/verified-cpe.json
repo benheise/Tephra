@@ -1764,6 +1764,10 @@
    "checked": "2026-12-15",
    "names": 60
   },
+  "cpe:2.3:a:osgeo:geonetwork": {
+   "checked": "2026-12-15",
+   "names": 128
+  },
   "cpe:2.3:a:osgeo:geoserver": {
    "checked": "2026-12-15",
    "names": 239
@@ -2237,6 +2241,10 @@
   "cpe:2.3:a:showdownjs:showdown": {
    "checked": "2026-12-15",
    "names": 59
+  },
+  "cpe:2.3:a:silverpeas:silverpeas": {
+   "checked": "2026-12-15",
+   "names": 92
   },
   "cpe:2.3:a:silverstripe:silverstripe": {
    "checked": "2026-12-15",

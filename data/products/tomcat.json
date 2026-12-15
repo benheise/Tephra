@@ -180,6 +180,11 @@
    "evidence": "docker tomcat:9.0 -> /host-manager/html 403; body \"Access Denied ... You are not authorized to view this page\" (default RemoteAddrValve blocks before auth, so 403 not 401) (2026-11-08); signal from https://tomcat.apache.org/tomcat-9.0-doc/host-manager-howto.html",
    "legacy": [
     "identify-paths:tomcat-host-manager"
+   ],
+   "examples": [
+    {
+     "value": "You are not authorized to view this page"
+    }
    ]
   }
  ]

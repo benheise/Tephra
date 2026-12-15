@@ -1,0 +1,44 @@
+{
+ "name": "neg-2026-12-15-plain-spa-shell",
+ "source": "constructed for the 2026-12-15 adversarial review (not a capture): the empty shell of a bundled single-page app",
+ "notes": "belongs to no product: nothing may be detected (expect is empty)",
+ "options": {},
+ "http": {
+  "url": "http://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<!doctype html><html><head><meta charset=\"utf-8\"><title>App</title><script type=\"module\" src=\"/assets/index-4f3a9c1b.js\"></script><link rel=\"stylesheet\" href=\"/assets/index-91ab22cd.css\"></head><body><div id=\"root\"></div><div id=\"app\"></div><noscript>You need to enable JavaScript to run this app.</noscript></body></html>"
+ },
+ "require": {},
+ "absent": [
+  "angular",
+  "react",
+  "vue"
+ ],
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "link": [
+   "/assets/index-91ab22cd.css"
+  ],
+  "script": [
+   "/assets/index-4f3a9c1b.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "App"
+  ],
+  "url": [
+   "http://host.example/"
+  ]
+ },
+ "expect": []
+}

@@ -19,10 +19,10 @@
   {
    "id": "red-hat-openshift:1",
    "field": "title",
-   "match": "OpenShift",
+   "match": " \\xB7 Red Hat OpenShift(?: Container Platform| Dedicated| Service on AWS)?$|^OpenShift Web Console$",
    "confidence": 85,
    "basis": "source",
-   "evidence": "OpenShift 4 login page: github.com/openshift/oauth-templates at 538e49d0443c, _includes/head.html:2-10: <title>{{ .Locale.LogIn }} · {{ collection.name }}</title>, eleventy.config.js:8-11: names Red Hat OpenShift Container Platform, Red Hat OpenShift, Red Hat OpenShift Dedicated, Red Hat OpenShift Service on AWS (OKD's does not match); OpenShift 3 console: github.com/openshift/origin-web-console at c37982397087, app/index.html:7: <title>OpenShift Web Console</title>",
+   "evidence": "OpenShift 4 login page: github.com/openshift/oauth-templates at 538e49d0443c, _includes/head.html:2-10: <title>{{ .Locale.LogIn }} · {{ collection.name }}</title>, eleventy.config.js:8-11: names Red Hat OpenShift Container Platform, Red Hat OpenShift, Red Hat OpenShift Dedicated, Red Hat OpenShift Service on AWS (OKD's does not match); OpenShift 3 console: github.com/openshift/origin-web-console at c37982397087, app/index.html:7: <title>OpenShift Web Console</title> Since 2026-12-15 the pattern is the titles those templates produce, not the bare word OpenShift.",
    "examples": [
     {
      "value": "Log in · Red Hat OpenShift Container Platform"

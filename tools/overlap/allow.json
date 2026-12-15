@@ -1054,16 +1054,6 @@
    "evidence": "Lab 2026-12-12: Eclipse GlassFish 5.1.0 (Maven Central org.glassfish.main.distributions:glassfish:5.1.0 zip, sha1 270c2b26daa3ccb6c3ea0c80579f7e9774c3763f, on eclipse-temurin:8-jdk@sha256:79858ffa9e993df822562517e2503ad03efd1743288ebdeeb2ac198e17a522bc) sends Server: GlassFish Server Open Source Edition  5.1.0 and X-Powered-By: Servlet/3.1 JSP/2.3 (GlassFish Server Open Source Edition  5.1.0  Java/Temurin/1.8); ghcr.io/eclipse-ee4j/glassfish (sha256:6639e57cd8700f780d11882577a62d0a79eeb77e34c838b7a2903f83d3a4fe70) sends Server: Eclipse GlassFish 8.0.5 and X-Powered-By: Servlet/6.1 JSP/4.0(Eclipse GlassFish 8.0.5 Java/Eclipse Adoptium/21). The rule takes both product names",
    "reviewed": "2026-12-12"
   },
-  "globalprotect:3": {
-   "patterns_sha256": "94086ca8ea46d173896b2d72c269c6c1933abcbf7e616c17d6193dce94a6269c",
-   "kinds": [
-    "identical"
-   ],
-   "action": "confirmed",
-   "basis": "docs",
-   "evidence": "Palo Alto Networks knowledge base kA10g000000ClErCAK (How to add a company logo on the GlobalProtect Portal login page): the exported predefined login page has <TITLE>Palo Alto Networks - GlobalProtect Portal</TITLE>",
-   "reviewed": "2026-12-12"
-  },
   "globalprotect:4": {
    "patterns_sha256": "ad9fba8a6e7a29ae0a536443bfadeb0801a7389b21792c01d37ba8550e6beebe",
    "kinds": [
@@ -1092,16 +1082,6 @@
    "action": "confirmed",
    "basis": "source",
    "evidence": "github.com/embedthis/goahead at 7f83c7855f74, src/http.c:3448: websWriteHeader(wp, \"Server\", \"GoAhead-http\");",
-   "reviewed": "2026-12-12"
-  },
-  "goanywhere-mft:3": {
-   "patterns_sha256": "537fb83b542487e9c687ea2641d6f8c37cccf3d3f5def096f2c1fdd74126a852",
-   "kinds": [
-    "identical"
-   ],
-   "action": "confirmed",
-   "basis": "observed",
-   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://www.myfiles.goanywhere.cloud/webclient/Login.xhtml and https://www.servicesandsupport.goanywhere.cloud/webclient/Login.xhtml (Fortra-run) have <title>GoAnywhere Web Client - Login</title>",
    "reviewed": "2026-12-12"
   },
   "godaddy-builder:2": {
@@ -2552,16 +2532,6 @@
    "action": "rewritten",
    "basis": "lab",
    "evidence": "Lab 2026-12-12: registry.access.redhat.com/ubi9/ubi@sha256:b53a088876cc7b894a4facb45f9e9833bd13f33c017208932ad24d263314c7b9 (ubi9) with httpd-2.4.62-13.el9_9.10: Server: Apache/2.4.62 (Red Hat Enterprise Linux). The bare (Red Hat) form is dropped for want of evidence",
-   "reviewed": "2026-12-12"
-  },
-  "red-hat-openshift:1": {
-   "patterns_sha256": "a6f68764ebd0358e46a02c46cdf35a2f6635d584f63a5e2a6a2c49948f5699fc",
-   "kinds": [
-    "identical"
-   ],
-   "action": "confirmed",
-   "basis": "source",
-   "evidence": "OpenShift 4 login page: github.com/openshift/oauth-templates at 538e49d0443c, _includes/head.html:2-10: <title>{{ .Locale.LogIn }} · {{ collection.name }}</title>, eleventy.config.js:8-11: names Red Hat OpenShift Container Platform, Red Hat OpenShift, Red Hat OpenShift Dedicated, Red Hat OpenShift Service on AWS (OKD's does not match); OpenShift 3 console: github.com/openshift/origin-web-console at c37982397087, app/index.html:7: <title>OpenShift Web Console</title>",
    "reviewed": "2026-12-12"
   },
   "redash:1": {

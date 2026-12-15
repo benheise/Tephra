@@ -1,0 +1,49 @@
+{
+ "name": "pos-2026-12-15-directory-listing",
+ "source": "constructed for the 2026-12-15 adversarial review (not a capture): a hand-written autoindex page",
+ "notes": "a plain directory listing is reported as one",
+ "options": {},
+ "http": {
+  "url": "http://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<html><head><title>Index of /files</title></head><body><h1>Index of /files</h1><hr><pre><a href=\"../\">../</a>\n<a href=\"report.pdf\">report.pdf</a>   01-Dec-2026 10:00   12345\n</pre><hr></body></html>"
+ },
+ "require": {
+  "directory-listing": ""
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Index of /files"
+  ],
+  "url": [
+   "http://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "directory-listing",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 60,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "directory-listing:1"
+   ]
+  }
+ ]
+}

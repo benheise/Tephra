@@ -145,9 +145,52 @@ func loadCases(dir string) (map[string]*Case, []string, error) {
 		if err := dec.Decode(&c); err != nil {
 			return nil, nil, fmt.Errorf("%s: %w", f, err)
 		}
+		if why := unredacted(&c); why != "" {
+			return nil, nil, fmt.Errorf("%s: %s: replace it with \"redacted\" or zeros (conformance/README.md)", f, why)
+		}
 		out[f] = &c
 	}
 	return out, files, nil
+}
+
+// unredacted names the first cookie value in a case that still looks like a session: the corpus holds no cookie
+// values from real sessions, lab sessions included. A value passes when it is "redacted", short (a language, a
+// flag) or zeros with punctuation. Cases written by hand (source "synthetic: ..." or "constructed ...") hold
+// invented values and are not checked.
+func unredacted(c *Case) string {
+	if strings.HasPrefix(c.Source, "synthetic:") || strings.HasPrefix(c.Source, "constructed ") {
+		return ""
+	}
+	check := func(r *tephra.HTTPResponse) string {
+		if r == nil {
+			return ""
+		}
+		for _, h := range r.Headers {
+			if len(h) != 2 || !strings.EqualFold(h[0], "Set-Cookie") {
+				continue
+			}
+			nv, _, _ := strings.Cut(h[1], ";")
+			name, v, _ := strings.Cut(nv, "=")
+			if v == "redacted" || len(v) <= 8 {
+				continue
+			}
+			for _, ch := range v {
+				if ch >= '1' && ch <= '9' || ch >= 'a' && ch <= 'z' || ch >= 'A' && ch <= 'Z' {
+					return fmt.Sprintf("cookie %s carries a value", strings.TrimSpace(name))
+				}
+			}
+		}
+		return ""
+	}
+	if why := check(c.HTTP); why != "" {
+		return why
+	}
+	for _, p := range sortedProbeKeys(c.Probes) {
+		if why := check(c.Probes[p]); why != "" {
+			return why
+		}
+	}
+	return ""
 }
 
 func writeCase(f string, c *Case) error {

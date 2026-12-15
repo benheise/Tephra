@@ -20,14 +20,15 @@ import (
 )
 
 const (
-	productsDir  = "data/products"
-	verifiedPath = "data/verified-cpe.json"
-	retiredPath  = "data/retired.json"
-	vocabPath    = "spec/vocabulary.json"
-	versionPath  = "VERSION"
-	distPath     = "dist/tephra.json"
-	sumsPath     = "SHA256SUMS"
-	casesDir     = "conformance/cases"
+	productsDir   = "data/products"
+	verifiedPath  = "data/verified-cpe.json"
+	retiredPath   = "data/retired.json"
+	uncoveredPath = "data/uncovered.json"
+	vocabPath     = "spec/vocabulary.json"
+	versionPath   = "VERSION"
+	distPath      = "dist/tephra.json"
+	sumsPath      = "SHA256SUMS"
+	casesDir      = "conformance/cases"
 )
 
 func main() {

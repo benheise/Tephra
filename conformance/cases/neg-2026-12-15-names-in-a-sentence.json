@@ -1,0 +1,63 @@
+{
+ "name": "neg-2026-12-15-names-in-a-sentence",
+ "source": "constructed for the 2026-12-15 adversarial review (not a capture): a page whose text mentions 28 products by name and is none of them",
+ "notes": "a product's name in running text is not the product",
+ "options": {},
+ "http": {
+  "url": "http://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<html><head><title>Team blog</title></head><body><h1>Notes</h1><p>Tools we compared before choosing: Grafana, Jenkins, GitLab, WordPress, Drupal, Joomla, Confluence, Jira, Nextcloud, Kibana, phpMyAdmin, Tomcat, nginx, Apache, Zabbix, Splunk, SonarQube, Keycloak, RabbitMQ, Gitea, Redmine, Mattermost, Moodle, MediaWiki, Rocket.Chat, GlobalProtect, GoAnywhere, OpenShift. One had a login page, one a dashboard, one said powered by, one was at version 4.5.6.</p></body></html>"
+ },
+ "require": {},
+ "absent": [
+  "apache-httpd",
+  "confluence",
+  "drupal",
+  "gitea",
+  "gitlab",
+  "globalprotect",
+  "goanywhere-mft",
+  "grafana",
+  "jenkins",
+  "jira",
+  "joomla",
+  "keycloak",
+  "kibana",
+  "mattermost",
+  "mediawiki",
+  "moodle",
+  "nextcloud",
+  "nginx",
+  "phpmyadmin",
+  "rabbitmq",
+  "red-hat-openshift",
+  "redmine",
+  "rocketchat",
+  "sonarqube",
+  "splunk",
+  "tomcat",
+  "wordpress",
+  "zabbix"
+ ],
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Team blog"
+  ],
+  "url": [
+   "http://host.example/"
+  ]
+ },
+ "expect": []
+}

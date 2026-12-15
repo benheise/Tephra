@@ -1,6 +1,6 @@
 {
  "name": "lab-2026-12-13-rundeck",
- "source": "Tephra lab 2026-12-13: rundeck/rundeck@sha256:8aebd86c96f21ec11f96c648f682d872cc3894077a6c64f1ede286aec4fb7c54, plain GET of /user/login on loopback",
+ "source": "Tephra lab 2026-12-13: rundeck/rundeck@sha256:8aebd86c96f21ec11f96c648f682d872cc3894077a6c64f1ede286aec4fb7c54, plain GET of /user/login on loopback; session cookies, CSRF tokens, nonces and keys replaced by zeros (2026-12-15)",
  "options": {},
  "http": {
   "url": "http://127.0.0.1:23001/user/login",
@@ -64,7 +64,7 @@
    ],
    [
     "Set-Cookie",
-    "JSESSIONID=node01uwwfc50ipdbk97eo5q5snl1m1.node0; Path=/; HttpOnly; SameSite=Lax"
+    "JSESSIONID=0000000000000000000000000000000.00000; Path=/; HttpOnly; SameSite=Lax"
    ],
    [
     "Content-Language",
@@ -89,7 +89,7 @@
    "JSESSIONID"
   ],
   "cookie:jsessionid": [
-   "node01uwwfc50ipdbk97eo5q5snl1m1.node0"
+   "0000000000000000000000000000000.00000"
   ],
   "header:cache-control": [
    "no-cache, no-store, max-age=0, must-revalidate"
@@ -119,7 +119,7 @@
    "strict-origin-when-cross-origin"
   ],
   "header:set-cookie": [
-   "JSESSIONID=node01uwwfc50ipdbk97eo5q5snl1m1.node0; Path=/; HttpOnly; SameSite=Lax"
+   "JSESSIONID=0000000000000000000000000000000.00000; Path=/; HttpOnly; SameSite=Lax"
   ],
   "header:strict-transport-security": [
    "max-age=31536000; includeSubDomains"

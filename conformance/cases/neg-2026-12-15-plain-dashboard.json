@@ -1,0 +1,39 @@
+{
+ "name": "neg-2026-12-15-plain-dashboard",
+ "source": "constructed for the 2026-12-15 adversarial review (not a capture): a hand-written page with common words (Dashboard, Welcome, Admin, API, Version, Powered by)",
+ "notes": "belongs to no product: nothing may be detected (expect is empty)",
+ "options": {},
+ "http": {
+  "url": "http://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<!DOCTYPE html><html><head><title>Dashboard</title></head><body><nav><a href=\"/\">Home</a> <a href=\"/settings\">Settings</a> <a href=\"/admin\">Admin</a> <a href=\"/api/docs\">API</a></nav><h1>Welcome</h1><p>Status: OK. Version 1.2.3. Powered by our own code.</p><footer>Copyright 2026 Example Corp. All rights reserved.</footer></body></html>"
+ },
+ "require": {},
+ "absent": [
+  "grafana",
+  "kibana",
+  "netdata",
+  "portainer"
+ ],
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Dashboard"
+  ],
+  "url": [
+   "http://host.example/"
+  ]
+ },
+ "expect": []
+}

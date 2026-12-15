@@ -36,6 +36,8 @@
     "dotnet/Test-Tephra.ps1",
     "dotnet/Test-CSharp5.ps1",
     "tephra/tephra_test.go",
+    "tephra/scan_test.go",
+    "cmd/tephra/tephra_test.go",
     "tools/targets/",
     "tools/schema/",
     "tools/sidebyside/",

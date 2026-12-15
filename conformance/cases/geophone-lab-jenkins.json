@@ -1,6 +1,6 @@
 {
  "name": "geophone-lab-jenkins",
- "source": "Geophone sidecar/fingerprints/corpus/lab/jenkins.json: lab:mirror.gcr.io/jenkins/jenkins@sha256:161ec15b027ea80911256552191034bf2aaede1aa39dd06ca1fef60d9b585be5, captured 2026-12-11",
+ "source": "Geophone sidecar/fingerprints/corpus/lab/jenkins.json: lab:mirror.gcr.io/jenkins/jenkins@sha256:161ec15b027ea80911256552191034bf2aaede1aa39dd06ca1fef60d9b585be5, captured 2026-12-11; session cookies, CSRF tokens, nonces and keys replaced by zeros (2026-12-15)",
  "options": {},
  "http": {
   "url": "http://127.0.0.1:32783/login",
@@ -36,7 +36,7 @@
    ],
    [
     "Set-Cookie",
-    "JSESSIONID.7d73510c=node01mze38eh8k0j3121amsxlrddxu0.node0; Path=/; HttpOnly; SameSite=Lax"
+    "JSESSIONID.7d73510c=00000000000000000000000000000000.00000; Path=/; HttpOnly; SameSite=Lax"
    ],
    [
     "Vary",
@@ -82,7 +82,7 @@
    "JSESSIONID.7d73510c"
   ],
   "cookie:jsessionid.7d73510c": [
-   "node01mze38eh8k0j3121amsxlrddxu0.node0"
+   "00000000000000000000000000000000.00000"
   ],
   "header:cache-control": [
    "no-cache,no-store,must-revalidate"
@@ -106,7 +106,7 @@
    "Jetty(12.1.14)"
   ],
   "header:set-cookie": [
-   "JSESSIONID.7d73510c=node01mze38eh8k0j3121amsxlrddxu0.node0; Path=/; HttpOnly; SameSite=Lax"
+   "JSESSIONID.7d73510c=00000000000000000000000000000000.00000; Path=/; HttpOnly; SameSite=Lax"
   ],
   "header:vary": [
    "Accept-Encoding"

@@ -42,10 +42,10 @@
   {
    "id": "goanywhere-mft:3",
    "field": "title",
-   "match": "GoAnywhere",
+   "match": "^GoAnywhere Web Client",
    "confidence": 90,
    "basis": "observed",
-   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://www.myfiles.goanywhere.cloud/webclient/Login.xhtml and https://www.servicesandsupport.goanywhere.cloud/webclient/Login.xhtml (Fortra-run) have <title>GoAnywhere Web Client - Login</title>",
+   "evidence": "Observed 2026-12-12, plain GET of a vendor-run host: https://www.myfiles.goanywhere.cloud/webclient/Login.xhtml and https://www.servicesandsupport.goanywhere.cloud/webclient/Login.xhtml (Fortra-run) have <title>GoAnywhere Web Client - Login</title> Since 2026-12-15 the pattern is the start of that title, not the bare product name.",
    "examples": [
     {
      "value": "GoAnywhere Web Client - Login"

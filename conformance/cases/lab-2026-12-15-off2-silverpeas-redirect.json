@@ -1,0 +1,84 @@
+{
+ "name": "lab-2026-12-15-off2-silverpeas-redirect",
+ "source": "built from the notes of the Tephra lab run of 2026-12-15 (off2), mirror.gcr.io/library/silverpeas@sha256:43e91637e36a2ce33895889b57333e9075a336a71b5d8253812f900128c60a6a: / is WildFly's 404 page; GET /silverpeas/ without following its redirect is a 302 to /silverpeas/defaultLogin.jsp. Only the status and the Location of the 302 were recorded, so this is not a full capture",
+ "notes": "what a sensor that follows no redirect sees (Craton's outcrop); silverpeas:1 needs the followed page",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27302/",
+  "status": 404,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html"
+   ]
+  ],
+  "body": "<html><head><title>Error</title></head><body>404 - Not Found</body></html>"
+ },
+ "probes": {
+  "/silverpeas/": {
+   "url": "",
+   "status": 302,
+   "headers": [
+    [
+     "Location",
+     "http://127.0.0.1:27302/silverpeas/defaultLogin.jsp"
+    ]
+   ],
+   "body": ""
+  }
+ },
+ "require": {
+  "silverpeas": ""
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html"
+  ],
+  "path:/silverpeas/.header:location": [
+   "http://127.0.0.1:27302/silverpeas/defaultLogin.jsp"
+  ],
+  "path:/silverpeas/.location": [
+   "http://127.0.0.1:27302/silverpeas/defaultLogin.jsp"
+  ],
+  "path:/silverpeas/.status": [
+   "302"
+  ],
+  "status": [
+   "404"
+  ],
+  "title": [
+   "Error"
+  ],
+  "url": [
+   "http://127.0.0.1:27302/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "silverpeas",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:silverpeas:silverpeas:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "silverpeas:2"
+   ]
+  }
+ ]
+}

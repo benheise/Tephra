@@ -496,9 +496,97 @@ func lintAll() (*lintResult, error) {
 	for _, f := range lib.TestExamples() {
 		res.err("example", "%s", f)
 	}
+	if err := lintCoverage(res, lib); err != nil {
+		return nil, err
+	}
 	sort.Strings(res.errors)
 	sort.Strings(res.warnings)
 	return res, nil
+}
+
+var evidenceCase = regexp.MustCompile(`(?:[Cc]onformance case |conformance/cases/)([A-Za-z0-9._-]+\.json)`)
+
+// lintCoverage checks that a rule which claims evidence is shown to work: by an example of its own, or by a
+// conformance case it fires on. Rules of basis unrecorded claim nothing and are left out. data/uncovered.json
+// lists the rules that had neither when the check was added (2026-12-15); the list may only get shorter. Evidence
+// that names a conformance case must name one that exists and that the rule fires on. Without the corpus (a
+// release archive leaves conformance/ out) there is nothing to check against.
+func lintCoverage(res *lintResult, lib *tephra.Library) error {
+	files, _ := filepath.Glob(filepath.Join(casesDir, "*.json"))
+	if len(files) == 0 {
+		return nil
+	}
+	fired := map[string]map[string]bool{} // rule id -> the cases it fires on
+	for _, f := range files {
+		b, err := os.ReadFile(f) // #nosec G304 -- files under conformance/cases
+		if err != nil {
+			return err
+		}
+		var c struct {
+			Expect []struct {
+				Rules []string `json:"rules"`
+			} `json:"expect"`
+		}
+		if err := json.Unmarshal(b, &c); err != nil {
+			return fmt.Errorf("%s: %v", f, err)
+		}
+		for _, e := range c.Expect {
+			for _, id := range e.Rules {
+				if fired[id] == nil {
+					fired[id] = map[string]bool{}
+				}
+				fired[id][filepath.Base(f)] = true
+			}
+		}
+	}
+	var listed struct {
+		Note  string   `json:"_note"`
+		Rules []string `json:"rules"`
+	}
+	if b, err := os.ReadFile(uncoveredPath); err == nil {
+		if err := json.Unmarshal(b, &listed); err != nil {
+			return fmt.Errorf("%s: %v", uncoveredPath, err)
+		}
+	} else if !os.IsNotExist(err) {
+		return err
+	}
+	allowed := map[string]bool{}
+	for _, id := range listed.Rules {
+		allowed[id] = true
+	}
+	known := map[string]bool{}
+	for _, p := range lib.Products {
+		for _, r := range p.Rules {
+			if r.Generated != "" {
+				continue
+			}
+			known[r.ID] = true
+			for _, m := range evidenceCase.FindAllStringSubmatch(r.Evidence, -1) {
+				if _, err := os.Stat(filepath.Join(casesDir, m[1])); err != nil {
+					res.err(r.ID, "evidence names conformance case %s, which does not exist", m[1])
+				} else if !fired[r.ID][m[1]] {
+					res.err(r.ID, "evidence names conformance case %s, but the rule does not fire on it", m[1])
+				}
+			}
+			covered := len(r.Examples) > 0 || len(fired[r.ID]) > 0
+			switch {
+			case r.Basis == "unrecorded":
+				if allowed[r.ID] {
+					res.err(r.ID, "listed in %s, but rules of basis unrecorded are not checked: take it off the list", uncoveredPath)
+				}
+			case covered && allowed[r.ID]:
+				res.err(r.ID, "listed in %s but now has an example or a case: take it off the list", uncoveredPath)
+			case !covered && !allowed[r.ID]:
+				res.err(r.ID, "basis %q claims evidence, but the rule has no example and fires on no conformance case: add one", r.Basis)
+			}
+		}
+	}
+	for _, id := range listed.Rules {
+		if !known[id] {
+			res.err(id, "listed in %s but is not a rule: take it off the list", uncoveredPath)
+		}
+	}
+	return nil
 }
 
 func lintRule(res *lintResult, vocab *Vocabulary, p *tephra.Product, r *tephra.Rule, retired *Retired) {

@@ -1,6 +1,6 @@
 {
  "name": "geophone-lab-matomo",
- "source": "Geophone sidecar/fingerprints/corpus/lab/matomo.json: lab:mirror.gcr.io/library/matomo@sha256:c910520f0006f49d7e7679dfcd22f9e593b237c0a3761a7a6dbb20ed6b710e3b, captured 2026-12-11",
+ "source": "Geophone sidecar/fingerprints/corpus/lab/matomo.json: lab:mirror.gcr.io/library/matomo@sha256:c910520f0006f49d7e7679dfcd22f9e593b237c0a3761a7a6dbb20ed6b710e3b, captured 2026-12-11; session cookies, CSRF tokens, nonces and keys replaced by zeros (2026-12-15)",
  "options": {},
  "http": {
   "url": "http://127.0.0.1:32824/",
@@ -28,7 +28,7 @@
    ],
    [
     "Set-Cookie",
-    "MATOMO_SESSID=2b38d625d4d79d9dff85590455a2d82d; path=/; HttpOnly; SameSite=Lax"
+    "MATOMO_SESSID=00000000000000000000000000000000; path=/; HttpOnly; SameSite=Lax"
    ],
    [
     "Vary",
@@ -55,7 +55,7 @@
    "MATOMO_SESSID"
   ],
   "cookie:matomo_sessid": [
-   "2b38d625d4d79d9dff85590455a2d82d"
+   "00000000000000000000000000000000"
   ],
   "header:cache-control": [
    "no-store, must-revalidate"
@@ -73,7 +73,7 @@
    "Apache/2.4.71 (Debian)"
   ],
   "header:set-cookie": [
-   "MATOMO_SESSID=2b38d625d4d79d9dff85590455a2d82d; path=/; HttpOnly; SameSite=Lax"
+   "MATOMO_SESSID=00000000000000000000000000000000; path=/; HttpOnly; SameSite=Lax"
   ],
   "header:vary": [
    "Accept-Encoding"

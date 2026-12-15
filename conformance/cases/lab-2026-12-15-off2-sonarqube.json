@@ -188,7 +188,7 @@
    "product": "java",
    "version": "",
    "version_conflict": false,
-   "confidence": 90,
+   "confidence": 85,
    "implied": true,
    "cpe": [],
    "roles": [],
@@ -199,7 +199,7 @@
    "product": "sonarqube",
    "version": "26.12.0.136340",
    "version_conflict": false,
-   "confidence": 90,
+   "confidence": 85,
    "implied": false,
    "cpe": [
     "cpe:2.3:a:sonarsource:sonarqube:26.12.0.136340:*:*:*:*:*:*:*"
@@ -208,7 +208,6 @@
    "tags": [],
    "rules": [
     "sonarqube:1",
-    "sonarqube:3",
     "sonarqube:5"
    ]
   }

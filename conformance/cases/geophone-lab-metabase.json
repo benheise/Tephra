@@ -1,6 +1,6 @@
 {
  "name": "geophone-lab-metabase",
- "source": "Geophone sidecar/fingerprints/corpus/lab/metabase.json: lab:mirror.gcr.io/metabase/metabase@sha256:01a2ae58116243d53aec7989cc51f8d650582ea4c8a9104320f9e3ad2201a031, captured 2026-12-11",
+ "source": "Geophone sidecar/fingerprints/corpus/lab/metabase.json: lab:mirror.gcr.io/metabase/metabase@sha256:01a2ae58116243d53aec7989cc51f8d650582ea4c8a9104320f9e3ad2201a031, captured 2026-12-11; session cookies, CSRF tokens, nonces and keys replaced by zeros (2026-12-15)",
  "options": {},
  "http": {
   "url": "http://127.0.0.1:32798/",
@@ -20,7 +20,7 @@
    ],
    [
     "Set-Cookie",
-    "metabase.DEVICE=269940ce-7775-4c0a-b36e-bd33524d6d73; HttpOnly; Path=/; Expires=Tue, 11 Dec 2046 22:43:04 GMT; SameSite=Lax"
+    "metabase.DEVICE=00000000-0000-0000-0000-000000000000; HttpOnly; Path=/; Expires=Tue, 11 Dec 2046 22:43:04 GMT; SameSite=Lax"
    ],
    [
     "Strict-Transport-Security",
@@ -49,7 +49,7 @@
    "metabase.DEVICE"
   ],
   "cookie:metabase.device": [
-   "269940ce-7775-4c0a-b36e-bd33524d6d73"
+   "00000000-0000-0000-0000-000000000000"
   ],
   "header:cache-control": [
    "max-age=0, no-cache, must-revalidate, proxy-revalidate"
@@ -61,7 +61,7 @@
    "text/html;charset=utf-8"
   ],
   "header:set-cookie": [
-   "metabase.DEVICE=269940ce-7775-4c0a-b36e-bd33524d6d73; HttpOnly; Path=/; Expires=Tue, 11 Dec 2046 22:43:04 GMT; SameSite=Lax"
+   "metabase.DEVICE=00000000-0000-0000-0000-000000000000; HttpOnly; Path=/; Expires=Tue, 11 Dec 2046 22:43:04 GMT; SameSite=Lax"
   ],
   "header:strict-transport-security": [
    "max-age=31536000"

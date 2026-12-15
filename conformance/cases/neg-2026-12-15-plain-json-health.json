@@ -1,0 +1,36 @@
+{
+ "name": "neg-2026-12-15-plain-json-health",
+ "source": "constructed for the 2026-12-15 adversarial review (not a capture): a generic JSON health answer",
+ "notes": "belongs to no product: nothing may be detected (expect is empty)",
+ "options": {},
+ "http": {
+  "url": "http://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "application/json"
+   ]
+  ],
+  "body": "{\"status\":\"ok\",\"version\":\"2.4.1\",\"uptime\":12345,\"name\":\"inventory-api\",\"database\":\"up\"}"
+ },
+ "require": {},
+ "absent": [
+  "docker-engine-api",
+  "elasticsearch",
+  "grafana",
+  "kibana"
+ ],
+ "extracted": {
+  "header:content-type": [
+   "application/json"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "http://host.example/"
+  ]
+ },
+ "expect": []
+}

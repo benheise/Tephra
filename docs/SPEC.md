@@ -83,6 +83,13 @@ them. `spec/vocabulary.json` lists the field names; this is also the draft of Ti
 - `path:<p>.<field>` is a field of the response to the fixed-path probe `<p>`, with `<p>` exactly as requested
   (case kept): `path:/OA_HTML/AppsLogin.status`, `path:/api/version.header:x-version`. Sensors must not add
   `path:` fields for a response whose body equals the host's soft-404 baseline.
+- A probe's `follow_redirects` (0 when absent) is how many redirects on the same host and port the sensor may
+  follow for that path; the fields are then those of the last response. A sensor that follows fewer sees the
+  redirect instead: its `path:<p>.status` is the 3xx status and `path:<p>.location` the first `Location` value.
+  A rule that reads the page behind a redirect is out of reach for such a sensor, so a product whose only signal
+  is behind one gets a second rule on the redirect itself (`silverpeas:2` beside `silverpeas:1`). Which probes a
+  sensor requests, and whether it follows redirects, is the sensor's policy and decides what it can detect: the
+  library's results on a lab run are those of the sensor that made the run.
 - Values of single-line fields hold no line break. Multi-line fields: `body`, `js`, `css`, `robots`, `banner`,
   `snmp.sysdescr` and `path:<p>.body|js|css`. The engines' HTTP extraction keeps to this: in a header, meta, script
   or link value each CR and LF becomes a space, and the value is then trimmed. A sensor that fills fields itself
@@ -245,9 +252,21 @@ characters, and only `A-Z a-z 0-9 + / - _ =`. `-` and `_` become `+` and `/`, tr
 Every rule records the kind of evidence behind it (`spec/vocabulary.json` `basis`): `lab` (seen in a running copy;
 the capture is named), `source` (the product's own code or templates), `npm` (the published package files), `docs`
 (vendor documentation, RFCs, IANA), `field` (Geophone's field test), `capture` (a sanitised capture), `observed`
-(a production service the vendor operates, fetched with a plain request), and `unrecorded` for rules imported from
-Hinterland's built-in pack, whose kind of evidence was not recorded. An `unrecorded` rule should be upgraded when it
-is next checked. `CLEAN-ROOM.md` says what may and may not serve as evidence.
+(a production service the vendor operates, fetched with a plain request), and `unrecorded` for rules whose
+evidence was not recorded per rule: Hinterland's built-in pack, and the Geophone rules that came with only the
+technology's kind of evidence and fire on no conformance case. An `unrecorded` rule should be upgraded when it is
+next checked. `CLEAN-ROOM.md` says what may and may not serve as evidence.
+
+`tephra lint` holds the record to its word:
+
+- Evidence for `lab`, `source`, `npm` and `observed` names something a reader can open: a URL or host, an image
+  digest, a commit, a file, a version, a dated capture or a conformance case. `docs` evidence without a URL is a
+  warning.
+- Evidence that names a conformance case names one that exists and that the rule fires on.
+- A rule of any basis but `unrecorded` has an example or fires on a conformance case. `data/uncovered.json` lists
+  the rules that had neither on 2026-12-15; the list only gets shorter.
+- An `unrecorded` rule that is a single pattern on `title` or `body`, with no condition and not anchored at both
+  ends, has a confidence of at most 60.
 
 ## 10. Prefilter
 

@@ -1,0 +1,26 @@
+{
+ "name": "neg-2026-12-15-plain-empty",
+ "source": "constructed for the 2026-12-15 adversarial review (not a capture): an empty 200 answer with no headers",
+ "notes": "belongs to no product: nothing may be detected (expect is empty)",
+ "options": {},
+ "http": {
+  "url": "http://host.example/",
+  "status": 200,
+  "headers": [],
+  "body": ""
+ },
+ "require": {},
+ "absent": [
+  "apache-httpd",
+  "nginx"
+ ],
+ "extracted": {
+  "status": [
+   "200"
+  ],
+  "url": [
+   "http://host.example/"
+  ]
+ },
+ "expect": []
+}

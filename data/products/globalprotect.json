@@ -42,10 +42,10 @@
   {
    "id": "globalprotect:3",
    "field": "title",
-   "match": "GlobalProtect",
+   "match": "GlobalProtect Portal$",
    "confidence": 95,
    "basis": "docs",
-   "evidence": "Palo Alto Networks knowledge base kA10g000000ClErCAK (How to add a company logo on the GlobalProtect Portal login page): the exported predefined login page has <TITLE>Palo Alto Networks - GlobalProtect Portal</TITLE>",
+   "evidence": "Palo Alto Networks knowledge base kA10g000000ClErCAK (How to add a company logo on the GlobalProtect Portal login page): the exported predefined login page has <TITLE>Palo Alto Networks - GlobalProtect Portal</TITLE> Since 2026-12-15 the pattern is the end of that title, not the bare product name, so a page that only mentions GlobalProtect does not match.",
    "examples": [
     {
      "value": "Palo Alto Networks - GlobalProtect Portal"

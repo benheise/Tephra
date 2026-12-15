@@ -1831,6 +1831,10 @@
    "checked": "2026-12-15",
    "names": 126
   },
+  "cpe:2.3:a:percona:percona_server": {
+   "checked": "2026-12-15",
+   "names": 429
+  },
   "cpe:2.3:a:perl:perl": {
    "checked": "2026-12-15",
    "names": 626

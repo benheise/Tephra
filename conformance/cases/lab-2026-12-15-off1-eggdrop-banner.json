@@ -1,0 +1,29 @@
+{
+ "name": "lab-2026-12-15-off1-eggdrop-banner",
+ "source": "Tephra lab 2026-12-15 (off1): mirror.gcr.io/library/eggdrop@sha256:36b28efa056a7b8377e1af9a8306b1dc2072f8bf66dcc6f512582ded6d8e59e5, connected to port 3333 on loopback and read what the server sent first, nothing written; the banner as Hinterland's Util.BannerText and Craton's inventory.BannerText give it (printable ASCII kept, CR and LF as line breaks, anything else a dot), banner.mysql as Util.MySqlVersion",
+ "options": {},
+ "port": 3333,
+ "observation": {
+  "banner": [
+   "...\n\n\n\nLabBot  (Eggdrop v1.10.2 (C) 1997 Robey Pointer (C) 1999-2025 Eggheads Development Team)\n\n\n\nPlease enter your handle.\n\n"
+  ]
+ },
+ "require": {
+  "eggdrop": "1.10.2"
+ },
+ "expect": [
+  {
+   "product": "eggdrop",
+   "version": "1.10.2",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "eggdrop:1"
+   ]
+  }
+ ]
+}

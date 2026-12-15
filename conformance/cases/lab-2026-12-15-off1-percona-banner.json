@@ -1,0 +1,54 @@
+{
+ "name": "lab-2026-12-15-off1-percona-banner",
+ "source": "Tephra lab 2026-12-15 (off1): mirror.gcr.io/library/percona@sha256:60f20f574ed1a4d6b416f3f3c95255d07ad5471809ded9db2bf894b611608daf, connected to port 3306 on loopback and read what the server sent first, nothing written; the banner as Hinterland's Util.BannerText and Craton's inventory.BannerText give it (printable ASCII kept, CR and LF as line breaks, anything else a dot), banner.mysql as Util.MySqlVersion",
+ "options": {},
+ "port": 3306,
+ "observation": {
+  "banner": [
+   "K...\n9.7.4-4.....tpr.w..-....................a#.d(tR2qX\n.caching_sha2_password."
+  ],
+  "banner.mysql": [
+   "9.7.4-4"
+  ]
+ },
+ "require": {
+  "mysql": "9.7.4",
+  "percona-server": "9.7.4-4"
+ },
+ "expect": [
+  {
+   "product": "mysql",
+   "version": "9.7.4",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:oracle:mysql:9.7.4:*:*:*:*:*:*:*"
+   ],
+   "roles": [
+    "data-store"
+   ],
+   "tags": [],
+   "rules": [
+    "mysql:1"
+   ]
+  },
+  {
+   "product": "percona-server",
+   "version": "9.7.4-4",
+   "version_conflict": false,
+   "confidence": 70,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:percona:percona_server:9.7.4-4:*:*:*:*:*:*:*"
+   ],
+   "roles": [
+    "data-store"
+   ],
+   "tags": [],
+   "rules": [
+    "percona-server:1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "satosa",
+ "name": "SATOSA",
+ "vendor": "IdentityPython",
+ "kind": "app",
+ "category": "Identity provider",
+ "roles": [
+  "idp"
+ ],
+ "website": "https://github.com/IdentityPython/SATOSA",
+ "implies": [
+  "python"
+ ],
+ "notes": "A proxy between SAML2, OpenID Connect and OAuth2. The image serves it with gunicorn; it shows no version.",
+ "rules": [
+  {
+   "id": "satosa:1",
+   "field": "body",
+   "match": "^Couldn't find the page you asked for!",
+   "confidence": 80,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O1): docker.io/library/satosa@sha256:a85c446b77fea0ea0437c4d80dac6b3a9ffaaccdbbd4311cb37f3fc5553ff174 (SATOSA 8.6.0) run with BASE_URL=http://localhost:8080, plain GET on loopback: / (port 8080) answers 404 with the plain-text body Couldn't find the page you asked for! and Server: gunicorn; the text is SATOSA's own, src/satosa/proxy_server.py:124 (IdentityPython/SATOSA at 2c057ae), for a path no front end is bound to",
+   "examples": [
+    {
+     "value": "Couldn't find the page you asked for!"
+    }
+   ]
+  }
+ ]
+}

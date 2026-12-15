@@ -1,0 +1,36 @@
+{
+ "name": "lab-2026-12-15-off1-mysql-banner",
+ "source": "Tephra lab 2026-12-15 (off1): mirror.gcr.io/library/mysql@sha256:b2d806b60b499a55279a781a292f057263190c4a769e81cd18af013b31ebee92, connected to port 3306 on loopback and read what the server sent first, nothing written; the banner as Hinterland's Util.BannerText and Craton's inventory.BannerText give it (printable ASCII kept, CR and LF as line breaks, anything else a dot), banner.mysql as Util.MySqlVersion",
+ "options": {},
+ "port": 3306,
+ "observation": {
+  "banner": [
+   "K...\n26.10.0.....R{C5.J#....................6r<s;Bz9S.|:.caching_sha2_password."
+  ],
+  "banner.mysql": [
+   "26.10.0"
+  ]
+ },
+ "require": {
+  "mysql": "26.10.0"
+ },
+ "expect": [
+  {
+   "product": "mysql",
+   "version": "26.10.0",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:oracle:mysql:26.10.0:*:*:*:*:*:*:*"
+   ],
+   "roles": [
+    "data-store"
+   ],
+   "tags": [],
+   "rules": [
+    "mysql:1"
+   ]
+  }
+ ]
+}

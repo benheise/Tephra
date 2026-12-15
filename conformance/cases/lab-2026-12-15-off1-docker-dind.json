@@ -1,0 +1,96 @@
+{
+ "name": "lab-2026-12-15-off1-docker-dind",
+ "source": "Tephra lab 2026-12-15 (off1): mirror.gcr.io/library/docker@sha256:ff6bd2b68a433ad63bb88db1db2087d0e6d1a5a913b3ca42dfe3cb3bd6475881, plain GET of / on loopback; probe GET /version; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27104/",
+  "status": 404,
+  "headers": [
+   [
+    "Content-Type",
+    "application/json"
+   ]
+  ],
+  "body": "{\"message\":\"page not found\"}\n"
+ },
+ "probes": {
+  "/version": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "Api-Version",
+     "1.57"
+    ],
+    [
+     "Content-Type",
+     "application/json"
+    ],
+    [
+     "Docker-Experimental",
+     "false"
+    ],
+    [
+     "Ostype",
+     "linux"
+    ],
+    [
+     "Server",
+     "Docker/29.10.2 (linux)"
+    ]
+   ],
+   "body": "{\"Platform\":{\"Name\":\"Docker Engine - Community\"},\"Version\":\"29.10.2\",\"ApiVersion\":\"1.57\",\"MinAPIVersion\":\"1.40\",\"Os\":\"linux\",\"Arch\":\"amd64\",\"Components\":[{\"Name\":\"Engine\",\"Version\":\"29.10.2\",\"Details\":{\"ApiVersion\":\"1.57\",\"Arch\":\"amd64\",\"BuildTime\":\"2026-12-10T20:26:46.000000000+00:00\",\"Experimental\":\"false\",\"GitCommit\":\"d47b472\",\"GoVersion\":\"go1.27.5\",\"KernelVersion\":\"6.18.44-fc-v1782\",\"MinAPIVersion\":\"1.40\",\"Module\":\"github.com/moby/moby/v2\",\"ModuleVersion\":\"v2.0.0-beta.31+d47b47223495\",\"Os\":\"linux\"}},{\"Name\":\"containerd\",\"Version\":\"v2.4.2\"},{\"Name\":\"runc\",\"Version\":\"1.5.3\",\"Details\":{\"GitCommit\":\"v1.5.3-0-g46365c6\"}},{\"Name\":\"docker-init\",\"Version\":\"0.19.0\",\"Details\":{\"GitCommit\":\"de40ad0\"}}],\"GitCommit\":\"d47b472\",\"GoVersion\":\"go1.27.5\",\"KernelVersion\":\"6.18.44-fc-v1782\",\"BuildTime\":\"2026-12-10T20:26:46.000000000+00:00\"}\n"
+  }
+ },
+ "require": {
+  "docker-engine-api": "29.10.2"
+ },
+ "extracted": {
+  "header:content-type": [
+   "application/json"
+  ],
+  "path:/version.header:api-version": [
+   "1.57"
+  ],
+  "path:/version.header:content-type": [
+   "application/json"
+  ],
+  "path:/version.header:docker-experimental": [
+   "false"
+  ],
+  "path:/version.header:ostype": [
+   "linux"
+  ],
+  "path:/version.header:server": [
+   "Docker/29.10.2 (linux)"
+  ],
+  "path:/version.status": [
+   "200"
+  ],
+  "status": [
+   "404"
+  ],
+  "url": [
+   "http://127.0.0.1:27104/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "docker-engine-api",
+   "version": "29.10.2",
+   "version_conflict": false,
+   "confidence": 100,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:docker:docker:29.10.2:*:*:*:*:*:*:*"
+   ],
+   "roles": [
+    "mgmt"
+   ],
+   "tags": [],
+   "rules": [
+    "docker-engine-api:2"
+   ]
+  }
+ ]
+}

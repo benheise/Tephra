@@ -1,0 +1,31 @@
+{
+ "id": "percona-server",
+ "name": "Percona Server for MySQL",
+ "vendor": "Percona",
+ "kind": "app",
+ "category": "Database",
+ "roles": [
+  "data-store"
+ ],
+ "cpe": [
+  "cpe:2.3:a:percona:percona_server"
+ ],
+ "website": "https://www.percona.com/mysql/software/percona-server-for-mysql",
+ "notes": "MySQL with Percona's patches. The handshake's version is MySQL's followed by Percona's build (9.7.4-4); mysql:1 still reports MySQL at the upstream version from the same value, on purpose, so MySQL's own advisories still apply.",
+ "rules": [
+  {
+   "id": "percona-server:1",
+   "field": "banner.mysql",
+   "match": "^(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+-[0-9]+(?:\\.[0-9]+)?)$",
+   "confidence": 70,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O1): mirror.gcr.io/library/percona@sha256:60f20f574ed1a4d6b416f3f3c95255d07ad5471809ded9db2bf894b611608daf (Percona Server for MySQL 9.7.4-4) run with MYSQL_ROOT_PASSWORD set, connected to the port and read what the server sent first, nothing written: the protocol-10 handshake on port 3306 carries the server version string 9.7.4-4 (mysqld --version in the container: Ver 9.7.4-4 ... Percona Server (GPL), Release 4); Oracle's mysql image (26.10.0) and MariaDB's (13.1.2-MariaDB-ubu2604), run the same way, have no numeric build suffix",
+   "examples": [
+    {
+     "value": "9.7.4-4",
+     "version": "9.7.4-4"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "name": "lab-2026-12-15-off1-mariadb-banner",
+ "source": "Tephra lab 2026-12-15 (off1): mirror.gcr.io/library/mariadb@sha256:396c449ce655b679f6abca2ecbcf7c2dfe1df233b3f22d83f2db17d5fcd1006c, connected to port 3306 on loopback and read what the server sent first, nothing written; the banner as Hinterland's Util.BannerText and Craton's inventory.BannerText give it (printable ASCII kept, CR and LF as line breaks, anything else a dot), banner.mysql as Util.MySqlVersion",
+ "options": {},
+ "port": 3306,
+ "observation": {
+  "banner": [
+   "Z...\n13.1.2-MariaDB-ubu2604.....*SE=Bq8]...-...........=...MKonZY/}K;)W.mysql_native_password."
+  ],
+  "banner.mysql": [
+   "13.1.2-MariaDB-ubu2604"
+  ]
+ },
+ "require": {
+  "mariadb": "13.1.2"
+ },
+ "expect": [
+  {
+   "product": "mariadb",
+   "version": "13.1.2",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:mariadb:mariadb:13.1.2:*:*:*:*:*:*:*"
+   ],
+   "roles": [
+    "data-store"
+   ],
+   "tags": [],
+   "rules": [
+    "mariadb:1"
+   ]
+  }
+ ]
+}

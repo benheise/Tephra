@@ -1,0 +1,35 @@
+{
+ "id": "wallarm-api-firewall",
+ "name": "API Firewall",
+ "vendor": "Wallarm",
+ "kind": "app",
+ "category": "WAF",
+ "roles": [
+  "waf"
+ ],
+ "website": "https://github.com/wallarm/api-firewall",
+ "notes": "An OpenAPI-validating reverse proxy. Its proxy port (8282) answers a request outside the specification with an empty 403 and no identifying header; the health API (9667) names its build.",
+ "rules": [
+  {
+   "id": "wallarm-api-firewall:1",
+   "field": "path:/v1/liveness.body",
+   "match": "^\\{\"status\":\"up\",\"build\":\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\",\"host\":\"",
+   "confidence": 95,
+   "probe": {
+    "path": "/v1/liveness",
+    "when": "identify",
+    "ports_hint": [
+     9667
+    ]
+   },
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O1): docker.io/library/api-firewall@sha256:2657a476548195ac170b668c1220ea503766a322674a1397d821a194c5f9791f (API Firewall 0.9.6) run with a one-path lab OpenAPI file, APIFW_REQUEST_VALIDATION=BLOCK and APIFW_RESPONSE_VALIDATION=BLOCK (required settings), plain GET on loopback: the health API, which listens on 0.0.0.0:9667 by default, answers /v1/liveness with {\"status\":\"up\",\"build\":\"0.9.6\",\"host\":\"<container id>\"} (/v1/readiness: {\"status\":\"ok\"}); the proxy port 8282 answers / with an empty 403",
+   "examples": [
+    {
+     "value": "{\"status\":\"up\",\"build\":\"0.9.6\",\"host\":\"c4c98fa5f516\"}",
+     "version": "0.9.6"
+    }
+   ]
+  }
+ ]
+}

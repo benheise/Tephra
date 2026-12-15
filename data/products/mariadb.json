@@ -21,12 +21,16 @@
    "field": "banner.mysql",
    "match": "^(?:5\\.5\\.5-)?(?P<v>[0-9.]+)-MariaDB",
    "confidence": 95,
-   "basis": "unrecorded",
-   "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O1): mirror.gcr.io/library/mariadb@sha256:396c449ce655b679f6abca2ecbcf7c2dfe1df233b3f22d83f2db17d5fcd1006c (MariaDB 13.1.2) run with MARIADB_ROOT_PASSWORD set, connected to port 3306 and read what the server sent first, nothing written: the protocol-10 handshake carries the server version string 13.1.2-MariaDB-ubu2604 (mariadbd --version: Ver 13.1.2-MariaDB-ubu2604). Imported from Hinterland's built-in pack 2.6.0, where its evidence was not recorded",
    "examples": [
     {
      "value": "5.5.5-10.6.12-MariaDB-0ubuntu0.22.04.1",
      "version": "10.6.12"
+    },
+    {
+     "value": "13.1.2-MariaDB-ubu2604",
+     "version": "13.1.2"
     }
    ],
    "legacy": [

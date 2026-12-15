@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Checks a consumer's vendored copy of Tephra (docs/VENDORING.md): every file listed in SHA256SUMS is present and
-unchanged, nothing else Tephra ships is there unlisted, VENDORED.txt exists, and the library version it names is
-the version inside tephra.json. Consumers run it in CI. With --tephra <checkout>, it also checks the copy against
+unchanged, nothing else Tephra ships is there unlisted, VENDORED.txt exists, the library version it names is the
+version inside tephra.json, the library checksum it names is the one in SHA256SUMS, and the copy comes from a
+release tag. It shows the copy is unchanged since it was vendored; that it is the tag's content is what --tephra
+checks. Consumers run it in CI. With --tephra <checkout>, it also checks the copy against
 that Tephra checkout's SHA256SUMS (the parity check across consumers).
 
   python3 check_vendored.py <vendored-dir> [--tephra <tephra-checkout>]
@@ -20,6 +22,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("dir")
     ap.add_argument("--tephra", help="a Tephra checkout at the vendored tag, to compare with")
+    ap.add_argument("--allow-untagged", action="store_true", help="accept a copy vendored from a commit that is not a release tag (Tephra's own CI)")
     a = ap.parse_args(argv)
     problems = []
     sums_path = os.path.join(a.dir, "SHA256SUMS")
@@ -54,6 +57,13 @@ def main(argv=None):
             lib = json.load(f)
         if not m or m.group(1) != lib.get("version"):
             problems.append("VENDORED.txt names version %s, tephra.json is %s" % (m.group(1) if m else "?", lib.get("version")))
+        with open(vendored, encoding="utf-8") as f:
+            text = f.read()
+        m = re.search(r"^Library sha256: ([0-9a-f]{64})$", text, re.M)
+        if m and m.group(1) != sums.get("tephra.json"):  # older copies have no such line
+            problems.append("VENDORED.txt names another library than SHA256SUMS does")
+        if "UNTAGGED" in text and not a.allow_untagged:
+            problems.append("vendored from a commit that is not a release tag (VENDORED.txt says UNTAGGED)")
     if a.tephra:
         theirs = {}
         with open(os.path.join(a.tephra, "SHA256SUMS"), encoding="utf-8") as f:

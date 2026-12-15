@@ -80,8 +80,14 @@ func (v *Vocabulary) fieldKind(f string) (string, bool, bool) {
 	return f, d.Multiline != nil && *d.Multiline, true
 }
 
-// pathOK is Hinterland's rule for fixed probe paths: absolute, no dot segments, no //, no query, 200 characters.
+// pathOK is the rule for fixed probe paths: absolute, printable ASCII with no space, no dot segments, no //, no
+// fragment, 200 characters. A query is allowed (a sensor sends the path as written).
 func pathOK(p string) string {
+	for i := 0; i < len(p); i++ {
+		if p[i] <= ' ' || p[i] >= 0x7f {
+			return "has a space, a control character or a non-ASCII character"
+		}
+	}
 	switch {
 	case !strings.HasPrefix(p, "/"):
 		return "must start with /"
@@ -164,6 +170,9 @@ func dialectProblems(pat string, multiline bool) []string {
 					add("group syntax %q is not portable", rest[:min(4, len(rest))])
 					break
 				}
+				if m[2] == ":" && strings.ContainsRune(m[1], 'm') {
+					add("a scoped (?m:...) group: the engines read $ as the very end of the value unless (?m) starts the pattern")
+				}
 				for _, f := range m[1] {
 					if !strings.ContainsRune("ims-", f) {
 						add("flag %q is not portable (use i, m, s)", f)
@@ -186,6 +195,9 @@ func dialectProblems(pat string, multiline bool) []string {
 				add("possessive quantifiers are not portable")
 			}
 		}
+	}
+	if regexp.MustCompile(`\(\?[a-z-]*i`).MatchString(pat) && regexp.MustCompile(`\\x[89a-fA-F][0-9a-fA-F]`).MatchString(pat) {
+		add(`(?i) with a \xHH character above 7F: Go and .NET fold Latin-1 letters, Python (re.ASCII) does not`)
 	}
 	re, err := syntax.Parse(pat, syntax.Perl)
 	if err != nil {
@@ -588,6 +600,14 @@ func lintRule(res *lintResult, vocab *Vocabulary, p *tephra.Product, r *tephra.R
 		}
 		if why := pathOK(r.Probe.Path); why != "" {
 			res.err(rid, "probe path %s", why)
+		}
+		for _, p := range r.Probe.PortsHint {
+			if p < 1 || p > 65535 {
+				res.err(rid, "probe ports_hint %d is not a port", p)
+			}
+		}
+		if r.Probe.FollowRedirects < 0 || r.Probe.FollowRedirects > 3 {
+			res.err(rid, "probe follow_redirects %d (0 to 3)", r.Probe.FollowRedirects)
 		}
 		switch r.Probe.When {
 		case "identify":

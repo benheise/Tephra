@@ -45,8 +45,11 @@ jobs:
         run: |
           python3 tools/release/check.py
           d=$(mktemp -d)
-          tools/vendor.sh "$PWD" HEAD "$d/tephra" go python dotnet
-          python3 "$d/tephra/check_vendored.py" "$d/tephra" --tephra "$PWD"
+          TEPHRA_VENDOR_UNTAGGED=1 tools/vendor.sh "$PWD" HEAD "$d/tephra" go python dotnet
+          python3 "$d/tephra/check_vendored.py" "$d/tephra" --tephra "$PWD" --allow-untagged
+          # and the refusals: a commit that is not a tag, and a copy that says it is untagged
+          if tools/vendor.sh "$PWD" HEAD "$d/no" go 2>/dev/null; then echo "vendor.sh took HEAD for a tag"; exit 1; fi
+          if python3 "$d/tephra/check_vendored.py" "$d/tephra" >/dev/null 2>&1; then echo "check_vendored.py accepted an untagged copy"; exit 1; fi
 
   python:
     name: Python engine (Outcrop)

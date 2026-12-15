@@ -5,7 +5,7 @@ name: Overlap
 
 on:
   pull_request:
-    paths: ['data/**', 'dist/**', 'tools/overlap/**']
+    paths: ['data/**', 'dist/**', 'tools/overlap/**', '.github/workflows/overlap.yml']
   schedule:
     - cron: '17 6 * * 1'
   workflow_dispatch:
@@ -37,10 +37,25 @@ jobs:
           fetch fingerprintx praetorian-inc/fingerprintx "$FINGERPRINTX_REF"
           fetch nuclei projectdiscovery/nuclei-templates "$NUCLEI_REF"
           fetch whatweb urbanadventurer/WhatWeb "$WHATWEB_REF"
+      # A pull request is checked by main's copy of the check, so a change cannot loosen the check that judges it.
+      # (The workflow file is still the pull request's own: protecting .github/ is a repository setting.)
+      - name: Take the check from the base branch (pull requests)
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          git fetch -q --depth 1 origin "refs/heads/$BASE_REF"
+          mkdir -p "$RUNNER_TEMP/base"
+          git show FETCH_HEAD:tools/overlap/check.py > "$RUNNER_TEMP/base/check.py"
+          echo "OVERLAP_CHECK=$RUNNER_TEMP/base/check.py" >> "$GITHUB_ENV"
+          git diff --quiet FETCH_HEAD HEAD -- tools/overlap/check.py || echo "::notice::this pull request changes tools/overlap/check.py; the base branch's copy judges it"
+      # --strict: a shared literal run fails like an identical pattern does. Every finding is either rewritten or
+      # has its own allowance (CLEAN-ROOM.md, section 5).
       - name: Compare
         run: |
           u="$RUNNER_TEMP/upstream"
-          python3 tools/overlap/check.py --library dist/tephra.json --json "$RUNNER_TEMP/overlap.json" \
+          python3 "${OVERLAP_CHECK:-tools/overlap/check.py}" --strict --library dist/tephra.json \
+            --allow tools/overlap/allow.json --json "$RUNNER_TEMP/overlap.json" \
             --webappanalyzer "$u/webappanalyzer" --recog "$u/recog" --go-source "$u/fingerprintx" \
             --nuclei "$u/nuclei" --whatweb "$u/whatweb"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

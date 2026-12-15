@@ -1,0 +1,216 @@
+{
+ "name": "lab-2026-12-15-off2-sonarqube",
+ "source": "Tephra lab 2026-12-15 (off2): mirror.gcr.io/library/sonarqube@sha256:94ee8e7807f7eabc591eb00000a71d6d4e13327e631a3af0cd9b8abe2d3d6be6, plain GET of / on loopback; probe GET /api/server/version; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27401/",
+  "status": 200,
+  "headers": [
+   [
+    "X-Frame-Options",
+    "SAMEORIGIN"
+   ],
+   [
+    "X-XSS-Protection",
+    "0"
+   ],
+   [
+    "X-Content-Type-Options",
+    "nosniff"
+   ],
+   [
+    "Content-Security-Policy",
+    "default-src 'self'; base-uri 'none'; connect-src 'self' http: https:; font-src 'self' data:; frame-src; img-src * data: blob:; object-src 'none'; script-src 'self' 'sha256-oih2JXtlruHFLwqXZ0sBVpl+P8ux3mGb96nJG12Hw+I='; style-src 'self' 'unsafe-inline'; worker-src 'self'"
+   ],
+   [
+    "Cache-Control",
+    "no-cache, no-store, must-revalidate"
+   ],
+   [
+    "vary",
+    "accept-encoding"
+   ],
+   [
+    "Content-Encoding",
+    "gzip"
+   ],
+   [
+    "Content-Type",
+    "text/html;charset=utf-8"
+   ]
+  ],
+  "body": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta http-equiv=\"content-type\" content=\"text/html; charset=UTF-8\" charset=\"UTF-8\" />\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\n    <link rel=\"apple-touch-icon\" href=\"/apple-touch-icon.png\" />\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"/favicon.ico\" />\n    <meta name=\"application-name\" content=\"SonarQube\" />\n    <meta name=\"msapplication-TileColor\" content=\"#FFFFFF\" />\n    <meta name=\"msapplication-TileImage\" content=\"/mstile-512x512.png\" />\n    <title>SonarQube</title>\n    <script>\n      window.__assetsPath = function (filename) {\n        return '/' + filename;\n      };\n\n      let themeMode = 'system';\n      try {\n        const storedThemeMode = localStorage.getItem('sonarqube.theme_mode');\n        themeMode = storedThemeMode ? JSON.parse(storedThemeMode) : themeMode;\n      } catch {\n        // noop\n      }\n      const useDarkTheme =\n        themeMode === 'dark-theme' ||\n        (themeMode === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);\n      if (useDarkTheme) {\n        document.documentElement.dataset.echoesTheme = 'dark';\n      }\n    </script>\n    <script type=\"module\" crossorigin src=\"/js/main-CrEmE83H.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/js/rolldown-runtime-LzpV0vpq.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/vendor-BnDywp4J.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/echoes-D6xRJnVL.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/lodash-CwL9oH6p.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/messages-administration-BryOkBm_.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/messages-billing-Np1TvVth.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/messages-dictionary-CLBsWH9D.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/messages-measures-B2qh1S6r.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/messages-onboarding-BlC5mJf4.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/messages-portfolios-B6Pp8bwI.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/messages-projects-BNL-dYYP.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/messages-quality-BSQkByl5.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/messages-security-wC1g7int.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/messages-shared-Dbx6qR0k.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/request-BAKwbfHw.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/error-BBfsZcy2.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/axios-clients-DpIYHPj9.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/common-D_Z9_AJ5.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/useQueries-B0LsliZ9.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/src-B-Xuf9nC.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/navigation-DYSiX0Jc.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/users-CSEz387v.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/extensionsHandler-BkmzzBLm.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/datefns-CyM72GNA.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/system-67oOFrZE.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/features-yElEhTvK.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/js/preload-helper-600aWPWh.js\">\n    <link rel=\"stylesheet\" crossorigin href=\"/css/echoes-C3fvD2WX.css\">\n    <link rel=\"stylesheet\" crossorigin href=\"/css/main-CcfAzy9g.css\">\n    <link rel=\"stylesheet\" crossorigin href=\"/css/style-Chw94eNX.css\">\n  </head>\n\n  <body>\n    <div\n      id=\"content\"\n      data-base-url=\"\"\n      data-server-status=\"UP\"\n      data-instance=\"SonarQube\"\n      data-official=\"true\"\n    >\n      <div class=\"global-loading\">\n        <i class=\"global-loading-spinner\"></i>\n        <span aria-live=\"polite\" class=\"global-loading-text\">Loading...</span>\n      </div>\n    </div>\n  </body>\n</html>\n"
+ },
+ "probes": {
+  "/api/server/version": {
+   "url": "",
+   "status": 200,
+   "headers": [
+    [
+     "X-Frame-Options",
+     "SAMEORIGIN"
+    ],
+    [
+     "X-XSS-Protection",
+     "0"
+    ],
+    [
+     "X-Content-Type-Options",
+     "nosniff"
+    ],
+    [
+     "Content-Security-Policy",
+     "default-src 'self'; base-uri 'none'; connect-src 'self' http: https:; font-src 'self' data:; frame-src; img-src * data: blob:; object-src 'none'; script-src 'self' 'sha256-oih2JXtlruHFLwqXZ0sBVpl+P8ux3mGb96nJG12Hw+I='; style-src 'self' 'unsafe-inline'; worker-src 'self'"
+    ],
+    [
+     "Cache-Control",
+     "no-cache, no-store, must-revalidate"
+    ],
+    [
+     "Content-Type",
+     "text/plain"
+    ]
+   ],
+   "body": "26.12.0.136340"
+  }
+ },
+ "require": {
+  "sonarqube": "26.12.0.136340"
+ },
+ "extracted": {
+  "header:cache-control": [
+   "no-cache, no-store, must-revalidate"
+  ],
+  "header:content-encoding": [
+   "gzip"
+  ],
+  "header:content-security-policy": [
+   "default-src 'self'; base-uri 'none'; connect-src 'self' http: https:; font-src 'self' data:; frame-src; img-src * data: blob:; object-src 'none'; script-src 'self' 'sha256-oih2JXtlruHFLwqXZ0sBVpl+P8ux3mGb96nJG12Hw+I='; style-src 'self' 'unsafe-inline'; worker-src 'self'"
+  ],
+  "header:content-type": [
+   "text/html;charset=utf-8"
+  ],
+  "header:vary": [
+   "accept-encoding"
+  ],
+  "header:x-content-type-options": [
+   "nosniff"
+  ],
+  "header:x-frame-options": [
+   "SAMEORIGIN"
+  ],
+  "header:x-xss-protection": [
+   "0"
+  ],
+  "link": [
+   "/js/rolldown-runtime-LzpV0vpq.js",
+   "/js/vendor-BnDywp4J.js",
+   "/js/echoes-D6xRJnVL.js",
+   "/js/lodash-CwL9oH6p.js",
+   "/js/messages-administration-BryOkBm_.js",
+   "/js/messages-billing-Np1TvVth.js",
+   "/js/messages-dictionary-CLBsWH9D.js",
+   "/js/messages-measures-B2qh1S6r.js",
+   "/js/messages-onboarding-BlC5mJf4.js",
+   "/js/messages-portfolios-B6Pp8bwI.js",
+   "/js/messages-projects-BNL-dYYP.js",
+   "/js/messages-quality-BSQkByl5.js",
+   "/js/messages-security-wC1g7int.js",
+   "/js/messages-shared-Dbx6qR0k.js",
+   "/js/request-BAKwbfHw.js",
+   "/js/error-BBfsZcy2.js",
+   "/js/axios-clients-DpIYHPj9.js",
+   "/js/common-D_Z9_AJ5.js",
+   "/js/useQueries-B0LsliZ9.js",
+   "/js/src-B-Xuf9nC.js",
+   "/js/navigation-DYSiX0Jc.js",
+   "/js/users-CSEz387v.js",
+   "/js/extensionsHandler-BkmzzBLm.js",
+   "/js/datefns-CyM72GNA.js",
+   "/js/system-67oOFrZE.js",
+   "/js/features-yElEhTvK.js",
+   "/js/preload-helper-600aWPWh.js",
+   "/css/echoes-C3fvD2WX.css",
+   "/css/main-CcfAzy9g.css",
+   "/css/style-Chw94eNX.css"
+  ],
+  "meta:application-name": [
+   "SonarQube"
+  ],
+  "meta:content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "meta:msapplication-tilecolor": [
+   "#FFFFFF"
+  ],
+  "meta:msapplication-tileimage": [
+   "/mstile-512x512.png"
+  ],
+  "meta:x-ua-compatible": [
+   "IE=edge"
+  ],
+  "path:/api/server/version.header:cache-control": [
+   "no-cache, no-store, must-revalidate"
+  ],
+  "path:/api/server/version.header:content-security-policy": [
+   "default-src 'self'; base-uri 'none'; connect-src 'self' http: https:; font-src 'self' data:; frame-src; img-src * data: blob:; object-src 'none'; script-src 'self' 'sha256-oih2JXtlruHFLwqXZ0sBVpl+P8ux3mGb96nJG12Hw+I='; style-src 'self' 'unsafe-inline'; worker-src 'self'"
+  ],
+  "path:/api/server/version.header:content-type": [
+   "text/plain"
+  ],
+  "path:/api/server/version.header:x-content-type-options": [
+   "nosniff"
+  ],
+  "path:/api/server/version.header:x-frame-options": [
+   "SAMEORIGIN"
+  ],
+  "path:/api/server/version.header:x-xss-protection": [
+   "0"
+  ],
+  "path:/api/server/version.status": [
+   "200"
+  ],
+  "script": [
+   "/js/main-CrEmE83H.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "SonarQube"
+  ],
+  "url": [
+   "http://127.0.0.1:27401/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "sonarqube",
+   "version": "26.12.0.136340",
+   "version_conflict": false,
+   "confidence": 90,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:sonarsource:sonarqube:26.12.0.136340:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "sonarqube:1",
+    "sonarqube:3",
+    "sonarqube:5"
+   ]
+  }
+ ]
+}

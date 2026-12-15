@@ -53,4 +53,4 @@ Files and checksums are Tephra's own (SHA256SUMS lists their lines of Tephra's S
 change them in Tephra, tag a tephra-v* release and vendor again with Tephra's tools/vendor.sh.
 check_vendored.py (run it in CI) fails when a file differs from SHA256SUMS or the versions disagree.
 TXT
-python3 "$DEST/check_vendored.py" "$DEST"
+if [ -n "$untagged" ]; then python3 "$DEST/check_vendored.py" "$DEST" --allow-untagged; else python3 "$DEST/check_vendored.py" "$DEST"; fi

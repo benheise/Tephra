@@ -1,0 +1,28 @@
+{
+ "id": "kapacitor",
+ "name": "Kapacitor",
+ "vendor": "InfluxData",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "website": "https://www.influxdata.com/time-series-platform/kapacitor/",
+ "notes": "NVD has a CPE only for the Docker image (influxdata:kapacitor_docker_image), not for Kapacitor itself.",
+ "rules": [
+  {
+   "id": "kapacitor:1",
+   "field": "header:x-kapacitor-version",
+   "match": "^(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)$",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O1): mirror.gcr.io/library/kapacitor@sha256:058826592fef490b7f998fa371f42958495e2c68e700c362cebb405d646352b3 (Kapacitor OSS 1.8.9) run with KAPACITOR_INFLUXDB_0_ENABLED=false (its documented setting; with the default it waits for an InfluxDB on localhost before opening the API), plain GET on loopback: every response of the HTTP API (port 9092) carries X-Kapacitor-Version: 1.8.9, among them / (404 with a JSON error) and /kapacitor/v1/ping (204)",
+   "examples": [
+    {
+     "value": "1.8.9",
+     "version": "1.8.9"
+    }
+   ]
+  }
+ ]
+}

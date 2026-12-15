@@ -42,6 +42,20 @@
      "value": "<img class=\"spark-logo\" src=\"/static/spark-logo.svg\" alt=\"spark-logo\""
     }
    ]
+  },
+  {
+   "id": "apache-spark:3",
+   "field": "body",
+   "match": "<span class=\"version [^\"]*\">(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)</span>",
+   "version_only": true,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O1): docker.io/library/spark@sha256:3b8a53e0e0bb4ac570f4c9677752246837e3750097007f418c0b96879444d30f (Spark 4.3.0) run as a standalone master, plain GET on loopback: the standalone master UI (port 8080, started with spark-class org.apache.spark.deploy.master.Master) puts the release after the logo as <span class=\"version me-3\">4.3.0</span>, which apache-spark:1 (class=\"version\" alone) doesn't read",
+   "examples": [
+    {
+     "value": "<img class=\"spark-logo\" src=\"/static/spark-logo.svg\" alt=\"Spark Logo\" height=\"36\"/>\n                  <span class=\"version me-3\">4.3.0</span>",
+     "version": "4.3.0"
+    }
+   ]
   }
  ]
 }

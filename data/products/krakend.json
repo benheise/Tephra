@@ -1,0 +1,40 @@
+{
+ "id": "krakend",
+ "name": "KrakenD",
+ "vendor": "KrakenD",
+ "kind": "app",
+ "category": "API gateway",
+ "cpe": [
+  "cpe:2.3:a:krakend:krakend"
+ ],
+ "website": "https://www.krakend.io/",
+ "rules": [
+  {
+   "id": "krakend:1",
+   "field": "header:x-krakend",
+   "match": "^Version (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "confidence": 95,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O1): mirror.gcr.io/library/krakend@sha256:3e6ce3f923a49d36d5df2809328a0143bed1e87561525dc5ad7bcf12441368df (KrakenD 3.0.3) run with its defaults, plain GET on loopback: with the image's default configuration (no endpoints), / answers 404 '404 page not found' with X-Krakend: Version 3.0.3 and X-Krakend-Completed: false (krakend version in the container: 3.0.3)",
+   "examples": [
+    {
+     "value": "Version 3.0.3",
+     "version": "3.0.3"
+    }
+   ]
+  },
+  {
+   "id": "krakend:2",
+   "field": "header:x-krakend-completed",
+   "match": "^(?:true|false)$",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O1): mirror.gcr.io/library/krakend@sha256:3e6ce3f923a49d36d5df2809328a0143bed1e87561525dc5ad7bcf12441368df (KrakenD 3.0.3) run with its defaults, plain GET on loopback: / answers 404 with X-Krakend-Completed: false beside X-Krakend: Version 3.0.3",
+   "examples": [
+    {
+     "value": "false"
+    }
+   ]
+  }
+ ]
+}

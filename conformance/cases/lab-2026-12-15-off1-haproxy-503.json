@@ -1,0 +1,56 @@
+{
+ "name": "lab-2026-12-15-off1-haproxy-503",
+ "source": "Tephra lab 2026-12-15 (off1): mirror.gcr.io/library/haproxy@sha256:963e56e93ee970ee2d1c88fe32664d274259e3b21ade20c3a87f98a30f410290, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27010/",
+  "status": 503,
+  "headers": [
+   [
+    "cache-control",
+    "no-cache"
+   ],
+   [
+    "content-type",
+    "text/html"
+   ]
+  ],
+  "body": "<html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n"
+ },
+ "require": {
+  "haproxy": ""
+ },
+ "extracted": {
+  "header:cache-control": [
+   "no-cache"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "status": [
+   "503"
+  ],
+  "url": [
+   "http://127.0.0.1:27010/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "haproxy",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 80,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:haproxy:haproxy:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [
+    "edge-appliance"
+   ],
+   "tags": [],
+   "rules": [
+    "haproxy:4"
+   ]
+  }
+ ]
+}

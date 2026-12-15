@@ -1,0 +1,48 @@
+{
+ "id": "convertigo",
+ "name": "Convertigo",
+ "vendor": "Convertigo",
+ "kind": "app",
+ "category": "Low-code",
+ "cpe": [
+  "cpe:2.3:a:convertigo:convertigo"
+ ],
+ "website": "https://www.convertigo.com/",
+ "implies": [
+  "java"
+ ],
+ "notes": "The server (28080) redirects / to its console with a meta refresh. /convertigo/api, the OpenAPI document of the deployed projects, is public and gives the server version.",
+ "rules": [
+  {
+   "id": "convertigo:1",
+   "field": "body",
+   "match": "<meta http-equiv=\"refresh\" content=\"0; url=/convertigo/index\\.html\"",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O1): docker.io/library/convertigo@sha256:a6c79541e477b267b28f37d5dce56fdd0b9388141a277a2bdb3996a06b42ffe7 (Convertigo 8.4.8) run with its defaults, plain GET on loopback: / (port 28080) answers 200 with <title>Redirection</title> and <meta http-equiv=\"refresh\" content=\"0; url=/convertigo/index.html\" />",
+   "examples": [
+    {
+     "value": "<meta http-equiv=\"refresh\" content=\"0; url=/convertigo/index.html\" />"
+    }
+   ]
+  },
+  {
+   "id": "convertigo:2",
+   "field": "path:/convertigo/api.body",
+   "match": "\"version\" : \"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\",[\\t\\n\\f\\r ]*\"title\" : \"Convertigo OAS2 REST API\"",
+   "version_only": true,
+   "probe": {
+    "path": "/convertigo/api",
+    "when": "version"
+   },
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O1): docker.io/library/convertigo@sha256:a6c79541e477b267b28f37d5dce56fdd0b9388141a277a2bdb3996a06b42ffe7 (Convertigo 8.4.8) run with its defaults, plain GET on loopback: /convertigo/api answers the Swagger 2.0 document of the deployed projects, whose info has \"version\" : \"8.4.8\" (the image's release) followed by \"title\" : \"Convertigo OAS2 REST API\"",
+   "examples": [
+    {
+     "value": "\"version\" : \"8.4.8\",\n    \"title\" : \"Convertigo OAS2 REST API\"",
+     "version": "8.4.8"
+    }
+   ]
+  }
+ ]
+}

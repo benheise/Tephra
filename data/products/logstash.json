@@ -1,0 +1,35 @@
+{
+ "id": "logstash",
+ "name": "Logstash",
+ "vendor": "Elastic",
+ "kind": "app",
+ "category": "Monitoring",
+ "roles": [
+  "monitoring"
+ ],
+ "cpe": [
+  "cpe:2.3:a:elastic:logstash",
+  "cpe:2.3:a:elasticsearch:logstash"
+ ],
+ "website": "https://www.elastic.co/logstash",
+ "implies": [
+  "java"
+ ],
+ "notes": "The monitoring API (9600) answers / with the node's metadata, without authentication by default. cpe:2.3:a:elasticsearch:logstash is NVD's deprecated name.",
+ "rules": [
+  {
+   "id": "logstash:1",
+   "field": "body",
+   "match": "^\\{\"host\":\"[^\"]*\",\"version\":\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\",\"http_address\":\"",
+   "confidence": 90,
+   "basis": "lab",
+   "evidence": "Lab 2026-12-15 (official images batch O1): mirror.gcr.io/library/logstash@sha256:60be486d4cf722a63a5051694ac5e6c81a20f60eb9b7266e525cfbbba48cb0ba (Logstash 9.5.7) run with LS_JAVA_OPTS=-Xms256m -Xmx384m (a smaller heap only), plain GET on loopback: the monitoring API (port 9600) answers / with the node's metadata as JSON, beginning {\"host\":...,\"version\":\"9.5.7\",\"http_address\":\"0.0.0.0:9600\", followed by id, name, ephemeral_id, status and pipeline",
+   "examples": [
+    {
+     "value": "{\"host\":\"8b66f10177d4\",\"version\":\"9.5.7\",\"http_address\":\"0.0.0.0:9600\",\"id\":\"514918df-3377-4592-93ca-2eb9a5b269d9\",\"name\":\"8b66f10177d4\"",
+     "version": "9.5.7"
+    }
+   ]
+  }
+ ]
+}

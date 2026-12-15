@@ -1,0 +1,62 @@
+{
+ "name": "lab-2026-12-15-off1-krakend",
+ "source": "Tephra lab 2026-12-15 (off1): mirror.gcr.io/library/krakend@sha256:3e6ce3f923a49d36d5df2809328a0143bed1e87561525dc5ad7bcf12441368df, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1:27005/",
+  "status": 404,
+  "headers": [
+   [
+    "Content-Type",
+    "text/plain"
+   ],
+   [
+    "X-Krakend",
+    "Version 3.0.3"
+   ],
+   [
+    "X-Krakend-Completed",
+    "false"
+   ]
+  ],
+  "body": "404 page not found"
+ },
+ "require": {
+  "krakend": "3.0.3"
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/plain"
+  ],
+  "header:x-krakend": [
+   "Version 3.0.3"
+  ],
+  "header:x-krakend-completed": [
+   "false"
+  ],
+  "status": [
+   "404"
+  ],
+  "url": [
+   "http://127.0.0.1:27005/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "krakend",
+   "version": "3.0.3",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:krakend:krakend:3.0.3:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "krakend:1",
+    "krakend:2"
+   ]
+  }
+ ]
+}

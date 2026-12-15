@@ -28,6 +28,9 @@
  "require": {
   "tomee": "10.3.0"
  },
+ "absent": [
+  "apache-httpd"
+ ],
  "extracted": {
   "header:content-type": [
    "text/html;charset=UTF-8"

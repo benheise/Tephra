@@ -33,7 +33,7 @@
   {
    "id": "odoo:2",
    "field": "body",
-   "match": "<script[^>]*>[\\t\\n\\f\\r ]*var odoo = \\{",
+   "match": "<script[^>]{0,512}>[\\t\\n\\f\\r ]{0,200}var odoo = \\{",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   },

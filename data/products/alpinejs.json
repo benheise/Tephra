@@ -19,7 +19,7 @@
   {
    "id": "alpinejs:2",
    "field": "body",
-   "match": "<[a-z]+[^>]+[\\t\\n\\f\\r ]x-data=\"",
+   "match": "<[a-z]{1,40}[^>]{1,300}[\\t\\n\\f\\r ]x-data=\"",
    "basis": "npm",
    "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
   }

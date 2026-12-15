@@ -45,7 +45,7 @@
   {
    "id": "grafana:3",
    "field": "body",
-   "match": "\"buildInfo\":\\{[^}]*?\"version\":\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "match": "\"buildInfo\":\\{[^}]{0,1000}?\"version\":\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "version_only": true,
    "basis": "lab",
    "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
@@ -69,7 +69,7 @@
   {
    "id": "grafana:5",
    "field": "body",
-   "match": "\"buildInfo\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\\{[^}]*\"version\"[\\t\\n\\f\\r ]*:[\\t\\n\\f\\r ]*\"(?P<v>[0-9.]+)",
+   "match": "\"buildInfo\"[\\t\\n\\f\\r ]{0,8}:[\\t\\n\\f\\r ]{0,8}\\{[^}]{0,1000}\"version\"[\\t\\n\\f\\r ]{0,8}:[\\t\\n\\f\\r ]{0,8}\"(?P<v>[0-9.]+)",
    "and": [
     {
      "field": "body",

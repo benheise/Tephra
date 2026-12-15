@@ -27,7 +27,7 @@
   {
    "id": "jenkins:1",
    "field": "header:x-jenkins",
-   "match": "(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "match": "^(?P<v>[0-9]+(?:\\.[0-9]+)+)",
    "basis": "lab",
    "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
   },

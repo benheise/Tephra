@@ -35,6 +35,7 @@ go run ./cmd/tephra lint                     # 0 errors
 go run ./cmd/tephra build && git diff --exit-code -- dist SHA256SUMS
 go run ./cmd/tephra conformance
 python3 -m unittest discover -s python && python3 -m unittest discover -s tools/overlap
+python3 tools/timing/check.py                # no pattern is slow in a backtracking engine
 pwsh -NoProfile -File dotnet/Test-Tephra.ps1
 shellcheck tools/vendor.sh
 python3 tools/release/check.py               # the release would ship no Claude or dev file, and nothing missing

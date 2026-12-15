@@ -11,7 +11,7 @@
   {
    "id": "webflow:1",
    "field": "body",
-   "match": "<html[^>]+data-wf-page=",
+   "match": "<html[^>]{1,512}data-wf-page=",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   },

@@ -769,14 +769,15 @@
    "reviewed": "2026-12-12"
   },
   "django:1": {
-   "patterns_sha256": "befeb89dc2f27d02e6bee3e6e7bbf38be4077ad22a464fd09c5c7151865bd296",
+   "patterns_sha256": "262f51f9a5277ff21ee4993a48e6b3ab57aa697afe2ddd922b517cbac5fef8f2",
    "kinds": [
     "shared-literal"
    ],
    "action": "confirmed",
    "basis": "source",
-   "evidence": "github.com/django/django at 56b3b1bf0209, django/template/defaulttags.py:83: '<input type=\"hidden\" name=\"csrfmiddlewaretoken\" value=\"{}\">',",
-   "reviewed": "2026-12-12"
+   "evidence": "github.com/django/django at 56b3b1bf0209, django/template/defaulttags.py:83: '<input type=\"hidden\" name=\"csrfmiddlewaretoken\" value=\"{}\">', On 2026-12-15 the pattern's repeats were given upper limits so it runs in linear time in every engine (tools/timing/check.py); what it reads from the evidence above is unchanged, and this allowance was carried over to the new pattern by the rule's author, not reviewed again.",
+   "reviewed": "2026-12-12",
+   "carried_over": "2026-12-15"
   },
   "django:2": {
    "patterns_sha256": "3ca3373a6ca0a4a5fc62f2cf099b866c4a4f496165ceb62d030c7621f6df974d",
@@ -1650,15 +1651,16 @@
    "reviewed": "2026-12-12"
   },
   "jsf:2": {
-   "patterns_sha256": "6934d10aeaf6467592e206558520590f4ac52297a65c01bf8e5a6c9850a74c77",
+   "patterns_sha256": "ceabb67914dd3fa85d61005599c1391a04c297d7f4fc2630f14a418da040e42a",
    "kinds": [
     "identical",
     "shared-literal"
    ],
    "action": "rewritten",
    "basis": "source",
-   "evidence": "github.com/eclipse-ee4j/mojarra at e30cb0a11ed1, impl/src/main/java/jakarta/faces/render/ResponseStateManager.java:60: VIEW_STATE_PARAM = \"jakarta.faces.ViewState\"; github.com/eclipse-ee4j/mojarra at 2.3 (adf0de352ad7), impl/src/main/java/javax/faces/render/ResponseStateManager.java:77: VIEW_STATE_PARAM = \"javax.faces.ViewState\". Jakarta Faces 3+ renamed the field, so the rule takes both prefixes",
-   "reviewed": "2026-12-12"
+   "evidence": "github.com/eclipse-ee4j/mojarra at e30cb0a11ed1, impl/src/main/java/jakarta/faces/render/ResponseStateManager.java:60: VIEW_STATE_PARAM = \"jakarta.faces.ViewState\"; github.com/eclipse-ee4j/mojarra at 2.3 (adf0de352ad7), impl/src/main/java/javax/faces/render/ResponseStateManager.java:77: VIEW_STATE_PARAM = \"javax.faces.ViewState\". Jakarta Faces 3+ renamed the field, so the rule takes both prefixes On 2026-12-15 the pattern's repeats were given upper limits so it runs in linear time in every engine (tools/timing/check.py); what it reads from the evidence above is unchanged, and this allowance was carried over to the new pattern by the rule's author, not reviewed again.",
+   "reviewed": "2026-12-12",
+   "carried_over": "2026-12-15"
   },
   "jupyter:2": {
    "patterns_sha256": "eff09bfc68d3ca5f8d0128570eb2d969dcdf1fba7b69ecc81ef937ab1091c4ca",
@@ -1834,15 +1836,16 @@
    "reviewed": "2026-12-14"
   },
   "linkedin-insight:1": {
-   "patterns_sha256": "b0117acdb53345fae92509e35c405de7c85fb51bea46677810ea55c7a0b87d32",
+   "patterns_sha256": "43fcb417bbde079cf99bdaf6bb47975c93f58ed11de42a820231b54f308a6ef9",
    "kinds": [
     "identical",
     "shared-literal"
    ],
    "action": "rewritten",
    "basis": "docs",
-   "evidence": "LinkedIn Help https://www.linkedin.com/help/lms/answer/a425696 (retrieved 2026-12-12) names snap.licdn.com as the Insight Tag's domain; LinkedIn Business https://business.linkedin.com/advertise/ads/insight-tag says the tag downloads insight.min.js. No LinkedIn page shows the full path, so the rule now asks for only those two facts",
-   "reviewed": "2026-12-12"
+   "evidence": "LinkedIn Help https://www.linkedin.com/help/lms/answer/a425696 (retrieved 2026-12-12) names snap.licdn.com as the Insight Tag's domain; LinkedIn Business https://business.linkedin.com/advertise/ads/insight-tag says the tag downloads insight.min.js. No LinkedIn page shows the full path, so the rule now asks for only those two facts On 2026-12-15 the pattern's repeats were given upper limits so it runs in linear time in every engine (tools/timing/check.py); what it reads from the evidence above is unchanged, and this allowance was carried over to the new pattern by the rule's author, not reviewed again.",
+   "reviewed": "2026-12-12",
+   "carried_over": "2026-12-15"
   },
   "litespeed:1": {
    "patterns_sha256": "8e42152b77cd71726fd64abb5d6d10595deffc6feb3fe8897b51968a6a22f994",
@@ -2601,15 +2604,16 @@
    "reviewed": "2026-12-12"
   },
   "redmine:3": {
-   "patterns_sha256": "c0deb6e45596f6466dd21b13d9c45d6126f431adc1046cc91e2160199c7b4609",
+   "patterns_sha256": "dfe066a7d781e6f4811a23557a425c15ebd6683a774de8b17847df0b8c4b0566",
    "kinds": [
     "identical",
     "shared-literal"
    ],
    "action": "rewritten",
    "basis": "lab",
-   "evidence": "Conformance corpus case geophone-lab-redmine (lab: mirror.gcr.io/library/redmine@sha256:fe0cf9a87d286d1a213298e2e592903b20724dd573b39622570b315853b0fd4a, captured 2026-12-11): the footer reads Powered by <a target=\"_blank\" rel=\"noopener\" href=\"https://www.redmine.org/\">Redmine</a>; github.com/redmine/redmine at f04b986033d5, app/views/layouts/base.html.erb:157: Powered by <%= link_to Redmine::Info.app_name, Redmine::Info.url, :target => '_blank', :rel => 'noopener' %>. Rails writes href after the other attributes, so the old pattern (href first) never matched",
-   "reviewed": "2026-12-12"
+   "evidence": "Conformance corpus case geophone-lab-redmine (lab: mirror.gcr.io/library/redmine@sha256:fe0cf9a87d286d1a213298e2e592903b20724dd573b39622570b315853b0fd4a, captured 2026-12-11): the footer reads Powered by <a target=\"_blank\" rel=\"noopener\" href=\"https://www.redmine.org/\">Redmine</a>; github.com/redmine/redmine at f04b986033d5, app/views/layouts/base.html.erb:157: Powered by <%= link_to Redmine::Info.app_name, Redmine::Info.url, :target => '_blank', :rel => 'noopener' %>. Rails writes href after the other attributes, so the old pattern (href first) never matched On 2026-12-15 the pattern's repeats were given upper limits so it runs in linear time in every engine (tools/timing/check.py); what it reads from the evidence above is unchanged, and this allowance was carried over to the new pattern by the rule's author, not reviewed again.",
+   "reviewed": "2026-12-12",
+   "carried_over": "2026-12-15"
   },
   "redmine:5": {
    "patterns_sha256": "d78aafd9469fbadf52d527a15d5e14ea83045495958ca5f280f84d10911a1a93",
@@ -3133,14 +3137,15 @@
    "reviewed": "2026-12-12"
   },
   "vimeo-player:2": {
-   "patterns_sha256": "817a8f0ad280c518fabd823f75506447c9cceb7297c42a52cc85955f37b3cc8a",
+   "patterns_sha256": "bbc8c329a32ec11b7d6dcbd5f989798571d95f953cba2cb2eab4914d689ca4cd",
    "kinds": [
     "shared-literal"
    ],
    "action": "confirmed",
    "basis": "docs",
-   "evidence": "Vimeo Help Center, About Player Parameters (help.vimeo.com/hc/en-us/articles/12426260232977): embed code example iframe src=\"https://player.vimeo.com/video/76979871?embedparameter=value\"",
-   "reviewed": "2026-12-12"
+   "evidence": "Vimeo Help Center, About Player Parameters (help.vimeo.com/hc/en-us/articles/12426260232977): embed code example iframe src=\"https://player.vimeo.com/video/76979871?embedparameter=value\" On 2026-12-15 the pattern's repeats were given upper limits so it runs in linear time in every engine (tools/timing/check.py); what it reads from the evidence above is unchanged, and this allowance was carried over to the new pattern by the rule's author, not reviewed again.",
+   "reviewed": "2026-12-12",
+   "carried_over": "2026-12-15"
   },
   "vwo:1": {
    "patterns_sha256": "7a4424d494c9c6b293ca62f318fc9b6fb06831b0f9d94bcd8efb135255bed6dd",
@@ -4737,14 +4742,15 @@
    "reviewed": "2026-12-12"
   },
   "wp-twentytwentyfour-theme:1": {
-   "patterns_sha256": "f38c42e157ce4c3ba68f64c8b69ace620218c1964a51db9e3f4fdbe6a00f2ecf",
+   "patterns_sha256": "838d571f99d1e0b5854a5b0aa7e469d2171d0dfa5e978285d5833122fa5f64c6",
    "kinds": [
     "shared-literal"
    ],
    "action": "confirmed",
    "basis": "source",
-   "evidence": "Twenty Twenty-Four functions.php (bundled 1.7, lines 164-169): twentytwentyfour_block_stylesheets() registers assets/css/button-outline.css with 'ver' => wp_get_theme( get_template() )->get( 'Version' ), the theme's own version; WordPress inlines the block style when it is small (lab 7.2: inlined), so the versioned URL appears only when the inline size limit is passed",
-   "reviewed": "2026-12-12"
+   "evidence": "Twenty Twenty-Four functions.php (bundled 1.7, lines 164-169): twentytwentyfour_block_stylesheets() registers assets/css/button-outline.css with 'ver' => wp_get_theme( get_template() )->get( 'Version' ), the theme's own version; WordPress inlines the block style when it is small (lab 7.2: inlined), so the versioned URL appears only when the inline size limit is passed On 2026-12-15 the pattern's repeats were given upper limits so it runs in linear time in every engine (tools/timing/check.py); what it reads from the evidence above is unchanged, and this allowance was carried over to the new pattern by the rule's author, not reviewed again.",
+   "reviewed": "2026-12-12",
+   "carried_over": "2026-12-15"
   },
   "wp-twentytwentyfour-theme:2": {
    "patterns_sha256": "e8ac72b7cfd62f08e77f3774cfb87217faf4c31a25bc7b715d7f66079de84a8b",

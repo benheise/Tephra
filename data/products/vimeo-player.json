@@ -18,7 +18,7 @@
   {
    "id": "vimeo-player:2",
    "field": "body",
-   "match": "<iframe[^>]+src=\"https://player\\.vimeo\\.com/video/",
+   "match": "<iframe[^>]{1,512}src=\"https://player\\.vimeo\\.com/video/",
    "basis": "docs",
    "evidence": "Vimeo Help Center, About Player Parameters (help.vimeo.com/hc/en-us/articles/12426260232977): embed code example iframe src=\"https://player.vimeo.com/video/76979871?embedparameter=value\"",
    "examples": [

@@ -165,7 +165,8 @@ Patterns must mean the same thing in Go's RE2, .NET and Python's `re`. `tephra l
   where a pattern wants it to. `(?m)` only as a global flag: a scoped `(?m:...)` is not allowed.
 - No `\xHH` above `7F` under `(?i)`: Go and .NET fold Latin-1 letters, Python does not.
 - No nested quantifiers whose body can match the same text several ways (`(a+)+`, `(?:a*b*)*`): RE2 runs in linear
-  time, .NET and Python backtrack. A body with a mandatory single character at its top level, as in
+  time, .NET and Python backtrack. Lint rejects these; the timing check below catches the slower shapes it cannot
+  see. A body with a mandatory single character at its top level, as in
   `(?:\.[0-9]+)+`, is fine.
 - A pattern must not match the empty string (omit `match` to test presence) or start with `.*`.
 
@@ -184,8 +185,12 @@ Multilingual Plane as two for `.` and for repetition counts.
 The .NET engine stops a match after 200 ms. A match that times out counts as no match, and a condition that
 times out without a match fails its rule, `not` or not. `Library.Match(o, includeUnverified, out timeouts)` gives
 the number of timeouts: above zero, a detection may be missing, and the sensor records the observation as
-incomplete. Go's engine is linear and needs no limit. Python's has none: until every pattern is shown to run in
-linear time (a lint gate is planned), a Python sensor is exposed to a slow pattern on a large hostile value.
+incomplete. Go's engine is linear and needs no limit. Python's has none, so the patterns themselves must
+not be slow: `tools/timing/check.py` (CI) searches every pattern, as the Python engine compiles it, on values built
+from the pattern to make a backtracking engine work hard, at 2, 16 and 64 KiB, and fails a pattern that takes
+longer than 0.5 s at 64 KiB (a linear pattern takes milliseconds). A repeat that scans for a later literal gets an
+upper limit (`<input[^>]{1,512}name="..."`, not `[^>]+`), and two neighbouring repeats must not accept the same
+characters (`[0-9]+[^<]*` reads a run of digits in every possible split).
 
 ## 6. Matching
 

@@ -25,7 +25,7 @@
   {
    "id": "firebase:2",
    "field": "body",
-   "match": "[0-9A-Za-z_-]+\\.firebaseapp\\.com",
+   "match": "[0-9A-Za-z_-]\\.firebaseapp\\.com",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   }

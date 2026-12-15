@@ -40,7 +40,7 @@
   {
    "id": "htmx:5",
    "field": "body",
-   "match": "<[a-z]+[^>]+[\\t\\n\\f\\r ]hx-(?:get|post|put|patch|delete)=\"",
+   "match": "<[a-z]{1,40}[^>]{1,300}[\\t\\n\\f\\r ]hx-(?:get|post|put|patch|delete)=\"",
    "basis": "npm",
    "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
   }

@@ -24,7 +24,7 @@
   {
    "id": "aspnet:4",
    "field": "body",
-   "match": "<input[^>]+name=\"__VIEWSTATE\"",
+   "match": "<input[^>]{1,512}name=\"__VIEWSTATE\"",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   },

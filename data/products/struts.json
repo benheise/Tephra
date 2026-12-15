@@ -25,7 +25,7 @@
   {
    "id": "struts:2",
    "field": "body",
-   "match": "<input[^>]+name=\"struts\\.token\\.name\"",
+   "match": "<input[^>]{1,512}name=\"struts\\.token\\.name\"",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   }

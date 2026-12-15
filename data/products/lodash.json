@@ -20,7 +20,7 @@
   {
    "id": "lodash:1",
    "field": "js",
-   "match": "@license[\\t\\n\\f\\r ]+\\*?[\\t\\n\\f\\r ]*Lodash",
+   "match": "@license[\\t\\n\\f\\r ]{1,20}\\*?[\\t\\n\\f\\r ]{0,20}Lodash",
    "basis": "npm",
    "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
   },

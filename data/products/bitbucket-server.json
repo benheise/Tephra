@@ -39,7 +39,7 @@
   {
    "id": "bitbucket-server:2",
    "field": "body",
-   "match": "<body[^>]+class=\"[^\"]*bitbucket-theme",
+   "match": "<body[^>]{1,512}class=\"[^\"]{0,512}bitbucket-theme",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   },

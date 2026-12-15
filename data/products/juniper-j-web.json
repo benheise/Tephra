@@ -38,7 +38,7 @@
   {
    "id": "juniper-j-web:2",
    "field": "snmp.sysdescr",
-   "match": "Juniper Networks, Inc\\. [^\\t\\n\\f\\r ]+ .*JUNOS (?P<v>[0-9][0-9A-Za-z_.\\-]+)",
+   "match": "Juniper Networks, Inc\\. [^\\t\\n\\f\\r ]{1,80} .{0,300}JUNOS (?P<v>[0-9][0-9A-Za-z_.\\-]+)",
    "confidence": 90,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",

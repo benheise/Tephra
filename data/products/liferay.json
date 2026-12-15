@@ -18,7 +18,7 @@
   {
    "id": "liferay:1",
    "field": "header:liferay-portal",
-   "match": "(?i)Liferay.*?(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
+   "match": "(?i)Liferay.{0,100}?(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   },

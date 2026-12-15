@@ -1,0 +1,94 @@
+{
+ "name": "lab-2026-12-15-httpd-servertokens-prod",
+ "source": "Tephra lab 2026-12-15: mirror.gcr.io/library/httpd@sha256:d56f7c9ec6781bb0b96170115dab2dc88bebfa6e24122594622af19877fc3175 run as `httpd-foreground -c 'ServerTokens Prod'`, plain GET of / on loopback",
+ "options": {},
+ "http": {
+  "url": "http://127.0.0.1/",
+  "status": 200,
+  "headers": [
+   [
+    "Date",
+    "Tue, 15 Dec 2026 12:03:08 GMT"
+   ],
+   [
+    "Server",
+    "Apache"
+   ],
+   [
+    "Last-Modified",
+    "Sun, 06 Dec 2026 21:25:29 GMT"
+   ],
+   [
+    "ETag",
+    "\"bf-661fdbf938440\""
+   ],
+   [
+    "Accept-Ranges",
+    "bytes"
+   ],
+   [
+    "Content-Length",
+    "191"
+   ],
+   [
+    "Content-Type",
+    "text/html"
+   ]
+  ],
+  "body": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html>\n<head>\n<title>It works! Apache httpd</title>\n</head>\n<body>\n<p>It works!</p>\n</body>\n</html>\n"
+ },
+ "require": {
+  "apache-httpd": ""
+ },
+ "extracted": {
+  "header:accept-ranges": [
+   "bytes"
+  ],
+  "header:content-length": [
+   "191"
+  ],
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:date": [
+   "Tue, 15 Dec 2026 12:03:08 GMT"
+  ],
+  "header:etag": [
+   "\"bf-661fdbf938440\""
+  ],
+  "header:last-modified": [
+   "Sun, 06 Dec 2026 21:25:29 GMT"
+  ],
+  "header:server": [
+   "Apache"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "It works! Apache httpd"
+  ],
+  "url": [
+   "http://127.0.0.1/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "apache-httpd",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:oracle:http_server:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "apache-httpd:1",
+    "apache-httpd:2"
+   ]
+  }
+ ]
+}

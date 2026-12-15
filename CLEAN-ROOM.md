@@ -23,7 +23,7 @@ Each rule has a `basis` and `evidence` (docs/SPEC.md, section 9):
 
 | Basis | Evidence |
 |---|---|
-| `lab` | the product's own container or image, run in our lab; name the image digest and the capture |
+| `lab` | the product's own container or image, run in our lab; name the image digest and the capture (a conformance case, where one was kept) |
 | `source` | the product's source or page templates; name the file |
 | `docs` | vendor documentation, RFCs, IANA registries; give the URL |
 | `npm` | the files the package publishes on npm |
@@ -31,7 +31,13 @@ Each rule has a `basis` and `evidence` (docs/SPEC.md, section 9):
 | `capture` | a sanitised lab or field capture (`tools/sanitize-capture.py` in the tool repositories) |
 | `observed` | a production service the vendor operates (its own site, or a hosted platform or edge it runs), fetched with a plain request: no forged headers, malformed paths or other crafted input; give the URL, the date and the value seen |
 
+| `unrecorded` | the rule was imported without evidence of its own; say where it came from. This is a debt, not a kind of evidence: replace it when the rule is next checked |
+
 US government data is usable as is: the NVD CPE dictionary and CISA KEV.
+
+Never give a rule a basis its evidence does not show. `tephra lint` refuses evidence that names nothing a reader can
+open, evidence that names a conformance case the rule does not fire on, and a new evidenced rule with neither an
+example nor a case (docs/SPEC.md, section 9).
 
 ## 3. Don't reshape someone else's list
 
@@ -54,7 +60,13 @@ upstream sets at pinned commits; its report names Tephra rule IDs and upstream f
 The person or session authoring rules never runs it locally and never reads upstream data. A flagged rule is
 rewritten from primary evidence or, where the overlap is an unavoidable fact (a product's literal page title, seen
 in our lab), listed in `tools/overlap/allow.json` with that evidence. Each finding is confirmed on its own: there is
-no bulk allowance. An allowance records the kinds of overlap it covers, the basis, the evidence, the review date and
+no bulk allowance. Write each allowance for its rule, from that rule's evidence; do not fill a shared text in by
+script (about 130 of the first 490 were written that way, see "State of the record"). The check fails on a shared
+literal run as it does on an identical pattern (`--strict`), and a pull request is judged by the base branch's copy
+of the check.
+
+What an allowance is: the author's statement of where our pattern came from. The author never sees the upstream
+pattern, so an allowance does not say the two were compared, and it cannot. An allowance records the kinds of overlap it covers, the basis, the evidence, the review date and
 a hash of the rule's field and patterns as reviewed; it lapses when the pattern changes, so a changed rule is
 reviewed again. `check.py --verify-allow` checks the allowances against the library without upstream data, and CI
 runs it.
@@ -77,6 +89,20 @@ data and do not ship: `.gitattributes` keeps `conformance/` out of release archi
 
 Ben checks the employment agreement's IP clause before a licence is chosen. Until then the repository has no
 licence file.
+
+## State of the record (adversarial review, 2026-12-15)
+
+Where the practice fell short of these rules, so that nobody reads the record as cleaner than it is:
+
+- **Evidence.** 824 imported rules had a boilerplate string as evidence. 160 now name the conformance case that
+  shows them; 664 are `unrecorded`. With Hinterland's built-ins that is 1,040 of 2,143 rules with no evidence of
+  their own. The overlap check is the only control on those.
+- **Allowances.** About 130 share a text written per class and filled in by a script, and every allowance was
+  written by the author of its rule. No second person has confirmed any.
+- **Exposure.** Five rules inherited evidence text showing that the upstream rule had been looked at when the
+  Hinterland rule was written (`data/products.provenance.md`, "Known exposures").
+- **Sign-off.** The provenance record of `data/products/` is not yet reviewed by Ben, and counsel has not reviewed
+  the process.
 
 ## What the seed import did
 

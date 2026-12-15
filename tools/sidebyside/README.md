@@ -12,5 +12,10 @@ inside CLEAN-ROOM.md. Results: `docs/reports/gap-2026-12-12.md`.
 2. Hinterland: `pwsh Invoke-WebInventory.ps1 -TargetFile targets.txt -OutputDir out -IdentifyPaths -VersionPaths
    -NoTlsScan -NoStore -NoReport -NoCloud -PseudoServiceThreshold 65535` (many ports on one address would otherwise be
    sampled as a pseudo-service).
-3. Tephra: `python3 tephra_scan.py targets.txt tephra.json` (GET /, /robots.txt and every probe path in the library).
+3. Tephra: `python3 tephra_scan.py [--policy all|outcrop|hinterland|none] [--version-paths] targets.txt tephra.json`.
+   The default, `all`, requests GET /, /robots.txt and every probe path in the library and follows each probe's
+   redirects: the library's ceiling, which no tool reaches. `outcrop` and `hinterland` request what Craton's tools
+   request (no redirect followed on a probe; hinterland's 16 fixed identify paths). Report a score with its policy,
+   and keep the scan output next to the report: the images are deleted after a batch, so the output is the only
+   record of what was seen.
 4. `python3 compare.py out/<run>.jsonl tephra.json <label> [port-to-name map.json]` writes `compare-<label>.json`.

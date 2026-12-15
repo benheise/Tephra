@@ -19,4 +19,25 @@
   every merge, split, rename and hold-back.
 - Clean room: CLEAN-ROOM.md. The import read none of webappanalyzer, Recog, fingerprintx, Nerva, nuclei-templates or
   WhatWeb, and neither of Hinterland's GPL/BSD packs.
+- Corrections after the adversarial review of 2026-12-15:
+  - The "per-entry basis lab / npm / docs carried to every rule" of the Geophone import was a label for the
+    technology, not evidence for each rule. 160 of those rules fire on a conformance case and now name it; the
+    other 664 are `unrecorded`.
+  - `code-server:1` was rewritten in place on 2026-12-14 to read a different signal (the `codeServerVersion`
+    setting instead of the VS Code workbench markup). By the rule that IDs are forever it should have been retired
+    and the new signal given a new ID. It is left as it is: `tephra-v1.1.0` and `tephra-v1.1.1` shipped the new
+    meaning under that ID, and renumbering now would change it a second time. A pattern may be tightened under its
+    ID; a rule that reads a different signal gets a new one.
+- Known exposures: the evidence text of five rules, inherited from Hinterland's version rules, shows that an
+  upstream rule had been looked at when the Hinterland rule was written. Each pattern is also supported by our own
+  lab run or the product's source, which the evidence names, and none was flagged as identical by the overlap
+  check, but they were not written clean-room. The text is kept as the record. Each needs a rewrite by someone who
+  has not seen the upstream rule, or retirement (Ben's decision).
+  | Rule | What its evidence says |
+  |---|---|
+  | `argocd:3` | names the nuclei template that reads the same field |
+  | `gitea:8` | compares itself with the webappanalyzer Gitea pattern |
+  | `mattermost:5` | names the nuclei template that reads the same header |
+  | `n8n:3` | names the nuclei template that decodes the same tag |
+  | `xwiki:3` | says where the webappanalyzer XWiki rules do and do not fire |
 - Reviewed by: (pending: Ben)

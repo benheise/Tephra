@@ -15,7 +15,10 @@ Read `docs/SPEC.md` and `CLEAN-ROOM.md` before changing rules or engines.
   product names and categories. Never run `tools/overlap/check.py` against real upstream data: it runs in CI only.
 - **Every rule has a basis and evidence** from primary sources: our lab (image digest and capture), the product's
   source or templates, vendor docs/RFCs/IANA, npm package files, Geophone field tests, sanitised captures. US
-  government data (NVD CPE dictionary, CISA KEV) is usable as is.
+  government data (NVD CPE dictionary, CISA KEV) is usable as is. Never give a rule a basis its evidence does not
+  show: 1,040 imported rules are `unrecorded`, and one stays so until its evidence is actually recorded. A new
+  evidenced rule needs an example or a conformance case that fires it. Write each overlap allowance for its own
+  rule; never fill one in by script.
 - **IDs are forever.** Product and rule IDs are never renamed or reused; a removed one goes to `data/retired.json`.
 - **One regex dialect** (docs/SPEC.md, section 5): no `\d \w \s`, `(?P<name>)` groups, flags only at the start, no
   nested quantifiers. `tephra lint` enforces it.
@@ -39,11 +42,15 @@ python3 tools/timing/check.py                # no pattern is slow in a backtrack
 pwsh -NoProfile -File dotnet/Test-Tephra.ps1
 shellcheck tools/vendor.sh
 python3 tools/release/check.py               # the release would ship no Claude or dev file, and nothing missing
+python3 tools/release/version.py             # a library that differs from the last release tag has a new VERSION
 ```
 
 ## Conventions
 
-- Tags (`tephra-v<YYYY.MM.N>`) are created by Ben; sessions cannot push tags. Bump `VERSION` in the release PR.
+- Tags (`tephra-v<YYYY.MM.N>`) are created by Ben; sessions cannot push tags. Bump `VERSION` in the first pull
+  request that changes the library after a release (`tools/release/version.py` fails otherwise).
+- A lab score is reported with the scanner policy that produced it (`tools/sidebyside/tephra_scan.py --policy`).
+- Conformance cases hold no session cookie, CSRF token, nonce or key: replace them with zeros.
 - Don't merge pull requests unless Ben asks.
 - `CLAUDE.md` is tracked here but never released. `.gitattributes` marks it, `.claude/` and the development files
   `export-ignore`; `tools/release/check.py` (CI) fails if one would ship or a required file would not. A new

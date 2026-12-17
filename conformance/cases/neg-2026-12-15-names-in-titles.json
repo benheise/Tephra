@@ -1,0 +1,24 @@
+{
+ "name": "neg-2026-12-15-names-in-titles",
+ "source": "constructed for the 2026-12-15 adversarial review (not a capture): titles that mention a product in a longer sentence",
+ "notes": "five title rules matched the bare product name at confidence 85 to 95; each now reads the whole title its evidence shows (two were retired for the anchored rule beside them)",
+ "options": {},
+ "observation": {
+  "title": [
+   "How we moved off SonarQube last year - Team blog",
+   "Rocket.Chat or email? - Team blog",
+   "GlobalProtect outage notes",
+   "Replacing GoAnywhere - migration plan",
+   "OpenShift training, week 2"
+  ]
+ },
+ "require": {},
+ "absent": [
+  "globalprotect",
+  "goanywhere-mft",
+  "red-hat-openshift",
+  "rocketchat",
+  "sonarqube"
+ ],
+ "expect": []
+}

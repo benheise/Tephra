@@ -14,35 +14,35 @@
    "field": "js",
    "match": "_:null,version:\"(?P<v>[12]\\.[0-9]+\\.[0-9]+)\"\\}",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-htmx.org-2.0.11-htmx_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/htmx.org-2.0.11-htmx_min_js.json: npm:htmx.org@2.0.11 dist/htmx.min.js, captured 2026-12-11"
   },
   {
    "id": "htmx:2",
    "field": "js",
    "match": "version:\"(?P<v>1\\.[0-9]+\\.[0-9]+)\"\\};var [0-9A-Za-z_$]+=\\{addTriggerHandler",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-htmx.org-1.9.12-htmx_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/htmx.org-1.9.12-htmx_min_js.json: npm:htmx.org@1.9.12 dist/htmx.min.js, captured 2026-12-11"
   },
   {
    "id": "htmx:3",
    "field": "js",
    "match": "version: *[\\'\"](?P<v>[12]\\.[0-9]+\\.[0-9]+)[\\'\"][\\t\\n\\f\\r ]*\\};?[\\t\\n\\f\\r ]*/\\*\\* @type",
-   "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'npm' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "htmx:4",
    "field": "script",
    "match": "/htmx(?:\\.min)?\\.js",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-htmx.org-1.9.12-htmx_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/htmx.org-1.9.12-htmx_min_js.json: npm:htmx.org@1.9.12 dist/htmx.min.js, captured 2026-12-11"
   },
   {
    "id": "htmx:5",
    "field": "body",
    "match": "<[a-z]{1,40}[^>]{1,300}[\\t\\n\\f\\r ]hx-(?:get|post|put|patch|delete)=\"",
-   "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "basis": "lab",
+   "evidence": "Conformance case lab-2026-12-14-ls4-netbox.json, which this rule fires on: Tephra lab 2026-12-14 (ls4): ghcr.io/linuxserver/netbox@sha256:ddc531e430fe531be17690e6b2699632981a7e5fa251da0af1847ad54d39b4bf, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted"
   }
  ]
 }

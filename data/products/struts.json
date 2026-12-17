@@ -19,15 +19,16 @@
    "id": "struts:1",
    "field": "url",
    "match": "\\.action(?:\\?|;|$)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "struts:2",
    "field": "body",
    "match": "<input[^>]{1,512}name=\"struts\\.token\\.name\"",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   }
  ]
 }

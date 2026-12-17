@@ -1,6 +1,20 @@
 """Tephra side of the side-by-side run: for each host:port, GET / (same-host redirects, at most 3), /robots.txt and
-every probe path the library names (identify and version), with the same plain GETs a sensor makes, then match.
-Writes tephra-<label>.json: {target: [{product, version, implied, rules}]}."""
+the probe paths of a policy, with the same plain GETs a sensor makes, then match.
+Writes tephra-<label>.json: {target: [{product, version, implied, rules}]}.
+
+What the library detects depends on which paths the sensor asks for, so a score from this scanner is the score of
+its policy, not of a tool:
+
+  --policy all         every probe path the library names (identify and version), each followed as far as its rule
+                       allows. No tool does this: it is the library's ceiling, and the policy behind every lab
+                       score reported before 2026-12-15.
+  --policy outcrop     the library's verified identify probes, no redirect followed on a probe (Craton's outcrop
+                       with --identify-paths); add --version-paths for the version probes.
+  --policy hinterland  the 16 fixed identify paths of Craton's hinterland (internal/inventory/extras.go), no
+                       redirect followed on a probe; add --version-paths for the library's version probes.
+  --policy none        the page and robots.txt only (either tool without its opt-in probes).
+
+usage: tephra_scan.py [--policy P] [--version-paths] targets.txt out.json"""
 import os as _os
 ROOT = _os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
 import json, sys, ssl, http.client, urllib.parse
@@ -8,12 +22,35 @@ sys.path.insert(0, ROOT + '/python')
 import tephra
 LIB = tephra.load(ROOT + '/dist/tephra.json')
 raw = json.load(open(ROOT + '/dist/tephra.json'))
+# Craton hinterland's --identify-paths list (our own code: benheise/Craton internal/inventory/extras.go at dbd88f3)
+HINTERLAND_PATHS = ["/owa/auth/logon.aspx", "/certsrv/", "/adfs/ls/idpinitiatedsignon.aspx", "/RDWeb/", "/remote/login",
+                    "/global-protect/login.esp", "/+CSCOE+/logon.html", "/dana-na/auth/url_default/welcome.cgi",
+                    "/vpn/index.html", "/version", "/api/health", "/api/v1/status/buildinfo",
+                    "/rest/applinks/1.0/manifest", "/.well-known/openid-configuration", "/manager/html", "/v2/"]
+
+
+def probes(policy, version_paths):
+    """Probe path -> redirects to follow, for a policy. Unverified rules never run here, as in the tools' default."""
+    out = {}
+    for p in raw['products']:
+        for r in p['rules']:
+            pr = r.get('probe')
+            if not pr:
+                continue
+            when = pr.get('when', 'identify')
+            if policy == 'all':
+                out[pr['path']] = max(out.get(pr['path'], 0), pr.get('follow_redirects', 0))
+            elif when == 'version' and version_paths and policy in ('outcrop', 'hinterland'):
+                out[pr['path']] = 0
+            elif when == 'identify' and policy == 'outcrop' and not r.get('unverified'):
+                out[pr['path']] = 0
+    if policy == 'hinterland':
+        for path in HINTERLAND_PATHS:
+            out[path] = 0
+    return out
+
+
 PROBES = {}
-for p in raw['products']:
-    for r in p['rules']:
-        pr = r.get('probe')
-        if pr:
-            PROBES[pr['path']] = max(PROBES.get(pr['path'], 0), pr.get('follow_redirects', 0))
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) tephra-side-by-side/1 (authorized lab inventory)'
 CTX = ssl.create_default_context(); CTX.check_hostname = False; CTX.verify_mode = ssl.CERT_NONE  # loopback lab only
 
@@ -73,9 +110,18 @@ def scan(target, scheme='http'):
 
 
 if __name__ == '__main__':
-    targets = [l.strip() for l in open(sys.argv[1]) if l.strip()]
+    import argparse
+    ap = argparse.ArgumentParser(description=__doc__.split('\n\n')[0])
+    ap.add_argument('--policy', choices=('all', 'outcrop', 'hinterland', 'none'), default='all')
+    ap.add_argument('--version-paths', action='store_true')
+    ap.add_argument('targets')
+    ap.add_argument('out')
+    a = ap.parse_args()
+    PROBES = probes(a.policy, a.version_paths)
+    targets = [l.strip() for l in open(a.targets) if l.strip()]
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(16) as ex:
         res = dict(zip(targets, ex.map(scan, targets)))
-    json.dump(res, open(sys.argv[2], 'w'), indent=0)
-    print(len(res), 'targets,', sum(1 for v in res.values() if v is None), 'unreachable,', sum(len(v or []) for v in res.values()), 'detections')
+    json.dump(res, open(a.out, 'w'), indent=0)
+    print('policy %s%s: %d probe path(s);' % (a.policy, ' with version paths' if a.version_paths else '', len(PROBES)),
+          len(res), 'targets,', sum(1 for v in res.values() if v is None), 'unreachable,', sum(len(v or []) for v in res.values()), 'detections')

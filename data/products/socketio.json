@@ -15,14 +15,14 @@
    "field": "js",
    "match": "\\* Socket\\.IO v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-socket.io-client-4.5.4-socket_io_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/socket.io-client-4.5.4-socket_io_js.json: npm:socket.io-client@4.5.4 dist/socket.io.js, captured 2026-12-11"
   },
   {
    "id": "socketio:2",
    "field": "script",
    "match": "/socket\\.io/socket\\.io(?:\\.min)?\\.js",
-   "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "basis": "lab",
+   "evidence": "Conformance case lab-2026-12-14-ls5-series-troxide.json, which this rule fires on: Tephra lab 2026-12-14 (ls5): ghcr.io/linuxserver/series-troxide@sha256:a86c0f9b6500be2596e3fdf12bf3b341f6b842c1b1fc88d44b6ef3362f9b58df, plain GET of / on loopback; cookie values, CSRF tokens and keys redacted"
   },
   {
    "id": "socketio:3",

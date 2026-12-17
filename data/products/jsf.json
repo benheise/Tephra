@@ -15,8 +15,8 @@
    "id": "jsf:1",
    "field": "header:x-powered-by",
    "match": "\\bJSF/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "jsf:2",
@@ -37,8 +37,9 @@
    "id": "jsf:3",
    "field": "body",
    "match": "<input[^>]{1,512}name=\"jakarta\\.faces\\.ViewState\"",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   }
  ]
 }

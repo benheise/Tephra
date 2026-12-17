@@ -20,7 +20,7 @@
    "field": "title",
    "match": "^Vaultwarden Web$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-vaultwarden.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/vaultwarden.json: lab:mirror.gcr.io/vaultwarden/server@sha256:4fe17f415f90087377d37c755e0ea3cf189dcc6794e49cdd2a9adbb4937d9e1f, captured 2026-12-11"
   },
   {
    "id": "vaultwarden:2",

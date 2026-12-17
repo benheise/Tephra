@@ -63,6 +63,11 @@
    "evidence": "docker dmtf/redfish-mockup-server -> /redfish 200, {\"v1\":\"/redfish/v1\"} (no trailing slash on mock; spec uses one, so regex allows both) (2026-11-08); signal from https://www.dmtf.org/sites/default/files/standards/documents/DSP0266_1.20.0.pdf",
    "legacy": [
     "identify-paths:redfish-entry"
+   ],
+   "examples": [
+    {
+     "value": "{\"v1\":\"/redfish/v1\"}"
+    }
    ]
   }
  ]

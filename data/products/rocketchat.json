@@ -31,22 +31,6 @@
    ]
   },
   {
-   "id": "rocketchat:2",
-   "field": "title",
-   "match": "Rocket\\.Chat",
-   "confidence": 90,
-   "basis": "lab",
-   "evidence": "Lab 2026-12-15 (official images batch O2): mirror.gcr.io/library/rocket.chat@sha256:8841d59aec519e9ea0790fa915f0b3e1d2349a736a231a2121ca866501d44ec9 (Rocket.Chat 9.1.0) run with MONGO_URL and MONGO_OPLOG_URL pointing at a one-member MongoDB 8 replica set on a private network, plain GET on loopback: / has <title>Rocket.Chat</title>. Earlier basis unrecorded: Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
-   "examples": [
-    {
-     "value": "Rocket.Chat"
-    }
-   ],
-   "legacy": [
-    "hinterland:b:t-rocketchat"
-   ]
-  },
-  {
    "id": "rocketchat:3",
    "field": "path:/api/info.body",
    "match": "\"version\":\"(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)\"",

@@ -30,7 +30,7 @@
    "field": "cookie",
    "match": "^roundcube_sessid$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone",
+   "evidence": "Conformance case geophone-lab-roundcube.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/roundcube.json: lab:mirror.gcr.io/roundcube/roundcubemail@sha256:78658af19b96e0e82071f83e2de2ca5c398bb2157d342a7869fcd64a18c0515a, captured 2026-12-11",
    "legacy": [
     "hinterland:b:c-roundcube"
    ],
@@ -41,7 +41,7 @@
    "field": "body",
    "match": "rcmail\\.set_env\\(",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-roundcube.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/roundcube.json: lab:mirror.gcr.io/roundcube/roundcubemail@sha256:78658af19b96e0e82071f83e2de2ca5c398bb2157d342a7869fcd64a18c0515a, captured 2026-12-11"
   },
   {
    "id": "roundcube:3",

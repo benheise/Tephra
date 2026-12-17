@@ -17,7 +17,7 @@
    "field": "js",
    "match": "\\.version=\"(?P<v>0\\.[0-9]+\\.[0-9]+)\",[0-9A-Za-z_$]+\\.dataVersion=",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-moment-timezone-0.5.45-moment-timezone-with-data_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/moment-timezone-0.5.45-moment-timezone-with-data_min_js.json: npm:moment-timezone@0.5.45 builds/moment-timezone-with-data.min.js, captured 2026-12-11"
   }
  ]
 }

@@ -19,8 +19,8 @@
    "id": "waitress:1",
    "field": "header:server",
    "match": "^waitress$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "lab",
+   "evidence": "Conformance case lab-2026-12-13-ghcr1-bazarr.json, which this rule fires on: Tephra lab 2026-12-13 (ghcr.io batch 1): ghcr.io/linuxserver/bazarr@sha256:0cefde35456b7091f6431186d125f70b979584f1761b88e06656384a8e53fada, plain GET of / on loopback; API keys and tokens zeroed, cookie values redacted"
   }
  ]
 }

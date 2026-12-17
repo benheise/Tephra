@@ -1,0 +1,62 @@
+{
+ "name": "neg-2026-12-15-name-in-title-capped",
+ "source": "constructed for the 2026-12-15 adversarial review (not a capture): a blog title that mentions Jira",
+ "notes": "known limit, kept visible: jira:3 is an unrecorded, unanchored title pattern, so the mention is still reported, at the capped confidence 60. A consumer that wants only well-founded detections filters on confidence",
+ "options": {},
+ "http": {
+  "url": "http://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<html><head><title>How we moved off Jira last year - Team blog</title></head><body><p>Post.</p></body></html>"
+ },
+ "require": {},
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "How we moved off Jira last year - Team blog"
+  ],
+  "url": [
+   "http://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "java",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 60,
+   "implied": true,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": []
+  },
+  {
+   "product": "jira",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 60,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:atlassian:jira:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:atlassian:jira_data_center:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:atlassian:jira_server:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "jira:3"
+   ]
+  }
+ ]
+}

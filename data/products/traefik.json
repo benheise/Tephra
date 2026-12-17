@@ -22,7 +22,7 @@
    "field": "title",
    "match": "^Traefik(?: Proxy)?$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-traefik.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/traefik.json: lab:mirror.gcr.io/library/traefik@sha256:2cd5cc75530c8d07ae0587c743d23eb30cae2436d07017a5ff78498b1a43d09f, captured 2026-12-11"
   },
   {
    "id": "traefik:2",

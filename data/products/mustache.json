@@ -15,14 +15,14 @@
    "field": "js",
    "match": "name:\"mustache\\.js\",version:\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\"",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-mustache-4.2.0-mustache_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/mustache-4.2.0-mustache_min_js.json: npm:mustache@4.2.0 mustache.min.js, captured 2026-12-11"
   },
   {
    "id": "mustache:2",
    "field": "js",
    "match": "name: \\'mustache\\.js\\',[\\t\\n\\f\\r ]*version: \\'(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)\\'",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-mustache-4.2.0-mustache_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/mustache-4.2.0-mustache_js.json: npm:mustache@4.2.0 mustache.js, captured 2026-12-11"
   }
  ]
 }

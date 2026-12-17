@@ -17,22 +17,22 @@
    "id": "ckeditor:1",
    "field": "js",
    "match": "CKEDITOR\\.version=\"(?P<v>4\\.[0-9]+\\.[0-9]+)",
-   "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'npm' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "ckeditor:2",
    "field": "js",
    "match": "version:\"(?P<v>4\\.[0-9]+\\.[0-9]+)(?:-lts)?(?: \\([^)]{0,60}\\))?\",revision:\"",
-   "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'npm' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "ckeditor:3",
    "field": "script",
    "match": "/ckeditor5?(?:[./][^\"]{0,300})?\\.js",
-   "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "basis": "lab",
+   "evidence": "Conformance case lab-2026-12-14-ls4-projectsend.json, which this rule fires on: Tephra lab 2026-12-14 (ls4): ghcr.io/linuxserver/projectsend@sha256:43aeb7f9fe01fdaf0455497be6de5df8ff7fcd9e48dc007c617c515871618b89, plain GET of /install/make-config.php on loopback; cookie values, CSRF tokens and keys redacted"
   }
  ]
 }

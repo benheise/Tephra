@@ -14,14 +14,14 @@
    "field": "js",
    "match": "\\* # Fomantic UI - (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-fomantic-ui-2.9.4-semantic_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/fomantic-ui-2.9.4-semantic_min_js.json: npm:fomantic-ui@2.9.4 dist/semantic.min.js, captured 2026-12-11"
   },
   {
    "id": "fomantic-ui:2",
    "field": "css",
    "match": "\\* # Fomantic UI - (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-fomantic-ui-2.9.4-semantic_min_css.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/fomantic-ui-2.9.4-semantic_min_css.json: npm:fomantic-ui@2.9.4 dist/semantic.min.css, captured 2026-12-11"
   }
  ]
 }

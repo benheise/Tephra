@@ -12,8 +12,8 @@
    "id": "adyen:1",
    "field": "script",
    "match": "//checkoutshopper-(?:live|test)[0-9A-Za-z_-]*\\.adyen\\.com/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   }
  ]
 }

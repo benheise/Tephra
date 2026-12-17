@@ -24,28 +24,28 @@
    "field": "js",
    "match": "AngularJS v(?P<v>1\\.[0-9]+\\.[0-9]+)[\\t\\n\\f\\r ]+\\(c\\)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-angular-1.5.11-angular_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/angular-1.5.11-angular_min_js.json: npm:angular@1.5.11 angular.min.js, captured 2026-12-11"
   },
   {
    "id": "angularjs:2",
    "field": "js",
    "match": "@license AngularJS v(?P<v>1\\.[0-9]+\\.[0-9]+)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-angular-1.5.11-angular_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/angular-1.5.11-angular_js.json: npm:angular@1.5.11 angular.js, captured 2026-12-11"
   },
   {
    "id": "angularjs:3",
    "field": "body",
    "match": "<[A-Za-z][^<>]*[\\t\\n\\f\\r ]ng-app(?:=(?:\\\"[^\\\"]*\\\"|'[^']*'))?[\\t\\n\\f\\r />]",
-   "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "basis": "lab",
+   "evidence": "Conformance case geophone-lab-portainer.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/portainer.json: lab:mirror.gcr.io/portainer/portainer-ce@sha256:5511b5ce4f5d40edc4cacb639e1e901cb13483caebbe921fd8b2818bfe556d6a, captured 2026-12-11"
   },
   {
    "id": "angularjs:4",
    "field": "script",
    "match": "/angular(?:js)?/(?P<v>1\\.[0-9]+\\.[0-9]+)/angular(?:\\.min)?\\.js",
-   "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'npm' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "angularjs:5",

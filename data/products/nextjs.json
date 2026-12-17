@@ -25,8 +25,8 @@
    "id": "nextjs:1",
    "field": "header:x-powered-by",
    "match": "^Next\\.js(?: (?P<v>[0-9]+(?:\\.[0-9]+)+))?",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "lab",
+   "evidence": "Conformance case lab-2026-12-13-homepage.json, which this rule fires on: Tephra lab 2026-12-13: ghcr.io/gethomepage/homepage@sha256:4bc3722255a9265326a963ec0897fd4281a3431f7506e0b4f72dd51187f2242f (default configuration), plain GET of / on loopback"
   },
   {
    "id": "nextjs:2",
@@ -44,8 +44,8 @@
    "id": "nextjs:3",
    "field": "script",
    "match": "/_next/static/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "lab",
+   "evidence": "Conformance case lab-2026-12-13-homepage.json, which this rule fires on: Tephra lab 2026-12-13: ghcr.io/gethomepage/homepage@sha256:4bc3722255a9265326a963ec0897fd4281a3431f7506e0b4f72dd51187f2242f (default configuration), plain GET of / on loopback"
   },
   {
    "id": "nextjs:4",

@@ -15,8 +15,8 @@ Each runner also runs every case with the prefilter off and fails if anything ch
 
 | Suite | Library | Cases | What it tests |
 |---|---|---|---|
-| `cases/` | `dist/tephra.json` | 225 | real responses: Geophone's lab pages (45 products run in containers) and npm excerpts (180 files of permissively licensed packages) |
-| `engine/cases/` | `engine/library.json`, built from `engine/products.json` | 31 | every matching rule in docs/SPEC.md: implications, version ranking and refinement, conflicts, conditions, ports, probes, base64, templates, CPE escaping, ASCII word boundaries, HTML extraction edge cases |
+| `cases/` | `dist/tephra.json` | 380 | real responses: Geophone's lab pages (45 products run in containers) and npm excerpts (180 files of permissively licensed packages), 137 Tephra lab captures (`lab-*`), and 18 hand-written cases (`neg-*`, `pos-*`): pages that are no product, look-alikes, and known limits |
+| `engine/cases/` | `engine/library.json`, built from `engine/products.json` | 41 | every matching rule in docs/SPEC.md: implications, version ranking and refinement, conflicts, conditions, ports, probes, base64, templates, CPE escaping, ASCII word boundaries, case folding, `$`, redirects, HTML extraction edge cases |
 
 The engine suite has its own small library, so library changes never move it. Rebuild it after editing
 `engine/products.json`: `go run ./cmd/tephra build -src conformance/engine/products.json -out conformance/engine/library.json`.
@@ -55,4 +55,10 @@ The engine suite has its own small library, so library changes never move it. Re
   here once they are sanitised.
 - Never add a page captured from a host you do not own, or anything with credentials, cookies' values from real
   sessions, or customer data. No CUI.
+- Lab sessions count: replace every session cookie, CSRF token, nonce and key with zeros of the same shape (or
+  `redacted` for a cookie) before committing, then run `conformance -update` and check that no detection changed.
+  The runner refuses a captured case whose `Set-Cookie` still carries a value.
+- A hand-written case says so in `source` ("constructed ..."). Use `absent` for what must not be detected: a
+  product's name in running text, a look-alike, a plain page.
+- A run with no cases fails: an empty or misplaced corpus is an error, not a pass.
 - The corpus is test data and never ships (`.gitattributes`).

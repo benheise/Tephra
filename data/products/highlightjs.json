@@ -19,7 +19,7 @@
    "field": "js",
    "match": "Highlight\\.js v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\(git: [0-9a-f]+\\)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-highlightjs_cdn-assets-11.12.0-highlight_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/highlightjs_cdn-assets-11.12.0-highlight_min_js.json: npm:@highlightjs/cdn-assets@11.12.0 highlight.min.js, captured 2026-12-11"
   },
   {
    "id": "highlightjs:2",

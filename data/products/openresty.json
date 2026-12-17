@@ -23,7 +23,7 @@
    "field": "header:server",
    "match": "(?i)^openresty(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-openresty.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/openresty.json: lab:mirror.gcr.io/openresty/openresty@sha256:8994aa2aaab5f52fe4de69264af620b4b5da47dfd418e862bbcd931e11a60e83, captured 2026-12-11"
   },
   {
    "id": "openresty:2",

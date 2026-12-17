@@ -22,21 +22,21 @@
    "field": "js",
    "match": "//! moment\\.js[\\t\\n\\f\\r ]+//! version : (?P<v>2\\.[0-9]+\\.[0-9]+)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-moment-2.18.1-moment-with-locales_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/moment-2.18.1-moment-with-locales_min_js.json: npm:moment@2.18.1 min/moment-with-locales.min.js, captured 2026-12-11"
   },
   {
    "id": "moment:2",
    "field": "js",
    "match": "\\.version=\"(?P<v>2\\.[0-9]+\\.[0-9]+)\",[0-9A-Za-z_$]+=[0-9A-Za-z_$]+,[0-9A-Za-z_$]+\\.fn=[0-9A-Za-z_$]+,[0-9A-Za-z_$]+\\.min=function\\(\\)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-moment-2.29.4-moment-with-locales_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/moment-2.29.4-moment-with-locales_min_js.json: npm:moment@2.29.4 min/moment-with-locales.min.js, captured 2026-12-11"
   },
   {
    "id": "moment:3",
    "field": "js",
    "match": "//! moment\\.js",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-moment-2.18.1-moment-with-locales_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/moment-2.18.1-moment-with-locales_min_js.json: npm:moment@2.18.1 min/moment-with-locales.min.js, captured 2026-12-11"
   },
   {
    "id": "moment:5",

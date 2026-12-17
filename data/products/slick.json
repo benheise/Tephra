@@ -14,14 +14,14 @@
    "field": "js",
    "match": "Version: (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)[\\t\\n\\f\\r ]+Author: Ken Wheeler",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-slick-carousel-1.8.1-slick_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/slick-carousel-1.8.1-slick_js.json: npm:slick-carousel@1.8.1 slick/slick.js, captured 2026-12-11"
   },
   {
    "id": "slick:2",
    "field": "script",
    "match": "/slick(?:\\.min)?\\.js(?:\\?|$)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-slick-carousel-1.8.1-slick_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/slick-carousel-1.8.1-slick_js.json: npm:slick-carousel@1.8.1 slick/slick.js, captured 2026-12-11"
   }
  ]
 }

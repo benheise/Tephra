@@ -14,7 +14,7 @@
    "field": "js",
    "match": "\\* imagesLoaded (?:PACKAGED )?v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-imagesloaded-4.1.4-imagesloaded_pkgd_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/imagesloaded-4.1.4-imagesloaded_pkgd_min_js.json: npm:imagesloaded@4.1.4 imagesloaded.pkgd.min.js, captured 2026-12-11"
   },
   {
    "id": "imagesloaded:2",

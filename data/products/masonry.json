@@ -14,7 +14,7 @@
    "field": "js",
    "match": "\\* Masonry PACKAGED v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-masonry-layout-4.2.2-masonry_pkgd_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/masonry-layout-4.2.2-masonry_pkgd_min_js.json: npm:masonry-layout@4.2.2 dist/masonry.pkgd.min.js, captured 2026-12-11"
   },
   {
    "id": "masonry:2",

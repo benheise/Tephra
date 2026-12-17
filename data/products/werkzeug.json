@@ -22,8 +22,8 @@
    "id": "werkzeug:1",
    "field": "header:server",
    "match": "(?i)^werkzeug(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "lab",
+   "evidence": "Conformance case lab-2026-12-13-ghcr1-changedetection.json, which this rule fires on: Tephra lab 2026-12-13 (ghcr.io batch 1): ghcr.io/dgtlmoon/changedetection.io@sha256:0f930879aec40b9b9d1d39b07136962393972c434f6b10b9e25046103c522480, plain GET of / on loopback; API keys and tokens zeroed, cookie values redacted"
   },
   {
    "id": "werkzeug:2",

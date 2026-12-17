@@ -14,14 +14,15 @@
    "field": "js",
    "match": "version:[\\t\\n\\f\\r ]*\"(?P<v>3\\.[0-9]+\\.[0-9]+)\",[\\t\\n\\f\\r ]*flushAndStopDeferringMutations",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-alpinejs-3.13.5-cdn_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/alpinejs-3.13.5-cdn_js.json: npm:alpinejs@3.13.5 dist/cdn.js, captured 2026-12-11"
   },
   {
    "id": "alpinejs:2",
    "field": "body",
    "match": "<[a-z]{1,40}[^>]{1,300}[\\t\\n\\f\\r ]x-data=\"",
-   "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'npm' but names no source for this rule; per-rule evidence not recorded"
   }
  ]
 }

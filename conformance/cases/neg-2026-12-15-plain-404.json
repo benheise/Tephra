@@ -1,0 +1,39 @@
+{
+ "name": "neg-2026-12-15-plain-404",
+ "source": "constructed for the 2026-12-15 adversarial review (not a capture): a bare 404 page that names no server",
+ "notes": "belongs to no product: nothing may be detected (expect is empty)",
+ "options": {},
+ "http": {
+  "url": "http://host.example/",
+  "status": 404,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<html><head><title>404 Not Found</title></head><body><h1>Not Found</h1><p>The requested URL was not found on this server.</p></body></html>"
+ },
+ "require": {},
+ "absent": [
+  "apache-httpd",
+  "iis",
+  "nginx",
+  "tomcat"
+ ],
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "status": [
+   "404"
+  ],
+  "title": [
+   "404 Not Found"
+  ],
+  "url": [
+   "http://host.example/"
+  ]
+ },
+ "expect": []
+}

@@ -22,8 +22,8 @@
    "id": "plesk:1",
    "field": "header:x-powered-by",
    "match": "^Plesk(?:Lin|Win)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded",
    "legacy": [
     "hinterland:b:plesk-xpb"
    ],
@@ -36,8 +36,8 @@
    "id": "plesk:2",
    "field": "cookie",
    "match": "^PLESKSESSID$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "plesk:4",

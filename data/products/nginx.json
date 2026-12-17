@@ -22,7 +22,7 @@
    "field": "header:server",
    "match": "(?i)^nginx(?:/(?P<v>[0-9]+(?:\\.[0-9]+)+))?",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-nginx.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/nginx.json: lab:mirror.gcr.io/library/nginx@sha256:15306c4d74667b1bc983f3683fd35331b2eceb1325c860df6905b568b3a0ebbb, captured 2026-12-11"
   },
   {
    "id": "nginx:2",

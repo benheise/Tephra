@@ -15,14 +15,14 @@
    "id": "azure-blob:1",
    "field": "header:server",
    "match": "^Windows-Azure-Blob/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "azure-blob:2",
    "field": "header:x-ms-blob-type",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   }
  ]
 }

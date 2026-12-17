@@ -14,7 +14,7 @@
    "field": "css",
    "match": "\\* Bootstrap Icons v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\(https://icons\\.getbootstrap\\.com/\\)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-bootstrap-icons-1.13.2-bootstrap-icons_css.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/bootstrap-icons-1.13.2-bootstrap-icons_css.json: npm:bootstrap-icons@1.13.2 font/bootstrap-icons.css, captured 2026-12-11"
   }
  ]
 }

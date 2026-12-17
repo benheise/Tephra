@@ -14,14 +14,14 @@
    "field": "js",
    "match": "\\* Materialize v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\(http://materializecss\\.com\\)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-materialize-css-1.0.0-materialize_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/materialize-css-1.0.0-materialize_min_js.json: npm:materialize-css@1.0.0 dist/js/materialize.min.js, captured 2026-12-11"
   },
   {
    "id": "materialize:2",
    "field": "css",
    "match": "\\* Materialize v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\(http://materializecss\\.com\\)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-materialize-css-1.0.0-materialize_min_css.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/materialize-css-1.0.0-materialize_min_css.json: npm:materialize-css@1.0.0 dist/css/materialize.min.css, captured 2026-12-11"
   }
  ]
 }

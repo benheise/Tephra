@@ -1,0 +1,49 @@
+{
+ "name": "neg-2026-12-15-plain-login",
+ "source": "constructed for the 2026-12-15 adversarial review (not a capture): a hand-written login form",
+ "notes": "belongs to no product: nothing may be detected (expect is empty)",
+ "options": {},
+ "http": {
+  "url": "http://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html; charset=utf-8"
+   ]
+  ],
+  "body": "<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Login</title><link rel=\"stylesheet\" href=\"/static/css/main.css\"></head><body><form method=\"post\" action=\"/login\"><label>Username <input name=\"username\"></label><label>Password <input type=\"password\" name=\"password\"></label><button type=\"submit\">Sign in</button></form><script src=\"/static/js/app.js\"></script></body></html>"
+ },
+ "require": {},
+ "absent": [
+  "gitlab",
+  "grafana",
+  "jenkins",
+  "keycloak",
+  "wordpress"
+ ],
+ "extracted": {
+  "header:content-type": [
+   "text/html; charset=utf-8"
+  ],
+  "link": [
+   "/static/css/main.css"
+  ],
+  "meta:viewport": [
+   "width=device-width, initial-scale=1"
+  ],
+  "script": [
+   "/static/js/app.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Login"
+  ],
+  "url": [
+   "http://host.example/"
+  ]
+ },
+ "expect": []
+}

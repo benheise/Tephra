@@ -40,8 +40,9 @@
    "id": "bitbucket-server:2",
    "field": "body",
    "match": "<body[^>]{1,512}class=\"[^\"]{0,512}bitbucket-theme",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "bitbucket-server:3",

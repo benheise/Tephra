@@ -40,7 +40,7 @@
    "field": "body",
    "match": "window\\.grafanaBootData[\\t\\n\\f\\r ]*=",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-grafana.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/grafana.json: lab:mirror.gcr.io/grafana/grafana-oss@sha256:5dad0df181cb644a14e13617b913b261a54f7d4fd4510721dba420929f35bea2, captured 2026-12-11"
   },
   {
    "id": "grafana:3",
@@ -48,7 +48,7 @@
    "match": "\"buildInfo\":\\{[^}]{0,1000}?\"version\":\"(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "version_only": true,
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-grafana.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/grafana.json: lab:mirror.gcr.io/grafana/grafana-oss@sha256:5dad0df181cb644a14e13617b913b261a54f7d4fd4510721dba420929f35bea2, captured 2026-12-11"
   },
   {
    "id": "grafana:4",

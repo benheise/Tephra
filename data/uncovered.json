@@ -1,0 +1,23 @@
+{
+ "_note": "Rules that claim evidence (any basis but unrecorded) and had neither an example nor a conformance case that fires them when tephra lint began to require one (2026-12-15). All are probe rules written from a vendor document or an earlier lab note that kept no response. The list may only get shorter: lint fails when a listed rule gains an example or a case, and when an unlisted rule has neither.",
+ "rules": [
+  "airflow:4",
+  "airflow:5",
+  "deltek-costpoint:1",
+  "deltek-costpoint:2",
+  "deltek-costpoint:3",
+  "deltek-costpoint:4",
+  "kibana:8",
+  "oracle-e-business-suite:1",
+  "oracle-e-business-suite:2",
+  "oracle-e-business-suite:3",
+  "oracle-peoplesoft:2",
+  "redfish-service:1",
+  "sap-netweaver:5",
+  "tomcat:7",
+  "weblogic:5",
+  "weblogic:6",
+  "websphere:4",
+  "websphere:5"
+ ]
+}

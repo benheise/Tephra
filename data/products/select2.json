@@ -22,7 +22,7 @@
    "field": "js",
    "match": "/\\*! Select2 (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9a-z.]+)?) \\|",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-select2-4.0.13-select2_full_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/select2-4.0.13-select2_full_min_js.json: npm:select2@4.0.13 dist/js/select2.full.min.js, captured 2026-12-11"
   },
   {
    "id": "select2:3",

@@ -27,8 +27,8 @@
   {
    "id": "teamcity:1",
    "field": "header:teamcity-node-id",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)",
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded",
    "legacy": [
     "hinterland:b:teamcity"
    ],
@@ -38,8 +38,8 @@
    "id": "teamcity:2",
    "field": "cookie",
    "match": "^TCSESSIONID$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "teamcity:3",

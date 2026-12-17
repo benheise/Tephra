@@ -1,6 +1,6 @@
 {
  "name": "lab-2026-12-13-syncthing",
- "source": "Tephra lab 2026-12-13: syncthing/syncthing@sha256:49a99e4b6c1304ecd7b726a0fc04c6481a51aa47b5b1cecfb7b595f2ef4f9078, plain GET of / on loopback",
+ "source": "Tephra lab 2026-12-13: syncthing/syncthing@sha256:49a99e4b6c1304ecd7b726a0fc04c6481a51aa47b5b1cecfb7b595f2ef4f9078, plain GET of / on loopback; session cookies, CSRF tokens, nonces and keys replaced by zeros (2026-12-15)",
  "options": {},
  "http": {
   "url": "http://127.0.0.1:23008/",
@@ -28,7 +28,7 @@
    ],
    [
     "Set-Cookie",
-    "CSRF-Token-4TM4TVU=LcxHchAkta7QpyPsHTgnSjnA2RYRsDwvD3XEj9p9eoLrGCdnhR3RYwcciCWKxT32"
+    "CSRF-Token-4TM4TVU=0000000000000000000000000000000000000000000000000000000000000000"
    ],
    [
     "X-Content-Type-Options",
@@ -65,7 +65,7 @@
    "CSRF-Token-4TM4TVU"
   ],
   "cookie:csrf-token-4tm4tvu": [
-   "LcxHchAkta7QpyPsHTgnSjnA2RYRsDwvD3XEj9p9eoLrGCdnhR3RYwcciCWKxT32"
+   "0000000000000000000000000000000000000000000000000000000000000000"
   ],
   "header:cache-control": [
    "no-cache, must-revalidate"
@@ -86,7 +86,7 @@
    "Sun, 13 Dec 2026 00:16:54 GMT"
   ],
   "header:set-cookie": [
-   "CSRF-Token-4TM4TVU=LcxHchAkta7QpyPsHTgnSjnA2RYRsDwvD3XEj9p9eoLrGCdnhR3RYwcciCWKxT32"
+   "CSRF-Token-4TM4TVU=0000000000000000000000000000000000000000000000000000000000000000"
   ],
   "header:x-content-type-options": [
    "nosniff"

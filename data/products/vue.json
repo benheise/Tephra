@@ -15,21 +15,22 @@
    "field": "js",
    "match": "\\* Vue\\.js v(?P<v>[12]\\.[0-9]+\\.[0-9]+)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-vue-2.6.14-vue_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/vue-2.6.14-vue_min_js.json: npm:vue@2.6.14 dist/vue.min.js, captured 2026-12-11"
   },
   {
    "id": "vue:2",
    "field": "js",
    "match": "\\* vue v(?P<v>3\\.[0-9]+\\.[0-9]+)[\\t\\n\\f\\r ]+\\* \\(c\\) 2018-present Yuxi \\(Evan\\) You",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-vue-3.5.47-vue_global_prod_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/vue-3.5.47-vue_global_prod_js.json: npm:vue@3.5.47 dist/vue.global.prod.js, captured 2026-12-11"
   },
   {
    "id": "vue:3",
    "field": "body",
    "match": "\\bdata-v-[0-9a-f]{8}\\b",
-   "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'npm' but names no source for this rule; per-rule evidence not recorded"
   }
  ]
 }

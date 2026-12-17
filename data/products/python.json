@@ -21,7 +21,7 @@
    "field": "header:server",
    "match": "(?i)\\bPython/(?P<v>[0-9]+(?:\\.[0-9]+)+)",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-python-http.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/python-http.json: lab:mirror.gcr.io/library/python@sha256:b46dfd4fb463bacd6f036b9d3aa7022cd407eefcee67e238ae25d8ce5817b4e3, captured 2026-12-11"
   },
   {
    "id": "python:2",

@@ -12,8 +12,8 @@
    "id": "google-fonts:1",
    "field": "body",
    "match": "//fonts\\.googleapis\\.com/css2?\\?",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "lab",
+   "evidence": "Conformance case lab-2026-12-13-plone.json, which this rule fires on: Tephra lab 2026-12-13: mirror.gcr.io/library/plone@sha256:e73ae6e9864e43d4d49169f9fda09012d48c7720e8e204a8b0304b764600923b, plain GET of / on loopback"
   }
  ]
 }

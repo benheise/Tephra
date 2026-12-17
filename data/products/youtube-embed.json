@@ -12,22 +12,23 @@
    "id": "youtube-embed:1",
    "field": "script",
    "match": "//www\\.youtube\\.com/iframe_api",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "youtube-embed:2",
    "field": "script",
    "match": "//www\\.youtube\\.com/player_api",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "youtube-embed:3",
    "field": "body",
    "match": "<iframe[^>]{1,512}src=\"https://www\\.youtube(?:-nocookie)?\\.com/embed/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   }
  ]
 }

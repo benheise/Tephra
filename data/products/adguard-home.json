@@ -17,7 +17,7 @@
    "field": "title",
    "match": "^(?:Setup )?AdGuard Home$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-adguard-home.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/adguard-home.json: lab:mirror.gcr.io/adguard/adguardhome@sha256:bf07bd1fcdc47c4b5878897442d77ff8ed103de9cbe65c6b1d868829bf86d152, captured 2026-12-11"
   }
  ]
 }

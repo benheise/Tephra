@@ -1,6 +1,6 @@
 {
  "name": "lab-2026-12-13-xwiki",
- "source": "Tephra lab 2026-12-13: mirror.gcr.io/library/xwiki@sha256:83fce37f7d8a115b4e7c0738e502a3c2bc035b440fdcb31affda336aeb8d27a1, plain GET of /bin/view/Main/ on loopback",
+ "source": "Tephra lab 2026-12-13: mirror.gcr.io/library/xwiki@sha256:83fce37f7d8a115b4e7c0738e502a3c2bc035b440fdcb31affda336aeb8d27a1, plain GET of /bin/view/Main/ on loopback; session cookies, CSRF tokens, nonces and keys replaced by zeros (2026-12-15)",
  "options": {},
  "http": {
   "url": "http://127.0.0.1/bin/view/Main/",
@@ -12,7 +12,7 @@
    ],
    [
     "Set-Cookie",
-    "JSESSIONID=DA3124FBDD8FBE43D62B2CE57DCF0808; Path=/; HttpOnly"
+    "JSESSIONID=00000000000000000000000000000000; Path=/; HttpOnly"
    ],
    [
     "Content-Type",
@@ -37,7 +37,7 @@
    "JSESSIONID"
   ],
   "cookie:jsessionid": [
-   "DA3124FBDD8FBE43D62B2CE57DCF0808"
+   "00000000000000000000000000000000"
   ],
   "header:content-script-type": [
    "text/javascript"
@@ -49,7 +49,7 @@
    "Sun, 13 Dec 2026 01:20:58 GMT"
   ],
   "header:set-cookie": [
-   "JSESSIONID=DA3124FBDD8FBE43D62B2CE57DCF0808; Path=/; HttpOnly"
+   "JSESSIONID=00000000000000000000000000000000; Path=/; HttpOnly"
   ],
   "header:transfer-encoding": [
    "chunked"

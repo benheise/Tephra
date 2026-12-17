@@ -21,7 +21,7 @@
    "id": "varnish:1",
    "field": "header:x-varnish",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone",
+   "evidence": "Conformance case geophone-lab-varnish.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/varnish.json: lab:varnish@sha256:a1bcb3c09d4f7e8496ee42c342b8bbe8395c3631256c41e5856676a9e7f3bdff, captured 2026-12-11",
    "legacy": [
     "hinterland:b:varnish-hdr"
    ],
@@ -32,7 +32,7 @@
    "field": "header:via",
    "match": "(?i)\\bvarnish\\b",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-varnish.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/varnish.json: lab:varnish@sha256:a1bcb3c09d4f7e8496ee42c342b8bbe8395c3631256c41e5856676a9e7f3bdff, captured 2026-12-11"
   },
   {
    "id": "varnish:3",

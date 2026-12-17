@@ -14,7 +14,7 @@
    "field": "js",
    "match": "/\\*! js-cookie v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\| MIT \\*/",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-js-cookie-3.0.5-js_cookie_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/js-cookie-3.0.5-js_cookie_min_js.json: npm:js-cookie@3.0.5 dist/js.cookie.min.js, captured 2026-12-11"
   }
  ]
 }

@@ -14,14 +14,15 @@
    "field": "js",
    "match": "Turbo (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)[\\t\\n\\f\\r ]+Copyright \\xA9 [0-9]{4} (?:37signals|Basecamp)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-hotwired_turbo-7.3.0-turbo_es2017-umd_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/hotwired_turbo-7.3.0-turbo_es2017-umd_js.json: npm:@hotwired/turbo@7.3.0 dist/turbo.es2017-umd.js, captured 2026-12-11"
   },
   {
    "id": "turbo:2",
    "field": "body",
    "match": "<turbo-frame\\b",
-   "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'npm' but names no source for this rule; per-rule evidence not recorded"
   }
  ]
 }

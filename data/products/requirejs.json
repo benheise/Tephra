@@ -19,14 +19,14 @@
    "field": "js",
    "match": "@license RequireJS (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-requirejs-2.3.6-require_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/requirejs-2.3.6-require_js.json: npm:requirejs@2.3.6 require.js, captured 2026-12-11"
   },
   {
    "id": "requirejs:2",
    "field": "js",
    "match": "\\* @license r\\.js (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
-   "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'npm' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "requirejs:3",

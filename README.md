@@ -11,17 +11,19 @@ the same layer at sites hundreds of kilometres apart.
 
 | | |
 |---|---|
-| `data/products/` | the library source: 1,130 products, 2,121 rules (2,267 in the build, with the generated CDN rules) |
+| `data/products/` | the library source: 1,144 products, 2,143 rules (2,289 in the build, with the generated CDN rules) |
 | `dist/tephra.json` | the built library consumers vendor (`tephra build`) |
 | `docs/SPEC.md` | the format, field vocabulary, regex dialect, matching and version rules: the contract |
 | `CLEAN-ROOM.md` | how rules are written and checked, and what may never be read |
 | `tephra/` | the reference engine, Go standard library only (Craton, Geophone, Tideline) |
 | `python/tephra.py` | the engine for Python, standard library only (Outcrop) |
 | `dotnet/Tephra.cs`, `Tephra.ps1` | the engine in C# 5 for Windows PowerShell 5.1 and PowerShell 7 (Hinterland) |
-| `conformance/` | 365 cases every engine must pass identically (docs in `conformance/README.md`) |
+| `conformance/` | 421 cases every engine must pass identically: 380 on the library, 41 on the engine rules (docs in `conformance/README.md`) |
 | `cmd/tephra` | build, lint, CPE verification, conformance, match, explain, stats |
 | `tools/vendor.sh`, `tools/check_vendored.py` | vendoring into a consumer, and the consumer's CI check (`docs/VENDORING.md`) |
 | `tools/overlap/` | the CI-only overlap check against upstream sets (`CLEAN-ROOM.md`, section 5) |
+| `tools/timing/` | the check that no pattern is slow in a backtracking engine (Python, .NET) |
+| `tools/release/` | what a release archive may hold, and that a changed library has a new `VERSION` |
 | `tools/import/` | the one-time seed import and corpus import (kept as the record of how the seed was built) |
 | `tools/targets/`, `docs/reports/` | the P2 target list: KEV-exploited products by NVD CPE product, with Tephra's coverage (in Xenolith threat-score order with `--xenolith`), and the review and inventory reports |
 | `tools/schema/` | writes and checks Tideline's `observation/1` schema from `spec/vocabulary.json` |
@@ -46,9 +48,12 @@ go run ./cmd/tephra conformance     # add -update to rewrite the expected output
 go test -race ./...
 python3 -m unittest discover -s python
 pwsh -NoProfile -File dotnet/Test-Tephra.ps1      # Windows PowerShell 5.1: powershell -File ...
+python3 tools/timing/check.py       # no pattern is slow in Python or .NET
+python3 tools/release/version.py    # a library that differs from the last release has a new VERSION
 ```
 
-A new rule needs a `basis` and `evidence` (CLEAN-ROOM.md). A new CPE needs `tephra verify-cpe -feed <dir>` with the
+A new rule needs a `basis`, `evidence` that names something a reader can open, and an example or a conformance case
+that fires it; lint checks all three (CLEAN-ROOM.md, docs/SPEC.md section 9). A new CPE needs `tephra verify-cpe -feed <dir>` with the
 NVD CPE dictionary feed. A rule that changes detections changes conformance output: run `conformance -update` and
 check the diff is what you meant.
 
@@ -111,9 +116,36 @@ and a vendoring path with a checksum check. What the seed is and is not:
   now names 23, 17 with a version; MongoDB 9 no longer answers HTTP on its driver port. 14 products were added (among
   them ClickHouse, Logstash, KrakenD, Percona Server, Apache Storm, GeoNetwork and Silverpeas). 7 rules imported
   without evidence or from docs now have lab evidence.
-- **Library now:** 1,144 products, 2,144 rules (2,290 built), 689 CPEs, all in the NVD dictionary. Basis: 563 `lab`,
-  249 `source`, 198 `npm`, 713 `docs`, 44 `observed`, 377 `unrecorded`. Every overlap finding on the new rules was
-  confirmed (`docs/reports/overlap-review-*.md`; 495 allowances).
+- **Adversarial review (2026-12-15):** four independent evaluators and a code review of the whole project. What
+  it changed, and what the lines above overstate:
+  - *Engines.* A hostile response could stall the Python and .NET engines for minutes, and the three engines
+    disagreed on some inputs. Extraction is now a linear scanner in each engine, `(?i)` is ASCII-only everywhere, and
+    72 patterns were bounded; `tools/timing/check.py` keeps it so.
+  - *Evidence.* 824 rules carried one of three boilerplate strings from the Geophone import as their evidence. 160
+    of them fire on a conformance case and now name it; 664 fire on none and are `unrecorded`, which is what they
+    are. The basis counts in the bullets above are the old labels.
+  - *Weak rules.* An `unrecorded` rule that is one unanchored pattern on a title or body is capped at confidence 60
+    (302 rules). A page that only mentions such a product in its title is still reported, at 60
+    (`conformance/cases/neg-2026-12-15-name-in-title-capped.json`): filter on confidence.
+  - *Lab scores.* Every "Tephra names N of M" above was measured with the development scanner
+    (`tools/sidebyside/tephra_scan.py`), which requests every probe path in the library and follows each probe's
+    redirects. No tool does that: Craton's hinterland requests 16 fixed identify paths and outcrop follows no
+    redirect on a probe, so a tool's result is at or below those figures (an evaluator's replay of the official
+    images batch with the tools' policies gave 20 of 24, not 23; not rerun here, the images are deleted). The
+    scanner now takes `--policy`; report a score with the policy that produced it.
+  - *Overlap allowances.* Each finding has its own entry, as decided, but not each entry was a separate judgement:
+    about 130 of the 490 share a text written once for a class (a WordPress plugin's install folder, a product's
+    own page title) and filled in per rule by a script. An allowance states where our pattern came from. It does
+    not compare it with the upstream pattern, which the author never reads. A second person's confirmation is an
+    open decision (below).
+  - *Tests.* 546 of the 2,143 authored rules fire in a case and 982 have an example; 967 have neither, all but 18
+    of them `unrecorded`. Lint now refuses a new evidenced rule without one or the other, and there are 16 negative
+    cases (there were none).
+  - *Versions.* The three releases so far (`tephra-v1.0.0`, `v1.1.0`, `v1.1.1`) were all built as `2026.12.0`,
+    and two different libraries carried that version. `VERSION` is now `2026.12.1`, and CI fails when a library
+    that differs from the last release tag keeps its version.
+- **Library now:** 1,144 products, 2,143 rules (2,289 built), 688 CPEs, all in the NVD dictionary. Basis: 558 `lab`,
+  249 `source`, 163 `npm`, 89 `docs`, 44 `observed`, 1,040 `unrecorded`. 490 overlap allowances.
 - **Gaps:** 7 products have no detection rule of their own (`tephra stats` lists them). Node.js and Spring Framework
   are only ever implied. Cisco IMC, Cisco ISE, Dell PowerEdge, Konica Minolta MFPs and Polycom phones have no
   primary evidence we can get (no image, source or vendor document showing a response). 419 products have no vendor
@@ -131,16 +163,31 @@ and a vendoring path with a checksum check. What the seed is and is not:
 4. **Go library boundary:** the engine uses the standard library only, so this does not block Craton.
 5. **Counsel review** of the clean-room and provenance process.
 6. **Overlap findings:** decided: each finding is confirmed on its own, with no bulk allowance (done, see the
-   review report).
+   review report). Open after the 2026-12-15 review: whether a second person confirms the allowances, since the
+   author of a rule wrote its allowance, and about 130 were written per class by a script.
+7. **Repository visibility and the releases so far:** the repository is public with no licence, so nobody may use
+   it yet, and three tags are published. The conformance corpus holds pages our lab containers served and npm
+   excerpts (CLEAN-ROOM.md, section 7), which are other projects' content in a public repository.
+8. **Tag names:** `CLAUDE.md` says `tephra-v<YYYY.MM.N>`; the tags so far are `tephra-v1.x.y`. Either works with the
+   version check, which compares content, but one scheme should be written down.
+9. **Five rules whose inherited evidence shows the upstream rule was looked at** (`data/products.provenance.md`):
+   rewrite by someone who has not seen it, or retire.
+10. **Protect `.github/`:** the overlap check now comes from the base branch on a pull request, but the workflow
+    file is the pull request's own. A required review for `.github/` is a repository setting.
 
 ## Next
 
 - **P1:** `observation/1` is drafted in Tideline's schemas (benheise/Tideline PR #30, generated and checked by
   `tools/schema/observation.py`); Tideline running the engine waits on decision 2.
-- **Consumers:** Craton's identify stage is the first switch-over (benheise/Craton PR #8, draft: re-vendor from the
-  first `tephra-v*` tag); Geophone's sidecar next.
+- **Consumers:** Craton vendors `tephra-v1.1.1` (benheise/Craton PR #46). The next release changes the engines:
+  they extract `location` from a redirect themselves, so Craton drops its own adder for the same response when it
+  re-vendors (its `internal/fingerprint` and `internal/inventory` tests show the value twice until it does), and
+  `tools/vendor.sh` takes release tags only. Geophone's sidecar next.
 - **P2 content:** the Xenolith-ordered list, the 191 checklist names in the inventory report, the 44 queued version
   rules, and edge version rules, which need the appliances' own images (published hash tables are third-party data).
-- **More lab images:** the LinuxServer.io catalogue is exhausted (`docs/reports/lab-batches-linuxserver-2026-12-14.md`).
-  Next sources: projects' own images on ghcr.io and unused official images. One batch, then delete its containers and
-  images.
+- **More lab images:** the LinuxServer.io and Docker Official Images catalogues are exhausted
+  (`docs/reports/lab-batches-linuxserver-2026-12-14.md`, `lab-batches-official-2026-12-15.md`). Next source: projects'
+  own images on ghcr.io. One batch, then delete its containers and images; keep the scan output, and score the
+  batch with a tool's probe policy as well as `all`.
+- **The evidence debt:** 1,040 `unrecorded` rules. A lab or source check upgrades one; 949 of them have neither an
+  example nor a case.

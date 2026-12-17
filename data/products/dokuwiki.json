@@ -22,15 +22,15 @@
    "id": "dokuwiki:1",
    "field": "meta:generator",
    "match": "^DokuWiki",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "dokuwiki:2",
    "field": "cookie",
    "match": "^DokuWiki$|^DW[0-9a-f]{32}$",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "dokuwiki:3",

@@ -19,22 +19,25 @@
    "id": "wp-all-in-one-seo:1",
    "field": "body",
    "match": "/wp-content/plugins/all\\-in\\-one\\-seo\\-pack/[^\"\\'?\\t\\n\\f\\r ]{1,200}\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "wp-all-in-one-seo:2",
    "field": "body",
    "match": "/wp-content/plugins/all\\-in\\-one\\-seo\\-pack/",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "wp-all-in-one-seo:3",
    "field": "body",
    "match": "<!-- All in One SEO(?: Pro)? (?P<v>[0-9]+(?:\\.[0-9]+)+) - aioseo\\.com -->",
-   "basis": "docs",
-   "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'docs' but names no source for this rule; per-rule evidence not recorded"
   }
  ]
 }

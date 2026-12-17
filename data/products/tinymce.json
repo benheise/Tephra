@@ -22,21 +22,21 @@
    "field": "js",
    "match": "TinyMCE version (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\([0-9]{4}-[0-9][0-9]-[0-9][0-9]\\)",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-tinymce-6.8.3-tinymce_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/tinymce-6.8.3-tinymce_min_js.json: npm:tinymce@6.8.3 tinymce.min.js, captured 2026-12-11"
   },
   {
    "id": "tinymce:2",
    "field": "js",
    "match": "Tiny Technologies, Inc\\.(?s:.){0,400}?Version: (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+) \\(",
-   "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'npm' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "tinymce:3",
    "field": "script",
    "match": "/tinymce(?:\\.min)?\\.js",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-tinymce-6.8.3-tinymce_min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/tinymce-6.8.3-tinymce_min_js.json: npm:tinymce@6.8.3 tinymce.min.js, captured 2026-12-11"
   }
  ]
 }

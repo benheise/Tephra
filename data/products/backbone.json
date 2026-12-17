@@ -25,14 +25,14 @@
    "field": "js",
    "match": "Backbone\\.js (?P<v>1\\.[0-9]+\\.[0-9]+)[\\t\\n\\f\\r ]+//",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-backbone-1.4.1-backbone_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/backbone-1.4.1-backbone_js.json: npm:backbone@1.4.1 backbone.js, captured 2026-12-11"
   },
   {
    "id": "backbone:2",
    "field": "js",
    "match": "\\.VERSION=\"(?P<v>1\\.[0-9]+\\.[0-9]+)\";[0-9A-Za-z_$]+\\.\\$=[0-9A-Za-z_$]+;[0-9A-Za-z_$]+\\.noConflict=function\\(\\)\\{[0-9A-Za-z_$]+\\.Backbone=",
    "basis": "npm",
-   "evidence": "package files published on npm (Geophone fpcheck npm; corpus/npm)"
+   "evidence": "Conformance case geophone-npm-backbone-1.4.1-backbone-min_js.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/npm/backbone-1.4.1-backbone-min_js.json: npm:backbone@1.4.1 backbone-min.js, captured 2026-12-11"
   },
   {
    "id": "backbone:4",

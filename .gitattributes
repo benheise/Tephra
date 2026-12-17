@@ -26,6 +26,8 @@ AGENTS.md export-ignore
 /dotnet/Test-Tephra.ps1 export-ignore
 /dotnet/Test-CSharp5.ps1 export-ignore
 /tephra/tephra_test.go export-ignore
+/tephra/scan_test.go export-ignore
+/cmd/tephra/tephra_test.go export-ignore
 /tools/targets export-ignore
 /tools/schema export-ignore
 /docs/reports export-ignore

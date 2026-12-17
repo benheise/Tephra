@@ -27,28 +27,29 @@
    "field": "url",
    "match": "/realms/[^/]+/protocol/openid-connect/",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-keycloak.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/keycloak.json: lab:quay.io/keycloak/keycloak@sha256:b12c63c23040beff917078db3d32acfefae21383dc96362cd4b47dd7a9e3ec43, captured 2026-12-11"
   },
   {
    "id": "keycloak:2",
    "field": "body",
    "match": "id=\"kc-form-login\"",
-   "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "confidence": 60,
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'lab' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "keycloak:3",
    "field": "body",
    "match": "/resources/[0-9A-Za-z_]+/(?:login|common|welcome)/keycloak",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-keycloak.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/keycloak.json: lab:quay.io/keycloak/keycloak@sha256:b12c63c23040beff917078db3d32acfefae21383dc96362cd4b47dd7a9e3ec43, captured 2026-12-11"
   },
   {
    "id": "keycloak:4",
    "field": "title",
    "match": "^Welcome to Keycloak$",
-   "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "basis": "unrecorded",
+   "evidence": "Imported from Geophone, whose record for the technology says 'lab' but names no source for this rule; per-rule evidence not recorded"
   },
   {
    "id": "keycloak:5",

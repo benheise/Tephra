@@ -26,7 +26,7 @@
    "field": "title",
    "match": "^Alertmanager$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone",
+   "evidence": "Conformance case geophone-lab-alertmanager.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/alertmanager.json: lab:mirror.gcr.io/prom/alertmanager@sha256:4e3d029e69c7f61dd53a2b31a3dc427a2b81736cffca185c0854075e07969e36, captured 2026-12-11",
    "legacy": [
     "hinterland:b:t-alertmanager"
    ],

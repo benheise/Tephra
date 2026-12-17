@@ -1,6 +1,6 @@
 {
  "name": "geophone-lab-mediawiki",
- "source": "Geophone sidecar/fingerprints/corpus/lab/mediawiki.json: lab:mirror.gcr.io/library/mediawiki@sha256:88b61b3a523c170d60fd8770c632da393bf00d959c9fc4fb52ebf53bd8aaa115, captured 2026-12-11",
+ "source": "Geophone sidecar/fingerprints/corpus/lab/mediawiki.json: lab:mirror.gcr.io/library/mediawiki@sha256:88b61b3a523c170d60fd8770c632da393bf00d959c9fc4fb52ebf53bd8aaa115, captured 2026-12-11; session cookies, CSRF tokens, nonces and keys replaced by zeros (2026-12-15)",
  "options": {},
  "http": {
   "url": "http://127.0.0.1:32819/",
@@ -24,7 +24,7 @@
    ],
    [
     "Set-Cookie",
-    "mw_installer_session=9891f92b57eed474ff6c18c273f91fb2; path=/"
+    "mw_installer_session=00000000000000000000000000000000; path=/"
    ],
    [
     "Vary",
@@ -55,7 +55,7 @@
    "mw_installer_session"
   ],
   "cookie:mw_installer_session": [
-   "9891f92b57eed474ff6c18c273f91fb2"
+   "00000000000000000000000000000000"
   ],
   "header:cache-control": [
    "no-store, no-cache, must-revalidate"
@@ -70,7 +70,7 @@
    "Apache/2.4.71 (Debian)"
   ],
   "header:set-cookie": [
-   "mw_installer_session=9891f92b57eed474ff6c18c273f91fb2; path=/"
+   "mw_installer_session=00000000000000000000000000000000; path=/"
   ],
   "header:vary": [
    "Accept-Encoding"

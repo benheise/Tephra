@@ -23,7 +23,7 @@
    "field": "header:server",
    "match": "(?i)^jetty(?:\\((?P<v>[0-9]+(?:\\.[0-9]+)+)(?:[^)0-9][^)]{0,100})?\\))?",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-jenkins.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/jenkins.json: lab:mirror.gcr.io/jenkins/jenkins@sha256:161ec15b027ea80911256552191034bf2aaede1aa39dd06ca1fef60d9b585be5, captured 2026-12-11"
   },
   {
    "id": "jetty:2",

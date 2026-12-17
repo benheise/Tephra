@@ -26,7 +26,7 @@
    "field": "title",
    "match": "^.*Adminer$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-adminer.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/adminer.json: lab:mirror.gcr.io/library/adminer@sha256:ca19a3992ca910769482874ddea3420da330232d29b36586ee3a78e0766dbfa5, captured 2026-12-11"
   },
   {
    "id": "adminer:2",
@@ -46,7 +46,7 @@
    "field": "cookie",
    "match": "^adminer_(?:sid|key|version)$",
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-adminer.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/adminer.json: lab:mirror.gcr.io/library/adminer@sha256:ca19a3992ca910769482874ddea3420da330232d29b36586ee3a78e0766dbfa5, captured 2026-12-11"
   },
   {
    "id": "adminer:4",
@@ -54,7 +54,7 @@
    "match": "\\?file=[0-9A-Za-z_.-]+&(?:amp;)?version=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)",
    "version_only": true,
    "basis": "lab",
-   "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
+   "evidence": "Conformance case geophone-lab-adminer.json, which this rule fires on: Geophone sidecar/fingerprints/corpus/lab/adminer.json: lab:mirror.gcr.io/library/adminer@sha256:ca19a3992ca910769482874ddea3420da330232d29b36586ee3a78e0766dbfa5, captured 2026-12-11"
   },
   {
    "id": "adminer:5",

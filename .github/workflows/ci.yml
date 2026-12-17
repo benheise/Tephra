@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # the version check compares with the last release tag
       - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
         with:
           go-version-file: go.mod
@@ -26,7 +28,7 @@ jobs:
           test -z "$(gofmt -l .)" || { gofmt -l .; exit 1; }
           go vet ./...
           go run honnef.co/go/tools/cmd/staticcheck@2026.2.2 ./...
-          go run golang.org/x/vuln/cmd/govulncheck@latest ./...
+          go run golang.org/x/vuln/cmd/govulncheck@v1.11.0 ./...
       - name: Tests (the conformance suites run here too)
         run: go test -race ./...
       - name: Lint the data (vocabularies, regex dialect, CPEs verified, links, examples, probes)
@@ -41,9 +43,11 @@ jobs:
         run: |
           go run ./cmd/tephra conformance
           go run ./cmd/tephra conformance -lib conformance/engine/library.json -cases conformance/engine/cases
-      - name: Release contents, vendoring
+      - name: Release contents, version, vendoring
         run: |
           python3 tools/release/check.py
+          git fetch -q --tags origin
+          python3 tools/release/version.py --require-tag
           d=$(mktemp -d)
           TEPHRA_VENDOR_UNTAGGED=1 tools/vendor.sh "$PWD" HEAD "$d/tephra" go python dotnet
           python3 "$d/tephra/check_vendored.py" "$d/tephra" --tephra "$PWD" --allow-untagged
@@ -65,7 +69,7 @@ jobs:
           python-version: ${{ matrix.python }}
       - name: Conformance and units
         run: |
-          python3 -I -m py_compile python/tephra.py tools/import/seed.py tools/import/corpus.py tools/overlap/check.py tools/overlap/checklist.py tools/targets/kev_targets.py tools/schema/observation.py tools/check_vendored.py tools/release/check.py tools/timing/check.py
+          python3 -I -m py_compile python/tephra.py tools/import/seed.py tools/import/corpus.py tools/overlap/check.py tools/overlap/checklist.py tools/targets/kev_targets.py tools/schema/observation.py tools/check_vendored.py tools/release/check.py tools/release/version.py tools/timing/check.py tools/sidebyside/tephra_scan.py
           python3 -m unittest discover -s python -v
           python3 -m unittest discover -s tools/overlap -v
           python3 tools/schema/observation.py --out "$RUNNER_TEMP/observation.1.json"

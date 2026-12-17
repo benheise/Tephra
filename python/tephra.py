@@ -237,6 +237,7 @@ class _Rule:
                 ver = self.expand(m)
             elif self.fixed:
                 ver = self.expand(None)
+            ver = ver.rstrip(".")  # "9.0.1." at the end of a sentence is 9.0.1
             if ver and not valid_version(ver):
                 ver = ""
             ev = m.group(0) if m is not None else text
@@ -400,7 +401,9 @@ class Library:
                 ev.append(r.id + " " + e)
             out.append({
                 "product": pid, "version": version, "version_conflict": conflict, "confidence": a["conf"],
-                "implied": not a["explicit"], "cpe": [cpe_with_version(c, version) for c in p.get("cpe", [])],
+                "implied": not a["explicit"],
+                # on a conflict the CPE names the product, not a version
+                "cpe": [cpe_with_version(c, "" if conflict else version) for c in p.get("cpe", [])],
                 "roles": sorted(roles), "tags": sorted(tags), "rules": sorted(ids), "evidence": ev,
             })
         return out

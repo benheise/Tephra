@@ -26,7 +26,7 @@
    "id": "zyxel:2",
    "field": "title",
    "match": "ZyWALL|\\bZyxel\\b|ZyXEL",
-   "confidence": 80,
+   "confidence": 60,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
    "legacy": [

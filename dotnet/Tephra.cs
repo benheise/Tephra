@@ -918,6 +918,7 @@ namespace TephraEngine
                 if (useConds && !CondsOk(r, o, st)) return false;
                 if (r.Re != null) version = Expand(r, m, v);
                 else if (r.Fixed) version = Expand(r, null, v);
+                version = version.TrimEnd('.');     // "9.0.1." at the end of a sentence is 9.0.1
                 if (version != "" && !Text.ValidVersion(version)) version = "";
                 evidence = r.Field + "=" + Text.Cut(m != null ? v.Substring(m.Index, m.Length) : v, 120);
                 return true;
@@ -1026,7 +1027,8 @@ namespace TephraEngine
                     d.Evidence.Add(h.Rule.Id + " " + h.Ev);
                 }
                 d.Roles = new List<string>(roles); d.Tags = new List<string>(tags); d.Rules = new List<string>(ids);
-                foreach (string c in p.Cpe) d.Cpe.Add(Text.CpeWithVersion(c, d.Version));
+                // on a conflict the CPE names the product, not a version
+                foreach (string c in p.Cpe) d.Cpe.Add(Text.CpeWithVersion(c, conflict ? "" : d.Version));
                 outl.Add(d);
             }
             return outl;

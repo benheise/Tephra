@@ -47,7 +47,7 @@
    "id": "phpmyadmin:4",
    "field": "title",
    "match": "phpMyAdmin",
-   "confidence": 95,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

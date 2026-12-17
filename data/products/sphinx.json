@@ -4,9 +4,6 @@
  "kind": "app",
  "category": "Static site generator",
  "website": "https://www.sphinx-doc.org/",
- "implies": [
-  "python"
- ],
  "legacy": {
   "geophone": "sphinx"
  },

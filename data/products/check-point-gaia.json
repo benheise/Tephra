@@ -37,7 +37,7 @@
    "id": "check-point-gaia:2",
    "field": "title",
    "match": "\\bGaia\\b|Check Point",
-   "confidence": 80,
+   "confidence": 60,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
    "legacy": [

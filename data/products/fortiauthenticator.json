@@ -21,7 +21,7 @@
    "id": "fortiauthenticator:1",
    "field": "title",
    "match": "\\bFortiAuthenticator\\b",
-   "confidence": 90,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

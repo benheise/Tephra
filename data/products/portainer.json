@@ -29,7 +29,7 @@
    "id": "portainer:2",
    "field": "title",
    "match": "^Portainer",
-   "confidence": 95,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

@@ -17,7 +17,7 @@
    "id": "microsoft-sql-server-reporting-services:1",
    "field": "title",
    "match": "SQL Server Reporting Services|^Report Viewer$|^Reporting Services",
-   "confidence": 90,
+   "confidence": 60,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
    "legacy": [

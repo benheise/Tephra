@@ -69,7 +69,7 @@
    "product": "jboss-wildfly",
    "version": "",
    "version_conflict": false,
-   "confidence": 90,
+   "confidence": 60,
    "implied": false,
    "cpe": [],
    "roles": [],
@@ -100,7 +100,6 @@
    "confidence": 85,
    "implied": false,
    "cpe": [
-    "cpe:2.3:a:redhat:jboss_enterprise_application_platform:*:*:*:*:*:*:*:*",
     "cpe:2.3:a:redhat:wildfly:*:*:*:*:*:*:*:*"
    ],
    "roles": [],

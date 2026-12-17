@@ -35,7 +35,7 @@
    "id": "opnsense:2",
    "field": "title",
    "match": "\\bOPNsense\\b",
-   "confidence": 95,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

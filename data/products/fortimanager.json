@@ -21,7 +21,7 @@
    "id": "fortimanager:1",
    "field": "title",
    "match": "\\bFortiManager\\b",
-   "confidence": 90,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

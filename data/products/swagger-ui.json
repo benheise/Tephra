@@ -35,7 +35,7 @@
    "id": "swagger-ui:3",
    "field": "title",
    "match": "^Swagger UI",
-   "confidence": 95,
+   "confidence": 60,
    "roles": [
     "api-docs"
    ],
@@ -49,7 +49,7 @@
    "id": "swagger-ui:4",
    "field": "body",
    "match": "swagger-ui(?:-bundle)?\\.js|id=\"swagger-ui\"",
-   "confidence": 90,
+   "confidence": 60,
    "roles": [
     "api-docs"
    ],

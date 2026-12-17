@@ -8,9 +8,6 @@
   "cpe:2.3:a:jekyllrb:jekyll"
  ],
  "website": "https://jekyllrb.com/",
- "implies": [
-  "ruby"
- ],
  "legacy": {
   "geophone": "jekyll",
   "hinterland": [

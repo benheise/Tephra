@@ -5,8 +5,7 @@
  "kind": "os",
  "category": "Operating system",
  "cpe": [
-  "cpe:2.3:o:linux:linux_kernel",
-  "cpe:2.3:o:mcafee:endpoint_security_for_linux_threat_prevention"
+  "cpe:2.3:o:linux:linux_kernel"
  ],
  "legacy": {
   "hinterland": [

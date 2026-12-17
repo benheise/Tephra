@@ -127,7 +127,7 @@
    "product": "portainer",
    "version": "",
    "version_conflict": false,
-   "confidence": 95,
+   "confidence": 85,
    "implied": false,
    "cpe": [
     "cpe:2.3:a:portainer:portainer:*:*:*:*:*:*:*:*"

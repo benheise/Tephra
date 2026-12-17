@@ -17,7 +17,7 @@
    "id": "siemens-simatic:1",
    "field": "title",
    "match": "\\bSIMATIC\\b",
-   "confidence": 85,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

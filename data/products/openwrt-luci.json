@@ -38,7 +38,7 @@
    "id": "openwrt-luci:3",
    "field": "title",
    "match": "\\bLuCI\\b|OpenWrt",
-   "confidence": 85,
+   "confidence": 60,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
    "legacy": [

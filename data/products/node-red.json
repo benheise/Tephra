@@ -32,7 +32,7 @@
    "id": "node-red:2",
    "field": "title",
    "match": "^Node-RED",
-   "confidence": 90,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

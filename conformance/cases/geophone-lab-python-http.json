@@ -43,7 +43,7 @@
    "product": "directory-listing",
    "version": "",
    "version_conflict": false,
-   "confidence": 95,
+   "confidence": 60,
    "implied": false,
    "cpe": [],
    "roles": [],

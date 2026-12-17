@@ -20,7 +20,7 @@
    "id": "veeam-backup-replication:1",
    "field": "title",
    "match": "Veeam Backup",
-   "confidence": 90,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

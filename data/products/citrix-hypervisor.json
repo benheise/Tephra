@@ -8,6 +8,7 @@
   "mgmt"
  ],
  "cpe": [
+  "cpe:2.3:a:citrix:xenserver",
   "cpe:2.3:o:citrix:hypervisor"
  ],
  "legacy": {
@@ -20,7 +21,7 @@
    "id": "citrix-hypervisor:1",
    "field": "title",
    "match": "XenServer|Citrix Hypervisor|XenCenter",
-   "confidence": 85,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

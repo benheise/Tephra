@@ -24,7 +24,7 @@
    "id": "jboss-wildfly:2",
    "field": "title",
    "match": "^Welcome to (?:WildFly|JBoss)",
-   "confidence": 90,
+   "confidence": 60,
    "tags": [
     "default-page"
    ],

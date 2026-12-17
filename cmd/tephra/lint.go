@@ -540,6 +540,16 @@ func lintRule(res *lintResult, vocab *Vocabulary, p *tephra.Product, r *tephra.R
 		if pat == "" {
 			return
 		}
+		if pat == r.Match && r.Basis == "unrecorded" && (r.Field == "title" || r.Field == "body") && len(r.And) == 0 && !r.VersionOnly {
+			core := regexp.MustCompile(`^\(\?[a-z]+\)`).ReplaceAllString(pat, "")
+			conf := r.Confidence
+			if conf == 0 {
+				conf = tephra.DefaultConfidence
+			}
+			if !(strings.HasPrefix(core, "^") && strings.HasSuffix(core, "$")) && conf > 60 {
+				res.err(r.ID, "one unanchored %s pattern with no condition and no recorded evidence is a weak signal: confidence %d, at most 60", r.Field, conf)
+			}
+		}
 		for _, prob := range dialectProblems(pat, multi) {
 			res.err(rid, "%s %s", what, prob)
 		}

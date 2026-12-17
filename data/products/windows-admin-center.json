@@ -20,7 +20,7 @@
    "id": "windows-admin-center:1",
    "field": "title",
    "match": "^Windows Admin Center",
-   "confidence": 95,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

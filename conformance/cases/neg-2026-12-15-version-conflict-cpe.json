@@ -1,0 +1,58 @@
+{
+ "name": "neg-2026-12-15-version-conflict-cpe",
+ "source": "constructed for the 2026-12-15 adversarial review (not a capture): a Server header and an error-page body that name different versions",
+ "notes": "two sources of the same rank disagree: the detection says so (version_conflict) and its CPE names the product without a version",
+ "options": {},
+ "http": {
+  "url": "http://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html"
+   ],
+   [
+    "Server",
+    "nginx/1.27.5"
+   ]
+  ],
+  "body": "<html><body><center>nginx/1.2.3.4</center></body></html>"
+ },
+ "require": {
+  "nginx": ""
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html"
+  ],
+  "header:server": [
+   "nginx/1.27.5"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "http://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "nginx",
+   "version": "1.2.3.4",
+   "version_conflict": true,
+   "confidence": 95,
+   "implied": false,
+   "cpe": [
+    "cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*",
+    "cpe:2.3:a:nginx:nginx:*:*:*:*:*:*:*:*"
+   ],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "nginx:1",
+    "nginx:2",
+    "nginx:4"
+   ]
+  }
+ ]
+}

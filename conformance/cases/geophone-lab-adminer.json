@@ -133,7 +133,7 @@
    "product": "adminer",
    "version": "6.3.2",
    "version_conflict": false,
-   "confidence": 90,
+   "confidence": 85,
    "implied": false,
    "cpe": [
     "cpe:2.3:a:adminer:adminer:6.3.2:*:*:*:*:*:*:*"

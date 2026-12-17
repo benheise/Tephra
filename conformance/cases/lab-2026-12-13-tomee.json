@@ -73,7 +73,7 @@
    "product": "tomcat",
    "version": "",
    "version_conflict": false,
-   "confidence": 95,
+   "confidence": 60,
    "implied": false,
    "cpe": [
     "cpe:2.3:a:apache:tomcat:*:*:*:*:*:*:*:*"

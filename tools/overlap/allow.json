@@ -800,16 +800,6 @@
    "evidence": "github.com/django/django at 56b3b1bf0209, django/views/templates/technical_404.html:81: You’re seeing this error because you have <code>DEBUG = True</code> in; technical_500.html:506 has the same sentence. Current Django writes a typographic apostrophe (You’re), so the rule matches any single character there",
    "reviewed": "2026-12-12"
   },
-  "docker-engine-api:2": {
-   "patterns_sha256": "9a17b606f40b14522f6feca43f160c965faeaf4f6b82b162ee0fe644a12e581a",
-   "kinds": [
-    "identical"
-   ],
-   "action": "confirmed",
-   "basis": "lab",
-   "evidence": "Lab 2026-12-12: Docker Engine - Community 29.10.1 (the lab host daemon): GET /version answers {\"Platform\":{\"Name\":\"Docker Engine - Community\"},\"Version\":\"29.10.1\",\"ApiVersion\":\"1.57\",...}",
-   "reviewed": "2026-12-12"
-  },
   "drone:1": {
    "patterns_sha256": "eff98cc5e57e0fef3d1a9855a2947ffdba8f124833bc8933ffd77b3119877ddd",
    "kinds": [
@@ -1263,16 +1253,6 @@
    "action": "confirmed",
    "basis": "lab",
    "evidence": "lab capture of lab:mirror.gcr.io/grafana/grafana-oss@sha256:5dad0df181cb644a14e13617b913b261a54f7d4fd4510721dba420929f35bea2, captured 2026-12-11 (Geophone corpus; conformance/cases/geophone-lab-grafana.json)",
-   "reviewed": "2026-12-12"
-  },
-  "grafana:7": {
-   "patterns_sha256": "e745584412bec0ca2e1818006856a9a622508f45cea2b25267d2e525bfc18764",
-   "kinds": [
-    "identical"
-   ],
-   "action": "confirmed",
-   "basis": "source",
-   "evidence": "github.com/grafana/grafana at d7c37f0bb063, pkg/api/http_server.go:801-821: type healthResponse struct { Database string `json:\"database\"`; Version string `json:\"version,omitempty\"` ... }; apiHealthHandler serves it at /api/health",
    "reviewed": "2026-12-12"
   },
   "graylog:4": {
@@ -2051,14 +2031,15 @@
    "reviewed": "2026-12-12"
   },
   "mysql:1": {
-   "patterns_sha256": "eb09bb0997403742f38afdef903cfbc0e0b7d4b096bc1df406ed1a8ab07e25ee",
+   "patterns_sha256": "e5207cadbb0f8055a25372a6e6c99f7aad6314eebecac26e460a9124b5c57bd5",
    "kinds": [
     "identical"
    ],
    "action": "confirmed",
    "basis": "lab",
-   "evidence": "Lab 2026-12-12: mysql:8.4 (mysql@sha256:32e5836cf9530d670b55a27114f647c7d6bca27efacb87b47f83b41e7362c378): the protocol-10 handshake on port 3306 carries the server version string 8.4.13",
-   "reviewed": "2026-12-12"
+   "evidence": "Lab 2026-12-12: mysql:8.4 (mysql@sha256:32e5836cf9530d670b55a27114f647c7d6bca27efacb87b47f83b41e7362c378): the protocol-10 handshake on port 3306 carries the server version string 8.4.13 On 2026-12-15 the rule gained a condition (not TiDB); its match is unchanged, and this allowance was carried over by the rule's author, not reviewed again.",
+   "reviewed": "2026-12-12",
+   "carried_over": "2026-12-15"
   },
   "n8n:2": {
    "patterns_sha256": "dba51038f0e6f0a2b3468966bb280efa72afc734d36fe361336a6e5ec3500bb9",

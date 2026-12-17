@@ -9,7 +9,6 @@
  ],
  "cpe": [
   "cpe:2.3:a:owncloud:owncloud",
-  "cpe:2.3:a:owncloud:owncloud_client",
   "cpe:2.3:a:owncloud:owncloud_server"
  ],
  "website": "https://owncloud.com/",
@@ -34,7 +33,7 @@
    "id": "owncloud:2",
    "field": "title",
    "match": "\\bownCloud\\b",
-   "confidence": 90,
+   "confidence": 60,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",
    "legacy": [

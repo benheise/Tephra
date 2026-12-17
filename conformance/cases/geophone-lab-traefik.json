@@ -60,7 +60,7 @@
    "product": "traefik",
    "version": "",
    "version_conflict": false,
-   "confidence": 90,
+   "confidence": 85,
    "implied": false,
    "cpe": [
     "cpe:2.3:a:traefik:traefik:*:*:*:*:*:*:*:*",

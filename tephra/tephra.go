@@ -505,6 +505,7 @@ func (r *Rule) fire(o, view *Observation, folded map[string][]string) (bool, str
 		} else if r.fixed {
 			ver = r.expand(nil)
 		}
+		ver = strings.TrimRight(ver, ".") // "9.0.1." at the end of a sentence is 9.0.1
 		if ver != "" && !ValidVersion(ver) {
 			ver = ""
 		}
@@ -666,8 +667,12 @@ func (lib *Library) aggregate(hits map[string][]hit) []Detection {
 		d.Roles = setList(roles)
 		d.Tags = setList(tags)
 		d.CPE = []string{}
+		cpeVersion := d.Version
+		if d.VersionConflict {
+			cpeVersion = "" // two sources of the same rank disagree: the CPE names the product, not a version
+		}
 		for _, c := range a.p.CPE {
-			d.CPE = append(d.CPE, CPEWithVersion(c, d.Version))
+			d.CPE = append(d.CPE, CPEWithVersion(c, cpeVersion))
 		}
 		out = append(out, d)
 	}

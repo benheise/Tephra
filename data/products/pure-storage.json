@@ -17,7 +17,7 @@
    "id": "pure-storage:1",
    "field": "title",
    "match": "Pure Storage",
-   "confidence": 85,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

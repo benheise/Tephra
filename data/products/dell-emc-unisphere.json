@@ -17,7 +17,7 @@
    "id": "dell-emc-unisphere:1",
    "field": "title",
    "match": "\\bUnisphere\\b",
-   "confidence": 85,
+   "confidence": 60,
    "roles": [
     "mgmt"
    ],

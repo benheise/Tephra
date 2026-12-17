@@ -21,17 +21,24 @@ DEFAULT_CONFIDENCE = 85
 MAX_TAGS = 128
 
 __all__ = ["FORMAT", "Library", "Observation", "load", "loads", "extract_http", "html_fields", "decode_entities",
-           "fold", "decode_base64", "cpe_with_version", "valid_version", "trim"]
+           "fold", "decode_base64", "cpe_with_version", "valid_version", "trim", "single_line", "strip_comments",
+           "find_title", "scan_tags"]
 
 _WS = " \t\n\v\f\r"
 _VERSION = re.compile(r"^[0-9][0-9A-Za-z.+_~()-]{0,63}$", re.ASCII)
 _TPL = re.compile(r"\{([A-Za-z_][A-Za-z0-9_]*)(?:\|([a-z]+))?\}", re.ASCII)
 _SEP = ".-_+~"
 
-# extraction patterns: the same as the Go engine's (docs/SPEC.md, "Extracting fields from HTTP")
-_COMMENT = re.compile(r"(?s)<!--.*?-->", re.ASCII)
-_TITLE = re.compile(r"(?is)<title(?:[\t\n\f\r ][^>]*)?>(.*?)</title", re.ASCII)
-_TAG = re.compile(r"""(?i)<(meta|script|link)([\t\n\f\r ](?:[^>"']|"[^"]*"|'[^']*')*)?/?>""", re.ASCII)
+# Extraction (docs/SPEC.md, "Extracting fields from HTTP"), the same as the Go engine's. Comments, the title and
+# the tags are found by the scanners below in time linear in the page; these patterns only find a literal, or run on
+# one tag's attributes or one value. (`re` backtracks: as whole-page patterns they took quadratic time on a page of
+# unclosed comments or tags.) With re.ASCII, (?i) ignores the case of ASCII letters only.
+_TITLE_OPEN = re.compile(r"<title", re.ASCII | re.IGNORECASE)
+_TITLE_CLOSE = re.compile(r"</title", re.ASCII | re.IGNORECASE)
+_TAG_OPEN = re.compile(r"<(meta|script|link)", re.ASCII | re.IGNORECASE)
+_SPECIAL = re.compile(r"""[>"']""")
+_SP = "\t\n\f\r "
+_MFLAG = re.compile(r"\(\?[is]*m[is]*\)")
 _ATTR = re.compile(r"""([A-Za-z_:][-A-Za-z0-9_:.]*)(?:[\t\n\f\r ]*=[\t\n\f\r ]*(?:"([^"]*)"|'([^']*)'|([^\t\n\f\r "'=<>`]+)))?""", re.ASCII)
 _ENTITY = re.compile(r"&(?:#[0-9]{1,7}|#[xX][0-9A-Fa-f]{1,6}|amp|lt|gt|quot|apos|nbsp);", re.ASCII)
 _SPACE = re.compile(r"[ \t\n\v\f\r]+", re.ASCII)
@@ -45,6 +52,43 @@ _FOLD = {0x212A: "k", 0x017F: "s", 0x0130: "i", 0x0131: "i"}
 def trim(s):
     """Remove ASCII white space from both ends (the engines agree on no other white space)."""
     return s.strip(_WS)
+
+
+def single_line(s):
+    """The value of a single-line field: each CR and LF becomes a space, then the value is trimmed."""
+    if "\r" in s or "\n" in s:
+        s = s.replace("\r", " ").replace("\n", " ")
+    return s.strip(_WS)
+
+
+def _pattern(p):
+    """A pattern of the portable dialect as `re` reads it: `$` means the very end of the value, as in Go, unless
+    the pattern starts with a global (?m). (`re` would also match before a final newline.)"""
+    if "$" not in p or _MFLAG.match(p):
+        return p
+    out, i, in_class, first = [], 0, False, False
+    while i < len(p):
+        c = p[i]
+        if c == "\\" and i + 1 < len(p):
+            out.append(p[i:i + 2])
+            i += 2
+            first = False
+            continue
+        if in_class:
+            if c == "]" and not first:
+                in_class = False
+            out.append(c)
+            first = False
+        elif c == "[":
+            in_class, first = True, True
+            out.append(c)
+            if i + 1 < len(p) and p[i + 1] == "^":
+                out.append("^")
+                i += 1
+        else:
+            out.append("\\Z" if c == "$" else c)
+        i += 1
+    return "".join(out)
 
 
 def valid_version(s):
@@ -114,14 +158,25 @@ class _Rule:
 
     def __init__(self, d, product):
         self.raw = d
-        self.id = d["id"]
+        self.id = _typed(d, "id", str, "a rule of %s" % product["id"], required=True)
         self.product = product
-        self.field = d["field"]
-        m = d.get("match", "")
-        self.re = re.compile(m, re.ASCII) if m else None
-        self.conds = [(c["field"], re.compile(c["match"], re.ASCII) if c.get("match") else None, bool(c.get("not")))
-                      for c in d.get("and", [])]
-        self.ports = d.get("ports") or []
+        where = "rule %s" % self.id
+        self.field = _typed(d, "field", str, where, required=True)
+        m = _typed(d, "match", str, where) or ""
+        self.re = re.compile(_pattern(m), re.ASCII) if m else None
+        self.conds = []
+        for c in _typed(d, "and", list, where) or []:
+            if not isinstance(c, dict):
+                raise ValueError("%s: a condition is not an object" % where)
+            cm = _typed(c, "match", str, where) or ""
+            self.conds.append((_typed(c, "field", str, where, required=True),
+                               re.compile(_pattern(cm), re.ASCII) if cm else None, bool(_typed(c, "not", bool, where))))
+        self.ports = _typed(d, "ports", list, where) or []
+        if any(type(x) is not int for x in self.ports):
+            raise ValueError("%s: ports must be numbers" % where)
+        for k, t in (("decode", str), ("version", str), ("version_only", bool), ("confidence", int), ("roles", list),
+                     ("tags", list), ("unverified", bool), ("prefilter", list)):
+            _typed(d, k, t, where)
         dec = d.get("decode", "")
         if dec not in ("", "base64"):
             raise ValueError("rule %s: unknown decode %r" % (self.id, dec))
@@ -196,6 +251,20 @@ class _Rule:
         return True
 
 
+def _typed(d, key, typ, where, required=False):
+    """d[key] when it has the type the format gives it; a wrong type, or a missing required key, is an error (the
+    Go engine's decoder rejects the same libraries)."""
+    v = d.get(key)
+    if v is None:
+        if required:
+            raise ValueError("%s has no %s" % (where, key))
+        return None
+    if type(v) is not typ or (required and not v):
+        raise ValueError("%s: %s must be %s" % (where, key, {str: "a non-empty string" if required else "a string", list: "a list",
+                                                             bool: "true or false", int: "a number", dict: "an object"}[typ]))
+    return v
+
+
 def _parse_template(t, rule):
     out = []
     last = 0
@@ -238,12 +307,27 @@ class Library:
         self.version = data.get("version", "")
         self.products = {}
         self.rules = []
-        for p in data["products"]:
-            if p["id"] in self.products:
-                raise ValueError("duplicate product %r" % p["id"])
-            self.products[p["id"]] = p
-            for r in p["rules"]:
-                self.rules.append(_Rule(r, p))
+        products = _typed(data, "products", list, "the library")
+        if not products:
+            raise ValueError("the library has no products")
+        ids = set()
+        for p in products:
+            if not isinstance(p, dict):
+                raise ValueError("a product is not an object")
+            pid = _typed(p, "id", str, "a product", required=True)
+            if pid in self.products:
+                raise ValueError("duplicate product %r" % pid)
+            self.products[pid] = p
+            for k in ("implies", "excludes", "requires", "roles", "cpe"):
+                _typed(p, k, list, "product %s" % pid)
+            for r in _typed(p, "rules", list, "product %s" % pid) or []:
+                if not isinstance(r, dict):
+                    raise ValueError("a rule of %s is not an object" % pid)
+                rule = _Rule(r, p)
+                if rule.id in ids:
+                    raise ValueError("duplicate rule %r" % rule.id)
+                ids.add(rule.id)
+                self.rules.append(rule)
         for p in self.products.values():
             for k in ("implies", "excludes", "requires"):
                 for q in p.get(k, []):
@@ -397,33 +481,135 @@ def _has_attr(s, name):
     return any(_lower_ascii(m.group(1)) == name for m in _ATTR.finditer(s or ""))
 
 
+def strip_comments(s):
+    """Remove each "<!--" up to the next "-->" after it; an unclosed "<!--" stays, with what follows."""
+    i = s.find("<!--")
+    if i < 0:
+        return s
+    out, last = [], 0
+    while i >= 0:
+        end = s.find("-->", i + 4)
+        if end < 0:
+            break
+        out.append(s[last:i])
+        last = end + 3
+        i = s.find("<!--", last)
+    out.append(s[last:])
+    return "".join(out)
+
+
+def find_title(page):
+    """The text of the first title element, or None: after "<title>" or "<title", white space and anything up to
+    the next ">", the text up to the next "</title"."""
+    i, n = 0, len(page)
+    while True:
+        m = _TITLE_OPEN.search(page, i)
+        if m is None:
+            return None
+        k = m.end()
+        if k >= n:
+            return None
+        if page[k] == ">":
+            k += 1
+        elif page[k] in _SP:
+            k = page.find(">", k)
+            if k < 0:
+                return None  # no later title can close its tag either
+            k += 1
+        else:
+            i = m.start() + 1
+            continue
+        e = _TITLE_CLOSE.search(page, k)
+        return None if e is None else page[k:e.start()]
+
+
+def scan_tags(page):
+    """Yield (name, attribute text) for every meta, script and link tag of a page, in order. A tag is "<", the name,
+    then ">" or "/>", or white space and attribute text up to the first ">" outside quotes; a quote opens a string
+    that ends at the next same quote. A tag whose string never closes, or that no ">" ends, is not a tag, and the
+    scan goes on from the character after its "<". The scan remembers the quotes from which a tag cannot close, so
+    no part of the page is read again for a tag that fails: the time is linear in the page."""
+    n = len(page)
+
+    def special(p):
+        m = _SPECIAL.search(page, p)
+        return n if m is None else m.start()
+
+    fail = None           # fail[q]: attribute text that reaches the quote at q, outside a string, never closes
+    start, first = -1, -1  # first: the first of > " ' at or after start, n when there is none
+    i = 0
+    while True:
+        m = _TAG_OPEN.search(page, i)
+        if m is None:
+            return
+        i, k = m.start(), m.end()
+        name = _lower_ascii(m.group(1))
+        if k >= n:
+            return
+        c = page[k]
+        if c == ">":
+            yield name, ""
+            i = k + 1
+            continue
+        if c == "/" and k + 1 < n and page[k + 1] == ">":
+            yield name, ""
+            i = k + 2
+            continue
+        if c not in _SP:
+            i += 1
+            continue
+        if start < 0 or k + 1 > first:
+            start, first = k + 1, special(k + 1)
+        q, end, chain = first, -1, []
+        while q < n and not (fail is not None and fail[q]):
+            if page[q] == ">":
+                end = q
+                break
+            chain.append(q)
+            c = page.find(page[q], q + 1)
+            if c < 0:
+                break
+            q = special(c + 1)
+        if end < 0:
+            if chain:
+                if fail is None:
+                    fail = bytearray(n)
+                for x in chain:
+                    fail[x] = 1
+            i += 1
+            continue
+        yield name, page[k:end]
+        i = end + 1
+
+
 def html_fields(obs, body):
     """Add title, meta, script and link fields of a page."""
-    page = _COMMENT.sub("", body)
-    m = _TITLE.search(page)
-    if m:
-        t = trim(_SPACE.sub(" ", decode_entities(m.group(1))))
+    page = strip_comments(body)
+    t = find_title(page)
+    if t is not None:
+        t = trim(_SPACE.sub(" ", decode_entities(t)))
         if t:
             obs.add("title", t)
     n = {}
-    for m in _TAG.finditer(page):
-        tag = _lower_ascii(m.group(1))
+    for tag, text in scan_tags(page):
         if n.get(tag, 0) >= MAX_TAGS:
             continue
         n[tag] = n.get(tag, 0) + 1
-        a = _attrs(m.group(2))
+        a = _attrs(text)
         if tag == "meta":
             key = a.get("name") or a.get("property") or a.get("http-equiv") or ""
-            if not key or not _has_attr(m.group(2), "content"):
+            if not key or not _has_attr(text, "content"):
                 continue
-            obs.add("meta:" + _lower_ascii(decode_entities(key)), decode_entities(a.get("content", "")))
+            obs.add("meta:" + _lower_ascii(single_line(decode_entities(key))), single_line(decode_entities(a.get("content", ""))))
         elif tag == "script":
-            if a.get("src"):
-                obs.add("script", decode_entities(a["src"]))
+            src = single_line(decode_entities(a.get("src", "")))
+            if src:
+                obs.add("script", src)
         else:
             rel = " " + _SPACE.sub(" ", _lower_ascii(a.get("rel", ""))) + " "
-            if a.get("href") and (" stylesheet " in rel or " preload " in rel or " modulepreload " in rel):
-                obs.add("link", decode_entities(a["href"]))
+            href = single_line(decode_entities(a.get("href", "")))
+            if href and (" stylesheet " in rel or " preload " in rel or " modulepreload " in rel):
+                obs.add("link", href)
 
 
 def _lower_ascii(s):
@@ -432,7 +618,7 @@ def _lower_ascii(s):
 
 def _add_header(obs, prefix, name, value):
     k = _lower_ascii(trim(name))
-    v = trim(value)
+    v = single_line(value)
     obs.add(prefix + "header:" + k, v)
     if k == "set-cookie":
         _add_cookie(obs, prefix, v.split(";", 1)[0])
@@ -463,14 +649,20 @@ def _is_js(mime, url):
 def extract_http(obs, prefix, resp):
     """Add the fields of one HTTP response (a dict: url, status, headers [[name, value], ...], body,
     request_cookies). prefix is "" for the service's page or "path:<p>." for a probe response."""
-    ct = None
+    ct, redirect = None, False
+    status = resp.get("status") or 0
     for name, value in resp.get("headers") or []:
         _add_header(obs, prefix, name, value)
-        if ct is None and _lower_ascii(trim(name)) == "content-type":
-            ct = value
+        k = _lower_ascii(trim(name))
+        if k == "content-type":
+            if ct is None:  # the first one decides, even when it is empty
+                ct = value
+        elif k == "location" and not redirect and 300 <= status <= 399:  # the first one is where a client goes
+            redirect = True
+            if single_line(value):
+                obs.add(prefix + "location", single_line(value))
     for c in resp.get("request_cookies") or []:
         _add_cookie(obs, prefix, c)
-    status = resp.get("status") or 0
     if status > 0:
         obs.add(prefix + "status", str(status))
     url = resp.get("url") or ""

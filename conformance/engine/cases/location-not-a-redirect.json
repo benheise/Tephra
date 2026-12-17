@@ -1,0 +1,40 @@
+{
+ "name": "engine-location-not-a-redirect",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "a Location header on a response that is not 3xx (a 201, a 200) is not a redirect and adds no location",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/plain"
+   ],
+   [
+    "Location",
+    "/sigma/login"
+   ]
+  ],
+  "body": "ok"
+ },
+ "require": {},
+ "absent": [
+  "sigma"
+ ],
+ "extracted": {
+  "header:content-type": [
+   "text/plain"
+  ],
+  "header:location": [
+   "/sigma/login"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": []
+}

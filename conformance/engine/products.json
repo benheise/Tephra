@@ -47,5 +47,16 @@
   {"id": "rho:1", "field": "link", "match": "/rho/(?P<v>[0-9]+\\.[0-9]+)/rho\\.css$", "basis": "docs", "evidence": "engine test"},
   {"id": "rho:2", "field": "cookie:rho_session", "match": "^r1\\.", "basis": "docs", "evidence": "engine test"}]},
  {"id": "xi", "name": "Xi Library", "vendor": "Example", "kind": "app", "category": "JavaScript library", "npm": "xi-lib", "cpe": ["cpe:2.3:a:example:xi_lib"], "rules": [
-  {"id": "xi:1", "field": "js", "match": "/\\*! xi-lib v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)", "basis": "docs", "evidence": "engine test"}]}
+  {"id": "xi:1", "field": "js", "match": "/\\*! xi-lib v(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)", "basis": "docs", "evidence": "engine test"}]},
+ {"id": "sigma", "name": "Sigma", "vendor": "Example", "kind": "app", "category": "CMS", "rules": [
+  {"id": "sigma:1", "field": "meta:generator", "match": "^Sigma CMS$", "basis": "docs", "evidence": "engine test"},
+  {"id": "sigma:2", "field": "script", "match": "/sigma\\.js$", "basis": "docs", "evidence": "engine test"},
+  {"id": "sigma:3", "field": "location", "match": "^/sigma/login$", "basis": "docs", "evidence": "engine test"},
+  {"id": "sigma:4", "field": "path:/sigma.location", "match": "^/sigma/home$", "basis": "docs", "evidence": "engine test",
+   "probe": {"path": "/sigma", "when": "identify"}}]},
+ {"id": "tau", "name": "Tau", "vendor": "Example", "kind": "app", "category": "CMS", "rules": [
+  {"id": "tau:1", "field": "header:x-tau", "match": "(?i)^tau desk$", "basis": "docs", "evidence": "engine test"},
+  {"id": "tau:2", "field": "header:x-tau-not", "match": "(?i)^x[^k]y$", "basis": "docs", "evidence": "engine test"}]},
+ {"id": "phi", "name": "Phi", "vendor": "Example", "kind": "app", "category": "CMS", "rules": [
+  {"id": "phi:1", "field": "banner.ssh", "match": "^Phi_(?P<v>[0-9]+\\.[0-9]+)$", "basis": "docs", "evidence": "engine test"}]}
 ]

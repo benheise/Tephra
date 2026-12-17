@@ -1,0 +1,47 @@
+{
+ "name": "engine-html-failed-tags",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "tags that fail on the same unclosed string are not read again; a later start pairs the quotes differently and makes one tag of the rest",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html"
+   ]
+  ],
+  "body": "<meta \"a<meta \"b<meta \"c<meta name=generator content='Sigma CMS'><meta a<meta b<link \""
+ },
+ "require": {},
+ "extracted": {
+  "header:content-type": [
+   "text/html"
+  ],
+  "meta:generator": [
+   "Sigma CMS"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "sigma",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "sigma:1"
+   ]
+  }
+ ]
+}

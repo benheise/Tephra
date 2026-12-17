@@ -24,6 +24,11 @@ func TestParseRejects(t *testing.T) {
 		"format":       `{"format":"tephra/9","version":"t","products":[]}`,
 		"bad group":    `{"format":"tephra/1","version":"t","products":[{"id":"a","name":"A","kind":"app","category":"CMS","rules":[{"id":"a:1","field":"title","match":"x","version":"{w}","basis":"docs"}]}]}`,
 		"unknown link": `{"format":"tephra/1","version":"t","products":[{"id":"a","name":"A","kind":"app","category":"CMS","implies":["b"],"rules":[]}]}`,
+		"no products":  `{"format":"tephra/1","version":"t","products":[]}`,
+		"null product": `{"format":"tephra/1","version":"t","products":[null]}`,
+		"null rule":    `{"format":"tephra/1","version":"t","products":[{"id":"a","name":"A","kind":"app","category":"CMS","rules":[null]}]}`,
+		"null cond":    `{"format":"tephra/1","version":"t","products":[{"id":"a","name":"A","kind":"app","category":"CMS","rules":[{"id":"a:1","field":"x","and":[null],"basis":"docs"}]}]}`,
+		"trailing":     `{"format":"tephra/1","version":"t","products":[{"id":"a","name":"A","kind":"app","category":"CMS","rules":[]}]} x`,
 		"dup rule":     `{"format":"tephra/1","version":"t","products":[{"id":"a","name":"A","kind":"app","category":"CMS","rules":[{"id":"a:1","field":"x","basis":"docs"},{"id":"a:1","field":"y","basis":"docs"}]}]}`,
 	} {
 		if _, err := Parse(strings.NewReader(src)); err == nil {
@@ -31,7 +36,7 @@ func TestParseRejects(t *testing.T) {
 		}
 	}
 	// unknown fields load in Parse (newer libraries) and fail in ParseStrict (the build)
-	src := `{"format":"tephra/1","version":"t","future":1,"products":[]}`
+	src := `{"format":"tephra/1","version":"t","future":1,"products":[{"id":"a","name":"A","kind":"app","category":"CMS","rules":[]}]}`
 	if _, err := Parse(strings.NewReader(src)); err != nil {
 		t.Errorf("Parse: %v", err)
 	}

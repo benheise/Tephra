@@ -1,0 +1,53 @@
+{
+ "name": "engine-ascii-case-negated-class",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "under (?i), [^k] matches U+212A (it is not a k), so the rule fires in every engine; the evidence keeps the character",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/plain"
+   ],
+   [
+    "X-Tau-Not",
+    "xKy"
+   ]
+  ],
+  "body": "x"
+ },
+ "require": {
+  "tau": ""
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/plain"
+  ],
+  "header:x-tau-not": [
+   "xKy"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "tau",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "tau:2"
+   ]
+  }
+ ]
+}

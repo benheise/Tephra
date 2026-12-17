@@ -1,0 +1,73 @@
+{
+ "name": "engine-single-line-values",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "single-line fields hold no line break: a CR or LF in a meta, script or link value becomes a space and the value is trimmed, so a rule ending in $ reads it the same in every engine",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    "text/html"
+   ]
+  ],
+  "body": "<html><head><meta name=\"generator\" content=\"Sigma CMS&#10;\">\n<script src=\"/js/sigma.js\n\"></script>\n<link rel=stylesheet href=\" /rho/1.2/rho.css\r\n\">\n<meta name=\"descrip\ntion\" content=\"a\r\nb\"></head></html>"
+ },
+ "require": {
+  "rho": "1.2",
+  "sigma": ""
+ },
+ "extracted": {
+  "header:content-type": [
+   "text/html"
+  ],
+  "link": [
+   "/rho/1.2/rho.css"
+  ],
+  "meta:descrip tion": [
+   "a  b"
+  ],
+  "meta:generator": [
+   "Sigma CMS"
+  ],
+  "script": [
+   "/js/sigma.js"
+  ],
+  "status": [
+   "200"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "rho",
+   "version": "1.2",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "rho:1"
+   ]
+  },
+  {
+   "product": "sigma",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "sigma:1",
+    "sigma:2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "name": "engine-dollar-end-of-value-clean",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "the same value without the line break matches",
+ "options": {},
+ "observation": {
+  "banner.ssh": [
+   "Phi_1.2"
+  ]
+ },
+ "require": {
+  "phi": "1.2"
+ },
+ "expect": [
+  {
+   "product": "phi",
+   "version": "1.2",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [],
+   "tags": [],
+   "rules": [
+    "phi:1"
+   ]
+  }
+ ]
+}

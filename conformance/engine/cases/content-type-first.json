@@ -1,0 +1,58 @@
+{
+ "name": "engine-content-type-first",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "the first Content-Type decides, even when it is empty: the body is read as a page, not as the style sheet the second header names",
+ "options": {},
+ "http": {
+  "url": "https://host.example/",
+  "status": 200,
+  "headers": [
+   [
+    "Content-Type",
+    ""
+   ],
+   [
+    "Content-Type",
+    "text/css"
+   ]
+  ],
+  "body": "<title>Delta Panel</title>"
+ },
+ "require": {
+  "delta": ""
+ },
+ "extracted": {
+  "header:content-type": [
+   "",
+   "text/css"
+  ],
+  "status": [
+   "200"
+  ],
+  "title": [
+   "Delta Panel"
+  ],
+  "url": [
+   "https://host.example/"
+  ]
+ },
+ "expect": [
+  {
+   "product": "delta",
+   "version": "",
+   "version_conflict": false,
+   "confidence": 85,
+   "implied": false,
+   "cpe": [],
+   "roles": [
+    "mgmt"
+   ],
+   "tags": [
+    "default-page"
+   ],
+   "rules": [
+    "delta:1"
+   ]
+  }
+ ]
+}

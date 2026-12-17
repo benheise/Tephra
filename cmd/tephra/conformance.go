@@ -175,6 +175,9 @@ func cmdConformance(args []string) error {
 	if err != nil {
 		return err
 	}
+	if len(files) == 0 {
+		return fmt.Errorf("no cases in %s", *dir) // a run that checks nothing must not pass
+	}
 	var failures []string
 	changed := 0
 	for _, f := range files {

@@ -1,0 +1,16 @@
+{
+ "name": "engine-dollar-end-of-value",
+ "source": "synthetic: engine semantics (conformance/engine/products.json)",
+ "notes": "$ is the very end of the value in every engine: a sensor that left a line break at the end of a single-line value does not get a match from .NET and Python that Go would not give",
+ "options": {},
+ "observation": {
+  "banner.ssh": [
+   "Phi_1.2\n"
+  ]
+ },
+ "require": {},
+ "absent": [
+  "phi"
+ ],
+ "expect": []
+}

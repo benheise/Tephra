@@ -15,7 +15,7 @@
   {
    "id": "sveltekit:1",
    "field": "body",
-   "match": "data-sveltekit-[a-z-]+=",
+   "match": "data-sveltekit-[a-z-]{1,40}=",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   }

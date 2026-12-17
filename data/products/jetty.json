@@ -21,14 +21,14 @@
   {
    "id": "jetty:1",
    "field": "header:server",
-   "match": "(?i)^jetty(?:\\((?P<v>[0-9]+(?:\\.[0-9]+)+)[^)]*\\))?",
+   "match": "(?i)^jetty(?:\\((?P<v>[0-9]+(?:\\.[0-9]+)+)(?:[^)0-9][^)]{0,100})?\\))?",
    "basis": "lab",
    "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
   },
   {
    "id": "jetty:2",
    "field": "header:server",
-   "match": "Jetty\\((?P<v>[^)]+)\\)",
+   "match": "Jetty\\((?P<v>[^)]{1,64})\\)",
    "confidence": 90,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",

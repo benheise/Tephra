@@ -19,7 +19,7 @@
   {
    "id": "wp-file-manager:1",
    "field": "body",
-   "match": "/wp-content/plugins/wp\\-file\\-manager/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "match": "/wp-content/plugins/wp\\-file\\-manager/[^\"\\'?\\t\\n\\f\\r ]{1,200}\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   },

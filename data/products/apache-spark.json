@@ -16,7 +16,7 @@
   {
    "id": "apache-spark:1",
    "field": "body",
-   "match": "<span class=\"version\"[^>]*>(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)</span>",
+   "match": "<span class=\"version\"[^>]{0,200}>(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)</span>",
    "version_only": true,
    "basis": "lab",
    "evidence": "apache/spark 3.5.9, 4.1.4 (standalone master UI at /): header logo followed by <span class=\"version\"> (Hinterland v:spark)",

@@ -28,7 +28,7 @@
   {
    "id": "algolia:3",
    "field": "body",
-   "match": "[0-9A-Za-z_-]+-dsn\\.algolia\\.net|\\.algolianet\\.com",
+   "match": "[0-9A-Za-z_-]-dsn\\.algolia\\.net|\\.algolianet\\.com",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   }

@@ -22,7 +22,7 @@
   {
    "id": "symfony:1",
    "field": "body",
-   "match": "<div[^>]+class=\"sf-toolbar",
+   "match": "<div[^>]{1,512}class=\"sf-toolbar",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   },

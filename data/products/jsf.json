@@ -21,7 +21,7 @@
   {
    "id": "jsf:2",
    "field": "body",
-   "match": "<input[^>]+name=\"(?:javax|jakarta)\\.faces\\.ViewState\"",
+   "match": "<input[^>]{1,512}name=\"(?:javax|jakarta)\\.faces\\.ViewState\"",
    "basis": "source",
    "evidence": "github.com/eclipse-ee4j/mojarra at e30cb0a11ed1, impl/src/main/java/jakarta/faces/render/ResponseStateManager.java:60: VIEW_STATE_PARAM = \"jakarta.faces.ViewState\"; github.com/eclipse-ee4j/mojarra at 2.3 (adf0de352ad7), impl/src/main/java/javax/faces/render/ResponseStateManager.java:77: VIEW_STATE_PARAM = \"javax.faces.ViewState\". Jakarta Faces 3+ renamed the field, so the rule takes both prefixes",
    "examples": [
@@ -36,7 +36,7 @@
   {
    "id": "jsf:3",
    "field": "body",
-   "match": "<input[^>]+name=\"jakarta\\.faces\\.ViewState\"",
+   "match": "<input[^>]{1,512}name=\"jakarta\\.faces\\.ViewState\"",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   }

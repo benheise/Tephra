@@ -22,7 +22,7 @@
   {
    "id": "django:1",
    "field": "body",
-   "match": "<input[^>]+name=\"csrfmiddlewaretoken\"",
+   "match": "<input[^>]{1,512}name=\"csrfmiddlewaretoken\"",
    "basis": "source",
    "evidence": "github.com/django/django at 56b3b1bf0209, django/template/defaulttags.py:83: '<input type=\"hidden\" name=\"csrfmiddlewaretoken\" value=\"{}\">',",
    "examples": [

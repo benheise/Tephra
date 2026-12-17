@@ -73,7 +73,7 @@
   {
    "id": "jquery-ui:6",
    "field": "script",
-   "match": "(?:^|/)jquery-[0-9]+\\.[0-9]+\\.[0-9]+-ui-(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)[^/]*\\.js(?:[?#]|$)",
+   "match": "(?:^|/)jquery-[0-9]+\\.[0-9]+\\.[0-9]+-ui-(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)[^/]{0,100}\\.js(?:[?#]|$)",
    "basis": "lab",
    "evidence": "Lab capture (Tephra conformance case geophone-lab-redmine): Redmine's combined /assets/jquery-3.7.1-ui-1.13.3-<digest>.js carries jQuery UI 1.13.3",
    "examples": [

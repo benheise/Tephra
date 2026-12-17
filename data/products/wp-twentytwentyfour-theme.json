@@ -14,7 +14,7 @@
   {
    "id": "wp-twentytwentyfour-theme:1",
    "field": "body",
-   "match": "/wp-content/themes/twentytwentyfour/[^\"\\'?\\t\\n\\f\\r ]+\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
+   "match": "/wp-content/themes/twentytwentyfour/[^\"\\'?\\t\\n\\f\\r ]{1,200}\\?ver=(?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)*)",
    "basis": "source",
    "evidence": "Twenty Twenty-Four functions.php (bundled 1.7, lines 164-169): twentytwentyfour_block_stylesheets() registers assets/css/button-outline.css with 'ver' => wp_get_theme( get_template() )->get( 'Version' ), the theme's own version; WordPress inlines the block style when it is small (lab 7.2: inlined), so the versioned URL appears only when the inline size limit is passed",
    "examples": [

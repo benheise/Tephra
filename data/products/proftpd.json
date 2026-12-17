@@ -36,7 +36,7 @@
   {
    "id": "proftpd:2",
    "field": "banner.ftp",
-   "match": "^(?:220[ -])?ProFTPD (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+[a-z0-9]*) Server ",
+   "match": "^(?:220[ -])?ProFTPD (?P<v>[0-9]+\\.[0-9]+\\.[0-9]+(?:[a-z][a-z0-9]{0,15})?) Server ",
    "confidence": 95,
    "basis": "source",
    "evidence": "proftpd/proftpd tag v1.3.5c src/session.c:300-317: the greeting is \"ProFTPD \" PROFTPD_VERSION_TEXT \" Server (%s) [%s]\" (or \" Server ready.\"); later releases dropped the version from the default ident (src/session.c:393 at f81e784)",

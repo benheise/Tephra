@@ -103,7 +103,7 @@
   {
    "id": "jquery:8",
    "field": "script",
-   "match": "(?:^|/)jquery-(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)-ui-[0-9]+\\.[0-9]+\\.[0-9]+[^/]*\\.js(?:[?#]|$)",
+   "match": "(?:^|/)jquery-(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)-ui-[0-9]+\\.[0-9]+\\.[0-9]+[^/]{0,100}\\.js(?:[?#]|$)",
    "basis": "lab",
    "evidence": "Lab capture (Tephra conformance case geophone-lab-redmine): Redmine serves jQuery and jQuery UI as one file named /assets/jquery-3.7.1-ui-1.13.3-<digest>.js",
    "examples": [

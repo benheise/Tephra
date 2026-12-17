@@ -36,7 +36,7 @@
   {
    "id": "cisco-ios:2",
    "field": "snmp.sysdescr",
-   "match": "Cisco IOS Software.*?Version (?P<v>[0-9A-Za-z_.()]+)",
+   "match": "Cisco IOS Software.{0,300}?Version (?P<v>[0-9A-Za-z_.()]+)",
    "confidence": 90,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",

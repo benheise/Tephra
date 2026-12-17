@@ -15,7 +15,7 @@
   {
    "id": "manageengine-product-not-identified:1",
    "field": "title",
-   "match": "\\bManageEngine [0-9A-Za-z_ ]+?(?:[\\t\\n\\f\\r ]*[-|]|$)",
+   "match": "\\bManageEngine [0-9A-Za-z_ ]{1,80}?(?:[-|]|$)",
    "confidence": 80,
    "basis": "unrecorded",
    "evidence": "Hinterland built-in pack 2.6.0, written for Hinterland; per-rule evidence not recorded",

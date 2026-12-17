@@ -33,7 +33,7 @@
   {
    "id": "trac:2",
    "field": "body",
-   "match": "<strong>Trac (?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)[^<]*</strong>",
+   "match": "<strong>Trac (?P<v>[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)(?:[^<0-9][^<]{0,60})?</strong>",
    "basis": "source",
    "evidence": "edgewall/trac trac/templates/theme.html:150-159 (commit fe3d843): the footer reads 'Powered by <a href=\"/about\"><strong>Trac ${trac.version}</strong></a>'",
    "examples": [

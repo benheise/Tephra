@@ -25,7 +25,7 @@
   {
    "id": "youtube-embed:3",
    "field": "body",
-   "match": "<iframe[^>]+src=\"https://www\\.youtube(?:-nocookie)?\\.com/embed/",
+   "match": "<iframe[^>]{1,512}src=\"https://www\\.youtube(?:-nocookie)?\\.com/embed/",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   }

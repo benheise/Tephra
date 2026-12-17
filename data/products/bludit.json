@@ -33,7 +33,7 @@
   {
    "id": "bludit:2",
    "field": "body",
-   "match": "/bl-(?:kernel|themes)/[^\"\\'?]+\\.(?:css|js)\\?version=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)[\"\\']",
+   "match": "/bl-(?:kernel|themes)/[^\"'?]{1,200}\\.(?:css|js)\\?version=(?P<v>[0-9]+\\.[0-9]+\\.[0-9]+)[\"']",
    "version_only": true,
    "basis": "source",
    "evidence": "bludit bl-kernel/helpers/theme.class.php: every core and theme CSS/JS link gets ?version=BLUDIT_VERSION (Hinterland v:bludit)",

@@ -25,7 +25,7 @@
   {
    "id": "xenforo:2",
    "field": "body",
-   "match": "<html[^>]+id=\"XF\"",
+   "match": "<html[^>]{1,512}id=\"XF\"",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   }

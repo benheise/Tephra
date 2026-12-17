@@ -32,7 +32,7 @@
   {
    "id": "exchange-server:1",
    "field": "header:x-owa-version",
-   "match": "(?P<v>[0-9]+(?:\\.[0-9]+)+)",
+   "match": "^(?P<v>[0-9]+(?:\\.[0-9]+)+)",
    "basis": "docs",
    "evidence": "vendor documentation or documented default behaviour (Geophone basis docs)"
   },

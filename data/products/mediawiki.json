@@ -36,7 +36,7 @@
   {
    "id": "mediawiki:3",
    "field": "body",
-   "match": "/load\\.php\\?[^\"]*modules=startup",
+   "match": "/load\\.php\\?[^\"]{0,300}modules=startup",
    "basis": "lab",
    "evidence": "Geophone lab capture (corpus/lab), fingerprints/corpus in benheise/Geophone"
   },

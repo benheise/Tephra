@@ -254,7 +254,7 @@ the capture is named), `source` (the product's own code or templates), `npm` (th
 (vendor documentation, RFCs, IANA), `field` (Geophone's field test), `capture` (a sanitised capture), `observed`
 (a production service the vendor operates, fetched with a plain request), and `unrecorded` for rules whose
 evidence was not recorded per rule: Hinterland's built-in pack, and the Geophone rules that came with only the
-technology's kind of evidence and fire on no conformance case. An `unrecorded` rule should be upgraded when it is
+technology's kind of evidence and fire on no conformance case. An `unrecorded` rule is replaced by a rewrite (`CLEAN-ROOM.md`, "Leaving `unrecorded`"), not relabelled, when it is
 next checked. `CLEAN-ROOM.md` says what may and may not serve as evidence.
 
 `tephra lint` holds the record to its word:

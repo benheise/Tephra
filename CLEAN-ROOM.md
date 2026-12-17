@@ -31,9 +31,23 @@ Each rule has a `basis` and `evidence` (docs/SPEC.md, section 9):
 | `capture` | a sanitised lab or field capture (`tools/sanitize-capture.py` in the tool repositories) |
 | `observed` | a production service the vendor operates (its own site, or a hosted platform or edge it runs), fetched with a plain request: no forged headers, malformed paths or other crafted input; give the URL, the date and the value seen |
 
-| `unrecorded` | the rule was imported without evidence of its own; say where it came from. This is a debt, not a kind of evidence: replace it when the rule is next checked |
+| `unrecorded` | the rule was imported without evidence of its own; say where it came from. This is a debt, not a kind of evidence, and it is paid only by a rewrite (below) |
 
 US government data is usable as is: the NVD CPE dictionary and CISA KEV.
+
+**Leaving `unrecorded` (Ben's decision, 2026-12-17).** A capture that an `unrecorded` rule fires on shows that the
+pattern is true of the product. It does not show where the pattern came from, so it does not make the rule `lab`. An
+`unrecorded` rule becomes `lab` (or `source`, `docs`) only when it is written again:
+
+1. by someone who has not read the old pattern, nor any upstream pattern for that product: a person, or a session
+   that has not opened the product's file in `data/products/` and is told not to;
+2. from primary evidence alone: a Tephra-Vault profile of the product, its source, its documentation;
+3. as a new rule with a new ID. The old rule is retired to `data/retired.json` in the same pull request, with the
+   new ID named as its replacement.
+
+The author of the old rule, and any session that has worked on the product's rules, cannot do the rewrite. Tephra-Vault's
+`emit` lists which `unrecorded` rules a profile confirms: that list says which rewrites are worth doing first, and
+nothing more.
 
 Never give a rule a basis its evidence does not show. `tephra lint` refuses evidence that names nothing a reader can
 open, evidence that names a conformance case the rule does not fire on, and a new evidenced rule with neither an

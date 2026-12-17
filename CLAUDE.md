@@ -16,7 +16,9 @@ Read `docs/SPEC.md` and `CLEAN-ROOM.md` before changing rules or engines.
 - **Every rule has a basis and evidence** from primary sources: our lab (image digest and capture), the product's
   source or templates, vendor docs/RFCs/IANA, npm package files, Geophone field tests, sanitised captures. US
   government data (NVD CPE dictionary, CISA KEV) is usable as is. Never give a rule a basis its evidence does not
-  show: 1,040 imported rules are `unrecorded`, and one stays so until its evidence is actually recorded. A new
+  show: 1,040 imported rules are `unrecorded`, and one stays so until it is written again, from primary evidence, by
+  someone who has not read the old pattern (CLEAN-ROOM.md, "Leaving `unrecorded`"). A capture it fires on is not enough.
+  If you have read a product's rules in this session, you cannot do that rewrite: say so and leave it. A new
   evidenced rule needs an example or a conformance case that fires it. Write each overlap allowance for its own
   rule; never fill one in by script.
 - **IDs are forever.** Product and rule IDs are never renamed or reused; a removed one goes to `data/retired.json`.

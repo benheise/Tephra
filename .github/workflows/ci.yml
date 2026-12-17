@@ -69,9 +69,10 @@ jobs:
           python-version: ${{ matrix.python }}
       - name: Conformance and units
         run: |
-          python3 -I -m py_compile python/tephra.py tools/import/seed.py tools/import/corpus.py tools/overlap/check.py tools/overlap/checklist.py tools/targets/kev_targets.py tools/schema/observation.py tools/check_vendored.py tools/release/check.py tools/release/version.py tools/timing/check.py tools/sidebyside/tephra_scan.py
+          python3 -I -m py_compile python/tephra.py tools/import/seed.py tools/import/corpus.py tools/overlap/check.py tools/overlap/checklist.py tools/targets/kev_targets.py tools/schema/observation.py tools/check_vendored.py tools/release/check.py tools/release/version.py tools/timing/check.py tools/sidebyside/tephra_scan.py tools/rewrite/blind.py
           python3 -m unittest discover -s python -v
           python3 -m unittest discover -s tools/overlap -v
+          python3 -m unittest discover -s tools/rewrite -v
           python3 tools/schema/observation.py --out "$RUNNER_TEMP/observation.1.json"
           python3 tools/schema/observation.py --check "$RUNNER_TEMP/observation.1.json"
       - name: Every pattern runs in linear time in the Python engine (docs/SPEC.md, "Regular expressions")

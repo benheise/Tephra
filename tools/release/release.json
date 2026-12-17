@@ -41,6 +41,7 @@
     "tools/targets/",
     "tools/schema/",
     "tools/sidebyside/",
+    "tools/rewrite/",
     "docs/reports/"
   ],
   "dockerignore": []

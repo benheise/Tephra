@@ -45,6 +45,10 @@ pattern is true of the product. It does not show where the pattern came from, so
 3. as a new rule with a new ID. The old rule is retired to `data/retired.json` in the same pull request, with the
    new ID named as its replacement.
 
+`tools/rewrite/blind.py` does the bookkeeping without showing a pattern: `ids` lists a product's unrecorded rule IDs,
+`add` adds a rule from a file the rewriter wrote, `retire` retires an old ID in favour of new ones, and `check` runs
+lint and conformance reporting only counts and rule IDs.
+
 The author of the old rule, and any session that has worked on the product's rules, cannot do the rewrite. Tephra-Vault's
 `emit` lists which `unrecorded` rules a profile confirms: that list says which rewrites are worth doing first, and
 nothing more.
